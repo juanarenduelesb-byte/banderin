@@ -1,6 +1,7 @@
 // Banderín Social - avisos por correo. Solo lo llama la base de datos (Supabase, pg_net) con la llave
 // compartida SOCIAL_AVISO_SECRETO; un navegador no puede usarlo. Ver db/social.sql («Avisos por correo»).
 import { json, readJson, normEmail, sendMail, mailShell, h1, para, button } from '../../../lib/avisos.js';
+import { enviarPush } from '../../../lib/apns.js';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -50,5 +51,10 @@ export async function onRequestPost({ request, env }) {
     inner: h1(m.titulo) + para(m.texto) + button(m.url, m.boton),
     footer: pie.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<br>Banderín · banderin.es' });
   await sendMail(env, { to: para_, subject: m.asunto, htmlBody, text: m.texto + '\n\n' + m.url + '\n\n' + pie });
-  return json({ ok: true });
+  // Push a la app de iPhone (si la persona la tiene y la llave de Apple está configurada).
+  const push = await enviarPush(env, d.dispositivos, {
+    titulo: m.titulo, texto: m.texto, tipo: d.tipo === 'amistad' || d.tipo === 'amigo' ? 'amigos' : 'partida',
+    id: UUID.test(String(d.partida || '')) ? String(d.partida) : null,
+  });
+  return json({ ok: true, push: push.enviados, invalidos: push.invalidos.length });
 }
