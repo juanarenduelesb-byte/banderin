@@ -308,8 +308,9 @@ struct PartidaView: View {
             ToolbarItem(placement: .topBarTrailing) {
                 ShareLink(item: URL(string: "https://banderin.es/social/#partida/\(partida.id)")!,
                           message: Text("¿Te vienes? \(partida.torneo ?? partida.campo), \(Fecha.cabecera(partida.fecha))")) {
-                    Image(systemName: "square.and.arrow.up")
+                    Image(systemName: "square.and.arrow.up").foregroundStyle(Tema.crema)
                 }
+                .accessibilityLabel("Compartir partida")
             }
         }
         .task { await recargar() }
@@ -404,7 +405,7 @@ struct PartidaView: View {
                     Task { do { try await social.alternarCerrada(partida); await recargar() } catch { aviso = SocialStore.mensaje(error) } }
                 }
                 Spacer()
-                Button("Borrar", role: .destructive) { confirmarBorrar = true }
+                Button("Borrar", role: .destructive) { confirmarBorrar = true }.foregroundStyle(Tema.critico)
             }
             .font(Tema.sans(14, .semibold)).foregroundStyle(Tema.acento).padding(.top, 12)
         }
@@ -790,8 +791,8 @@ struct CrearPartidaView: View {
                 Stepper("Busco \(n.plazas) jugador\(n.plazas == 1 ? "" : "es")", value: $n.plazas, in: 1...3)
                 Toggle("Limitar por hándicap", isOn: $conHcp)
                 if conHcp {
-                    Stepper("Desde \(PerfilStore.formatoHcp(hmin))", value: $hmin, in: -10...hmax, step: 1)
-                    Stepper("Hasta \(PerfilStore.formatoHcp(hmax))", value: $hmax, in: hmin...54, step: 1)
+                    Stepper("Desde \(PerfilStore.hcpCorto(hmin))", value: $hmin, in: -10...hmax, step: 1)
+                    Stepper("Hasta \(PerfilStore.hcpCorto(hmax))", value: $hmax, in: hmin...54, step: 1)
                 }
                 Toggle("Solo para mis amigos", isOn: $n.soloAmigos)
             } header: { Text("Con quién") }

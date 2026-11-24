@@ -214,6 +214,11 @@ final class PerfilStore: ObservableObject {
     }
 
     /// Como `fmtH()`: un decimal y «+» para los hándicaps negativos.
+    /// «0», «14», «+2», «12,5»: sin decimal cuando es redondo (para rangos).
+    nonisolated static func hcpCorto(_ h: Double) -> String {
+        h == h.rounded() ? (h < 0 ? "+" : "") + String(Int(abs(h))) : formatoHcp(h)
+    }
+
     nonisolated static func formatoHcp(_ h: Double) -> String {
         (h < 0 ? "+" : "") + abs(h).formatted(.number.precision(.fractionLength(1)).locale(Locale(identifier: "es_ES")))
     }

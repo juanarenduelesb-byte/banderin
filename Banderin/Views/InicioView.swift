@@ -127,10 +127,19 @@ struct InicioView: View {
             .padding(.bottom, 12)
             Antetitulo(texto: Fecha.cabecera(Fecha.hoy))
             Text(saludo).font(Tema.serif(32)).foregroundStyle(Tema.superficie).fixedSize(horizontal: false, vertical: true)
-            Text("\(total) torneos de federaciones y clubes, revisados " + (datos.actualizado.map { "el \(Fecha.corta($0))" } ?? "cada mañana") + ".")
+            Text(resumen(total: total))
                 .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
         }
         .padding(.horizontal, 24).padding(.top, 8)
+    }
+
+    /// Lo más útil en una línea: tu próxima partida si la hay; si no, cuántos torneos hay.
+    private func resumen(total: Int) -> String {
+        if let p = social.proximasMias.first {
+            let cuando = p.fecha == Fecha.hoy ? "Hoy" : p.fecha == Fecha.sumar(dias: 1, a: Fecha.hoy) ? "Mañana" : "El \(Fecha.corta(p.fecha))"
+            return "\(cuando) juegas en \(p.campo)" + (p.horaCorta.map { " a las \($0)" } ?? "") + "."
+        }
+        return "\(total) torneos de federaciones y clubes, revisados " + (datos.actualizado.map { "el \(Fecha.corta($0))" } ?? "cada mañana") + "."
     }
 
     private var saludo: String {
@@ -182,13 +191,15 @@ struct Seccion<C: View>: View {
 
 /// Tarjeta de torneo para los carruseles: dibujo del green, fecha, nombre, club y estado.
 struct TarjetaTorneo: View {
+    /// Todas las tarjetas de los carruseles miden lo mismo, sean torneos o partidas.
+    static let alto: CGFloat = 230
     @EnvironmentObject var perfil: PerfilStore
     let torneo: Torneo
     var body: some View {
         let est = torneo.estado()
         VStack(alignment: .leading, spacing: 0) {
             ZStack(alignment: .topLeading) {
-                GreenDibujo(semilla: torneo.id).frame(height: 96).clipped()
+                GreenDibujo(semilla: torneo.id).frame(height: 84).clipped()
                 SelloFecha(fecha: torneo.s).scaleEffect(0.82, anchor: .topLeading).padding(10)
                 if perfil.estaGuardado(torneo) {
                     Image(systemName: "star.fill").font(.system(size: 13)).foregroundStyle(Tema.oro)
@@ -197,7 +208,7 @@ struct TarjetaTorneo: View {
                 }
             }
             VStack(alignment: .leading, spacing: 5) {
-                Text(est.corto).font(Tema.sans(13, .semibold)).foregroundStyle(colorEstado(est, torneo))
+                Text(est.largo).font(Tema.sans(13, .semibold)).foregroundStyle(colorEstado(est, torneo)).lineLimit(1)
                 Text(torneo.n).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(2, reservesSpace: true)
                 Text(torneo.nombreClub).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                 HStack {
@@ -207,8 +218,9 @@ struct TarjetaTorneo: View {
                 }
             }
             .padding(14)
+            Spacer(minLength: 0)
         }
-        .frame(width: 250)
+        .frame(width: 250, height: TarjetaTorneo.alto, alignment: .top)
         .tarjetaCrema(radio: 22)
         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
         .accessibilityElement(children: .combine)
@@ -231,28 +243,34 @@ struct TarjetaPartida: View {
     var body: some View {
         let libres = social.libres(partida)
         let mia = partida.autor == social.miId
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 10) {
-                SelloFecha(fecha: partida.fecha).scaleEffect(0.82, anchor: .topLeading).frame(width: 43, height: 46)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(partida.esTorneo ? "Torneo" : "Partida").font(Tema.sans(12, .semibold)).tracking(1).foregroundStyle(Tema.oro)
-                    Text(partida.horaCorta.map { "a las \($0)" } ?? "hora por concretar").font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+        VStack(alignment: .leading, spacing: 0) {
+            // Cabecera verde oscura: a simple vista se distingue una partida de un torneo.
+            ZStack(alignment: .topLeading) {
+                GreenDibujo(semilla: partida.id, oscuro: true).frame(height: 84).clipped().background(Tema.fondoOscuro)
+                SelloFecha(fecha: partida.fecha).scaleEffect(0.82, anchor: .topLeading).padding(10)
+                Text(partida.esTorneo ? "TORNEO EN GRUPO" : "PARTIDA").font(Tema.sans(11, .semibold)).tracking(1.2)
+                    .foregroundStyle(Tema.fondoOscuro).padding(.horizontal, 8).padding(.vertical, 4)
+                    .background(Tema.arena, in: Capsule())
+                    .frame(maxWidth: .infinity, alignment: .trailing).padding(12)
+            }
+            VStack(alignment: .leading, spacing: 5) {
+                Text(partida.horaCorta.map { "Salida a las \($0)" } ?? "Hora por concretar").font(Tema.sans(13, .semibold)).foregroundStyle(Tema.acento)
+                Text(partida.torneo ?? partida.campo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(2, reservesSpace: true)
+                Text(partida.esTorneo ? partida.campo : (partida.provincia ?? " ")).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
+                HStack(spacing: 6) {
+                    if mia { Text("La organizas tú").font(Tema.sans(13)).foregroundStyle(Tema.apagado) }
+                    else if let o = social.jugadores[partida.autor] { AvatarMini(jugador: o, tam: 20); Text(o.nombre).font(Tema.sans(13)).foregroundStyle(Tema.tinta).lineLimit(1) }
+                    Spacer()
+                    Text(partida.cerrada ? "Cerrada" : libres == 0 ? "Completa" : "\(libres) libre\(libres == 1 ? "" : "s")")
+                        .font(Tema.sans(14, .bold)).foregroundStyle(libres == 0 || partida.cerrada ? Tema.apagado : Tema.acento)
                 }
-                Spacer()
             }
-            Text(partida.torneo ?? partida.campo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(2, reservesSpace: true)
-            Text(partida.esTorneo ? partida.campo : (partida.provincia ?? " ")).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
-            HStack {
-                if mia { Etiqueta(texto: "La organizas tú", color: Tema.acento) }
-                else if let o = social.jugadores[partida.autor] { AvatarMini(jugador: o); Text(o.nombre).font(Tema.sans(13)).foregroundStyle(Tema.tinta).lineLimit(1) }
-                Spacer()
-                Text(partida.cerrada ? "Cerrada" : libres == 0 ? "Completa" : "\(libres) libre\(libres == 1 ? "" : "s")")
-                    .font(Tema.sans(13, .semibold)).foregroundStyle(libres == 0 || partida.cerrada ? Tema.apagado : Tema.acento)
-            }
+            .padding(14)
+            Spacer(minLength: 0)
         }
-        .padding(14)
-        .frame(width: 250, alignment: .leading)
+        .frame(width: 250, height: TarjetaTorneo.alto, alignment: .top)
         .tarjetaCrema(radio: 22)
+        .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
         .accessibilityElement(children: .combine)
     }
 }

@@ -108,9 +108,6 @@ struct TorneosView: View {
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .searchable(text: $busqueda, prompt: "Torneo, club o ciudad")
             .refreshable { await datos.refrescar() }
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) { menuFiltros }
-            }
             .navigationBarTitleDisplayMode(.inline)
             .onAppear { aplicarNav(); recalcular() }
             .onChange(of: nav.filtroExplorar) { _, _ in aplicarNav() }
@@ -128,29 +125,49 @@ struct TorneosView: View {
             Text("\(total) torneo\(total == 1 ? "" : "s")" + (comunidad.isEmpty ? " en toda España" : " en \(comunidad)") +
                  (datos.actualizado.map { ", revisados el \(Fecha.corta($0))" } ?? "") + ".")
                 .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 8) {
-                    ForEach(FiltroRapido.allCases) { f in
-                        if f != .encajan || perfil.tienePerfil {
-                            Pastilla(titulo: f.rawValue, activa: rapidos.contains(f)) {
-                                if rapidos.contains(f) { rapidos.remove(f) } else { rapidos.insert(f) }
-                            }
-                        }
-                    }
-                    Menu {
-                        Picker("Comunidad", selection: $comunidad) {
-                            Text("Toda España").tag("")
-                            ForEach(comunidades, id: \.self) { Text($0).tag($0) }
-                        }
-                    } label: {
-                        Pastilla(titulo: comunidad.isEmpty ? "Comunidad" : comunidad, activa: !comunidad.isEmpty) {}.allowsHitTesting(false)
-                    }
-                }
-                .padding(.horizontal, 24)
-            }
+            pastillas
             .padding(.horizontal, -24)
         }
         .padding(.horizontal, 24).padding(.top, 8).padding(.bottom, 18)
+    }
+
+    private var pastillas: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach(FiltroRapido.allCases) { f in
+                    if f != .encajan || perfil.tienePerfil {
+                        Pastilla(titulo: f.rawValue, activa: rapidos.contains(f)) {
+                            if rapidos.contains(f) { rapidos.remove(f) } else { rapidos.insert(f) }
+                        }
+                    }
+                }
+                menuComunidad
+                menuCategoria
+            }
+            .padding(.horizontal, 24)
+        }
+    }
+
+    private var menuComunidad: some View {
+        Menu {
+            Picker("Comunidad", selection: $comunidad) {
+                Text("Toda España").tag("")
+                ForEach(comunidades, id: \.self) { Text($0).tag($0) }
+            }
+        } label: {
+            Pastilla(titulo: comunidad.isEmpty ? "Comunidad" : comunidad, activa: !comunidad.isEmpty) {}.allowsHitTesting(false)
+        }
+    }
+
+    private var menuCategoria: some View {
+        Menu {
+            Picker("Categoría", selection: $categoria) {
+                Text("Todas las categorías").tag("")
+                ForEach(categorias, id: \.self) { Text($0).tag($0) }
+            }
+        } label: {
+            Pastilla(titulo: categoria.isEmpty ? "Categoría" : categoria, activa: !categoria.isEmpty) {}.allowsHitTesting(false)
+        }
     }
 
     private var menuFiltros: some View {

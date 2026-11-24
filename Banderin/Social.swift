@@ -41,9 +41,9 @@ struct Partida: Codable, Identifiable, Hashable {
     var horaCorta: String? { hora.map { String($0.prefix(5)) } }
     var rangoHcp: String? {
         switch (hcp_min, hcp_max) {
-        case let (a?, b?): return "Hcp \(PerfilStore.formatoHcp(a))–\(PerfilStore.formatoHcp(b))"
-        case let (a?, nil): return "Hcp desde \(PerfilStore.formatoHcp(a))"
-        case let (nil, b?): return "Hcp hasta \(PerfilStore.formatoHcp(b))"
+        case let (a?, b?): return "Hcp \(PerfilStore.hcpCorto(a))–\(PerfilStore.hcpCorto(b))"
+        case let (a?, nil): return "Hcp desde \(PerfilStore.hcpCorto(a))"
+        case let (nil, b?): return "Hcp hasta \(PerfilStore.hcpCorto(b))"
         default: return nil
         }
     }

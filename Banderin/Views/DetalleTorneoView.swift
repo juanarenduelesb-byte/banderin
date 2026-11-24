@@ -158,8 +158,8 @@ struct SelloFecha: View {
     var body: some View {
         let d = Fecha.fecha(fecha) ?? Date()
         VStack(spacing: 0) {
-            Text(d.formatted(.dateTime.weekday(.abbreviated).locale(Locale(identifier: "es_ES"))).uppercased().replacingOccurrences(of: ".", with: ""))
-                .font(Tema.sans(11, .semibold)).tracking(1).foregroundStyle(Tema.oro)
+            Text(fecha == Fecha.hoy ? "HOY" : d.formatted(.dateTime.weekday(.abbreviated).locale(Locale(identifier: "es_ES"))).uppercased().replacingOccurrences(of: ".", with: ""))
+                .font(Tema.sans(11, .semibold)).tracking(1).foregroundStyle(fecha == Fecha.hoy ? Tema.acento : Tema.oro)
             Text(d.formatted(.dateTime.day())).font(Tema.serif(24)).foregroundStyle(Tema.tinta)
         }
         .frame(width: 52, height: 56)
