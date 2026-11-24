@@ -1,4 +1,5 @@
 import SwiftUI
+import Security
 
 @main
 struct BanderinApp: App {
@@ -122,6 +123,10 @@ struct BarraLogo: View {
 enum PruebaSocial {
     @MainActor static func ejecutar(_ s: SocialStore) async {
         func log(_ t: String) { print("PRUEBA \(t)") }
+        let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: "prueba"]
+        SecItemDelete(q as CFDictionary)
+        var a = q; a[kSecValueData as String] = Data([1])
+        log("llavero guardar=\(SecItemAdd(a as CFDictionary, nil))")
         await s.cargar()
         guard s.tienePerfil else { log("sin perfil; conectado=\(s.conectado) estado=\(String(describing: s.estado)) error=\(s.error ?? "ninguno")"); return }
         var n = SocialStore.NuevaPartida()

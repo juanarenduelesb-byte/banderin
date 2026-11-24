@@ -289,7 +289,8 @@ private enum Llavero {
         var a = q
         a[kSecValueData as String] = d
         a[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
-        SecItemAdd(a as CFDictionary, nil)
+        let r = SecItemAdd(a as CFDictionary, nil)
+        if r != errSecSuccess { print("LLAVERO no se pudo guardar la sesión: \(r)") }
     }
     static func leer() -> CuentaStore.Sesion? {
         let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: cuenta,
