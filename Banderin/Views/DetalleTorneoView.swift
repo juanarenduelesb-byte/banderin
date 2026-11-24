@@ -10,6 +10,7 @@ struct DetalleTorneoView: View {
     }
 
     @EnvironmentObject var perfil: PerfilStore
+    @EnvironmentObject var nav: Navegacion
     @Environment(\.openURL) private var abrir
     let torneo: Torneo
     @State private var calendario = false
@@ -59,6 +60,9 @@ struct DetalleTorneoView: View {
                     BotonContorno(titulo: perfil.estaGuardado(torneo) ? "Guardado" : "Guardar",
                                   icono: perfil.estaGuardado(torneo) ? "star.fill" : "star") { perfil.alternarGuardado(torneo) }
                     BotonContorno(titulo: "Calendario", icono: "calendar.badge.plus") { calendario = true }
+                }
+                if torneo.fin >= Fecha.hoy {
+                    BotonContorno(titulo: "Buscar compañeros para este torneo", icono: "person.2") { nav.crearPartida(torneo: torneo) }
                 }
 
                 Bloque(titulo: "Dónde") {
@@ -164,7 +168,7 @@ struct SelloFecha: View {
     }
 }
 
-private struct BotonContorno: View {
+struct BotonContorno: View {
     let titulo: String, icono: String, accion: () -> Void
     var body: some View {
         Button(action: accion) {
@@ -178,7 +182,7 @@ private struct BotonContorno: View {
     }
 }
 
-private struct Bloque<C: View>: View {
+struct Bloque<C: View>: View {
     let titulo: String
     @ViewBuilder let contenido: C
     var body: some View {
@@ -192,7 +196,7 @@ private struct Bloque<C: View>: View {
     }
 }
 
-private struct Dato: View {
+struct Dato: View {
     let a: String, b: String
     init(_ a: String, _ b: String) { self.a = a; self.b = b }
     var body: some View {
@@ -206,7 +210,7 @@ private struct Dato: View {
     }
 }
 
-private struct Nota: View {
+struct Nota: View {
     let t: String
     init(_ t: String) { self.t = t }
     var body: some View { Text(t).font(Tema.sans(13)).foregroundStyle(Tema.apagado).padding(.top, 10) }

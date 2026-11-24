@@ -121,7 +121,7 @@ struct ResultadosView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        Group {
             let lista = self.lista
             let grupos = Dictionary(grouping: lista, by: \.s)
             let jugados = perfil.jugadosURL
@@ -235,10 +235,9 @@ struct Separador: View {
 struct SiguiendoView: View {
     @EnvironmentObject var datos: DataStore
     @EnvironmentObject var perfil: PerfilStore
-    @State private var ruta = NavigationPath()
 
     var body: some View {
-        NavigationStack(path: $ruta) {
+        Group {
             let hoy = Fecha.hoy
             let futuros = datos.torneos.filter { $0.fin >= hoy }
             let guardados = futuros.filter(perfil.estaGuardado)
@@ -254,7 +253,7 @@ struct SiguiendoView: View {
                     if !guardados.isEmpty {
                         Panel(titulo: "Guardados") {
                             ForEach(guardados) { t in
-                                Button { ruta.append(t) } label: { FilaTorneo(torneo: t) }.buttonStyle(.plain)
+                                NavigationLink(value: t) { FilaTorneo(torneo: t) }.buttonStyle(.plain)
                                 if t.id != guardados.last?.id { Linea() }
                             }
                         }
@@ -266,7 +265,7 @@ struct SiguiendoView: View {
                                 .font(Tema.sans(15)).foregroundStyle(Tema.apagado).padding(18)
                         }
                         ForEach(seguidos.prefix(60)) { t in
-                            Button { ruta.append(t) } label: { FilaTorneo(torneo: t) }.buttonStyle(.plain)
+                            NavigationLink(value: t) { FilaTorneo(torneo: t) }.buttonStyle(.plain)
                             if t.id != seguidos.prefix(60).last?.id { Linea() }
                         }
                     }
@@ -295,8 +294,7 @@ struct SiguiendoView: View {
                 .padding(16)
             }
             .fondoWeb()
-            .toolbar(.hidden, for: .navigationBar)
-            .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
+            .navigationBarTitleDisplayMode(.inline)
         }
     }
 }
@@ -344,7 +342,7 @@ private struct FilaSeguida: View {
 
 // MARK: - Perfil
 
-struct PerfilView: View {
+struct DatosGolfistaView: View {
     @EnvironmentObject var datos: DataStore
     @EnvironmentObject var perfil: PerfilStore
     @EnvironmentObject var cuenta: CuentaStore
@@ -363,11 +361,11 @@ struct PerfilView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        Group {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     VStack(alignment: .leading, spacing: 10) {
-                        Antetitulo(texto: cuenta.usuario == nil ? "Mi perfil" : "Mi cuenta")
+                        Antetitulo(texto: "Perfil de golfista")
                         Text("Tu perfil de golfista.").font(Tema.serif(30)).foregroundStyle(Tema.superficie)
                         Text(cuenta.usuario == nil
                              ? "Sirve para marcar los torneos que encajan contigo. Entra con tu cuenta de banderin.es para tenerlo igual en la web y en el teléfono."
@@ -375,8 +373,6 @@ struct PerfilView: View {
                             .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
                     }
                     .padding(.horizontal, 8).padding(.top, 8)
-
-                    CuentaPanel()
 
                     Panel(titulo: "Datos") {
                         FilaAjuste(titulo: "Juego en") {
@@ -486,7 +482,7 @@ struct PerfilView: View {
             }
             .scrollDismissesKeyboard(.interactively)
             .fondoWeb()
-            .toolbar(.hidden, for: .navigationBar)
+            .navigationBarTitleDisplayMode(.inline)
             .onAppear(perform: cargar)
             .onChange(of: perfil.revision) { _, _ in cargar() }
             .refreshable { await cuenta.sincronizar() }

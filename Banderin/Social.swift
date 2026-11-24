@@ -1,0 +1,355 @@
+import Foundation
+
+/// Banderín Social: las mismas tablas de Supabase que banderin.es/social (perfiles de jugador,
+/// partidas, solicitudes para unirse, amigos y chat de cada partida). La seguridad la pone la base
+/// de datos (RLS y disparadores), así que la app sigue exactamente las mismas reglas que la web.
+
+struct Jugador: Codable, Identifiable, Hashable {
+    var user_id: String
+    var nombre: String
+    var hcp: Double?
+    var provincia: String?
+    var campos: [String]?
+    var bio: String?
+    var visible: Bool?
+    var foto: String?
+    var id: String { user_id }
+    var iniciales: String {
+        nombre.split(separator: " ").prefix(2).compactMap { $0.first.map(String.init) }.joined().uppercased()
+    }
+}
+
+struct Partida: Codable, Identifiable, Hashable {
+    var id: String
+    var autor: String
+    var campo: String
+    var provincia: String?
+    var fecha: String
+    var hora: String?
+    var tipo: String
+    var torneo: String?
+    var torneo_url: String?
+    var plazas: Int
+    var hcp_min: Double?
+    var hcp_max: Double?
+    var nota: String?
+    var solo_amigos: Bool
+    var cerrada: Bool
+    var creado: String?
+
+    var esTorneo: Bool { tipo == "torneo" }
+    var horaCorta: String? { hora.map { String($0.prefix(5)) } }
+    var rangoHcp: String? {
+        switch (hcp_min, hcp_max) {
+        case let (a?, b?): return "Hcp \(PerfilStore.formatoHcp(a))–\(PerfilStore.formatoHcp(b))"
+        case let (a?, nil): return "Hcp desde \(PerfilStore.formatoHcp(a))"
+        case let (nil, b?): return "Hcp hasta \(PerfilStore.formatoHcp(b))"
+        default: return nil
+        }
+    }
+}
+
+struct Solicitud: Codable, Hashable {
+    var partida: String
+    var jugador: String
+    var mensaje: String?
+    var estado: String
+    var creado: String?
+}
+
+struct Amistad: Codable, Hashable {
+    var de: String
+    var para: String
+    var estado: String
+}
+
+struct Mensaje: Codable, Identifiable, Hashable {
+    var id: Int
+    var autor: String
+    var texto: String
+    var creado: String
+}
+
+/// Partida del escaparate público: sin nombres, notas ni contacto (función social_escaparate).
+struct PartidaPublica: Codable, Hashable, Identifiable {
+    var campo: String
+    var provincia: String?
+    var fecha: String
+    var hora: String?
+    var tipo: String
+    var torneo: String?
+    var plazas: Int
+    var libres: Int
+    var hcp_min: Double?
+    var hcp_max: Double?
+    var id: String { campo + fecha + (hora ?? "") + (torneo ?? "") }
+}
+
+struct EstadoSocial: Codable { var edad: Bool; var mayor: Bool; var perfil: Bool; var avisos: Bool? }
+
+@MainActor
+final class SocialStore: ObservableObject {
+    static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado"
+    static let colJugador = "user_id,nombre,hcp,provincia,campos,bio,visible,foto"
+
+    @Published private(set) var estado: EstadoSocial?
+    @Published private(set) var yo: Jugador?
+    @Published private(set) var abiertas: [Partida] = []        // próximas, de cualquiera (las que RLS me deja ver)
+    @Published private(set) var mias: [Partida] = []            // las que organizo
+    @Published private(set) var meApunto: [Partida] = []        // en las que he pedido plaza
+    @Published private(set) var misSolicitudes: [String: String] = [:]   // partida → estado
+    @Published private(set) var aceptados: [String: Int] = [:]  // partida → jugadores aceptados
+    @Published private(set) var pendientesMias = 0              // solicitudes por responder en mis partidas
+    @Published private(set) var amistades: [Amistad] = []
+    @Published private(set) var jugadores: [String: Jugador] = [:]
+    @Published private(set) var cargando = false
+    @Published var error: String?
+    @Published private(set) var escaparate: [PartidaPublica] = []
+
+    /// Lo que ve quien aún no ha entrado: partidas abiertas sin datos personales.
+    func cargarEscaparate() async {
+        if let d = try? await cuenta.publico("rest/v1/rpc/social_escaparate", metodo: "POST", cuerpo: [:]),
+           let r = try? JSONDecoder().decode([PartidaPublica].self, from: d) { escaparate = r }
+    }
+
+    private let cuenta: CuentaStore
+    init(cuenta: CuentaStore) { self.cuenta = cuenta }
+
+    var conectado: Bool { cuenta.usuario != nil }
+    var miId: String? { cuenta.usuario?.id }
+    var tienePerfil: Bool { yo != nil }
+
+    /// Mis próximas partidas: las que organizo y en las que me han aceptado, por fecha.
+    var proximasMias: [Partida] {
+        let hoy = Fecha.hoy
+        let aceptadas = meApunto.filter { misSolicitudes[$0.id] == "aceptada" }
+        return (mias + aceptadas).filter { $0.fecha >= hoy }.sorted { ($0.fecha, $0.hora ?? "") < ($1.fecha, $1.hora ?? "") }
+    }
+    var amigos: [String] {
+        guard let me = miId else { return [] }
+        return amistades.filter { $0.estado == "aceptada" }.map { $0.de == me ? $0.para : $0.de }
+    }
+    var peticionesAmistad: [String] {
+        guard let me = miId else { return [] }
+        return amistades.filter { $0.estado == "pendiente" && $0.para == me }.map(\.de)
+    }
+    func libres(_ p: Partida) -> Int { max(0, p.plazas - (aceptados[p.id] ?? 0)) }
+
+    // MARK: Carga
+
+    func cargar() async {
+        guard let me = miId else { limpiar(); return }
+        cargando = true
+        defer { cargando = false }
+        do {
+            estado = try await rpc("social_mi_estado")
+            let hoy = Fecha.hoy
+            let desde = Fecha.sumar(dias: -30, a: hoy)
+            async let a: [Partida] = get("social_partidas?select=\(Self.colPartida)&fecha=gte.\(hoy)&order=fecha,hora.nullsfirst&limit=200")
+            async let m: [Partida] = get("social_partidas?select=\(Self.colPartida)&autor=eq.\(me)&fecha=gte.\(desde)&order=fecha.desc")
+            async let s: [Solicitud] = get("social_solicitudes?select=partida,jugador,estado&jugador=eq.\(me)")
+            async let am: [Amistad] = get("social_amistades?select=de,para,estado")
+            async let y: [Jugador] = get("social_perfiles?select=\(Self.colJugador)&user_id=eq.\(me)&limit=1")
+            let (abiertas, mias, sols, amist, yoL) = try await (a, m, s, am, y)
+            self.abiertas = abiertas.filter { $0.autor != me && !$0.cerrada }
+            self.mias = mias
+            self.misSolicitudes = Dictionary(sols.map { ($0.partida, $0.estado) }, uniquingKeysWith: { a, _ in a })
+            self.amistades = amist
+            self.yo = yoL.first
+            let idsApunto = sols.map(\.partida)
+            self.meApunto = idsApunto.isEmpty ? [] :
+                try await get("social_partidas?select=\(Self.colPartida)&id=in.(\(idsApunto.joined(separator: ",")))&fecha=gte.\(desde)&order=fecha")
+            // Cuántos aceptados hay en cada partida visible, y cuántas solicitudes me esperan.
+            let todas = Set(abiertas.map(\.id) + mias.map(\.id) + idsApunto)
+            if !todas.isEmpty {
+                let ss: [Solicitud] = try await get("social_solicitudes?select=partida,jugador,estado&partida=in.(\(todas.joined(separator: ",")))")
+                var c: [String: Int] = [:]
+                ss.filter { $0.estado == "aceptada" }.forEach { c[$0.partida, default: 0] += 1 }
+                aceptados = c
+                let misIds = Set(mias.filter { $0.fecha >= hoy }.map(\.id))
+                pendientesMias = ss.filter { $0.estado == "pendiente" && misIds.contains($0.partida) }.count
+            }
+            await cargarJugadores(Set(abiertas.map(\.autor) + meApunto.map(\.autor) + amigos + peticionesAmistad))
+            error = nil
+        } catch {
+            self.error = Self.mensaje(error)
+        }
+    }
+
+    func cargarJugadores(_ ids: Set<String>) async {
+        let faltan = ids.subtracting(jugadores.keys)
+        guard !faltan.isEmpty else { return }
+        if let js: [Jugador] = try? await get("social_perfiles?select=\(Self.colJugador)&user_id=in.(\(faltan.joined(separator: ",")))") {
+            js.forEach { jugadores[$0.user_id] = $0 }
+        }
+    }
+
+    func limpiar() {
+        estado = nil; yo = nil; abiertas = []; mias = []; meApunto = []; misSolicitudes = [:]
+        aceptados = [:]; pendientesMias = 0; amistades = []; jugadores = [:]
+    }
+
+    // MARK: Perfil de jugador (mismo alta que la web: primero la fecha de nacimiento, que no se puede cambiar)
+
+    func guardarPerfil(nombre: String, hcp: Double?, provincia: String?, bio: String?, visible: Bool, nacimiento: Date?) async throws {
+        guard let me = miId else { return }
+        if estado?.edad != true {
+            guard let nacimiento else { throw CuentaStore.Fallo("edad: falta la fecha de nacimiento") }
+            _ = try await cuenta.api("rest/v1/social_privado", metodo: "POST",
+                                     cuerpo: ["user_id": me, "nacimiento": Fecha.iso.string(from: nacimiento)], prefer: "return=minimal")
+        }
+        let fila: [String: Any] = ["user_id": me, "nombre": nombre.trimmingCharacters(in: .whitespaces), "hcp": hcp as Any? ?? NSNull(),
+                                   "provincia": provincia as Any? ?? NSNull(), "bio": bio as Any? ?? NSNull(), "visible": visible]
+        _ = try await cuenta.api("rest/v1/social_perfiles?on_conflict=user_id", metodo: "POST", cuerpo: fila,
+                                 prefer: "resolution=merge-duplicates,return=minimal")
+        await cargar()
+    }
+
+    // MARK: Partidas
+
+    struct NuevaPartida {
+        var campo = ""
+        var provincia: String?
+        var fecha = Date()
+        var hora: Date?
+        var torneo: Torneo?
+        var plazas = 3
+        var hcpMin: Double?
+        var hcpMax: Double?
+        var nota = ""
+        var soloAmigos = false
+    }
+
+    @discardableResult
+    func publicar(_ n: NuevaPartida) async throws -> String {
+        let h = DateFormatter(); h.dateFormat = "HH:mm"; h.locale = Locale(identifier: "en_US_POSIX")
+        let fila: [String: Any] = [
+            "campo": n.campo.trimmingCharacters(in: .whitespaces), "provincia": n.provincia ?? n.torneo?.prov ?? yo?.provincia ?? NSNull(),
+            "fecha": Fecha.iso.string(from: n.fecha), "hora": n.hora.map(h.string(from:)) ?? NSNull(),
+            "tipo": n.torneo == nil ? "partida" : "torneo", "plazas": n.plazas,
+            "hcp_min": n.hcpMin ?? NSNull(), "hcp_max": n.hcpMax ?? NSNull(),
+            "nota": n.nota.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? NSNull() : n.nota.trimmingCharacters(in: .whitespacesAndNewlines),
+            "solo_amigos": n.soloAmigos,
+            "torneo": n.torneo.map { String($0.n.prefix(160)) } ?? NSNull(),
+            "torneo_url": n.torneo?.url.flatMap { $0.hasPrefix("https://") ? $0 : nil } ?? NSNull(),
+        ]
+        let d = try await cuenta.api("rest/v1/social_partidas?select=id", metodo: "POST", cuerpo: fila, prefer: "return=representation")
+        let id = (try? JSONDecoder().decode([[String: String]].self, from: d))?.first?["id"] ?? ""
+        await cargar()
+        return id
+    }
+
+    func solicitudes(de p: Partida) async throws -> [Solicitud] {
+        try await get("social_solicitudes?select=partida,jugador,mensaje,estado,creado&partida=eq.\(p.id)&order=creado")
+    }
+
+    func pedirPlaza(_ p: Partida, mensaje: String) async throws {
+        guard let me = miId else { return }
+        let m = mensaje.trimmingCharacters(in: .whitespacesAndNewlines)
+        _ = try await cuenta.api("rest/v1/social_solicitudes", metodo: "POST",
+                                 cuerpo: ["partida": p.id, "jugador": me, "mensaje": m.isEmpty ? NSNull() as Any : m as Any], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func retirar(_ p: Partida) async throws {
+        guard let me = miId else { return }
+        _ = try await cuenta.api("rest/v1/social_solicitudes?partida=eq.\(p.id)&jugador=eq.\(me)", metodo: "DELETE")
+        await cargar()
+    }
+
+    func responder(_ p: Partida, jugador: String, aceptar: Bool) async throws {
+        _ = try await cuenta.api("rest/v1/social_solicitudes?partida=eq.\(p.id)&jugador=eq.\(jugador)", metodo: "PATCH",
+                                 cuerpo: ["estado": aceptar ? "aceptada" : "rechazada"], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func alternarCerrada(_ p: Partida) async throws {
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(p.id)", metodo: "PATCH", cuerpo: ["cerrada": !p.cerrada], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func borrar(_ p: Partida) async throws {
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(p.id)", metodo: "DELETE")
+        await cargar()
+    }
+
+    func partida(_ id: String) async throws -> Partida? {
+        let r: [Partida] = try await get("social_partidas?select=\(Self.colPartida)&id=eq.\(id)&limit=1")
+        return r.first
+    }
+
+    // MARK: Chat
+
+    func mensajes(_ p: Partida, despuesDe ultimo: Int = 0) async throws -> [Mensaje] {
+        try await get("social_mensajes?select=id,autor,texto,creado&partida=eq.\(p.id)&id=gt.\(ultimo)&order=id&limit=200")
+    }
+
+    func escribir(_ p: Partida, _ texto: String) async throws {
+        _ = try await cuenta.api("rest/v1/social_mensajes", metodo: "POST", cuerpo: ["partida": p.id, "texto": texto], prefer: "return=minimal")
+    }
+
+    // MARK: Amigos
+
+    func pedirAmistad(_ id: String) async throws {
+        guard let me = miId else { return }
+        _ = try await cuenta.api("rest/v1/social_amistades", metodo: "POST", cuerpo: ["de": me, "para": id], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func aceptarAmistad(_ id: String) async throws {
+        guard let me = miId else { return }
+        _ = try await cuenta.api("rest/v1/social_amistades?de=eq.\(id)&para=eq.\(me)", metodo: "PATCH", cuerpo: ["estado": "aceptada"], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func quitarAmistad(_ id: String) async throws {
+        guard let me = miId else { return }
+        _ = try await cuenta.api("rest/v1/social_amistades?or=(and(de.eq.\(me),para.eq.\(id)),and(de.eq.\(id),para.eq.\(me)))", metodo: "DELETE")
+        await cargar()
+    }
+
+    func bloquear(_ id: String) async throws {
+        guard let me = miId else { return }
+        _ = try await cuenta.api("rest/v1/social_bloqueos", metodo: "POST", cuerpo: ["quien": me, "a_quien": id], prefer: "return=minimal")
+        await cargar()
+    }
+
+    func denunciar(jugador: String?, partida: String?, motivo: String, texto: String?) async throws {
+        _ = try await cuenta.api("rest/v1/social_denuncias", metodo: "POST",
+                                 cuerpo: ["contra": jugador as Any? ?? NSNull(), "partida": partida as Any? ?? NSNull(), "motivo": motivo, "texto": texto as Any? ?? NSNull()],
+                                 prefer: "return=minimal")
+    }
+
+    func jugadoresVisibles() async throws -> [Jugador] {
+        guard let me = miId else { return [] }
+        let js: [Jugador] = try await get("social_perfiles?select=\(Self.colJugador)&visible=eq.true&user_id=neq.\(me)&order=actualizado.desc&limit=100")
+        js.forEach { jugadores[$0.user_id] = $0 }
+        return js
+    }
+
+    // MARK: Utilidades
+
+    private func get<T: Decodable>(_ ruta: String) async throws -> T {
+        try JSONDecoder().decode(T.self, from: try await cuenta.api("rest/v1/" + ruta))
+    }
+
+    private func rpc<T: Decodable>(_ f: String) async throws -> T {
+        try JSONDecoder().decode(T.self, from: try await cuenta.api("rest/v1/rpc/" + f, metodo: "POST", cuerpo: [:]))
+    }
+
+    /// Los mismos mensajes que errMsg() en site/social/social.js.
+    static func mensaje(_ e: Error) -> String {
+        let m = (e as? CuentaStore.Fallo)?.mensaje ?? e.localizedDescription
+        if m.contains("limite") { return "Has llegado al límite de hoy. Prueba mañana." }
+        if m.contains("edad") { return "Hay que tener al menos 16 años para usar Banderín Social." }
+        if m.contains("plazas") { return "La partida ya está completa." }
+        if m.contains("fecha") { return "La fecha tiene que estar entre hoy y dentro de 6 meses." }
+        if m.contains("hcp") { return "El hándicap mínimo no puede ser mayor que el máximo." }
+        if m.hasPrefix("perfil:") { return "Primero crea tu perfil de jugador." }
+        if m.range(of: "permission denied|row-level security", options: [.regularExpression, .caseInsensitive]) != nil {
+            return "No se ha podido guardar. Inténtalo de nuevo; si sigue, escríbenos."
+        }
+        if m.contains("duplicate") || m.contains("unique") { return "Eso ya está hecho." }
+        return CuentaStore.mensaje(e)
+    }
+}

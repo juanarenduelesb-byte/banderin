@@ -214,7 +214,7 @@ final class PerfilStore: ObservableObject {
     }
 
     /// Como `fmtH()`: un decimal y «+» para los hándicaps negativos.
-    static func formatoHcp(_ h: Double) -> String {
+    nonisolated static func formatoHcp(_ h: Double) -> String {
         (h < 0 ? "+" : "") + abs(h).formatted(.number.precision(.fractionLength(1)).locale(Locale(identifier: "es_ES")))
     }
 

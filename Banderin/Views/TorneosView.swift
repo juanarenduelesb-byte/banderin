@@ -15,6 +15,8 @@ struct TorneosView: View {
     @State private var dias: [(String, [Torneo])] = []
     @State private var total = 0
     @State private var ruta = NavigationPath()
+    @State private var limiteDias = 7
+    @EnvironmentObject var nav: Navegacion
 
     private var comunidades: [String] { Array(Set(datos.torneos.compactMap(\.ccaa))).sorted() }
     private var categorias: [String] { Array(Set(datos.torneos.compactMap(\.cat))).sorted() }
@@ -45,6 +47,13 @@ struct TorneosView: View {
         total = lista.count
     }
 
+    /// Filtro con el que se llega desde Inicio («Ver todos»).
+    private func aplicarNav() {
+        guard !nav.filtroExplorar.isEmpty else { return }
+        rapidos = nav.filtroExplorar
+        nav.filtroExplorar = []
+    }
+
     static func finDeSemana() -> (String, String) {
         let dia = Calendar(identifier: .gregorian).component(.weekday, from: Date()) // 1 = domingo
         let hoy = Fecha.hoy
@@ -70,7 +79,7 @@ struct TorneosView: View {
                             .frame(maxWidth: .infinity).padding(40)
                             .tarjetaCrema().padding(.horizontal, 16)
                     }
-                    ForEach(dias, id: \.0) { dia, torneos in
+                    ForEach(dias.prefix(limiteDias), id: \.0) { dia, torneos in
                         Section {
                             ForEach(torneos) { t in
                                 Button { ruta.append(t) } label: { FilaTorneo(torneo: t) }
@@ -82,7 +91,17 @@ struct TorneosView: View {
                             CabeceraDia(dia: dia, n: torneos.count)
                         }
                     }
-                    Color.clear.frame(height: 30)
+                    if dias.count > limiteDias {
+                        let siguientes = dias.dropFirst(limiteDias).prefix(7)
+                        Button { withAnimation { limiteDias += 7 } } label: {
+                            Text("Ver los \(siguientes.count) días siguientes · \(siguientes.reduce(0) { $0 + $1.1.count }) torneos")
+                                .font(Tema.sans(15, .semibold)).foregroundStyle(Tema.crema)
+                                .frame(maxWidth: .infinity).padding(.vertical, 15)
+                                .overlay(Capsule().strokeBorder(Tema.crema.opacity(0.35)))
+                        }
+                        .buttonStyle(.plain).padding(.horizontal, 16).padding(.top, 18)
+                    }
+                    Color.clear.frame(height: 90)
                 }
             }
             .fondoWeb()
@@ -90,31 +109,24 @@ struct TorneosView: View {
             .searchable(text: $busqueda, prompt: "Torneo, club o ciudad")
             .refreshable { await datos.refrescar() }
             .toolbar {
-                ToolbarItem(placement: .principal) {
-                    HStack(spacing: 6) {
-                        Banderin(color: Tema.crema).scaleEffect(1.2)
-                        Text("banderín").font(Tema.logo(20)).foregroundStyle(Tema.crema)
-                    }
-                }
                 ToolbarItem(placement: .topBarTrailing) { menuFiltros }
             }
             .navigationBarTitleDisplayMode(.inline)
-            .onAppear(perform: recalcular)
+            .onAppear { aplicarNav(); recalcular() }
+            .onChange(of: nav.filtroExplorar) { _, _ in aplicarNav() }
             .onChange(of: datos.torneos) { _, _ in recalcular() }
             .onChange(of: busqueda) { _, _ in recalcular() }
             .onChange(of: comunidad) { _, _ in recalcular() }
             .onChange(of: categoria) { _, _ in recalcular() }
-            .onChange(of: rapidos) { _, _ in recalcular() }
+            .onChange(of: rapidos) { _, _ in limiteDias = 7; recalcular() }
         }
     }
 
     private var cabecera: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Antetitulo(texto: "Torneos de golf en España")
-            Text("Encuentra tu próximo torneo.")
-                .font(Tema.serif(32)).foregroundStyle(Tema.superficie)
-            Text("\(total) torneos de federaciones y clubes, revisados " +
-                 (datos.actualizado.map { "el \(Fecha.corta($0))" } ?? "cada mañana") + ".")
+        VStack(alignment: .leading, spacing: 12) {
+            Text("Explorar torneos").font(Tema.serif(32)).foregroundStyle(Tema.superficie)
+            Text("\(total) torneo\(total == 1 ? "" : "s")" + (comunidad.isEmpty ? " en toda España" : " en \(comunidad)") +
+                 (datos.actualizado.map { ", revisados el \(Fecha.corta($0))" } ?? "") + ".")
                 .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 8) {
@@ -125,12 +137,20 @@ struct TorneosView: View {
                             }
                         }
                     }
+                    Menu {
+                        Picker("Comunidad", selection: $comunidad) {
+                            Text("Toda España").tag("")
+                            ForEach(comunidades, id: \.self) { Text($0).tag($0) }
+                        }
+                    } label: {
+                        Pastilla(titulo: comunidad.isEmpty ? "Comunidad" : comunidad, activa: !comunidad.isEmpty) {}.allowsHitTesting(false)
+                    }
                 }
                 .padding(.horizontal, 24)
             }
             .padding(.horizontal, -24)
         }
-        .padding(.horizontal, 24).padding(.top, 8).padding(.bottom, 22)
+        .padding(.horizontal, 24).padding(.top, 8).padding(.bottom, 18)
     }
 
     private var menuFiltros: some View {

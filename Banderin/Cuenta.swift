@@ -170,6 +170,16 @@ final class CuentaStore: ObservableObject {
 
     // MARK: Red
 
+    /// Llamada pública (sin sesión), p. ej. el escaparate de partidas de Social.
+    func publico(_ ruta: String, metodo: String = "GET", cuerpo: Any? = nil) async throws -> Data {
+        try await peticion(ruta, metodo: metodo, cuerpo: cuerpo)
+    }
+
+    /// Llamada autenticada a la API de Supabase (la usa Social). `ruta` sin barra inicial, p. ej. "rest/v1/social_partidas?...".
+    func api(_ ruta: String, metodo: String = "GET", cuerpo: Any? = nil, prefer: String? = nil) async throws -> Data {
+        try await peticion(ruta, metodo: metodo, cuerpo: cuerpo, conSesion: true, extra: prefer.map { ["Prefer": $0] } ?? [:])
+    }
+
     private func auth<T: Decodable>(_ ruta: String, _ cuerpo: [String: Any]) async throws -> T {
         let d = try await peticion("auth/v1/" + ruta, metodo: "POST", cuerpo: cuerpo)
         return try JSONDecoder().decode(T.self, from: d)
