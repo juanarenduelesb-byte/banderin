@@ -12,6 +12,8 @@ import UIKit
 @MainActor
 final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDelegate {
     static let tareaFondo = "es.banderin.app.social"
+    /// Una sola instancia: iOS necesita el receptor de avisos desde el primer instante del arranque.
+    static let compartido = AvisosStore()
 
     enum Tipo: String, CaseIterable, Identifiable {
         case abre, cierra, torneo, partida, social
@@ -47,7 +49,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
     private let ud = UserDefaults.standard
     private let centro = UNUserNotificationCenter.current()
 
-    override init() {
+    private override init() {
         let guardados = UserDefaults.standard.stringArray(forKey: "avisos.activos")
         activos = guardados.map { Set($0.compactMap(Tipo.init)) } ?? Set(Tipo.allCases)
         super.init()
@@ -188,5 +190,13 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
             default: break
             }
         }
+    }
+}
+
+/// Pone el receptor de avisos nada más arrancar (si no, tocar un aviso con la app cerrada no hace nada).
+final class AppDelegate: NSObject, UIApplicationDelegate {
+    func application(_ app: UIApplication, didFinishLaunchingWithOptions o: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        MainActor.assumeIsolated { UNUserNotificationCenter.current().delegate = AvisosStore.compartido }
+        return true
     }
 }

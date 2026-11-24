@@ -9,7 +9,8 @@ struct BanderinApp: App {
     @StateObject private var cuenta: CuentaStore
     @StateObject private var social: SocialStore
     @StateObject private var nav = Navegacion()
-    @StateObject private var avisos = AvisosStore()
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+    @ObservedObject private var avisos = AvisosStore.compartido
     @Environment(\.scenePhase) private var fase
 
     init() {
