@@ -125,7 +125,7 @@ enum PruebaSocial {
         func log(_ t: String) { print("PRUEBA \(t)") }
         let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: "prueba"]
         SecItemDelete(q as CFDictionary)
-        var a = q; a[kSecValueData as String] = Data([1])
+        var a = q; a[kSecValueData as String] = Data([1]); a[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         log("llavero guardar=\(SecItemAdd(a as CFDictionary, nil))")
         await s.cargar()
         guard s.tienePerfil else { log("sin perfil; conectado=\(s.conectado) estado=\(String(describing: s.estado)) error=\(s.error ?? "ninguno")"); return }

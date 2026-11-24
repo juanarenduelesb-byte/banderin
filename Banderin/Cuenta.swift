@@ -290,13 +290,15 @@ private enum Llavero {
         a[kSecValueData as String] = d
         a[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         let r = SecItemAdd(a as CFDictionary, nil)
-        if r != errSecSuccess { print("LLAVERO no se pudo guardar la sesión: \(r)") }
+        if r != errSecSuccess { NSLog("LLAVERO no se pudo guardar la sesión: \(r)") }
     }
     static func leer() -> CuentaStore.Sesion? {
         let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: cuenta,
                                 kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
         var r: CFTypeRef?
-        guard SecItemCopyMatching(q as CFDictionary, &r) == errSecSuccess, let d = r as? Data else { return nil }
-        return try? JSONDecoder().decode(CuentaStore.Sesion.self, from: d)
+        let st = SecItemCopyMatching(q as CFDictionary, &r)
+        guard st == errSecSuccess, let d = r as? Data else { if st != errSecItemNotFound { NSLog("LLAVERO leer=\(st)") }; return nil }
+        do { return try JSONDecoder().decode(CuentaStore.Sesion.self, from: d) }
+        catch { NSLog("LLAVERO no se entiende la sesión guardada: \(error)"); return nil }
     }
 }
