@@ -1,0 +1,57 @@
+import SwiftUI
+
+@main
+struct BanderinApp: App {
+    @StateObject private var datos = DataStore()
+    @StateObject private var perfil = PerfilStore()
+    @Environment(\.scenePhase) private var fase
+
+    init() { Tema.registrarFuentes() }
+
+    var body: some Scene {
+        WindowGroup {
+            RaizView()
+                .environmentObject(datos)
+                .environmentObject(perfil)
+                .tint(Tema.acento)
+                .preferredColorScheme(.dark)
+                .task { await datos.refrescar() }
+                .onChange(of: fase) { _, nueva in
+                    if nueva == .active { Task { await datos.refrescar() } }
+                }
+        }
+    }
+}
+
+struct RaizView: View {
+    var body: some View {
+        TabView {
+            TorneosView()
+                .tabItem { Label("Torneos", systemImage: "list.bullet.rectangle") }
+            MapaView()
+                .tabItem { Label("Mapa", systemImage: "map") }
+            ResultadosView()
+                .tabItem { Label("Resultados", systemImage: "trophy") }
+            SiguiendoView()
+                .tabItem { Label("Siguiendo", systemImage: "star") }
+            PerfilView()
+                .tabItem { Label("Perfil", systemImage: "person") }
+        }
+    }
+}
+
+/// Cabecera flotante con el logotipo, como la barra superior de la web.
+struct BarraLogo: View {
+    var body: some View {
+        HStack(spacing: 8) {
+            Banderin(color: Tema.acento).scaleEffect(1.3)
+            Text("banderín").font(Tema.logo(22)).foregroundStyle(Tema.tinta)
+            Spacer()
+        }
+        .padding(.horizontal, 20).padding(.vertical, 12)
+        .background(Tema.superficie, in: Capsule())
+        .shadow(color: .black.opacity(0.15), radius: 10, y: 4)
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("Banderín")
+    }
+}
