@@ -170,6 +170,25 @@ final class CuentaStore: ObservableObject {
 
     // MARK: Red
 
+    /// Sube un archivo tal cual a Storage (las fotos de perfil).
+    func subirArchivo(_ ruta: String, datos: Data, tipo: String) async throws {
+        try await refrescarSiHaceFalta()
+        guard let s = sesion else { throw Fallo("Tu sesión ha caducado. Vuelve a entrar.") }
+        var req = URLRequest(url: URL(string: Self.url.absoluteString + "/" + ruta)!)
+        req.httpMethod = "POST"
+        req.timeoutInterval = 40
+        req.setValue(Self.clave, forHTTPHeaderField: "apikey")
+        req.setValue("Bearer " + s.access_token, forHTTPHeaderField: "Authorization")
+        req.setValue(tipo, forHTTPHeaderField: "Content-Type")
+        req.setValue("86400", forHTTPHeaderField: "cache-control")
+        req.setValue("false", forHTTPHeaderField: "x-upsert")
+        let (d, r) = try await URLSession.shared.upload(for: req, from: datos)
+        guard (200..<300).contains((r as? HTTPURLResponse)?.statusCode ?? 0) else {
+            let j = (try? JSONSerialization.jsonObject(with: d)) as? [String: Any]
+            throw Fallo("foto: " + ((j?["message"] ?? j?["error"]) as? String ?? "no se ha podido subir"))
+        }
+    }
+
     /// Llamada pública (sin sesión), p. ej. el escaparate de partidas de Social.
     func publico(_ ruta: String, metodo: String = "GET", cuerpo: Any? = nil) async throws -> Data {
         try await peticion(ruta, metodo: metodo, cuerpo: cuerpo)

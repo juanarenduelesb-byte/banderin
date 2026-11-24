@@ -1,4 +1,5 @@
 import Foundation
+import UIKit
 
 /// Banderín Social: las mismas tablas de Supabase que banderin.es/social (perfiles de jugador,
 /// partidas, solicitudes para unirse, amigos y chat de cada partida). La seguridad la pone la base
@@ -105,6 +106,55 @@ final class SocialStore: ObservableObject {
     @Published private(set) var cargando = false
     @Published var error: String?
     @Published private(set) var escaparate: [PartidaPublica] = []
+    /// Fotos de perfil: ruta en el almacén → enlace firmado (caduca en 2 h, como en la web).
+    @Published private(set) var fotos: [String: URL] = [:]
+
+    func firmarFotos(_ rutas: [String]) async {
+        let faltan = Array(Set(rutas).subtracting(fotos.keys))
+        guard !faltan.isEmpty,
+              let d = try? await cuenta.api("storage/v1/object/sign/avatares", metodo: "POST", cuerpo: ["expiresIn": 7200, "paths": faltan]),
+              let r = try? JSONSerialization.jsonObject(with: d) as? [[String: Any]] else { return }
+        for x in r {
+            if let p = x["path"] as? String, let u = x["signedURL"] as? String,
+               let url = URL(string: CuentaStore.url.absoluteString + "/storage/v1" + u) { fotos[p] = url }
+        }
+    }
+
+    func urlFoto(_ j: Jugador?) -> URL? { j?.foto.flatMap { fotos[$0] } }
+
+    /// Recorta a un cuadrado de 512 px y vuelve a codificar en JPEG (sin EXIF ni ubicación), como prepararFoto() de la web.
+    static func prepararFoto(_ img: UIImage) -> Data? {
+        let lado = min(img.size.width, img.size.height)
+        let n = min(512, lado)
+        let fmt = UIGraphicsImageRendererFormat(); fmt.scale = 1
+        let cuadrado = UIGraphicsImageRenderer(size: CGSize(width: n, height: n), format: fmt).image { _ in
+            let k = n / lado
+            img.draw(in: CGRect(x: -(img.size.width - lado) / 2 * k, y: -(img.size.height - lado) / 2 * k,
+                                width: img.size.width * k, height: img.size.height * k))
+        }
+        if let d = cuadrado.jpegData(compressionQuality: 0.86), d.count <= 400_000 { return d }
+        return cuadrado.jpegData(compressionQuality: 0.7)
+    }
+
+    /// Cambia (o quita, con nil) la foto de perfil: sube la nueva, la apunta en el perfil y borra las antiguas.
+    func cambiarFoto(_ img: UIImage?) async throws {
+        guard let me = miId else { return }
+        var ruta: String?
+        if let img {
+            guard let datos = Self.prepararFoto(img) else { throw CuentaStore.Fallo("foto: formato") }
+            let r = "\(me)/\(Int(Date().timeIntervalSince1970 * 1000)).jpg"
+            try await cuenta.subirArchivo("storage/v1/object/avatares/" + r, datos: datos, tipo: "image/jpeg")
+            ruta = r
+        }
+        _ = try await cuenta.api("rest/v1/social_perfiles?user_id=eq.\(me)", metodo: "PATCH", cuerpo: ["foto": ruta as Any? ?? NSNull()], prefer: "return=minimal")
+        // Borrar las fotos anteriores de su carpeta (las que no son la nueva).
+        if let d = try? await cuenta.api("storage/v1/object/list/avatares", metodo: "POST", cuerpo: ["prefix": me, "limit": 50]),
+           let lista = try? JSONSerialization.jsonObject(with: d) as? [[String: Any]] {
+            let viejas = lista.compactMap { $0["name"] as? String }.map { me + "/" + $0 }.filter { $0 != ruta }
+            if !viejas.isEmpty { _ = try? await cuenta.api("storage/v1/object/avatares", metodo: "DELETE", cuerpo: ["prefixes": viejas]) }
+        }
+        await cargar()
+    }
 
     /// Lo que ve quien aún no ha entrado: partidas abiertas sin datos personales.
     func cargarEscaparate() async {
@@ -169,6 +219,7 @@ final class SocialStore: ObservableObject {
                 let misIds = Set(mias.filter { $0.fecha >= hoy }.map(\.id))
                 pendientesMias = ss.filter { $0.estado == "pendiente" && misIds.contains($0.partida) }.count
             }
+            if let f = yoL.first?.foto { await firmarFotos([f]) }
             await cargarJugadores(Set(abiertas.map(\.autor) + meApunto.map(\.autor) + amigos + peticionesAmistad))
             error = nil
         } catch {
@@ -181,12 +232,13 @@ final class SocialStore: ObservableObject {
         guard !faltan.isEmpty else { return }
         if let js: [Jugador] = try? await get("social_perfiles?select=\(Self.colJugador)&user_id=in.(\(faltan.joined(separator: ",")))") {
             js.forEach { jugadores[$0.user_id] = $0 }
+            await firmarFotos(js.compactMap(\.foto))
         }
     }
 
     func limpiar() {
         estado = nil; yo = nil; abiertas = []; mias = []; meApunto = []; misSolicitudes = [:]
-        aceptados = [:]; pendientesMias = 0; amistades = []; jugadores = [:]
+        aceptados = [:]; pendientesMias = 0; amistades = []; jugadores = [:]; fotos = [:]
     }
 
     // MARK: Perfil de jugador (mismo alta que la web: primero la fecha de nacimiento, que no se puede cambiar)
@@ -324,6 +376,7 @@ final class SocialStore: ObservableObject {
         guard let me = miId else { return [] }
         let js: [Jugador] = try await get("social_perfiles?select=\(Self.colJugador)&visible=eq.true&user_id=neq.\(me)&order=actualizado.desc&limit=100")
         js.forEach { jugadores[$0.user_id] = $0 }
+        await firmarFotos(js.compactMap(\.foto))
         return js
     }
 

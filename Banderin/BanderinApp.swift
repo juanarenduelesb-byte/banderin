@@ -35,6 +35,7 @@ struct BanderinApp: App {
                     _ = await (a, b, c)
                     #if DEBUG
                     if UserDefaults.standard.bool(forKey: "pruebaSocial") { await PruebaSocial.ejecutar(social) }
+                    if UserDefaults.standard.bool(forKey: "pruebaFoto") { await PruebaSocial.foto(social) }
                     #endif
                 }
                 .onChange(of: fase) { _, nueva in
@@ -121,8 +122,34 @@ struct BarraLogo: View {
 #if DEBUG
 /// Recorrido de prueba de Social contra la base de datos real. Solo en depuración, con -pruebaSocial YES.
 enum PruebaSocial {
+    @MainActor static func foto(_ s: SocialStore) async {
+        func log(_ t: String) { NSLog("PRUEBA \(t)") }
+        await s.cargar()
+        guard let yo = s.yo else { log("sin perfil; conectado=\(s.conectado)"); return }
+        if let f = yo.foto {
+            log("ya tiene foto \(f); enlace=\(s.urlFoto(yo) != nil)")
+            if let u = s.urlFoto(yo), let (d, r) = try? await URLSession.shared.data(from: u) {
+                log("descarga \((r as? HTTPURLResponse)?.statusCode ?? 0), \(d.count) bytes, imagen=\(UIImage(data: d) != nil)")
+            }
+            return
+        }
+        let img = UIGraphicsImageRenderer(size: CGSize(width: 900, height: 600)).image { c in
+            UIColor(red: 0.12, green: 0.42, blue: 0.27, alpha: 1).setFill(); c.fill(CGRect(x: 0, y: 0, width: 900, height: 600))
+        }
+        do {
+            try await s.cambiarFoto(img)
+            let y2 = s.yo
+            log("subida OK ruta=\(y2?.foto ?? "-") enlace=\(s.urlFoto(y2) != nil)")
+            if let u = s.urlFoto(y2), let (d, _) = try? await URLSession.shared.data(from: u) {
+                let i = UIImage(data: d); log("descarga \(d.count) bytes, tamaño=\(i.map { "\(Int($0.size.width))x\(Int($0.size.height))" } ?? "-")")
+            }
+            try await s.cambiarFoto(nil)
+            log("quitada OK foto=\(s.yo?.foto ?? "ninguna")")
+        } catch { log("ERROR \(error) -> \(SocialStore.mensaje(error))") }
+    }
+
     @MainActor static func ejecutar(_ s: SocialStore) async {
-        func log(_ t: String) { print("PRUEBA \(t)") }
+        func log(_ t: String) { NSLog("PRUEBA \(t)") }
         let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrAccount as String: "prueba"]
         SecItemDelete(q as CFDictionary)
         var a = q; a[kSecValueData as String] = Data([1]); a[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly

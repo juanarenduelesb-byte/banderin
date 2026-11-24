@@ -1,4 +1,5 @@
 import SwiftUI
+import PhotosUI
 
 // MARK: - Pestaña Partidas
 
@@ -642,10 +643,32 @@ struct PerfilJugadorForm: View {
     @State private var nacimiento = Calendar.current.date(byAdding: .year, value: -30, to: Date())!
     @State private var error: String?
     @State private var ocupado = false
+    @State private var eleccion: PhotosPickerItem?
+    @State private var fotoNueva: UIImage?
+    @State private var quitarFoto = false
 
     var body: some View {
         NavigationStack {
             Form {
+                if social.tienePerfil {
+                    Section {
+                        HStack(spacing: 16) {
+                            Group {
+                                if let f = fotoNueva { Image(uiImage: f).resizable().scaledToFill().frame(width: 72, height: 72).clipShape(Circle()) }
+                                else if quitarFoto { AvatarMini(jugador: Jugador(user_id: social.yo?.user_id ?? "", nombre: nombre), tam: 72) }
+                                else { AvatarMini(jugador: social.yo, tam: 72) }
+                            }
+                            VStack(alignment: .leading, spacing: 8) {
+                                PhotosPicker(selection: $eleccion, matching: .images) {
+                                    Text(social.yo?.foto == nil && fotoNueva == nil ? "Añadir foto" : "Cambiar foto")
+                                }
+                                if (social.yo?.foto != nil && !quitarFoto) || fotoNueva != nil {
+                                    Button("Quitar foto", role: .destructive) { fotoNueva = nil; eleccion = nil; quitarFoto = true }
+                                }
+                            }
+                        }
+                    } footer: { Text("Solo la ven golfistas con cuenta. Se recorta en cuadrado y se le quitan los datos de ubicación.") }
+                }
                 Section {
                     TextField("Nombre", text: $nombre)
                     TextField("Hándicap", value: $hcp, format: .number.precision(.fractionLength(0...1)))
@@ -688,6 +711,8 @@ struct PerfilJugadorForm: View {
                                 try await social.guardarPerfil(nombre: String(n.prefix(40)), hcp: hcp, provincia: provincia.isEmpty ? nil : provincia,
                                                                bio: bio.isEmpty ? nil : String(bio.prefix(280)), visible: visible,
                                                                nacimiento: social.estado?.edad == true ? nil : nacimiento)
+                                if let f = fotoNueva { try await social.cambiarFoto(f) }
+                                else if quitarFoto { try await social.cambiarFoto(nil) }
                                 cerrar()
                             } catch { self.error = SocialStore.mensaje(error) }
                         }
@@ -708,6 +733,13 @@ struct PerfilJugadorForm: View {
         }
         .tint(Tema.acento)
         .preferredColorScheme(.light)
+        .onChange(of: eleccion) { _, item in
+            Task {
+                if let d = try? await item?.loadTransferable(type: Data.self), let img = UIImage(data: d) {
+                    fotoNueva = img; quitarFoto = false
+                }
+            }
+        }
     }
 }
 

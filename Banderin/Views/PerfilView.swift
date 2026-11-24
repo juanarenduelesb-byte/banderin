@@ -94,7 +94,16 @@ struct PerfilView: View {
                     Image(systemName: "person.fill").font(.system(size: 26)).foregroundStyle(Tema.crema)
                         .frame(width: 60, height: 60).background(Tema.acento, in: Circle())
                 } else {
-                    AvatarMini(jugador: social.yo ?? Jugador(user_id: "", nombre: nombre), tam: 60)
+                    Button { perfilJugador = true } label: {
+                        AvatarMini(jugador: social.yo ?? Jugador(user_id: "", nombre: nombre), tam: 60)
+                            .overlay(alignment: .bottomTrailing) {
+                                Image(systemName: "camera.fill").font(.system(size: 10, weight: .bold)).foregroundStyle(Tema.tinta)
+                                    .frame(width: 22, height: 22).background(Tema.arena, in: Circle())
+                                    .overlay(Circle().strokeBorder(Tema.crema, lineWidth: 2))
+                            }
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Cambiar foto de perfil")
                 }
                 VStack(alignment: .leading, spacing: 3) {
                     Text(nombre).font(Tema.serif(28)).foregroundStyle(Tema.tinta).lineLimit(1)

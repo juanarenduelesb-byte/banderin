@@ -351,13 +351,30 @@ struct Invitacion: View {
     }
 }
 
-/// Círculo con las iniciales del jugador.
+/// Foto del jugador o, si no tiene, círculo con sus iniciales (mismo color siempre para la misma persona).
 struct AvatarMini: View {
+    @EnvironmentObject var social: SocialStore
     let jugador: Jugador?
     var tam: CGFloat = 24
     var body: some View {
-        Text(jugador?.iniciales ?? "?").font(Tema.sans(tam * 0.42, .bold)).foregroundStyle(Tema.crema)
-            .frame(width: tam, height: tam).background(Tema.acento, in: Circle())
-            .accessibilityHidden(true)
+        ZStack {
+            Circle().fill(AvatarMini.color(jugador?.user_id ?? ""))
+            Text(jugador?.iniciales ?? "?").font(Tema.sans(tam * 0.42, .bold)).foregroundStyle(Tema.crema)
+            if let u = social.urlFoto(jugador) {
+                AsyncImage(url: u) { fase in
+                    if let img = fase.image { img.resizable().scaledToFill() }
+                }
+            }
+        }
+        .frame(width: tam, height: tam)
+        .clipShape(Circle())
+        .accessibilityHidden(true)
+    }
+
+    /// Paleta de verdes y tierras de la marca; el color sale del id, como colorOf() en la web.
+    static func color(_ id: String) -> Color {
+        let paleta = [Tema.acento, Color(hex: 0x2E6B4B), Color(hex: 0x8A6D3B), Color(hex: 0x4F6B5A), Color(hex: 0x6B4E2E), Color(hex: 0x24553C)]
+        let h = id.unicodeScalars.reduce(UInt32(0)) { $0 &* 31 &+ $1.value }
+        return paleta[Int(h % UInt32(paleta.count))]
     }
 }
