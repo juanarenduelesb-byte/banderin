@@ -218,15 +218,27 @@ final class CuentaStore: ObservableObject {
         if exp - Date().timeIntervalSince1970 < 60 { try await refrescar() }
     }
 
+    /// Una sola renovación a la vez: Supabase invalida el token de refresco al usarlo, así que dos
+    /// renovaciones simultáneas (cuenta y Social al abrir la app) harían fallar una de ellas.
+    private var renovando: Task<Void, Error>?
+
     private func refrescar() async throws {
-        guard let s = sesion else { return }
-        do {
-            let n: Sesion = try await auth("token?grant_type=refresh_token", ["refresh_token": s.refresh_token])
-            sesion = conCaducidad(n)
-        } catch let f as Fallo where f.codigo != nil || f.mensaje.contains("Refresh Token") {
-            sesion = nil   // el refresco ya no vale: hay que volver a entrar
-            throw f
+        if let r = renovando { return try await r.value }
+        let t = Task { @MainActor in
+            defer { renovando = nil }
+            guard let s = sesion else { return }
+            do {
+                let n: Sesion = try await auth("token?grant_type=refresh_token", ["refresh_token": s.refresh_token])
+                sesion = conCaducidad(n)
+            } catch let f as Fallo where f.codigo != nil || f.mensaje.contains("Refresh Token") {
+                // Si otra renovación ya dejó una sesión nueva, no es un error.
+                if sesion?.refresh_token != s.refresh_token { return }
+                sesion = nil
+                throw f
+            }
         }
+        renovando = t
+        try await t.value
     }
 
     private func conCaducidad(_ s: Sesion) -> Sesion {

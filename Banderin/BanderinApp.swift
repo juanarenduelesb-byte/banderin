@@ -32,6 +32,9 @@ struct BanderinApp: App {
                     async let b: Void = cuenta.sincronizar()
                     async let c: Void = social.cargar()
                     _ = await (a, b, c)
+                    #if DEBUG
+                    if UserDefaults.standard.bool(forKey: "pruebaSocial") { await PruebaSocial.ejecutar(social) }
+                    #endif
                 }
                 .onChange(of: fase) { _, nueva in
                     // Al volver a la app se traen los torneos del día y lo que se haya cambiado en la web.
@@ -113,3 +116,27 @@ struct BarraLogo: View {
         .accessibilityLabel("Banderín")
     }
 }
+
+#if DEBUG
+/// Recorrido de prueba de Social contra la base de datos real. Solo en depuración, con -pruebaSocial YES.
+enum PruebaSocial {
+    @MainActor static func ejecutar(_ s: SocialStore) async {
+        func log(_ t: String) { print("PRUEBA \(t)") }
+        await s.cargar()
+        guard s.tienePerfil else { log("sin perfil; conectado=\(s.conectado) estado=\(String(describing: s.estado)) error=\(s.error ?? "ninguno")"); return }
+        var n = SocialStore.NuevaPartida()
+        n.campo = "Prueba app (se borra sola)"
+        n.fecha = Calendar.current.date(byAdding: .day, value: 1, to: Date())!
+        n.plazas = 1
+        n.nota = "Prueba automática de la app; se borra en unos segundos."
+        do {
+            let id = try await s.publicar(n); log("publicar OK \(id)")
+            guard let p = try await s.partida(id) else { log("leer FALLO"); return }
+            log("leer OK campo=\(p.campo) fecha=\(p.fecha) en mias=\(s.mias.contains { $0.id == id })")
+            try await s.escribir(p, "Mensaje de prueba"); let m = try await s.mensajes(p); log("chat OK \(m.count) mensaje(s): \(m.first?.texto ?? "-")")
+            try await s.alternarCerrada(p); log("cerrar OK cerrada=\((try await s.partida(id))?.cerrada ?? false)")
+            try await s.borrar(p); log("borrar OK queda=\((try await s.partida(id)) != nil)")
+        } catch { log("ERROR \(error) -> \(SocialStore.mensaje(error))") }
+    }
+}
+#endif
