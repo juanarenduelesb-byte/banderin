@@ -11,6 +11,7 @@ struct DetalleTorneoView: View {
 
     @EnvironmentObject var perfil: PerfilStore
     @EnvironmentObject var nav: Navegacion
+    @EnvironmentObject var avisos: AvisosStore
     @Environment(\.openURL) private var abrir
     let torneo: Torneo
     @State private var calendario = false
@@ -58,7 +59,11 @@ struct DetalleTorneoView: View {
 
                 HStack(spacing: 10) {
                     BotonContorno(titulo: perfil.estaGuardado(torneo) ? "Guardado" : "Guardar",
-                                  icono: perfil.estaGuardado(torneo) ? "star.fill" : "star") { perfil.alternarGuardado(torneo) }
+                                  icono: perfil.estaGuardado(torneo) ? "star.fill" : "star") {
+                        perfil.alternarGuardado(torneo)
+                        // El mejor momento para pedir permiso: cuando hay algo de lo que avisar.
+                        if perfil.estaGuardado(torneo) && avisos.permiso == .notDetermined { Task { await avisos.pedirPermiso() } }
+                    }
                     BotonContorno(titulo: "Calendario", icono: "calendar.badge.plus") { calendario = true }
                 }
                 if torneo.fin >= Fecha.hoy {

@@ -750,6 +750,7 @@ struct CrearPartidaView: View {
     @EnvironmentObject var datos: DataStore
     @EnvironmentObject var perfil: PerfilStore
     @EnvironmentObject var nav: Navegacion
+    @EnvironmentObject var avisos: AvisosStore
     @Environment(\.dismiss) private var cerrar
     let torneo: Torneo?
 
@@ -860,6 +861,7 @@ struct CrearPartidaView: View {
             defer { ocupado = false }
             do {
                 try await social.publicar(n)
+                if avisos.permiso == .notDetermined { await avisos.pedirPermiso() }
                 cerrar()
                 nav.pestana = .partidas
             } catch { self.error = SocialStore.mensaje(error) }

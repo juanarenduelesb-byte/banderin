@@ -10,11 +10,13 @@
 		05CF8026CFCE503CFFAF19DE /* Estilo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB7C4F3C68419F98DC900F0 /* Estilo.swift */; };
 		0D7BF96954DD840D50BE55CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B832483A1B73C1F1ADB971B2 /* Assets.xcassets */; };
 		11AD6E8A22F9532992264A51 /* public-sans-latin-500-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2553690ECC85AD71DE7A6402 /* public-sans-latin-500-normal.ttf */; };
+		169964E758E579DF94D28A49 /* AvisosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E61A95F6F18919F67BD81BB /* AvisosView.swift */; };
 		1D47DA3F1399E3B6A74CA2FD /* public-sans-latin-400-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D51B4127FAC9A91AB5FBE968 /* public-sans-latin-400-normal.ttf */; };
 		26519E4DD3A930A4FE64CBA1 /* public-sans-latin-700-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DEBC05BF4167AC895E8E9D67 /* public-sans-latin-700-normal.ttf */; };
 		285DC5DDD79ECB86521B3503 /* JSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7BFAE0B328C971237E6FEBA /* JSON.swift */; };
 		2A0EFD87DB41A3E3CD7ADAFE /* PerfilView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842E883EE677B88D0BA1692F /* PerfilView.swift */; };
 		2BF064F9377834CC1444BF39 /* Perfil.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3C8D85A84ED33F6D502957 /* Perfil.swift */; };
+		33E9D8DB56F57A1B34BC4DB7 /* Avisos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022DB8E86975D01BA807D026 /* Avisos.swift */; };
 		3A758B5434210C3DACCB8A0A /* CuentaVistas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FD7DBD61325E0B66EB0972 /* CuentaVistas.swift */; };
 		49FF04B82362F0069FE8DF74 /* TorneosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD3897381312DEABEAF0C5A4 /* TorneosView.swift */; };
 		723B45558484F87CCD08073F /* DetalleTorneoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DEC16435AF7C31DE5915A87 /* DetalleTorneoView.swift */; };
@@ -34,6 +36,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		022DB8E86975D01BA807D026 /* Avisos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Avisos.swift; sourceTree = "<group>"; };
 		127D87148B584B091B6E0F2E /* Cuenta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cuenta.swift; sourceTree = "<group>"; };
 		17FD7DBD61325E0B66EB0972 /* CuentaVistas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuentaVistas.swift; sourceTree = "<group>"; };
 		25439D1446B7F4F545C20558 /* BanderinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BanderinApp.swift; sourceTree = "<group>"; };
@@ -46,6 +49,7 @@
 		842E883EE677B88D0BA1692F /* PerfilView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerfilView.swift; sourceTree = "<group>"; };
 		866BB1ED2F385A6E16EE4B1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		8998AADD6B832740BA4EC1DA /* libre-caslon-display-latin-400-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "libre-caslon-display-latin-400-normal.ttf"; sourceTree = "<group>"; };
+		8E61A95F6F18919F67BD81BB /* AvisosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvisosView.swift; sourceTree = "<group>"; };
 		8F03B9C6B5BAB428B7B05146 /* ExplorarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorarView.swift; sourceTree = "<group>"; };
 		8FE4F0BE1ACE5E006A115758 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		B7BFAE0B328C971237E6FEBA /* JSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSON.swift; sourceTree = "<group>"; };
@@ -75,6 +79,7 @@
 			isa = PBXGroup;
 			children = (
 				B832483A1B73C1F1ADB971B2 /* Assets.xcassets */,
+				022DB8E86975D01BA807D026 /* Avisos.swift */,
 				25439D1446B7F4F545C20558 /* BanderinApp.swift */,
 				127D87148B584B091B6E0F2E /* Cuenta.swift */,
 				597AD5374FCB6AFE6C15DC80 /* DataStore.swift */,
@@ -115,6 +120,7 @@
 		D664881A393C200921CD224D /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				8E61A95F6F18919F67BD81BB /* AvisosView.swift */,
 				17FD7DBD61325E0B66EB0972 /* CuentaVistas.swift */,
 				2DEC16435AF7C31DE5915A87 /* DetalleTorneoView.swift */,
 				8F03B9C6B5BAB428B7B05146 /* ExplorarView.swift */,
@@ -204,6 +210,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				33E9D8DB56F57A1B34BC4DB7 /* Avisos.swift in Sources */,
+				169964E758E579DF94D28A49 /* AvisosView.swift in Sources */,
 				C4F53C0DF47755A68ACD615C /* BanderinApp.swift in Sources */,
 				7A52FA32C1B2CB477DEA612B /* Cuenta.swift in Sources */,
 				3A758B5434210C3DACCB8A0A /* CuentaVistas.swift in Sources */,
@@ -249,7 +257,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = es.banderin.app;
-				PRODUCT_NAME = "Banderín";
+				PRODUCT_NAME = Banderin;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -277,7 +285,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = es.banderin.app;
-				PRODUCT_NAME = "Banderín";
+				PRODUCT_NAME = Banderin;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};

@@ -49,6 +49,8 @@ struct PerfilView: View {
                     .padding(.horizontal, 16)
 
                     Panel(titulo: "Ajustes") {
+                        Fila(icono: "bell", titulo: "Notificaciones", detalle: "Inscripciones, torneos y partidas") { AvisosView() }
+                        Linea()
                         Fila(icono: "figure.golf", titulo: "Perfil de golfista", detalle: "Hándicap, edad y federación: para «Encajan contigo»") { DatosGolfistaView() }
                         if social.conectado {
                             Linea()

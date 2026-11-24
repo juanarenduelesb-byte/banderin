@@ -18,12 +18,14 @@ targets:
       properties:
         UILaunchScreen:
           UIColorName: Fondo
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [es.banderin.app.social]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: es.banderin.app
         DEVELOPMENT_TEAM: X27PY796DJ
         CODE_SIGN_STYLE: Automatic
-        PRODUCT_NAME: Banderín
+        PRODUCT_NAME: Banderin
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Banderín

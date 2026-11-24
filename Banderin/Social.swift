@@ -100,7 +100,8 @@ final class SocialStore: ObservableObject {
     @Published private(set) var meApunto: [Partida] = []        // en las que he pedido plaza
     @Published private(set) var misSolicitudes: [String: String] = [:]   // partida → estado
     @Published private(set) var aceptados: [String: Int] = [:]  // partida → jugadores aceptados
-    @Published private(set) var pendientesMias = 0              // solicitudes por responder en mis partidas
+    @Published private(set) var pendientesMias = 0
+    @Published private(set) var solicitudesMias: [Solicitud] = []   // en mis partidas próximas              // solicitudes por responder en mis partidas
     @Published private(set) var amistades: [Amistad] = []
     @Published private(set) var jugadores: [String: Jugador] = [:]
     @Published private(set) var cargando = false
@@ -217,7 +218,9 @@ final class SocialStore: ObservableObject {
                 ss.filter { $0.estado == "aceptada" }.forEach { c[$0.partida, default: 0] += 1 }
                 aceptados = c
                 let misIds = Set(mias.filter { $0.fecha >= hoy }.map(\.id))
-                pendientesMias = ss.filter { $0.estado == "pendiente" && misIds.contains($0.partida) }.count
+                solicitudesMias = ss.filter { misIds.contains($0.partida) }
+                pendientesMias = solicitudesMias.filter { $0.estado == "pendiente" }.count
+                await cargarJugadores(Set(solicitudesMias.map(\.jugador)))
             }
             if let f = yoL.first?.foto { await firmarFotos([f]) }
             await cargarJugadores(Set(abiertas.map(\.autor) + meApunto.map(\.autor) + amigos + peticionesAmistad))

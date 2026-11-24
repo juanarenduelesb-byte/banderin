@@ -1,0 +1,66 @@
+import SwiftUI
+
+/// Ajustes de notificaciones: permiso, qué avisos quieres y cuántos hay programados.
+struct AvisosView: View {
+    @EnvironmentObject var avisos: AvisosStore
+    @Environment(\.openURL) private var abrir
+    @Environment(\.scenePhase) private var fase
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                VStack(alignment: .leading, spacing: 10) {
+                    Antetitulo(texto: "Notificaciones")
+                    Text("Que no se te escape ninguno.").font(Tema.serif(30)).foregroundStyle(Tema.superficie)
+                    Text("Te avisamos de lo que importa de tus favoritos y tus partidas. Nada de publicidad.")
+                        .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
+                }
+                .padding(.horizontal, 8).padding(.top, 8)
+
+                switch avisos.permiso {
+                case .authorized, .provisional, .ephemeral:
+                    Label(avisos.programados == 0 ? "Activadas. Guarda torneos para recibir avisos." : "Activadas · \(avisos.programados) avisos programados",
+                          systemImage: "bell.badge.fill")
+                        .font(Tema.sans(15, .semibold)).foregroundStyle(Tema.arena).padding(.horizontal, 8)
+                case .denied:
+                    Invitacion(icono: "bell.slash", titulo: "Las tienes desactivadas",
+                               texto: "Actívalas en los Ajustes del iPhone para recibir los avisos.",
+                               boton: "Abrir Ajustes") { if let u = URL(string: UIApplication.openNotificationSettingsURLString) { abrir(u) } }
+                        .padding(.horizontal, -16)
+                default:
+                    Invitacion(icono: "bell", titulo: "Activa las notificaciones",
+                               texto: "Te avisaremos cuando abra o cierre la inscripción de tus favoritos y antes de tus partidas.",
+                               boton: "Activar") { Task { await avisos.pedirPermiso() } }
+                        .padding(.horizontal, -16)
+                }
+
+                Panel(titulo: "Torneos favoritos") {
+                    fila(.abre); Linea(); fila(.cierra); Linea(); fila(.torneo)
+                }
+                Panel(titulo: "Partidas") {
+                    fila(.partida); Linea(); fila(.social)
+                }
+                Text("Los avisos por correo de la web (banderin.es) son aparte y se gestionan allí.")
+                    .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.6)).padding(.horizontal, 8)
+            }
+            .padding(16)
+        }
+        .fondoWeb()
+        .navigationBarTitleDisplayMode(.inline)
+        .onChange(of: fase) { _, f in if f == .active { Task { await avisos.actualizarPermiso() } } }
+    }
+
+    private func fila(_ t: AvisosStore.Tipo) -> some View {
+        Toggle(isOn: Binding(get: { avisos.activos.contains(t) }, set: { on in
+            if on { avisos.activos.insert(t) } else { avisos.activos.remove(t) }
+        })) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(t.titulo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                Text(t.detalle).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+            }
+        }
+        .tint(Tema.acento)
+        .padding(.horizontal, 18).padding(.vertical, 12)
+        .disabled(!(avisos.permiso == .authorized || avisos.permiso == .provisional))
+    }
+}

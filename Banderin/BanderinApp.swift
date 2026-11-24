@@ -1,5 +1,6 @@
 import SwiftUI
 import Security
+import UserNotifications
 
 @main
 struct BanderinApp: App {
@@ -8,6 +9,7 @@ struct BanderinApp: App {
     @StateObject private var cuenta: CuentaStore
     @StateObject private var social: SocialStore
     @StateObject private var nav = Navegacion()
+    @StateObject private var avisos = AvisosStore()
     @Environment(\.scenePhase) private var fase
 
     init() {
@@ -25,6 +27,7 @@ struct BanderinApp: App {
                 .environmentObject(cuenta)
                 .environmentObject(social)
                 .environmentObject(nav)
+                .environmentObject(avisos)
                 .tint(Tema.acento)
                 .preferredColorScheme(.dark)
                 .task {
@@ -33,17 +36,56 @@ struct BanderinApp: App {
                     async let b: Void = cuenta.sincronizar()
                     async let c: Void = social.cargar()
                     _ = await (a, b, c)
+                    await alDia()
                     #if DEBUG
                     if UserDefaults.standard.bool(forKey: "pruebaSocial") { await PruebaSocial.ejecutar(social) }
                     if UserDefaults.standard.bool(forKey: "pruebaFoto") { await PruebaSocial.foto(social) }
+                    if UserDefaults.standard.bool(forKey: "pruebaAvisos") {
+                        await avisos.pedirPermiso()
+                        await programarAvisos()
+                        let p = await UNUserNotificationCenter.current().pendingNotificationRequests()
+                        NSLog("PRUEBA avisos permiso=\(avisos.permiso.rawValue) programados=\(p.count)")
+                        for r in p.prefix(6) {
+                            let f = (r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate()
+                            NSLog("PRUEBA aviso \(f.map { $0.formatted(date: .abbreviated, time: .shortened) } ?? "-") · \(r.content.title) · \(r.content.body)")
+                        }
+                    }
                     #endif
                 }
                 .onChange(of: fase) { _, nueva in
                     // Al volver a la app se traen los torneos del día y lo que se haya cambiado en la web.
-                    if nueva == .active { Task { await datos.refrescar() }; Task { await cuenta.sincronizar() }; Task { await social.cargar() } }
+                    if nueva == .active {
+                        Task {
+                            async let a: Void = datos.refrescar()
+                            async let b: Void = cuenta.sincronizar()
+                            async let c: Void = social.cargar()
+                            _ = await (a, b, c)
+                            await alDia()
+                        }
+                    }
+                    if nueva == .background { avisos.programarFondo() }
                 }
-                .onChange(of: cuenta.usuario) { _, _ in Task { await social.cargar() } }
+                .onChange(of: cuenta.usuario) { _, _ in Task { await social.cargar(); await alDia() } }
+                .onChange(of: perfil.revision) { _, _ in Task { await programarAvisos() } }
+                .onChange(of: avisos.activos) { _, _ in Task { await programarAvisos() } }
+                .onChange(of: avisos.permiso) { _, _ in Task { await programarAvisos() } }
+                .onChange(of: social.proximasMias.map(\.id)) { _, _ in Task { await programarAvisos() } }
         }
+        // En segundo plano (cuando iOS lo permite): mirar Social y avisar de lo nuevo.
+        .backgroundTask(.appRefresh(AvisosStore.tareaFondo)) {
+            await social.cargar()
+            await avisos.comprobarSocial(social, solicitudesMias: social.solicitudesMias)
+            await MainActor.run { avisos.programarFondo() }
+        }
+    }
+
+    @MainActor private func alDia() async {
+        await programarAvisos()
+        await avisos.comprobarSocial(social, solicitudesMias: social.solicitudesMias)
+    }
+
+    @MainActor private func programarAvisos() async {
+        await avisos.programar(torneos: datos.torneos, guardados: perfil.estaGuardado, partidas: social.proximasMias)
     }
 }
 
@@ -73,6 +115,11 @@ final class Navegacion: ObservableObject {
 struct RaizView: View {
     @EnvironmentObject var nav: Navegacion
     @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var avisos: AvisosStore
+    @EnvironmentObject var datos: DataStore
+    @State private var abierto: Abierto?
+    enum Abierto: Identifiable { case torneo(Torneo), partida(Partida)
+        var id: String { switch self { case .torneo(let t): return t.id; case .partida(let p): return p.id } } }
 
     var body: some View {
         TabView(selection: Binding(get: { nav.pestana }, set: { nueva in
@@ -95,6 +142,23 @@ struct RaizView: View {
             PerfilView()
                 .tabItem { Label("Perfil", systemImage: "person.crop.circle") }
                 .tag(Navegacion.Pestana.perfil)
+        }
+        .onChange(of: avisos.destino) { _, d in
+            guard let d else { return }
+            avisos.destino = nil
+            switch d {
+            case .torneo(let u): if let t = datos.torneos.first(where: { $0.url == u }) { abierto = .torneo(t) }
+            case .partida(let id): Task { if let p = try? await social.partida(id) { abierto = .partida(p) } }
+            case .amigos: nav.pestana = .partidas
+            }
+        }
+        .sheet(item: $abierto) { a in
+            NavigationStack {
+                switch a {
+                case .torneo(let t): DetalleTorneoView(torneo: t)
+                case .partida(let p): PartidaView(partida: p)
+                }
+            }
         }
         .sheet(isPresented: $nav.crear) {
             CrearPartidaView(torneo: nav.torneoParaPartida)
