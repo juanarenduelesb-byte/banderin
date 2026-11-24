@@ -26,6 +26,7 @@ targets:
         DEVELOPMENT_TEAM: X27PY796DJ
         CODE_SIGN_STYLE: Automatic
         PRODUCT_NAME: Banderin
+        CODE_SIGN_ENTITLEMENTS: Banderin/Banderin.entitlements
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Banderín

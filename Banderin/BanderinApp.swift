@@ -70,6 +70,7 @@ struct BanderinApp: App {
                 .onChange(of: perfil.revision) { _, _ in Task { await programarAvisos() } }
                 .onChange(of: avisos.activos) { _, _ in Task { await programarAvisos() } }
                 .onChange(of: avisos.permiso) { _, _ in Task { await programarAvisos() } }
+                .onChange(of: avisos.tokenPush) { _, _ in Task { await avisos.registrarDispositivo(cuenta) } }
                 .onChange(of: social.proximasMias.map(\.id)) { _, _ in Task { await programarAvisos() } }
         }
         // En segundo plano (cuando iOS lo permite): mirar Social y avisar de lo nuevo.
@@ -81,6 +82,7 @@ struct BanderinApp: App {
     }
 
     @MainActor private func alDia() async {
+        await avisos.registrarDispositivo(cuenta)
         await programarAvisos()
         await avisos.comprobarSocial(social, solicitudesMias: social.solicitudesMias)
     }

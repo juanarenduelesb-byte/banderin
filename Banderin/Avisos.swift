@@ -39,6 +39,8 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
     }
 
     @Published private(set) var permiso: UNAuthorizationStatus = .notDetermined
+    /// Identificador de push de este iPhone (lo da Apple tras aceptar las notificaciones).
+    @Published var tokenPush: String? { didSet { if let tokenPush { ud.set(tokenPush, forKey: "avisos.tokenPush") } } }
     @Published private(set) var programados = 0
     @Published var activos: Set<Tipo> { didSet { ud.set(activos.map(\.rawValue), forKey: "avisos.activos") } }
 
@@ -52,6 +54,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
     private override init() {
         let guardados = UserDefaults.standard.stringArray(forKey: "avisos.activos")
         activos = guardados.map { Set($0.compactMap(Tipo.init)) } ?? Set(Tipo.allCases)
+        tokenPush = UserDefaults.standard.string(forKey: "avisos.tokenPush")
         super.init()
         centro.delegate = self
         Task { await actualizarPermiso() }
@@ -59,6 +62,30 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
 
     func actualizarPermiso() async {
         permiso = await centro.notificationSettings().authorizationStatus
+        // Con permiso, se pide (o renueva) el identificador de push: Apple puede cambiarlo.
+        if permiso == .authorized || permiso == .provisional { UIApplication.shared.registerForRemoteNotifications() }
+    }
+
+    /// Guarda el identificador de push en la cuenta, para que la web pueda avisar a este iPhone.
+    func registrarDispositivo(_ cuenta: CuentaStore) async {
+        guard let t = tokenPush, cuenta.usuario != nil else { return }
+        #if DEBUG
+        let entorno = "pruebas"
+        #else
+        let entorno = "produccion"
+        #endif
+        do {
+            _ = try await cuenta.api("rest/v1/social_dispositivos?on_conflict=token", metodo: "POST",
+                                     cuerpo: ["token": t, "entorno": entorno], prefer: "resolution=merge-duplicates,return=minimal")
+        } catch {
+            NSLog("PUSH no se pudo guardar el dispositivo: \(error)")   // p. ej. si aún no se ha ejecutado la migración
+        }
+    }
+
+    /// Al cerrar sesión, este iPhone deja de recibir los avisos de esa cuenta.
+    func olvidarDispositivo(_ cuenta: CuentaStore) async {
+        guard let t = tokenPush ?? ud.string(forKey: "avisos.tokenPush") else { return }
+        _ = try? await cuenta.api("rest/v1/social_dispositivos?token=eq.\(t)", metodo: "DELETE")
     }
 
     @discardableResult
@@ -198,5 +225,15 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
     func application(_ app: UIApplication, didFinishLaunchingWithOptions o: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         MainActor.assumeIsolated { UNUserNotificationCenter.current().delegate = AvisosStore.compartido }
         return true
+    }
+
+    /// Apple da el identificador de este iPhone para el push: se guarda en la cuenta (tabla social_dispositivos).
+    func application(_ app: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken t: Data) {
+        let hex = t.map { String(format: "%02x", $0) }.joined()
+        MainActor.assumeIsolated { AvisosStore.compartido.tokenPush = hex }
+    }
+
+    func application(_ app: UIApplication, didFailToRegisterForRemoteNotificationsWithError e: Error) {
+        NSLog("PUSH no se pudo registrar: \(e.localizedDescription)")
     }
 }

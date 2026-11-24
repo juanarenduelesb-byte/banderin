@@ -86,6 +86,7 @@ final class CuentaStore: ObservableObject {
     func salir() async {
         subidaPendiente?.cancel()
         await subir()
+        await AvisosStore.compartido.olvidarDispositivo(self)
         _ = try? await peticion("auth/v1/logout", metodo: "POST", cuerpo: [:], conSesion: true)
         sesion = nil
         estado = .sinSincronizar

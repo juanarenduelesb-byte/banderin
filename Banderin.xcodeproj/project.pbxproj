@@ -37,6 +37,7 @@
 
 /* Begin PBXFileReference section */
 		022DB8E86975D01BA807D026 /* Avisos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Avisos.swift; sourceTree = "<group>"; };
+		048423452DF036F7EAC91078 /* Banderin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Banderin.entitlements; sourceTree = "<group>"; };
 		127D87148B584B091B6E0F2E /* Cuenta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cuenta.swift; sourceTree = "<group>"; };
 		17FD7DBD61325E0B66EB0972 /* CuentaVistas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuentaVistas.swift; sourceTree = "<group>"; };
 		25439D1446B7F4F545C20558 /* BanderinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BanderinApp.swift; sourceTree = "<group>"; };
@@ -80,6 +81,7 @@
 			children = (
 				B832483A1B73C1F1ADB971B2 /* Assets.xcassets */,
 				022DB8E86975D01BA807D026 /* Avisos.swift */,
+				048423452DF036F7EAC91078 /* Banderin.entitlements */,
 				25439D1446B7F4F545C20558 /* BanderinApp.swift */,
 				127D87148B584B091B6E0F2E /* Cuenta.swift */,
 				597AD5374FCB6AFE6C15DC80 /* DataStore.swift */,
@@ -240,6 +242,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Banderin/Banderin.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = X27PY796DJ;
@@ -268,6 +271,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Banderin/Banderin.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = X27PY796DJ;
