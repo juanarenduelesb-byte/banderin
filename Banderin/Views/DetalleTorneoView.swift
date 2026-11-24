@@ -4,6 +4,11 @@ import EventKit
 import EventKitUI
 
 struct DetalleTorneoView: View {
+    /// Como eur() en la web: «Gratis» si es 0 y decimales solo cuando los hay.
+    static func euros(_ p: Double) -> String {
+        p == 0 ? "Gratis" : p.formatted(.number.precision(.fractionLength(p.truncatingRemainder(dividingBy: 1) == 0 ? 0 : 2)).locale(Locale(identifier: "es_ES"))) + " €"
+    }
+
     @EnvironmentObject var perfil: PerfilStore
     @Environment(\.openURL) private var abrir
     let torneo: Torneo
@@ -28,7 +33,7 @@ struct DetalleTorneoView: View {
                         HStack {
                             Text(torneo.provincia).font(Tema.sans(15)).foregroundStyle(Tema.tinta)
                             Spacer()
-                            if let p = torneo.price { Text("\(Int(p)) €").font(Tema.sans(17, .bold)).foregroundStyle(Tema.tinta) }
+                            if let p = torneo.price { Text(Self.euros(p)).font(Tema.sans(17, .bold)).foregroundStyle(Tema.tinta) }
                         }
                         .padding(.top, 6)
                     }
@@ -86,8 +91,10 @@ struct DetalleTorneoView: View {
                     if let v = torneo.org { Dato("Organiza", v) }
                     if let v = torneo.plazas { Dato("Plazas", "\(v)") }
                     if torneo.cond?.priv == true { Dato("Condición", "Solo socios") }
-                    if let h = torneo.cond?.hcp { Dato("Hándicap máximo", h.formatted()) }
+                    if let h = torneo.cond?.hcp { Dato("Hándicap máximo", PerfilStore.formatoHcp(h)) }
                     if let e = torneo.cond?.edadMax { Dato("Edad máxima", "\(e) años") }
+                    if let e = torneo.cond?.edadMin { Dato("Edad mínima", "\(e) años") }
+                    if let f = torneo.cond?.fed { Dato("Solo federados de", f) }
                     if let f = perfil.encaja(torneo) {
                         Dato("Tu perfil", f.ok ? "Encaja con lo publicado" : "No encaja: " + f.motivos.joined(separator: ", "))
                     }
@@ -95,16 +102,19 @@ struct DetalleTorneoView: View {
                     if let v = torneo.insNote { Nota(v) }
                 }
 
-                Button {
-                    perfil.alternarClub(torneo.nombreClub)
-                } label: {
-                    Label(perfil.sigueClub(torneo.nombreClub) ? "Dejas de seguir \(torneo.nombreClub)" : "Seguir \(torneo.nombreClub)",
-                          systemImage: perfil.sigueClub(torneo.nombreClub) ? "checkmark" : "plus")
-                        .font(Tema.sans(15, .semibold)).foregroundStyle(Tema.crema)
-                        .frame(maxWidth: .infinity).padding(.vertical, 14)
-                        .overlay(Capsule().strokeBorder(Tema.crema.opacity(0.35)))
+                if let club = torneo.club {
+                    Button {
+                        perfil.alternarClub(club)
+                    } label: {
+                        Label(perfil.sigueClub(club) ? "Sigues este club" : "Seguir este club",
+                              systemImage: perfil.sigueClub(club) ? "checkmark" : "plus")
+                            .font(Tema.sans(15, .semibold)).foregroundStyle(Tema.crema)
+                            .frame(maxWidth: .infinity).padding(.vertical, 14)
+                            .overlay(Capsule().strokeBorder(Tema.crema.opacity(0.35)))
+                    }
+                    .buttonStyle(.plain)
+                    .sensoryFeedback(.selection, trigger: perfil.sigueClub(club))
                 }
-                .buttonStyle(.plain)
 
                 Text("Fuente: \(torneo.via ?? torneo.src ?? "—")" + (torneo.ok.map { " · comprobado el \(Fecha.corta($0))" } ?? "") +
                      ". Confirma siempre los datos en la web del organizador.")

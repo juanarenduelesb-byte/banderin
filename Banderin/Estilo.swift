@@ -176,7 +176,8 @@ extension View {
 
     /// Tarjeta crema redondeada, como los paneles de la web.
     func tarjetaCrema(radio: CGFloat = 26) -> some View {
-        background(Tema.crema, in: RoundedRectangle(cornerRadius: radio, style: .continuous))
+        environment(\.colorScheme, .light)   // textos de ejemplo y controles legibles sobre crema
+            .background(Tema.crema, in: RoundedRectangle(cornerRadius: radio, style: .continuous))
             .overlay(RoundedRectangle(cornerRadius: radio, style: .continuous).strokeBorder(Tema.linea.opacity(0.6), lineWidth: 0.5))
     }
 }

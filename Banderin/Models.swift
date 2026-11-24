@@ -7,6 +7,8 @@ struct Torneo: Codable, Identifiable, Hashable {
         var priv: Bool?
         var hcp: Double?
         var edadMax: Int?
+        var edadMin: Int?
+        var fed: String?
     }
 
     var n: String
@@ -44,9 +46,11 @@ struct Torneo: Codable, Identifiable, Hashable {
     var provincia: String { prov ?? "Por confirmar" }
     var nombreClub: String { club ?? "Club por confirmar" }
 
+    /// Como la web: coordenadas del torneo o, si no las hay, las de la capital de su provincia.
     var coordenada: CLLocationCoordinate2D? {
-        guard let ll, ll.count == 2 else { return nil }
-        return CLLocationCoordinate2D(latitude: ll[0], longitude: ll[1])
+        if let ll, ll.count == 2 { return CLLocationCoordinate2D(latitude: ll[0], longitude: ll[1]) }
+        guard let p = prov, let c = Capitales.porProvincia[p] else { return nil }
+        return CLLocationCoordinate2D(latitude: c.0, longitude: c.1)
     }
 
     var link: URL? { url.flatMap(URL.init(string:)) }
@@ -169,4 +173,24 @@ enum Fecha {
         let t = d.formatted(.dateTime.weekday(.wide).day().month(.wide).locale(Locale(identifier: "es_ES")))
         return t.prefix(1).uppercased() + t.dropFirst()
     }
+}
+
+/// Capitales de provincia (tabla PROV de site/app.js), para situar en el mapa los torneos sin coordenadas.
+enum Capitales {
+    static let porProvincia: [String: (Double, Double)] = [
+        "A Coruña": (43.362, -8.411), "Albacete": (38.994, -1.858), "Alicante": (38.345, -0.481), "Almería": (36.834, -2.464),
+        "Ávila": (40.656, -4.700), "Badajoz": (38.879, -6.970), "Barcelona": (41.385, 2.173), "Bizkaia": (43.263, -2.935),
+        "Burgos": (42.344, -3.697), "Cáceres": (39.475, -6.372), "Cádiz": (36.527, -6.288), "Castellón": (39.986, -0.051),
+        "Ceuta": (35.889, -5.321), "Ciudad Real": (38.985, -3.927), "Córdoba": (37.888, -4.779), "Cuenca": (40.070, -2.137),
+        "Girona": (41.979, 2.821), "Granada": (37.177, -3.599), "Guadalajara": (40.633, -3.167), "Huelva": (37.261, -6.945),
+        "Huesca": (42.136, -0.408), "Jaén": (37.779, -3.784), "Las Palmas": (28.124, -15.430), "León": (42.599, -5.567),
+        "Lleida": (41.617, 0.620), "La Rioja": (42.465, -2.445), "Lugo": (43.012, -7.556), "Madrid": (40.417, -3.704),
+        "Málaga": (36.721, -4.421), "Melilla": (35.292, -2.938), "Murcia": (37.992, -1.131), "Ourense": (42.336, -7.864),
+        "Asturias": (43.362, -5.849), "Palencia": (42.010, -4.533), "Illes Balears": (39.570, 2.650), "Navarra": (42.812, -1.646),
+        "Pontevedra": (42.431, -8.645), "Salamanca": (40.970, -5.664), "Gipuzkoa": (43.318, -1.981),
+        "Santa Cruz de Tenerife": (28.464, -16.251), "Cantabria": (43.462, -3.810), "Segovia": (40.948, -4.118),
+        "Sevilla": (37.389, -5.984), "Soria": (41.764, -2.465), "Tarragona": (41.119, 1.245), "Teruel": (40.344, -1.106),
+        "Toledo": (39.863, -4.027), "Valencia": (39.470, -0.376), "Valladolid": (41.652, -4.724), "Álava": (42.847, -2.672),
+        "Zamora": (41.503, -5.745), "Zaragoza": (41.649, -0.889),
+    ]
 }

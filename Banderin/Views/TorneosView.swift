@@ -205,7 +205,7 @@ struct FilaTorneo: View {
                 if perfil.estaGuardado(torneo) {
                     Image(systemName: "star.fill").font(.caption2).foregroundStyle(Tema.oro)
                 } else if let p = torneo.price {
-                    Text("\(Int(p)) €").font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+                    Text(DetalleTorneoView.euros(p)).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
                 }
             }
         }

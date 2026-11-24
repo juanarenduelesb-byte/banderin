@@ -4,6 +4,7 @@ import SwiftUI
 struct BanderinApp: App {
     @StateObject private var datos = DataStore()
     @StateObject private var perfil = PerfilStore()
+    @StateObject private var cuenta = CuentaStore()
     @Environment(\.scenePhase) private var fase
 
     init() { Tema.registrarFuentes() }
@@ -13,11 +14,18 @@ struct BanderinApp: App {
             RaizView()
                 .environmentObject(datos)
                 .environmentObject(perfil)
+                .environmentObject(cuenta)
                 .tint(Tema.acento)
                 .preferredColorScheme(.dark)
-                .task { await datos.refrescar() }
+                .task {
+                    cuenta.conectar(perfil)
+                    async let a: Void = datos.refrescar()
+                    async let b: Void = cuenta.sincronizar()
+                    _ = await (a, b)
+                }
                 .onChange(of: fase) { _, nueva in
-                    if nueva == .active { Task { await datos.refrescar() } }
+                    // Al volver a la app se traen los torneos del día y lo que se haya cambiado en la web.
+                    if nueva == .active { Task { await datos.refrescar() }; Task { await cuenta.sincronizar() } }
                 }
         }
     }
