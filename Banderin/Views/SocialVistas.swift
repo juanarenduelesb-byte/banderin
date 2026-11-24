@@ -247,6 +247,7 @@ struct PartidaView: View {
     @State private var aviso: String?
     @State private var confirmarBorrar = false
     @State private var ocupado = false
+    @State private var denunciar = false
 
     private var soyAutor: Bool { partida.autor == social.miId }
     private var miEstado: String? { social.misSolicitudes[partida.id] }
@@ -284,7 +285,7 @@ struct PartidaView: View {
 
                 if let n = partida.nota { Bloque(titulo: "Nota") { Text(n).font(Tema.sans(15)).foregroundStyle(Tema.tinta) } }
 
-                if let u = partida.torneo_url, let url = URL(string: u) {
+                if let u = partida.torneo_url, let url = URL(string: u), url.scheme == "https" {
                     Button {
                         if let t = datos.torneos.first(where: { $0.url == u }) { _ = t }
                         abrir(url)
@@ -306,6 +307,17 @@ struct PartidaView: View {
         .fondoWeb()
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
+            if !soyAutor {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Button("Denunciar partida", systemImage: "flag", role: .destructive) { denunciar = true }
+                        Button("Bloquear a quien organiza", systemImage: "hand.raised", role: .destructive) {
+                            Task { try? await social.bloquear(partida.autor); aviso = "Has bloqueado a esta persona. Ya no verás sus partidas." }
+                        }
+                    } label: { Image(systemName: "ellipsis.circle").foregroundStyle(Tema.crema) }
+                    .accessibilityLabel("Más opciones")
+                }
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 ShareLink(item: URL(string: "https://banderin.es/social/#partida/\(partida.id)")!,
                           message: Text("¿Te vienes? \(partida.torneo ?? partida.campo), \(Fecha.cabecera(partida.fecha))")) {
@@ -315,6 +327,11 @@ struct PartidaView: View {
             }
         }
         .task { await recargar() }
+        .confirmationDialog("¿Por qué denuncias esta partida?", isPresented: $denunciar, titleVisibility: .visible) {
+            ForEach([("spam", "Spam o publicidad"), ("contenido", "Contenido inapropiado"), ("acoso", "Acoso"), ("suplantacion", "Suplantación"), ("otro", "Otro motivo")], id: \.0) { m in
+                Button(m.1) { Task { try? await social.denunciar(jugador: partida.autor, partida: partida.id, motivo: m.0, texto: nil); aviso = "Gracias. Lo revisaremos en menos de 24 horas." } }
+            }
+        }
         .confirmationDialog("Se borra la partida con sus solicitudes y su chat.", isPresented: $confirmarBorrar, titleVisibility: .visible) {
             Button("Borrar partida", role: .destructive) {
                 Task { do { try await social.borrar(partida); cerrar() } catch { aviso = SocialStore.mensaje(error) } }
@@ -646,6 +663,7 @@ struct PerfilJugadorForm: View {
     @State private var eleccion: PhotosPickerItem?
     @State private var fotoNueva: UIImage?
     @State private var quitarFoto = false
+    @State private var aceptaNormas = false
 
     var body: some View {
         NavigationStack {
@@ -659,9 +677,8 @@ struct PerfilJugadorForm: View {
                                 else { AvatarMini(jugador: social.yo, tam: 72) }
                             }
                             VStack(alignment: .leading, spacing: 8) {
-                                PhotosPicker(selection: $eleccion, matching: .images) {
-                                    Text(social.yo?.foto == nil && fotoNueva == nil ? "Añadir foto" : "Cambiar foto")
-                                }
+                                let textoFoto = social.yo?.foto == nil && fotoNueva == nil ? "Añadir foto" : "Cambiar foto"
+                                PhotosPicker(selection: $eleccion, matching: .images) { Text(textoFoto) }
                                 if (social.yo?.foto != nil && !quitarFoto) || fotoNueva != nil {
                                     Button("Quitar foto", role: .destructive) { fotoNueva = nil; eleccion = nil; quitarFoto = true }
                                 }
@@ -688,6 +705,15 @@ struct PerfilJugadorForm: View {
                     } footer: { Text("Hay que tener 16 años o más. Solo la ves tú y no se puede cambiar después.") }
                 }
 
+                if !social.tienePerfil {
+                    Section {
+                        Toggle(isOn: $aceptaNormas) {
+                            Text("Acepto las normas de Banderín Social y la política de privacidad.")
+                        }
+                        Link("Leer los términos y la privacidad", destination: URL(string: "https://banderin.es/#terminos")!)
+                    } footer: { Text("Respeto, nada de spam ni contenido ofensivo. Puedes denunciar y bloquear a cualquiera; revisamos cada denuncia.") }
+                }
+
                 Section {
                     TextField("Sobre ti (opcional)", text: $bio, axis: .vertical).lineLimit(2...5)
                     Toggle("Aparecer en «Golfistas»", isOn: $visible).tint(Tema.acento)
@@ -703,6 +729,7 @@ struct PerfilJugadorForm: View {
                     Button("Guardar") {
                         let n = nombre.trimmingCharacters(in: .whitespaces)
                         guard n.count >= 2 else { error = "Escribe tu nombre (2 letras o más)."; return }
+                        if !social.tienePerfil && !aceptaNormas { error = "Para crear tu perfil tienes que aceptar las normas y la política de privacidad."; return }
                         if let h = hcp, !(-10...54).contains(h) { error = "El hándicap tiene que estar entre +10 y 54."; return }
                         ocupado = true
                         Task {

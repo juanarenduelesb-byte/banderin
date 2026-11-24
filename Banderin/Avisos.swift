@@ -207,8 +207,9 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
 
     nonisolated func userNotificationCenter(_ c: UNUserNotificationCenter, didReceive r: UNNotificationResponse) async {
         let ui = r.notification.request.content.userInfo
-        var info: [String: String] = [:]
-        for k in ["tipo", "id", "url"] { if let v = ui[k] as? String { info[k] = v } }
+        var datos: [String: String] = [:]
+        for k in ["tipo", "id", "url"] { if let v = ui[k] as? String { datos[k] = v } }
+        let info = datos
         await MainActor.run {
             switch info["tipo"] {
             case "torneo": if let u = info["url"], !u.isEmpty { destino = .torneo(u) }

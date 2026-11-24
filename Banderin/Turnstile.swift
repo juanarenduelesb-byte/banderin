@@ -70,13 +70,23 @@ final class Turnstile: NSObject, ObservableObject, WKNavigationDelegate {
         if t != nil { usar() }
     }
 
+    /// Los enlaces de la casilla («Privacidad», «Ayuda») se abren en Safari, nunca dentro de la verificación.
+    func webView(_ w: WKWebView, decidePolicyFor a: WKNavigationAction) async -> WKNavigationActionPolicy {
+        if a.navigationType == .linkActivated || a.targetFrame == nil {
+            if let u = a.request.url, u.scheme == "https" { await UIApplication.shared.open(u) }
+            return .cancel
+        }
+        return .allow
+    }
+
     nonisolated func webView(_ w: WKWebView, didFinish n: WKNavigation!) { registro.info("pagina cargada") }
     nonisolated func webView(_ w: WKWebView, didFail n: WKNavigation!, withError e: Error) { registro.error("fallo \(e.localizedDescription, privacy: .public)") }
     nonisolated func webView(_ w: WKWebView, didFailProvisionalNavigation n: WKNavigation!, withError e: Error) { registro.error("fallo inicial \(e.localizedDescription, privacy: .public)") }
 
     fileprivate func recibir(_ cuerpo: [String: String]) {
         let tipo = cuerpo["tipo"] ?? "", valor = cuerpo["valor"] ?? ""
-        registro.info("\(tipo, privacy: .public) \(String(valor.prefix(60)), privacy: .public)")
+        // Nunca se registra el token: solo el tipo de mensaje.
+        registro.info("\(tipo, privacy: .public)")
         switch tipo {
         case "verificando": estado = .verificando
         case "token": estado = .listo; entregar(valor)

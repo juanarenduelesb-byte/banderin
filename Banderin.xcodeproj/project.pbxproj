@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		05CF8026CFCE503CFFAF19DE /* Estilo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB7C4F3C68419F98DC900F0 /* Estilo.swift */; };
+		0AB6B05EE15CB88AC35179C4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 78EDF3686CD46C2C4B966965 /* PrivacyInfo.xcprivacy */; };
 		0D7BF96954DD840D50BE55CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B832483A1B73C1F1ADB971B2 /* Assets.xcassets */; };
 		11AD6E8A22F9532992264A51 /* public-sans-latin-500-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2553690ECC85AD71DE7A6402 /* public-sans-latin-500-normal.ttf */; };
 		169964E758E579DF94D28A49 /* AvisosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E61A95F6F18919F67BD81BB /* AvisosView.swift */; };
@@ -47,6 +48,7 @@
 		597AD5374FCB6AFE6C15DC80 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
 		6B3C8D85A84ED33F6D502957 /* Perfil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Perfil.swift; sourceTree = "<group>"; };
 		73879B09C83A7695A6AFD67F /* Social.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Social.swift; sourceTree = "<group>"; };
+		78EDF3686CD46C2C4B966965 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		842E883EE677B88D0BA1692F /* PerfilView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerfilView.swift; sourceTree = "<group>"; };
 		866BB1ED2F385A6E16EE4B1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		8998AADD6B832740BA4EC1DA /* libre-caslon-display-latin-400-normal.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "libre-caslon-display-latin-400-normal.ttf"; sourceTree = "<group>"; };
@@ -90,6 +92,7 @@
 				B7BFAE0B328C971237E6FEBA /* JSON.swift */,
 				8FE4F0BE1ACE5E006A115758 /* Models.swift */,
 				6B3C8D85A84ED33F6D502957 /* Perfil.swift */,
+				78EDF3686CD46C2C4B966965 /* PrivacyInfo.xcprivacy */,
 				73879B09C83A7695A6AFD67F /* Social.swift */,
 				31306F153A937C95C55725CA /* Turnstile.swift */,
 				80D8D6A16E7F8BBD4AEAEE93 /* Fonts */,
@@ -196,6 +199,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0D7BF96954DD840D50BE55CC /* Assets.xcassets in Resources */,
+				0AB6B05EE15CB88AC35179C4 /* PrivacyInfo.xcprivacy in Resources */,
 				F8792530A62CAF9E9729B721 /* instrument-sans-latin-700-normal.ttf in Resources */,
 				89B4FCECD13218C2852CC1C5 /* libre-caslon-display-latin-400-normal.ttf in Resources */,
 				1D47DA3F1399E3B6A74CA2FD /* public-sans-latin-400-normal.ttf in Resources */,

@@ -134,7 +134,7 @@ extension Torneo {
 
     var cierraPronto: Bool {
         guard let cl, estado().estaAbierta else { return false }
-        return cl <= Fecha.sumar(dias: 3, a: Fecha.hoy)
+        return cl <= Fecha.enTresDias
     }
 }
 
@@ -157,6 +157,14 @@ enum Fecha {
     }
 
     static func fecha(_ s: String) -> Date? { iso.date(from: s) }
+
+    /// «Hoy + 3 días», calculado una sola vez al día (se consulta para cada torneo al pintar Inicio).
+    nonisolated(unsafe) private static var tresDiasCache: (String, String) = ("", "")
+    static var enTresDias: String {
+        let h = hoy
+        if tresDiasCache.0 != h { tresDiasCache = (h, sumar(dias: 3, a: h)) }
+        return tresDiasCache.1
+    }
 
     static func sumar(dias: Int, a s: String) -> String {
         guard let d = fecha(s), let r = Calendar(identifier: .gregorian).date(byAdding: .day, value: dias, to: d) else { return s }
