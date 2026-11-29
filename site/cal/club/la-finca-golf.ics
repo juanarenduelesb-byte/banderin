@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:99e398a39160e3751ab6@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final VII Circuito La Finca Resort
@@ -22,5 +22,21 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afac5ac23d5370df067b99e/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:847b7d7018779e456149@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Rencontre AGFCB 04 – La Finca Golf – Mardi 2 février – 79 
+ € / 85 € + PAF 5 € ! COPA CANADA !
+LOCATION:La Finca Golf
+DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 29
+  de noviembre\, cierra el 31 de enero.\nFicha oficial: https://www.golfdir
+ ecto.com/micro/game/6b0c5780e06ca66a3205e847/summary\nConfirma fechas y co
+ ndiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c5780e06ca66a3205e847/summary
 END:VEVENT
 END:VCALENDAR

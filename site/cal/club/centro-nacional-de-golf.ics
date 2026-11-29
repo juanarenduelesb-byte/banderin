@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:0c8a4704afda9f45956d@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Final Liga Juvenil
@@ -26,22 +26,22 @@ URL:https://www.nextcaddy.com/tour/68338
 END:VEVENT
 BEGIN:VEVENT
 UID:45a7bab82e7f24d08315@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:VIII Campeonato de Madrid Hickory
 LOCATION:Centro Nacional de Golf\, Madrid\, Madrid
 DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 14 de
-  diciembre\, cierra el 14 de diciembre.\nPrecio: Gratis.\nFicha oficial: h
- ttps://www.nextcaddy.com/tour/75475\nConfirma fechas y condiciones en la w
- eb del organizador. Vía Banderín.
+  diciembre\, cierra el 14 de diciembre.\nPrecio: 41\,5 €.\nFicha oficial
+ : https://www.nextcaddy.com/tour/75475\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75475
 END:VEVENT
 BEGIN:VEVENT
 UID:44a79385b7f28e499612@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cena Fin de Temporada. el Goloso

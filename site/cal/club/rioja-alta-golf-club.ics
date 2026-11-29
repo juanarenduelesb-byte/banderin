@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:5d34392a37d6068dd6f1@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Copa Piquillo & Crianza - Jornada 1
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6af5b2c65149c55c27340bee/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:dab7eda26e9ac5f665e1@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo Cesta de Navidad (2026)
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6992f1008bb7d5e3956aac0c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:afa0b07f4261285aa0f1@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Copa Piquillo & Crianza - Jornada 2
@@ -51,5 +51,89 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0bcbb48c7ce25ee622f532/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:0d4846adaacb5265b855@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Copa Piquillo & Crianza - Jornada 3
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c26e0e06ca66a322a78f4/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c26e0e06ca66a322a78f4/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:fb29838eeafd273d0884@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Copa Piquillo & Crianza - Jornada 4
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c272be06ca66a323a86ab/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c272be06ca66a323a86ab/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f311730b57d1674a8f99@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Copa Piquillo & Crianza - Jornada 5
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c27a5144c116ab064c806/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c27a5144c116ab064c806/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:fb1bfb9ef35e9c7d2311@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Copa Piquillo & Crianza - Jornada 6
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c27dff32758b8d0cbce9a/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c27dff32758b8d0cbce9a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:bf31eb40cda742be9ed3@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Copa Piquillo & Crianza - Jornada 7
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c27f7f32758b8d0d04938/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c27f7f32758b8d0d04938/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:4ee03239d962f23d8085@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Copa Piquillo & Crianza - Jornada 8
+LOCATION:Rioja Alta Golf Club\, Cirueña\, La Rioja
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0c281c8c7ce25ee6d52e05/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c281c8c7ce25ee6d52e05/summary
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b94f446593c17269ce61@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo 7 Aniversario / 7th Anniversary Tournament
@@ -23,5 +23,21 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6af6ea97282f3c2d824a5e0f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:713cef8356bae8fec226@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Rencontre AGFCB 09 – Altaona Golf – Mardi 30 mars – 68 € / 
+ 85 € + PAF 5 €
+LOCATION:Altaona Golf\, Baños y Mendigo\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  29 de noviembre\, cierra el 28 de marzo.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b0c5bff8c7ce25ee64f85f7/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c5bff8c7ce25ee64f85f7/summary
 END:VEVENT
 END:VCALENDAR

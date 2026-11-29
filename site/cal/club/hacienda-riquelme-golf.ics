@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Hacienda Riquelme Golf
+X-WR-CALDESC:Torneos de golf: Hacienda Riquelme Golf. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:94c9b4a039fc1fcded04@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Rencontre AGFCB 03 – Hacienda Riquelme – Mardi 26 janvier – 7
+ 0 € / 93 € + PAF 5 € ! SEULEMENT 6 BUGGYS DISPONIBLES !
+LOCATION:Hacienda Riquelme Golf\, Sucina\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  29 de noviembre\, cierra el 24 de enero.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b0c55fbe06ca66a32a9b90c/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0c55fbe06ca66a32a9b90c/summary
+END:VEVENT
+END:VCALENDAR

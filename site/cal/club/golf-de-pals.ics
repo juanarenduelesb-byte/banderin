@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:294fd66b9fef823b9e56@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneig De Nadal Pals
+LOCATION:Golf de Pals\, Pals\, Girona
+DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
+ .com/es/campeonatos/torneig-de-nadal-pals-2026-12-12\nConfirma fechas y co
+ ndiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.catgolf.com/es/campeonatos/torneig-de-nadal-pals-2026-12-12
+END:VEVENT
+BEGIN:VEVENT
 UID:011d3fcd17cac7a8467a@banderin.es
-DTSTAMP:20261129T131510Z
+DTSTAMP:20261129T211332Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final Catalunya Promesa
@@ -22,5 +36,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/693bf841be210588773d5b41/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:264827dccbf0fee3c82f@banderin.es
+DTSTAMP:20261129T211332Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Circuit Nacional 5a Categoria 2027 (Pals)
+LOCATION:Golf de Pals\, Pals\, Girona
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://www.catgolf.com/e
+ s/campeonatos/circuit-nacional-5a-categoria-2027-pals-2027-01-16\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.catgolf.com/es/campeonatos/circuit-nacional-5a-categoria-20
+ 27-pals-2027-01-16
 END:VEVENT
 END:VCALENDAR
