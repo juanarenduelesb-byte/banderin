@@ -24,6 +24,14 @@ const F = [
   { id: 'vegas', n: 'Las Vegas', g: '2 contra 2', np: [4], team: 1, allow: .9, rel: 1, d: 'Cada pareja junta sus golpes en un número (4 y 5 = 45). La diferencia son puntos. Con birdie, al rival se le da la vuelta: 54.' },
   { id: 'sixes', n: 'Sixes', g: '2 contra 2', np: [4], allow: .9, rel: 1, d: 'Mejor bola cambiando de pareja cada 6 hoyos: todos juegan con todos. Cada tramo ganado es un punto.' }
 ];
+const BARRAS = [['Negras', '#1d1d1b'], ['Blancas', '#f4f1e8'], ['Amarillas', '#e6c229'], ['Azules', '#2f5e8c'], ['Rojas', '#b3412e'], ['Naranjas', '#e07b39'], ['Verdes', '#1f6b45']];
+const bCol = b => (BARRAS.find(x => b && String(b).toLowerCase().startsWith(x[0].toLowerCase())) || [0, '#8a958e'])[1];
+const barrasCampo = () => (G.campo && G.campo.barras && G.campo.barras.length ? G.campo.barras : null); // [[nombre, slope, VC, par]]
+function chDe(p) { // hándicap de campo: índice × slope / 113 + (VC − par) (Reglas de Hándicap)
+  const B = barrasCampo(); if (!B || p.i == null || p.i === '' || !p.b) return null;
+  const x = B.find(b => b[0] === p.b); if (!x || !x[1] || x[2] == null) return null;
+  return Math.round(+p.i * x[1] / 113 + (x[2] - (x[3] || G.par.reduce((a, c) => a + c, 0))));
+}
 const STK = ['Las cañas', 'La comida', 'Un café', 'Honor y gloria', '1 € por punto'];
 
 // ───────── Motor: G = { f, p:[{n,h,p}], par[], si[], sc:[[18]], juegan } ─────────
@@ -155,6 +163,9 @@ const CSS = `.bj{--p3:#8A6400;--p3b:rgba(250,200,68,.24);--p5:#B3141C;--p5b:rgba
 .bj .fmt.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--tint)}.bj .fmt:disabled{opacity:.45;cursor:not-allowed}
 .bj .prow{display:grid;grid-template-columns:auto minmax(0,1fr) 70px 44px;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--hair)}
 .bj .prow .in{height:44px}
+.bj .pbar{grid-column:2/-1;display:grid;grid-template-columns:auto minmax(0,1fr) 84px;gap:8px;align-items:center;margin-top:-2px}.bj .pbar .in{height:38px;font-size:14px}.bj .pbar small{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.bj .bdot{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 1px var(--hair)}
+.bj .bchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.bj .bchips span{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;border:1px solid var(--hair);border-radius:999px;padding:3px 9px;color:var(--ink)}.bj .bchips i{display:inline-block;width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 1px var(--hair)}
 .bj .team{grid-column:2/5;justify-self:start;border:0;border-radius:999px;padding:6px 12px;font:inherit;font-weight:700;font-size:13px;color:#fff;cursor:pointer}
 .bj .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.bj .chips button{border:1px solid var(--hair);background:var(--glass2);color:var(--ink);border-radius:999px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}.bj .chips button.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .bj .tjcur{border:1px solid var(--hair);border-radius:14px;padding:10px 12px;margin:4px 0 8px;background:var(--glass2)}.bj .tjcur b{display:block;font-size:15px}.bj .tjcur span{display:block;font-size:13px;color:var(--muted)}.bj .tjcur em{display:block;font-style:normal;font-size:13px;color:var(--p5);margin-top:4px}.bj .tjcur em.ok{color:var(--muted)}
@@ -194,9 +205,9 @@ function demoGame() {
     sc: [[4, 6, 3, 5, 4, 4, 5, 4, 5, 4], [4, 5, 3, 4, 5, 3, 5, 4, 4, 4], [5, 6, 4, 5, 4, 3, 6, 5, 4, 5], [6, 7, 3, 5, 6, 4, 6, 6, 5, 5]].map(r => r.concat(Array(8).fill(null))) };
 }
 function fromRow(j, golpes) {
-  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null }));
+  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null, i: x.i != null ? +x.i : null, b: x.b ? String(x.b).slice(0, 20) : null }));
   const sc = p.map(() => Array(18).fill(null)); (golpes || []).forEach(r => { const [i, h, v] = Array.isArray(r) ? r : [r.jugador, r.hoyo, r.golpes]; if (sc[i] && h >= 1 && h <= 18) sc[i][h - 1] = v; });
-  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0 } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
+  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0, barras: Array.isArray(j.campo.barras) ? j.campo.barras.slice(0, 8) : null } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
 }
 // ───────── Tarjetas de los campos (OpenStreetMap + validadas por jugadores) ─────────
 let TJ = null;
@@ -230,7 +241,9 @@ function aplicaT(x) {
     G.par = x.par.concat(x.par);
     if (x.si) { const nine = x.si.every(v => v <= 9); G.si = nine ? x.si.map(v => v * 2 - 1).concat(x.si.map(v => v * 2)) : x.si.concat(x.si.map(v => v % 2 ? v + 1 : v - 1)); }
   }
-  G.campo = { id: x.id, n: tName(x).slice(0, 90), src: x.src || 'osm', h9: n === 9 ? 1 : 0, sinsi: x.si ? 0 : 1 };
+  G.campo = { id: x.id, n: tName(x).slice(0, 90), src: x.src || 'osm', h9: n === 9 ? 1 : 0, sinsi: x.si ? 0 : 1,
+    barras: Array.isArray(x.barras) && x.barras.length ? x.barras.slice(0, 8).map(b => [String(b.b).slice(0, 20), b.sl || null, b.vc != null ? b.vc : null, b.par || null]) : null };
+  G.p.forEach(p => { const B = barrasCampo(); if (B && p.b && !B.some(b => b[0] === p.b)) p.b = null; const c = chDe(p); if (c != null) p.h = c; });
 }
 async function autoT() { // partida nueva: se carga la tarjeta si el nombre del campo coincide con una sola
   if (!G.nuevo || G.campo || !V.p || !V.p.campo) return;
@@ -264,9 +277,9 @@ async function vista(el, id, ctx) {
   if (V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000);
 }
 function miembros(p) {
-  const L = [{ n: (p.autorP && p.autorP.nombre) || 'Organiza', h: p.autorP && p.autorP.hcp != null ? Math.round(+p.autorP.hcp) : 18, u: p.autor }];
-  (p.sol || []).filter(s => s.estado === 'aceptada').forEach(s => L.push({ n: (s.p && s.p.nombre) || 'Jugador', h: s.p && s.p.hcp != null ? Math.round(+s.p.hcp) : 18, u: s.jugador }));
-  return L.slice(0, 4).map((x, i) => ({ n: String(x.n).split(' ')[0].slice(0, 30), h: x.h, p: i % 2, u: x.u }));
+  const L = [{ n: (p.autorP && p.autorP.nombre) || 'Organiza', h: p.autorP && p.autorP.hcp != null ? Math.round(+p.autorP.hcp) : 18, hi: p.autorP && p.autorP.hcp != null ? +p.autorP.hcp : null, u: p.autor }];
+  (p.sol || []).filter(s => s.estado === 'aceptada').forEach(s => L.push({ n: (s.p && s.p.nombre) || 'Jugador', h: s.p && s.p.hcp != null ? Math.round(+s.p.hcp) : 18, hi: s.p && s.p.hcp != null ? +s.p.hcp : null, u: s.jugador }));
+  return L.slice(0, 4).map((x, i) => ({ n: String(x.n).split(' ')[0].slice(0, 30), h: x.h, p: i % 2, u: x.u, i: x.hi != null ? x.hi : null, b: null }));
 }
 async function pull() {
   if (!V || !V.el.querySelector('#bjb') || V.mode !== 'db') { clearInterval(V && V.timer); return; }
@@ -291,7 +304,8 @@ function setGolpe(i, h, v) {
   }, 450));
 }
 async function saveJuego(extra = {}) {
-  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => ({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null })), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9 } : {}), terminada: !!G.terminada, ...extra };
+  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => Object.assign({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null }, x.i != null && x.i !== '' ? { i: +x.i } : {}, x.b ? { b: x.b } : {})), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9, barras: G.campo.barras || undefined } : {}), terminada: !!G.terminada, ...extra };
+  if (JSON.stringify(row.campo).length > 590) { const c = Object.assign({}, row.campo); delete c.barras; row.campo = c; } // hasta que se amplíe el límite en Supabase
   if (V.mode !== 'db') { delete G.nuevo; saveLocal(); return true; }
   try { const r = await C.SB.from('social_juegos').upsert(row); if (r.error) throw r.error; delete G.nuevo; return true; } catch (e) { C.toast(C.errMsg ? C.errMsg(e) : 'No se ha podido guardar.'); return false; }
 }
@@ -406,8 +420,8 @@ function tAjustes(box) {
       <p class="lede" style="margin:12px 0 6px"><b>Ajustar hoyo a hoyo.</b> Toca un hoyo para cambiar su par (3, 4 o 5).</p>
       <div class="pars">${G.par.map((v, h) => `<button type="button" class="p${v}" data-par="${h}" aria-label="Hoyo ${h + 1}: par ${v}">${v}</button>`).join('')}</div><p class="lede" style="margin:0">Par ${G.par.reduce((a, b) => a + b, 0)}</p>
       <details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;font-size:14px;padding:6px 0">Hándicap de cada hoyo (para repartir los golpes)</summary><div class="sis">${G.si.map((v, h) => `<input id="bjsi${h}" type="number" inputmode="numeric" min="1" max="18" value="${v}" aria-label="Hándicap del hoyo ${h + 1}">`).join('')}</div><p class="lede" style="margin:6px 0 0" id="bjsiMsg">Del 1 (el más difícil) al 18, sin repetir.</p></details>${V.mode === 'db' || V.mode === 'local' ? '<button type="button" class="btn soft block" id="bjProp" style="margin-top:10px">Proponer esta tarjeta para el campo</button>' : ''}</div>
-    <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Jugadores</h2><p class="lede" style="margin:0 0 6px">Hándicap de juego de hoy (el del campo y las barras). Puedes añadir a alguien sin cuenta.</p>
-    ${G.p.map((p, i) => `<div class="prow"><span class="bav" style="background:${COL[i]}">${ini(p.n)}</span><input class="in" id="bjn${i}" maxlength="30" value="${esc(p.n)}" aria-label="Nombre del jugador ${i + 1}"><input class="in" id="bjh${i}" type="number" inputmode="numeric" min="-5" max="54" value="${esc(p.h)}" aria-label="Hándicap de juego de ${esc(p.n)}"><button type="button" class="ib" data-rm="${i}" aria-label="Quitar a ${esc(p.n)}" ${n <= 2 ? 'disabled' : ''}>×</button>${fmt().team ? `<button type="button" class="team" data-tm="${i}" style="background:${p.p ? '#B8862B' : '#1F6B45'}">Pareja ${p.p ? 'B' : 'A'}</button>` : ''}</div>`).join('')}
+    <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Jugadores</h2><p class="lede" style="margin:0 0 6px">Elige las barras de cada uno y su hándicap (índice): calculamos el hándicap de campo con el slope de esas barras. Si el campo no tiene esos datos, escribe el hándicap de campo a mano. Puedes añadir a alguien sin cuenta.</p>
+    ${G.p.map((p, i) => `<div class="prow"><span class="bav" style="background:${COL[i]}">${ini(p.n)}</span><input class="in" id="bjn${i}" maxlength="30" value="${esc(p.n)}" aria-label="Nombre del jugador ${i + 1}"><input class="in" id="bjh${i}" type="number" inputmode="numeric" min="-5" max="54" value="${esc(p.h)}" aria-label="Hándicap de juego de ${esc(p.n)}"><button type="button" class="ib" data-rm="${i}" aria-label="Quitar a ${esc(p.n)}" ${n <= 2 ? 'disabled' : ''}>×</button>${barraRow(p, i)}${fmt().team ? `<button type="button" class="team" data-tm="${i}" style="background:${p.p ? '#B8862B' : '#1F6B45'}">Pareja ${p.p ? 'B' : 'A'}</button>` : ''}</div>`).join('')}
     ${n < 4 ? '<button type="button" class="btn soft block" id="bjAdd" style="margin-top:8px">Añadir jugador</button>' : ''}</div>
     <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Modalidad</h2><p class="lede" style="margin:0">Cada una aplica el porcentaje de hándicap que recomiendan las Reglas de Hándicap.</p>
     ${groups.map(gn => `<p class="grp">${esc(gn)}</p><div class="fmts">${F.filter(x => x.g === gn).map(x => { const ok = x.np.includes(n); return `<button type="button" class="fmt${x.id === G.f ? ' on' : ''}" data-f="${x.id}" ${ok ? '' : 'disabled'}><b>${x.n}</b><span>${x.d}</span><em>${ok ? 'Hándicap ' + Math.round(x.allow * 100) + ' %' : 'Necesita ' + x.np.join(' o ') + ' jugadores'}</em></button>`; }).join('')}</div>`).join('')}</div>
@@ -415,7 +429,9 @@ function tAjustes(box) {
       <input class="in" id="bjStake" maxlength="60" value="${esc(G.juegan || '')}" placeholder="Las cañas, la comida, 1 € por punto…">
       <p class="lede" style="margin:8px 2px 0">Banderín solo dice quién gana y quién paga: lo que os juguéis lo arregláis entre vosotros.</p>
       <button type="button" class="btn primary block" id="bjSave" style="margin-top:12px">${G.nuevo ? 'Empezar a jugar' : 'Guardar cambios'}</button></div>`;
-  G.p.forEach((p, i) => { box.querySelector('#bjn' + i).oninput = e => { p.n = e.target.value.trim().slice(0, 30) || 'Jugador'; }; box.querySelector('#bjh' + i).onchange = e => { p.h = Math.max(-5, Math.min(54, parseInt(e.target.value) || 0)); }; });
+  G.p.forEach((p, i) => { box.querySelector('#bjn' + i).oninput = e => { p.n = e.target.value.trim().slice(0, 30) || 'Jugador'; }; box.querySelector('#bjh' + i).onchange = e => { p.h = Math.max(-5, Math.min(54, parseInt(e.target.value) || 0)); };
+    const bs = box.querySelector('#bjb' + i); if (bs) bs.onchange = e => { p.b = e.target.value || null; const c = chDe(p); if (c != null) p.h = c; paint(true); };
+    const bi = box.querySelector('#bji' + i); if (bi) bi.onchange = e => { const v = parseFloat(String(e.target.value).replace(',', '.')); p.i = isNaN(v) ? null : Math.max(-10, Math.min(54, Math.round(v * 10) / 10)); const c = chDe(p); if (c != null) p.h = c; paint(true); }; });
   box.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { const i = +b.dataset.rm; G.p.splice(i, 1); G.sc.splice(i, 1); fixF(); paint(); });
   box.querySelectorAll('[data-tm]').forEach(b => b.onclick = () => { const i = +b.dataset.tm; G.p[i].p = G.p[i].p ? 0 : 1; paint(true); });
   const add = box.querySelector('#bjAdd'); if (add) add.onclick = () => { G.p.push({ n: 'Invitado', h: 18, p: G.p.length % 2, u: null }); G.sc.push(Array(18).fill(null)); fixF(); paint(true); };
@@ -431,10 +447,16 @@ function tAjustes(box) {
     const nuevo = !!G.nuevo; if (await saveJuego()) { V.tab = 'juego'; V.cur = firstOpen(); paint(); C.toast(nuevo ? '¡A jugar! ' + fmt().n : 'Guardado'); if (nuevo && V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000); }
   };
 }
+function barraRow(p, i) {
+  const B = barrasCampo(), opts = (B ? B.map(b => b[0]) : BARRAS.map(b => b[0]));
+  const c = chDe(p), x = B && p.b ? B.find(b => b[0] === p.b) : null;
+  const note = c != null ? `Hándicap de campo ${c}: índice ${String(p.i).replace('.', ',')} · slope ${x[1]} · VC ${String(x[2]).replace('.', ',')}` : p.b && B ? 'Escribe su índice para calcularlo' : !B ? 'Sin slope de este campo: hándicap de campo a mano' : '';
+  return `<div class="pbar"><span class="bdot" style="background:${bCol(p.b)}"></span><select class="in" id="bjb${i}" aria-label="Barras de ${esc(p.n)}"><option value="">Barras…</option>${opts.map(o => `<option${o === p.b ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select><input class="in" id="bji${i}" inputmode="decimal" placeholder="Índice" value="${p.i != null ? esc(String(p.i).replace('.', ',')) : ''}" aria-label="Índice de hándicap de ${esc(p.n)}"><small>${esc(note)}</small></div>`;
+}
 function campoHTML() {
-  const c = G.campo, srcTxt = { osm: 'Tarjeta de OpenStreetMap', jugadores: 'Tarjeta comprobada por jugadores de Banderín', banderin: 'Tarjeta revisada por Banderín', ajustada: 'Tarjeta ajustada a mano' };
+  const c = G.campo, srcTxt = { club: 'Tarjeta de fuentes públicas, revisada por Banderín', osm: 'Tarjeta de OpenStreetMap', jugadores: 'Tarjeta comprobada por jugadores de Banderín', banderin: 'Tarjeta revisada por Banderín', ajustada: 'Tarjeta ajustada a mano' };
   let h = '';
-  if (c && c.id) h = `<div class="tjcur"><b>${esc(c.n)}</b><span>${esc(srcTxt[c.src] || 'Tarjeta del campo')}${c.h9 ? ' · 9 hoyos, se juegan dos vueltas' : ''} · par ${G.par.reduce((a, b) => a + b, 0)}</span>${c.sinsi ? '<em>Falta el hándicap de cada hoyo: cópialo de la tarjeta del club, abajo.</em>' : ''}${c.auto ? '<em class="ok">La hemos cargado por el nombre del campo de la partida. Compruébala.</em>' : ''}</div>`;
+  if (c && c.id) h = `<div class="tjcur"><b>${esc(c.n)}</b><span>${esc(srcTxt[c.src] || 'Tarjeta del campo')}${c.h9 ? ' · 9 hoyos, se juegan dos vueltas' : ''} · par ${G.par.reduce((a, b) => a + b, 0)}</span>${c.barras ? '<div class="bchips">' + c.barras.map(b => `<span><i style="background:${bCol(b[0])}"></i>${esc(b[0])}${b[1] ? ' · slope ' + b[1] : ''}${b[2] != null ? ' · VC ' + String(b[2]).replace('.', ',') : ''}</span>`).join('') + '</div>' : ''}${c.sinsi ? '<em>Falta el hándicap de cada hoyo: cópialo de la tarjeta del club, abajo.</em>' : ''}${c.auto ? '<em class="ok">La hemos cargado por el nombre del campo de la partida. Compruébala.</em>' : ''}</div>`;
   else if (c && c.opciones) h = `<p class="lede" style="margin:0 0 6px">${esc(c.n)} tiene varios recorridos. ¿Cuál jugáis?</p><div class="tjres" id="bjTop"></div>`;
   else h = '<p class="lede" style="margin:0 0 6px">Busca el campo para cargar su tarjeta: par y hándicap de cada hoyo. Así salen bien los birdies, los bogeys y los golpes que recibe cada uno.</p>';
   return h + `<input class="in" id="bjTq" type="search" autocomplete="off" placeholder="${c && c.id ? 'Cambiar de campo…' : 'Busca tu campo: nombre, pueblo o provincia'}" aria-label="Buscar campo"><div class="tjres" id="bjTr"></div>

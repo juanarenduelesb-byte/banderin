@@ -131,6 +131,18 @@ def main():
             out.append(dict(id=f'osm{key[0][0]}{key[1]}' + (('-' + (norm(pref).replace(' ', '') or 'r')) if pref else ''),
                             club=best[0] if best else None, prov=prov, n=nombre, rec=recn,
                             lat=round(la, 4), lon=round(lo, 4), hoyos=n, par=par, si=si, src='osm'))
+    # Tarjetas sacadas a mano de la web de cada club (con slope y VC de las barras): mandan sobre OpenStreetMap
+    man_p = os.path.join(D, 'datos', 'tarjetas_club.json')
+    man = json.load(open(man_p, encoding='utf-8')) if os.path.exists(man_p) else []
+    def same(a, b):
+        x, y = set(norm(a).split()), set(norm(b).split())
+        return bool(x and y) and len(x & y) / len(x | y) >= .6
+    for m in man:
+        m = dict(m, src='club', hoyos=len(m['par']))
+        assert len(m['par']) in (9, 18) and len(m['si']) == len(m['par']) and len(set(m['si'])) == len(m['si']) and all(1 <= v <= 18 for v in m['si']), m['id']
+        out = [o for o in out if not ((o['club'] and o['club'] == m.get('club')) or same(o['n'], m['n'])) or (o.get('rec') and m.get('rec') and norm(o['rec']) != norm(m['rec']))]
+        out = [o for o in out if o.get('src') == 'club' or not any(q in norm(o['n']) for q in m.get('quita', []))]
+        out.append(m)
     out.sort(key=lambda x: (x['prov'] or 'zz', x['n'], x['rec'] or ''))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({'fuente': '© colaboradores de OpenStreetMap (ODbL)', 'actualizado': time.strftime('%Y-%m-%d'), 'campos': out},

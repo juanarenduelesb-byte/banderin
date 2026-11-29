@@ -64,3 +64,7 @@ language sql stable security definer set search_path = public as $$
 $$;
 revoke all on function public.social_tarjetas_validadas() from public;
 grant execute on function public.social_tarjetas_validadas() to anon, authenticated;
+
+-- El campo de cada juego guarda ahora también las barras (slope y VC): más margen de tamaño
+alter table public.social_juegos drop constraint if exists social_juegos_campo_check;
+alter table public.social_juegos add constraint social_juegos_campo_check check (jsonb_typeof(campo) = 'object' and length(campo::text) <= 1500);

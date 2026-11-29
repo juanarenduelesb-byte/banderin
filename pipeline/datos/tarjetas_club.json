@@ -1,0 +1,3533 @@
+[
+{
+"id": "m-san-roque-old",
+"club": "The San Roque Club",
+"n": "The San Roque Club",
+"rec": "Old Course",
+"prov": "Cádiz",
+"lat": 36.2659,
+"lon": -5.3386,
+"par": [
+5,
+4,
+4,
+4,
+3,
+4,
+3,
+5,
+4,
+4,
+4,
+3,
+4,
+5,
+4,
+3,
+5,
+4
+],
+"si": [
+13,
+1,
+5,
+11,
+7,
+15,
+17,
+9,
+3,
+6,
+8,
+18,
+14,
+16,
+2,
+12,
+10,
+4
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 133,
+"vc": 74.1,
+"par": 72,
+"m": 6311
+},
+{
+"b": "Amarillas",
+"sl": 131,
+"vc": 72.6,
+"par": 72,
+"m": 6026
+},
+{
+"b": "Azules",
+"sl": 126,
+"vc": 70.1,
+"par": 72,
+"m": 5562
+},
+{
+"b": "Rojas",
+"sl": 120,
+"vc": 66.4,
+"par": 72,
+"m": 4874
+},
+{
+"b": "Blancas · mujeres",
+"sl": 140,
+"vc": 80.2,
+"par": 72
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 138,
+"vc": 78.5,
+"par": 72
+},
+{
+"b": "Azules · mujeres",
+"sl": 131,
+"vc": 75.6,
+"par": 72
+},
+{
+"b": "Rojas · mujeres",
+"sl": 121,
+"vc": 71.3,
+"par": 72
+}
+],
+"url": "https://sanroqueclub.com/the-old-course/",
+"nota": "Slope y VC: tablas del club (2022). Hándicap de cada hoyo: el de caballeros."
+},
+{
+"id": "m-las-colinas",
+"club": "Las Colinas Golf & Country Club",
+"n": "Las Colinas Golf & Country Club",
+"prov": "Alicante",
+"url": "https://www.golfpass.com/travel-advisor/courses/35914",
+"rec": null,
+"par": [
+4,
+4,
+5,
+4,
+3,
+4,
+3,
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+5,
+4,
+3,
+5
+],
+"si": [
+2,
+8,
+10,
+16,
+4,
+12,
+18,
+6,
+14,
+15,
+1,
+17,
+9,
+11,
+5,
+7,
+3,
+13
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 140,
+"vc": 73.8,
+"par": 71,
+"m": 6376
+},
+{
+"b": "Blancas",
+"sl": 138,
+"vc": 72.1,
+"par": 71,
+"m": 6033
+},
+{
+"b": "Amarillas",
+"sl": 135,
+"vc": 69.7,
+"par": 71,
+"m": 5664
+},
+{
+"b": "Azules · mujeres",
+"sl": 134,
+"vc": 72.5,
+"par": 71,
+"m": 5159
+},
+{
+"b": "Azules",
+"sl": 123,
+"vc": 66.9,
+"par": 71,
+"m": 5159
+},
+{
+"b": "Rojas · mujeres",
+"sl": 125,
+"vc": 69.8,
+"par": 71,
+"m": 4701
+},
+{
+"b": "Rojas",
+"sl": 114,
+"vc": 64.8,
+"par": 71,
+"m": 4701
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-desert-springs",
+"club": "Desert Springs Golf Club",
+"n": "Desert Springs Golf Club",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23389",
+"rec": "Indiana",
+"par": [
+5,
+3,
+5,
+4,
+4,
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+5,
+3,
+4,
+4,
+4,
+4
+],
+"si": [
+6,
+18,
+8,
+4,
+16,
+14,
+2,
+12,
+10,
+5,
+1,
+17,
+7,
+13,
+3,
+15,
+9,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 132,
+"vc": 72.1,
+"par": 72,
+"m": 5979
+},
+{
+"b": "Amarillas",
+"sl": 130,
+"vc": 70.5,
+"par": 72,
+"m": 5564
+},
+{
+"b": "Rojas",
+"sl": 126,
+"vc": 67.3,
+"par": 72,
+"m": 4990
+},
+{
+"b": "Rojas · mujeres",
+"sl": 131,
+"vc": 72.4,
+"par": 72,
+"m": 4990
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-el-valle",
+"club": "El Valle Golf",
+"n": "El Valle Golf Resort",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/29487",
+"rec": null,
+"par": [
+4,
+4,
+5,
+4,
+4,
+3,
+5,
+4,
+3,
+4,
+4,
+3,
+4,
+4,
+3,
+5,
+4,
+4
+],
+"si": [
+8,
+2,
+5,
+16,
+10,
+13,
+6,
+7,
+9,
+17,
+18,
+11,
+1,
+14,
+15,
+3,
+12,
+4
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 131,
+"vc": 73.6,
+"par": 71,
+"m": 6355
+},
+{
+"b": "Amarillas",
+"sl": 133,
+"vc": 69.5,
+"par": 71,
+"m": 5634
+},
+{
+"b": "Azules",
+"sl": 122,
+"vc": 68.0,
+"par": 71,
+"m": 5379
+},
+{
+"b": "Azules · mujeres",
+"sl": 133,
+"vc": 74.9,
+"par": 71,
+"m": 5379
+},
+{
+"b": "Rojas",
+"sl": 105,
+"vc": 63.8,
+"par": 71
+},
+{
+"b": "Rojas · mujeres",
+"sl": 126,
+"vc": 68.8,
+"par": 71
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-santa-elena",
+"club": "Santa Elena Golf Club",
+"n": "Santa Elena Golf Club",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/23461",
+"rec": null,
+"par": [
+4,
+4,
+4,
+5,
+3,
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+5
+],
+"si": [
+5,
+9,
+17,
+13,
+15,
+3,
+11,
+7,
+1,
+4,
+10,
+14,
+12,
+16,
+18,
+6,
+2,
+8
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 74.7,
+"par": 72,
+"m": 6724
+},
+{
+"b": "Amarillas",
+"sl": 124,
+"vc": 73.0,
+"par": 72,
+"m": 6375
+},
+{
+"b": "Azules · mujeres",
+"sl": 133,
+"vc": 77.2,
+"par": 72,
+"m": 5994
+},
+{
+"b": "Rojas · mujeres",
+"sl": 126,
+"vc": 74.3,
+"par": 72,
+"m": 5534
+}
+],
+"quita": [],
+"nota": "Antes Hacienda del Álamo. Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-vistabella",
+"club": "Vistabella Golf Club",
+"n": "Vistabella Golf",
+"prov": "Alicante",
+"url": "https://www.golfpass.com/travel-advisor/courses/32063",
+"rec": null,
+"par": [
+4,
+3,
+5,
+4,
+5,
+4,
+3,
+4,
+4,
+5,
+3,
+4,
+4,
+5,
+3,
+4,
+4,
+4
+],
+"si": [
+15,
+17,
+11,
+13,
+3,
+1,
+9,
+7,
+5,
+2,
+6,
+18,
+12,
+4,
+8,
+16,
+14,
+10
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 144,
+"vc": 73.0,
+"par": 72,
+"m": 6133
+},
+{
+"b": "Blancas · mujeres",
+"sl": 152,
+"vc": 79.7,
+"par": 72,
+"m": 6133
+},
+{
+"b": "Amarillas",
+"sl": 141,
+"vc": 71.0,
+"par": 72,
+"m": 5746
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 147,
+"vc": 77.3,
+"par": 72,
+"m": 5746
+},
+{
+"b": "Azules",
+"sl": 136,
+"vc": 68.8,
+"par": 72,
+"m": 5276
+},
+{
+"b": "Azules · mujeres",
+"sl": 141,
+"vc": 74.5,
+"par": 72,
+"m": 5276
+},
+{
+"b": "Rojas",
+"sl": 132,
+"vc": 66.3,
+"par": 72,
+"m": 4771
+},
+{
+"b": "Rojas · mujeres",
+"sl": 136,
+"vc": 71.3,
+"par": 72,
+"m": 4771
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-new-sierra",
+"club": "New Sierra Golf",
+"n": "New Sierra Golf",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/36018",
+"rec": null,
+"par": [
+5,
+4,
+3,
+5,
+4,
+3,
+4,
+4,
+4
+],
+"si": [
+4,
+16,
+18,
+2,
+14,
+12,
+6,
+10,
+8
+],
+"barras": [],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-villaitana-levante",
+"club": "Meliá Villaitana Golf",
+"n": "Meliá Villaitana Golf",
+"prov": "Alicante",
+"url": "https://www.golfpass.com/travel-advisor/courses/23582",
+"rec": "Levante",
+"par": [
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+5,
+4,
+4,
+5,
+3,
+4,
+3,
+4,
+5,
+4,
+4
+],
+"si": [
+18,
+10,
+12,
+2,
+14,
+4,
+8,
+6,
+16,
+1,
+7,
+3,
+13,
+17,
+15,
+9,
+5,
+11
+],
+"barras": [],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-torremirona",
+"club": "Torremirona Golf Club",
+"n": "Torremirona Golf Club",
+"prov": "Girona",
+"url": "https://www.golfpass.com/travel-advisor/courses/23369",
+"rec": null,
+"par": [
+4,
+3,
+4,
+5,
+3,
+5,
+4,
+4,
+4,
+3,
+4,
+4,
+5,
+4,
+3,
+4,
+4,
+5
+],
+"si": [
+18,
+14,
+2,
+12,
+6,
+8,
+10,
+4,
+16,
+17,
+9,
+15,
+13,
+5,
+7,
+1,
+3,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 137,
+"vc": 72.9,
+"par": 72
+},
+{
+"b": "Amarillas",
+"sl": 132,
+"vc": 71.7,
+"par": 72
+},
+{
+"b": "Azules · mujeres",
+"sl": 135,
+"vc": 74.0,
+"par": 72
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 72.7,
+"par": 72
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-camiral-stadium",
+"club": "Camiral",
+"n": "Camiral Golf & Wellness",
+"prov": "Girona",
+"url": "https://www.golfpass.com/travel-advisor/courses/23527",
+"rec": "Stadium",
+"par": [
+4,
+4,
+5,
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+3,
+5,
+4,
+4,
+5,
+3,
+4,
+4
+],
+"si": [
+3,
+5,
+13,
+9,
+7,
+11,
+17,
+15,
+1,
+12,
+16,
+14,
+6,
+4,
+18,
+10,
+8,
+2
+],
+"barras": [
+{
+"b": "Barras 65",
+"sl": 155,
+"vc": 76.0,
+"par": 72,
+"m": 6530
+},
+{
+"b": "Barras 60",
+"sl": 148,
+"vc": 73.2,
+"par": 72,
+"m": 6042
+},
+{
+"b": "Barras 56 · mujeres",
+"sl": 151,
+"vc": 77.3,
+"par": 72,
+"m": 5632
+},
+{
+"b": "Barras 56",
+"sl": 142,
+"vc": 71.3,
+"par": 72,
+"m": 5632
+},
+{
+"b": "Barras 49 · mujeres",
+"sl": 141,
+"vc": 73.4,
+"par": 72,
+"m": 4999
+}
+],
+"quita": [
+"camiral"
+],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-camiral-tour",
+"club": "Camiral",
+"n": "Camiral Golf & Wellness",
+"prov": "Girona",
+"url": "https://www.golfpass.com/travel-advisor/courses/23656",
+"rec": "Tour",
+"par": [
+4,
+3,
+4,
+4,
+5,
+4,
+5,
+3,
+4,
+5,
+3,
+4,
+4,
+3,
+5,
+3,
+4,
+5
+],
+"si": [
+14,
+18,
+6,
+2,
+16,
+12,
+8,
+4,
+10,
+9,
+7,
+11,
+1,
+13,
+5,
+17,
+3,
+15
+],
+"barras": [
+{
+"b": "Barras 58",
+"sl": 141,
+"vc": 72.5,
+"par": 72,
+"m": 5863
+},
+{
+"b": "Barras 54",
+"sl": 136,
+"vc": 70.4,
+"par": 72,
+"m": 5476
+},
+{
+"b": "Barras 50 · mujeres",
+"sl": 133,
+"vc": 73.6,
+"par": 72,
+"m": 5080
+},
+{
+"b": "Barras 50",
+"sl": 130,
+"vc": 68.7,
+"par": 72,
+"m": 5080
+},
+{
+"b": "Barras 46 · mujeres",
+"sl": 132,
+"vc": 71.3,
+"par": 72,
+"m": 4681
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-cala-america",
+"club": "La Cala Resort",
+"n": "La Cala Resort",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/23469",
+"rec": "América",
+"par": [
+5,
+4,
+4,
+3,
+4,
+5,
+4,
+3,
+5,
+4,
+3,
+4,
+4,
+3,
+5,
+3,
+4,
+5
+],
+"si": [
+10,
+14,
+16,
+6,
+12,
+2,
+4,
+18,
+8,
+7,
+13,
+5,
+3,
+15,
+1,
+17,
+9,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 138,
+"vc": 72.7,
+"par": 72,
+"m": 6009
+},
+{
+"b": "Amarillas",
+"sl": 134,
+"vc": 70.6,
+"par": 72,
+"m": 5600
+},
+{
+"b": "Azules · mujeres",
+"sl": 127,
+"vc": 72.1,
+"par": 72,
+"m": 4977
+},
+{
+"b": "Azules",
+"sl": 124,
+"vc": 67.4,
+"par": 72,
+"m": 4977
+},
+{
+"b": "Rojas",
+"sl": 114,
+"vc": 65.4,
+"par": 72,
+"m": 4605
+},
+{
+"b": "Rojas · mujeres",
+"sl": 131,
+"vc": 70.3,
+"par": 72,
+"m": 4605
+},
+{
+"b": "Verdes",
+"sl": 108,
+"vc": 63.5,
+"par": 72,
+"m": 4278
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-cala-asia",
+"club": "La Cala Resort",
+"n": "La Cala Resort",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/23470",
+"rec": "Asia",
+"par": [
+4,
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+5,
+5,
+3,
+4,
+4,
+4,
+4,
+5,
+3,
+4
+],
+"si": [
+12,
+16,
+18,
+2,
+10,
+4,
+14,
+8,
+6,
+1,
+13,
+3,
+5,
+17,
+11,
+7,
+15,
+9
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 140,
+"vc": 72.0,
+"par": 72,
+"m": 5829
+},
+{
+"b": "Amarillas",
+"sl": 139,
+"vc": 69.1,
+"par": 72,
+"m": 5401
+},
+{
+"b": "Azules · mujeres",
+"sl": 130,
+"vc": 71.3,
+"par": 72,
+"m": 4785
+},
+{
+"b": "Azules",
+"sl": 120,
+"vc": 66.6,
+"par": 72,
+"m": 4785
+},
+{
+"b": "Rojas",
+"sl": 115,
+"vc": 64.6,
+"par": 72,
+"m": 4413
+},
+{
+"b": "Rojas · mujeres",
+"sl": 123,
+"vc": 69.4,
+"par": 72,
+"m": 4413
+},
+{
+"b": "Verdes · mujeres",
+"sl": 112,
+"vc": 67.1,
+"par": 72,
+"m": 4014
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-cala-europa",
+"club": "La Cala Resort",
+"n": "La Cala Resort",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/23468",
+"rec": "Europa",
+"par": [
+4,
+4,
+3,
+4,
+4,
+4,
+4,
+5,
+3,
+3,
+5,
+4,
+4,
+3,
+5,
+3,
+5,
+4
+],
+"si": [
+18,
+8,
+14,
+2,
+6,
+12,
+4,
+10,
+16,
+17,
+1,
+13,
+9,
+7,
+5,
+15,
+3,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 136,
+"vc": 72.1,
+"par": 71,
+"m": 5985
+},
+{
+"b": "Amarillas",
+"sl": 132,
+"vc": 69.5,
+"par": 71,
+"m": 5501
+},
+{
+"b": "Azules · mujeres",
+"sl": 123,
+"vc": 69.9,
+"par": 71,
+"m": 4711
+},
+{
+"b": "Azules",
+"sl": 116,
+"vc": 65.4,
+"par": 71,
+"m": 4711
+},
+{
+"b": "Rojas",
+"sl": 112,
+"vc": 64.1,
+"par": 71,
+"m": 4441
+},
+{
+"b": "Rojas · mujeres",
+"sl": 119,
+"vc": 68.3,
+"par": 71,
+"m": 4441
+},
+{
+"b": "Verdes · mujeres",
+"sl": 117,
+"vc": 66.7,
+"par": 71,
+"m": 4216
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-miraflores",
+"club": "Miraflores Golf",
+"n": "Miraflores Golf Club",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/23513",
+"rec": null,
+"par": [
+4,
+5,
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+5,
+3,
+5,
+3,
+4,
+4,
+4
+],
+"si": [
+17,
+13,
+1,
+9,
+7,
+5,
+11,
+3,
+15,
+16,
+18,
+2,
+10,
+4,
+12,
+8,
+6,
+14
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 135,
+"vc": 68.0,
+"par": 71,
+"m": 5148
+},
+{
+"b": "Rojas · mujeres",
+"sl": 130,
+"vc": 69.5,
+"par": 71,
+"m": 4479
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-manga-norte",
+"club": "Real la Manga Club",
+"n": "La Manga Club",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/23474",
+"rec": "Norte",
+"par": [
+4,
+3,
+5,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+4,
+5,
+3,
+4,
+5,
+3,
+4,
+4
+],
+"si": [
+12,
+18,
+3,
+14,
+7,
+1,
+5,
+16,
+9,
+13,
+2,
+10,
+17,
+4,
+8,
+15,
+11,
+6
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 132,
+"vc": 71.0,
+"par": 71,
+"m": 5755
+},
+{
+"b": "Amarillas",
+"sl": 131,
+"vc": 69.0,
+"par": 71,
+"m": 5426
+},
+{
+"b": "Azules · mujeres",
+"sl": 139,
+"vc": 73.3,
+"par": 71,
+"m": 5187
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 71.9,
+"par": 71,
+"m": 4962
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-manga-sur",
+"club": "Real la Manga Club",
+"n": "La Manga Club",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/23476",
+"rec": "Sur",
+"par": [
+4,
+3,
+4,
+5,
+3,
+5,
+4,
+4,
+5,
+4,
+4,
+3,
+5,
+4,
+4,
+4,
+3,
+5
+],
+"si": [
+4,
+18,
+8,
+6,
+16,
+2,
+12,
+14,
+10,
+13,
+3,
+17,
+11,
+9,
+1,
+7,
+15,
+5
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 138,
+"vc": 74.3,
+"par": 73,
+"m": 6499
+},
+{
+"b": "Amarillas",
+"sl": 134,
+"vc": 72.5,
+"par": 73,
+"m": 6127
+},
+{
+"b": "Azules · mujeres",
+"sl": 141,
+"vc": 76.7,
+"par": 73,
+"m": 5739
+},
+{
+"b": "Rojas · mujeres",
+"sl": 129,
+"vc": 73.2,
+"par": 73,
+"m": 5139
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-manga-oeste",
+"club": "Real la Manga Club",
+"n": "La Manga Club",
+"prov": "Murcia",
+"url": "https://www.golfpass.com/travel-advisor/courses/23475",
+"rec": "Oeste",
+"par": [
+4,
+3,
+5,
+3,
+4,
+5,
+3,
+4,
+5,
+4,
+4,
+4,
+3,
+4,
+5,
+3,
+5,
+4
+],
+"si": [
+12,
+16,
+6,
+18,
+10,
+4,
+14,
+2,
+8,
+3,
+15,
+1,
+5,
+17,
+9,
+7,
+13,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 140,
+"vc": 73.5,
+"par": 72,
+"m": 5714
+},
+{
+"b": "Amarillas",
+"sl": 139,
+"vc": 72.4,
+"par": 72,
+"m": 5521
+},
+{
+"b": "Azules · mujeres",
+"sl": 141,
+"vc": 75.2,
+"par": 72,
+"m": 5130
+},
+{
+"b": "Rojas · mujeres",
+"sl": 135,
+"vc": 72.7,
+"par": 72,
+"m": 4724
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-olivar-hinojosa",
+"club": "Club de Golf Olivar de la Hinojosa",
+"n": "Golf Olivar de la Hinojosa",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23352",
+"rec": "18 hoyos",
+"par": [
+4,
+5,
+4,
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+3,
+5,
+3,
+4,
+4,
+4,
+5,
+4
+],
+"si": [
+5,
+9,
+13,
+15,
+17,
+3,
+7,
+11,
+1,
+4,
+14,
+6,
+18,
+2,
+16,
+8,
+12,
+10
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 134,
+"vc": 71.8,
+"par": 72,
+"m": 6084
+},
+{
+"b": "Negras · mujeres",
+"sl": 143,
+"vc": 78.8,
+"par": 72,
+"m": 6084
+},
+{
+"b": "Amarillas",
+"sl": 133,
+"vc": 71.2,
+"par": 72,
+"m": 5963
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 141,
+"vc": 78.2,
+"par": 72,
+"m": 5963
+},
+{
+"b": "Azules",
+"sl": 125,
+"vc": 67.8,
+"par": 72,
+"m": 5327
+},
+{
+"b": "Azules · mujeres",
+"sl": 121,
+"vc": 72.1,
+"par": 72,
+"m": 5327
+},
+{
+"b": "Rojas",
+"sl": 123,
+"vc": 66.7,
+"par": 72,
+"m": 5122
+},
+{
+"b": "Rojas · mujeres",
+"sl": 118,
+"vc": 70.8,
+"par": 72,
+"m": 5122
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-aranjuez",
+"club": "Club de Golf Aranjuez",
+"n": "Club de Golf Aranjuez",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23257",
+"rec": null,
+"par": [
+4,
+4,
+3,
+4,
+4,
+4,
+3,
+4,
+4
+],
+"si": [
+4,
+10,
+12,
+2,
+6,
+16,
+14,
+18,
+8
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 114,
+"vc": 65.5,
+"par": 68,
+"m": 4794
+},
+{
+"b": "Rojas · mujeres",
+"sl": 115,
+"vc": 67.2,
+"par": 68,
+"m": 4314
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-el-encin",
+"club": "El Encin Golf",
+"n": "El Encín Golf",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/30640",
+"rec": "Sur",
+"par": [
+5,
+4,
+3,
+5,
+3,
+4,
+4,
+4,
+4,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+4,
+5
+],
+"si": [
+15,
+5,
+11,
+9,
+7,
+13,
+3,
+17,
+1,
+18,
+8,
+16,
+10,
+4,
+14,
+12,
+2,
+6
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 141,
+"vc": 77.8,
+"par": 72,
+"m": 7004
+},
+{
+"b": "Blancas",
+"sl": 137,
+"vc": 75.1,
+"par": 72,
+"m": 6525
+},
+{
+"b": "Blancas · mujeres",
+"sl": 141,
+"vc": 82.0,
+"par": 72,
+"m": 6525
+},
+{
+"b": "Amarillas",
+"sl": 131,
+"vc": 71.7,
+"par": 72,
+"m": 5936
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 131,
+"vc": 78.2,
+"par": 72,
+"m": 5936
+},
+{
+"b": "Verdes",
+"sl": 124,
+"vc": 68.3,
+"par": 72,
+"m": 5270
+},
+{
+"b": "Azules · mujeres",
+"sl": 130,
+"vc": 74.0,
+"par": 72,
+"m": 5270
+},
+{
+"b": "Rojas",
+"sl": 120,
+"vc": 66.6,
+"par": 72,
+"m": 4953
+},
+{
+"b": "Rojas · mujeres",
+"sl": 125,
+"vc": 71.7,
+"par": 72,
+"m": 4953
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-las-rozas",
+"club": "Real Club de Golf las Rozas de Madrid",
+"n": "Real Club de Golf Las Rozas",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23525",
+"rec": null,
+"par": [
+4,
+5,
+3,
+4,
+3,
+4,
+3,
+4,
+4,
+5,
+3,
+4,
+5,
+4,
+4,
+3,
+4,
+4
+],
+"si": [
+15,
+5,
+9,
+1,
+3,
+17,
+13,
+11,
+7,
+12,
+16,
+2,
+14,
+10,
+8,
+18,
+4,
+6
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 129,
+"vc": 70.4,
+"par": 70,
+"m": 5619
+},
+{
+"b": "Amarillas",
+"sl": 127,
+"vc": 69.2,
+"par": 70,
+"m": 5408
+},
+{
+"b": "Azules",
+"sl": 123,
+"vc": 66.9,
+"par": 70,
+"m": 5010
+},
+{
+"b": "Rojas",
+"sl": 126,
+"vc": 65.5,
+"par": 70,
+"m": 4770
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-golf-santander",
+"club": "Golf Santander S.a.",
+"n": "Golf Santander",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23451",
+"rec": null,
+"par": [
+5,
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+4,
+3,
+5,
+4,
+4,
+4,
+4,
+3,
+5
+],
+"si": [
+8,
+4,
+18,
+2,
+6,
+16,
+12,
+10,
+14,
+3,
+17,
+1,
+15,
+7,
+5,
+11,
+9,
+13
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 152,
+"vc": 77.3,
+"par": 72,
+"m": 6856
+},
+{
+"b": "Blancas",
+"sl": 142,
+"vc": 75.6,
+"par": 72,
+"m": 6578
+},
+{
+"b": "Azules",
+"sl": 141,
+"vc": 73.1,
+"par": 72,
+"m": 6188
+},
+{
+"b": "Amarillas",
+"sl": 140,
+"vc": 71.3,
+"par": 72,
+"m": 5807
+},
+{
+"b": "Verdes",
+"sl": 133,
+"vc": 69.1,
+"par": 72,
+"m": 5365
+},
+{
+"b": "Rojas · mujeres",
+"sl": 136,
+"vc": 71.4,
+"par": 72,
+"m": 4888
+}
+],
+"quita": [
+"campo santander"
+],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-el-robledal",
+"club": "El Robledal Golf",
+"n": "El Robledal Golf",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23398",
+"rec": null,
+"par": [
+4,
+4,
+4,
+4,
+3,
+3,
+4,
+5,
+3,
+4,
+4,
+4,
+4,
+5,
+4,
+4,
+3,
+5
+],
+"si": [
+13,
+15,
+5,
+11,
+9,
+7,
+1,
+3,
+17,
+6,
+14,
+8,
+12,
+4,
+10,
+16,
+18,
+2
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 129,
+"vc": 68.8,
+"par": 71,
+"m": 5400
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 138,
+"vc": 73.7,
+"par": 71,
+"m": 5400
+},
+{
+"b": "Rojas",
+"sl": 119,
+"vc": 65.2,
+"par": 71,
+"m": 4693
+},
+{
+"b": "Rojas · mujeres",
+"sl": 130,
+"vc": 69.9,
+"par": 71,
+"m": 4693
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-flamingos",
+"club": "Villa Padierna Golf Club",
+"n": "Villa Padierna Golf Club",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/23405",
+"rec": "Flamingos",
+"par": [
+5,
+3,
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+5,
+3,
+4,
+4,
+5,
+3,
+4,
+4
+],
+"si": [
+4,
+10,
+6,
+18,
+16,
+8,
+14,
+12,
+2,
+1,
+7,
+9,
+15,
+11,
+5,
+13,
+17,
+3
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 141,
+"vc": 70.7,
+"par": 71,
+"m": 5714
+},
+{
+"b": "Amarillas",
+"sl": 139,
+"vc": 69.5,
+"par": 71,
+"m": 5456
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 70.9,
+"par": 71,
+"m": 4828
+},
+{
+"b": "Rojas",
+"sl": 126,
+"vc": 66.4,
+"par": 71,
+"m": 4828
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-alferini",
+"club": "Villa Padierna Golf Club",
+"n": "Villa Padierna Golf Club",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/28841",
+"rec": "Alferini",
+"par": [
+4,
+4,
+3,
+5,
+4,
+4,
+5,
+3,
+4,
+4,
+4,
+5,
+5,
+3,
+4,
+5,
+3,
+4
+],
+"si": [
+5,
+1,
+17,
+9,
+7,
+15,
+11,
+13,
+3,
+18,
+6,
+16,
+14,
+8,
+4,
+10,
+12,
+2
+],
+"barras": [
+{
+"b": "Doradas",
+"sl": 137,
+"vc": 76.0,
+"par": 73,
+"m": 6648
+},
+{
+"b": "Marfil",
+"sl": 137,
+"vc": 73.6,
+"par": 73,
+"m": 6217
+},
+{
+"b": "Verdes",
+"sl": 134,
+"vc": 71.8,
+"par": 73,
+"m": 5841
+},
+{
+"b": "Rosas · mujeres",
+"sl": 132,
+"vc": 73.9,
+"par": 73,
+"m": 5239
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-tramores",
+"club": "Villa Padierna Golf Club",
+"n": "Villa Padierna Golf Club",
+"prov": "Málaga",
+"url": "https://www.golfpass.com/travel-advisor/courses/35972",
+"rec": "Tramores",
+"par": [
+3,
+3,
+4,
+4,
+5,
+4,
+3,
+4,
+4,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+4,
+4
+],
+"si": [
+18,
+16,
+4,
+12,
+10,
+14,
+8,
+2,
+6,
+17,
+13,
+11,
+3,
+15,
+5,
+7,
+1,
+9
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 103,
+"vc": 59.9,
+"par": 63,
+"m": 3486
+},
+{
+"b": "Amarillas",
+"sl": 102,
+"vc": 59.3,
+"par": 63,
+"m": 3268
+},
+{
+"b": "Rojas · mujeres",
+"sl": 105,
+"vc": 61.6,
+"par": 63,
+"m": 2876
+},
+{
+"b": "Rojas",
+"sl": 99,
+"vc": 58.3,
+"par": 63,
+"m": 2876
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-green-paddock",
+"club": "Green Paddock S.a.",
+"n": "Green Paddock",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/35988",
+"rec": null,
+"par": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"si": [
+8,
+7,
+3,
+5,
+4,
+9,
+2,
+6,
+1
+],
+"barras": [],
+"quita": [],
+"nota": "Pitch & putt de 9 hoyos. Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-el-bosque",
+"club": "Club de Golf el Bosque",
+"n": "El Bosque Golf Club",
+"prov": "Valencia",
+"url": "https://www.golfpass.com/travel-advisor/courses/23290",
+"rec": null,
+"par": [
+4,
+4,
+5,
+3,
+4,
+4,
+5,
+3,
+4,
+4,
+5,
+3,
+4,
+3,
+5,
+4,
+4,
+4
+],
+"si": [
+11,
+3,
+15,
+17,
+7,
+13,
+5,
+9,
+1,
+12,
+10,
+14,
+4,
+18,
+8,
+16,
+2,
+6
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 143,
+"vc": 73.3,
+"par": 72,
+"m": 6081
+},
+{
+"b": "Amarillas",
+"sl": 140,
+"vc": 71.5,
+"par": 72,
+"m": 5744
+},
+{
+"b": "Azules · mujeres",
+"sl": 140,
+"vc": 74.8,
+"par": 72,
+"m": 5336
+},
+{
+"b": "Rojas · mujeres",
+"sl": 133,
+"vc": 71.4,
+"par": 72,
+"m": 4751
+},
+{
+"b": "Naranjas · mujeres",
+"sl": 129,
+"vc": 69.4,
+"par": 72,
+"m": 4326
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-panoramica",
+"club": "Panoramica Golf, Sports & Resort",
+"n": "Panorámica Golf",
+"prov": "Castellón",
+"url": "https://www.golfpass.com/travel-advisor/courses/23410",
+"rec": null,
+"par": [
+4,
+5,
+3,
+5,
+3,
+4,
+3,
+4,
+5,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+4,
+5
+],
+"si": [
+10,
+14,
+18,
+4,
+16,
+6,
+12,
+8,
+2,
+1,
+5,
+11,
+17,
+7,
+3,
+15,
+13,
+9
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 128,
+"vc": 73.1,
+"par": 72,
+"m": 6429
+},
+{
+"b": "Amarillas",
+"sl": 124,
+"vc": 71.0,
+"par": 72,
+"m": 6037
+},
+{
+"b": "Azules · mujeres",
+"sl": 130,
+"vc": 74.3,
+"par": 72,
+"m": 5462
+},
+{
+"b": "Rojas · mujeres",
+"sl": 123,
+"vc": 71.1,
+"par": 72,
+"m": 5001
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-aero-vigo",
+"club": "Real Aero Club de Vigo",
+"n": "Real Aero Club de Vigo",
+"prov": "Pontevedra",
+"url": "https://www.golfpass.com/travel-advisor/courses/23538",
+"rec": null,
+"par": [
+5,
+3,
+4,
+4,
+4,
+4,
+4,
+4,
+3
+],
+"si": [
+3,
+7,
+9,
+15,
+1,
+5,
+13,
+17,
+11
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 128,
+"vc": 68.9,
+"par": 70,
+"m": 5357
+},
+{
+"b": "Rojas",
+"sl": 112,
+"vc": 64.5,
+"par": 70,
+"m": 4593
+},
+{
+"b": "Rojas · mujeres",
+"sl": 119,
+"vc": 69.9,
+"par": 70,
+"m": 4593
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-ria-vigo",
+"club": "Club de Golf Ria de Vigo",
+"n": "Ría de Vigo Golf",
+"prov": "Pontevedra",
+"url": "https://www.golfpass.com/travel-advisor/courses/23560",
+"rec": null,
+"par": [
+4,
+5,
+3,
+4,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+4,
+3,
+5,
+4,
+5,
+4,
+4
+],
+"si": [
+6,
+4,
+10,
+2,
+12,
+14,
+18,
+16,
+8,
+7,
+17,
+1,
+11,
+15,
+9,
+5,
+13,
+3
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 145,
+"vc": 74.3,
+"par": 72,
+"m": 6080
+},
+{
+"b": "Amarillas",
+"sl": 139,
+"vc": 72.0,
+"par": 72,
+"m": 5955
+},
+{
+"b": "Azules · mujeres",
+"sl": 134,
+"vc": 74.5,
+"par": 72,
+"m": 5409
+},
+{
+"b": "Rojas · mujeres",
+"sl": 129,
+"vc": 72.8,
+"par": 72,
+"m": 5097
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-entrepinos",
+"club": "Club de Golf Entrepinos",
+"n": "Entrepinos Golf",
+"prov": "Valladolid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23300",
+"rec": null,
+"par": [
+5,
+3,
+4,
+4,
+3,
+4,
+3,
+4,
+5,
+3,
+5,
+4,
+4,
+4,
+4,
+3,
+4,
+3
+],
+"si": [
+1,
+17,
+3,
+15,
+13,
+11,
+5,
+7,
+9,
+16,
+4,
+8,
+14,
+6,
+2,
+12,
+10,
+18
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 111,
+"vc": 66.2,
+"par": 69,
+"m": 5329
+},
+{
+"b": "Amarillas",
+"sl": 108,
+"vc": 65.1,
+"par": 69,
+"m": 5155
+},
+{
+"b": "Azules",
+"sl": 105,
+"vc": 63.1,
+"par": 69,
+"m": 4655
+},
+{
+"b": "Azules · mujeres",
+"sl": 107,
+"vc": 64.1,
+"par": 69,
+"m": 4655
+},
+{
+"b": "Rojas · mujeres",
+"sl": 103,
+"vc": 63.9,
+"par": 69,
+"m": 4450
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-aldeamayor",
+"club": "Aldeamayor Club de Golf",
+"n": "Aldeamayor Club de Golf",
+"prov": "Valladolid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23193",
+"rec": null,
+"par": [
+5,
+4,
+4,
+3,
+4,
+3,
+4,
+4,
+4,
+3,
+4,
+3,
+4,
+4,
+4,
+4,
+5,
+4
+],
+"si": [
+7,
+13,
+3,
+5,
+11,
+17,
+1,
+15,
+9,
+4,
+12,
+2,
+14,
+10,
+6,
+16,
+8,
+18
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 124,
+"vc": 69.3,
+"par": 70,
+"m": 5676
+},
+{
+"b": "Amarillas",
+"sl": 122,
+"vc": 67.8,
+"par": 70,
+"m": 5389
+},
+{
+"b": "Azules · mujeres",
+"sl": 125,
+"vc": 70.9,
+"par": 70,
+"m": 5007
+},
+{
+"b": "Rojas · mujeres",
+"sl": 122,
+"vc": 69.7,
+"par": 70,
+"m": 4777
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-galera",
+"club": "Club de Campo la Galera",
+"n": "Club de Campo La Galera",
+"prov": "Valladolid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23319",
+"rec": null,
+"par": [
+5,
+4,
+4,
+4,
+5,
+4,
+3,
+4,
+3
+],
+"si": [
+8,
+14,
+4,
+18,
+6,
+12,
+16,
+2,
+10
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 136,
+"vc": 71.1,
+"par": 72,
+"m": 5872
+},
+{
+"b": "Rojas · mujeres",
+"sl": 128,
+"vc": 72.1,
+"par": 72,
+"m": 5092
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-capdepera",
+"club": "Club de Golf Capdepera",
+"n": "Capdepera Golf",
+"prov": "Illes Balears",
+"url": "https://www.golfpass.com/travel-advisor/courses/23240",
+"rec": null,
+"par": [
+5,
+3,
+5,
+3,
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+4,
+4,
+5
+],
+"si": [
+8,
+14,
+2,
+18,
+12,
+10,
+4,
+16,
+6,
+17,
+5,
+1,
+13,
+3,
+11,
+15,
+9,
+7
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 72.6,
+"par": 72,
+"m": 5847
+},
+{
+"b": "Amarillas",
+"sl": 123,
+"vc": 71.4,
+"par": 72,
+"m": 5589
+},
+{
+"b": "Azules · mujeres",
+"sl": 129,
+"vc": 72.9,
+"par": 72,
+"m": 5066
+},
+{
+"b": "Azules",
+"sl": 122,
+"vc": 67.5,
+"par": 72,
+"m": 5066
+},
+{
+"b": "Rojas · mujeres",
+"sl": 126,
+"vc": 71.0,
+"par": 72,
+"m": 4773
+},
+{
+"b": "Rojas",
+"sl": 123,
+"vc": 66.0,
+"par": 72,
+"m": 4773
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-vall-dor",
+"club": "Vall D Or Golf Club",
+"n": "Vall d'Or Golf",
+"prov": "Illes Balears",
+"url": "https://www.golfpass.com/travel-advisor/courses/23374",
+"rec": null,
+"par": [
+3,
+4,
+5,
+3,
+4,
+4,
+4,
+4,
+5,
+4,
+5,
+3,
+5,
+4,
+3,
+4,
+4,
+3
+],
+"si": [
+7,
+1,
+13,
+15,
+9,
+3,
+5,
+17,
+11,
+4,
+12,
+14,
+10,
+18,
+16,
+2,
+8,
+6
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 133,
+"vc": 70.0,
+"par": 71,
+"m": 5538
+},
+{
+"b": "Amarillas",
+"sl": 131,
+"vc": 69.0,
+"par": 71,
+"m": 5335
+},
+{
+"b": "Azules",
+"sl": 126,
+"vc": 67.3,
+"par": 71,
+"m": 5024
+},
+{
+"b": "Azules · mujeres",
+"sl": 130,
+"vc": 72.5,
+"par": 71,
+"m": 5024
+},
+{
+"b": "Rojas",
+"sl": 122,
+"vc": 65.9,
+"par": 71,
+"m": 4742
+},
+{
+"b": "Rojas · mujeres",
+"sl": 127,
+"vc": 70.3,
+"par": 71,
+"m": 4742
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-son-antem-este",
+"club": "Son Antem Golf Mallorca",
+"n": "Son Antem Golf",
+"prov": "Illes Balears",
+"url": "https://www.golfpass.com/travel-advisor/courses/23362",
+"rec": "Este",
+"par": [
+5,
+3,
+4,
+4,
+3,
+4,
+5,
+4,
+4,
+5,
+4,
+4,
+3,
+4,
+4,
+3,
+4,
+5
+],
+"si": [
+9,
+17,
+7,
+5,
+15,
+13,
+1,
+3,
+11,
+14,
+6,
+12,
+16,
+10,
+8,
+18,
+4,
+2
+],
+"barras": [
+{
+"b": "Barras 62",
+"sl": 131,
+"vc": 73.4,
+"par": 72,
+"m": 6251
+},
+{
+"b": "Barras 58",
+"sl": 130,
+"vc": 72.0,
+"par": 72,
+"m": 5853
+},
+{
+"b": "Barras 52 · mujeres",
+"sl": 131,
+"vc": 74.0,
+"par": 72,
+"m": 5240
+},
+{
+"b": "Barras 48 · mujeres",
+"sl": 128,
+"vc": 72.7,
+"par": 72,
+"m": 4832
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-son-antem-oeste",
+"club": "Son Antem Golf Mallorca",
+"n": "Son Antem Golf",
+"prov": "Illes Balears",
+"url": "https://www.golfpass.com/travel-advisor/courses/23363",
+"rec": "Oeste",
+"par": [
+4,
+3,
+5,
+4,
+4,
+4,
+5,
+3,
+4,
+4,
+3,
+4,
+5,
+4,
+4,
+5,
+3,
+4
+],
+"si": [
+12,
+16,
+10,
+4,
+8,
+14,
+6,
+18,
+2,
+7,
+17,
+9,
+13,
+5,
+11,
+3,
+15,
+1
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 138,
+"vc": 74.3,
+"par": 72,
+"m": 6293
+},
+{
+"b": "Amarillas",
+"sl": 136,
+"vc": 72.2,
+"par": 72,
+"m": 5913
+},
+{
+"b": "Azules · mujeres",
+"sl": 138,
+"vc": 75.2,
+"par": 72,
+"m": 5395
+},
+{
+"b": "Rojas · mujeres",
+"sl": 133,
+"vc": 72.6,
+"par": 72,
+"m": 5007
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-las-palmeras",
+"club": "Las Palmeras Golf Club",
+"n": "Las Palmeras Golf",
+"prov": "Las Palmas",
+"url": "https://www.golfpass.com/travel-advisor/courses/23491",
+"rec": null,
+"par": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"si": [
+18,
+2,
+8,
+14,
+6,
+4,
+10,
+12,
+16,
+15,
+9,
+17,
+11,
+5,
+1,
+7,
+13,
+3
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 98,
+"vc": 50.9,
+"par": 54,
+"m": 1237
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 100,
+"vc": 52.3,
+"par": 54,
+"m": 1237
+}
+],
+"quita": [],
+"nota": "Pitch & putt de 18 hoyos. Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-cierro-grande",
+"club": "Club de Golf Cierro Grande",
+"n": "Cierro Grande Golf",
+"prov": "Asturias",
+"url": "https://www.golfpass.com/travel-advisor/courses/23269",
+"rec": null,
+"par": [
+5,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+3,
+4,
+3,
+5,
+3,
+4,
+4,
+4,
+3,
+5
+],
+"si": [
+7,
+16,
+5,
+4,
+12,
+17,
+2,
+8,
+11,
+14,
+18,
+6,
+15,
+3,
+1,
+10,
+13,
+9
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 133,
+"vc": 70.2,
+"par": 70,
+"m": 5484
+},
+{
+"b": "Rojas · mujeres",
+"sl": 124,
+"vc": 71.6,
+"par": 70,
+"m": 4768
+},
+{
+"b": "Rojas",
+"sl": 110,
+"vc": 65.2,
+"par": 70,
+"m": 4768
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-llorea",
+"club": "Golf Municipal de Gijon",
+"n": "Golf Municipal La Llorea (Gijón)",
+"prov": "Asturias",
+"url": "https://www.golfpass.com/travel-advisor/courses/23237",
+"rec": null,
+"par": [
+5,
+4,
+4,
+4,
+3,
+5,
+4,
+3,
+4,
+5,
+4,
+4,
+3,
+4,
+5,
+3,
+4,
+4
+],
+"si": [
+7,
+9,
+15,
+1,
+17,
+3,
+5,
+13,
+11,
+4,
+10,
+2,
+8,
+14,
+16,
+6,
+18,
+12
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 71.4,
+"par": 72,
+"m": 5990
+},
+{
+"b": "Amarillas",
+"sl": 124,
+"vc": 69.4,
+"par": 72,
+"m": 5624
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 124,
+"vc": 75.2,
+"par": 72,
+"m": 5624
+},
+{
+"b": "Azules",
+"sl": 115,
+"vc": 67.9,
+"par": 72,
+"m": 5315
+},
+{
+"b": "Azules · mujeres",
+"sl": 123,
+"vc": 73.3,
+"par": 72,
+"m": 5315
+},
+{
+"b": "Rojas",
+"sl": 114,
+"vc": 66.4,
+"par": 72,
+"m": 5019
+},
+{
+"b": "Rojas · mujeres",
+"sl": 118,
+"vc": 71.6,
+"par": 72,
+"m": 5019
+},
+{
+"b": "Negras",
+"sl": 127,
+"vc": 72.2,
+"par": 72,
+"m": 6143
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-mino",
+"club": "Miño Club de Golf Artabro",
+"n": "Club de Golf Miño",
+"prov": "A Coruña",
+"url": "https://www.golfpass.com/travel-advisor/courses/29485",
+"rec": null,
+"par": [
+4,
+3,
+4,
+4,
+4,
+3,
+4,
+4,
+5,
+3,
+5,
+4,
+4,
+3,
+4,
+5,
+4,
+4
+],
+"si": [
+12,
+18,
+16,
+4,
+14,
+10,
+2,
+6,
+8,
+17,
+3,
+15,
+7,
+9,
+5,
+13,
+1,
+11
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 140,
+"vc": 71.1,
+"par": 71,
+"m": 5690
+},
+{
+"b": "Blancas · mujeres",
+"sl": 136,
+"vc": 76.9,
+"par": 71,
+"m": 5690
+},
+{
+"b": "Amarillas",
+"sl": 139,
+"vc": 69.7,
+"par": 71,
+"m": 5403
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 135,
+"vc": 75.9,
+"par": 71,
+"m": 5403
+},
+{
+"b": "Azules",
+"sl": 125,
+"vc": 66.8,
+"par": 71,
+"m": 4887
+},
+{
+"b": "Azules · mujeres",
+"sl": 133,
+"vc": 71.6,
+"par": 71,
+"m": 4887
+},
+{
+"b": "Rojas",
+"sl": 122,
+"vc": 65.5,
+"par": 71,
+"m": 4642
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 69.9,
+"par": 71,
+"m": 4642
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+}
+]
