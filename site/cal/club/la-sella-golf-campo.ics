@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4cf849c5e536fc0dc109@banderin.es
-DTSTAMP:20261129T010231Z
+DTSTAMP:20261129T131510Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Torneo Final Luns Golf 2026 (1º día)
@@ -22,5 +22,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b096c4397848ac1da942166/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b3dae40fbc6fe0153d51@banderin.es
+DTSTAMP:20261129T131510Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:The 12 Final
+LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de enero\, cierra el 28 de enero.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6b0be0167758789493dabeb6/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0be0167758789493dabeb6/summary
 END:VEVENT
 END:VCALENDAR

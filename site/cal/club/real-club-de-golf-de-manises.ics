@@ -11,22 +11,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:45b1158081e9fb15c1d0@banderin.es
-DTSTAMP:20261129T010231Z
+DTSTAMP:20261129T131510Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:VIII Torneo Padres e Hijos
 LOCATION:Real Club de Golf de Manises\, Manises\, Valencia
-DESCRIPTION:Juvenil - Fourball - Parejas\nInscripción: abre el 6 de octubr
- e\, cierra el 16 de octubre.\nFicha oficial: https://www.golfdirecto.com/m
- icro/game/6974b1c2920bf1ea8daa2a55/summary\nConfirma fechas y condiciones 
- en la web del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Fourball - Parejas\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6974b1c2920bf1ea8daa2a55/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6974b1c2920bf1ea8daa2a55/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a28cb372a71e606e2afc@banderin.es
-DTSTAMP:20261129T010231Z
+DTSTAMP:20261129T131510Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:PRO-AM Felices Fiestas 2026
