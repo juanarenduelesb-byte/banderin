@@ -26,5 +26,8 @@ web, hace pausas de 0,5 s y **nunca se hace pasar por un navegador**. Si un robo
 - Su robots.txt **no deja leer el directorio de clubes** a BanderinBot. Desde el 25/11 la ubicación de los clubes sale de
   `pipeline/datos/club_ubicacion.json` (451 clubes, se amplía sola). Ver decisión D-011.
 
+## OpenStreetMap (tarjetas de los campos)
+- Par y hándicap de cada hoyo (`golf=hole`) vía Overpass, con BanderinBot y pausas (`pipeline/tarjetas.py`). Licencia ODbL: citar «© colaboradores de OpenStreetMap» donde se muestren. Ver D-019.
+
 ## Otras
 - Corporate Golf, Grow Sports y entradas manuales (`pipeline/manual.json`).

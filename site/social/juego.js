@@ -157,6 +157,9 @@ const CSS = `.bj{--p3:#8A6400;--p3b:rgba(250,200,68,.24);--p5:#B3141C;--p5b:rgba
 .bj .prow .in{height:44px}
 .bj .team{grid-column:2/5;justify-self:start;border:0;border-radius:999px;padding:6px 12px;font:inherit;font-weight:700;font-size:13px;color:#fff;cursor:pointer}
 .bj .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.bj .chips button{border:1px solid var(--hair);background:var(--glass2);color:var(--ink);border-radius:999px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}.bj .chips button.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.bj .tjcur{border:1px solid var(--hair);border-radius:14px;padding:10px 12px;margin:4px 0 8px;background:var(--glass2)}.bj .tjcur b{display:block;font-size:15px}.bj .tjcur span{display:block;font-size:13px;color:var(--muted)}.bj .tjcur em{display:block;font-style:normal;font-size:13px;color:var(--p5);margin-top:4px}.bj .tjcur em.ok{color:var(--muted)}
+.bj .tjres{display:grid;gap:6px;margin-top:6px}.bj .tjres button{text-align:left;border:1px solid var(--hair);background:var(--glass2);color:var(--ink);border-radius:12px;padding:9px 12px;font:inherit;cursor:pointer}.bj .tjres button b{display:block;font-size:14px}.bj .tjres button span{font-size:12.5px;color:var(--muted)}
+.bj .tjsrc{font-size:12px;color:var(--muted);margin:8px 2px 0}
 .bj .pars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin:6px 0}
 .bj .pars button{height:36px;border-radius:50%;border:0;font:inherit;font-weight:700;font-size:13px;cursor:pointer;background:var(--p4b);color:var(--ink)}
 .bj .pars button.p3{background:var(--p3b);color:var(--p3)}.bj .pars button.p5{background:var(--p5b);color:var(--p5)}
@@ -193,8 +196,52 @@ function demoGame() {
 function fromRow(j, golpes) {
   const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null }));
   const sc = p.map(() => Array(18).fill(null)); (golpes || []).forEach(r => { const [i, h, v] = Array.isArray(r) ? r : [r.jugador, r.hoyo, r.golpes]; if (sc[i] && h >= 1 && h <= 18) sc[i][h - 1] = v; });
-  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), p, sc, terminada: !!j.terminada, publico: j.publico || null };
+  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0 } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
 }
+// ───────── Tarjetas de los campos (OpenStreetMap + validadas por jugadores) ─────────
+let TJ = null;
+const nrm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(real|club|de|del|la|las|el|los|golf|campo|y)\b/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+function tarjetas() {
+  if (TJ) return TJ;
+  TJ = (async () => {
+    let L = [];
+    try { const r = await fetch('/data/tarjetas.json', { cache: 'no-cache' }); if (r.ok) L = (await r.json()).campos || []; } catch (e) { }
+    if (C && C.url) try {
+      const r = await fetch(C.url + '/rest/v1/rpc/social_tarjetas_validadas', { method: 'POST', headers: { apikey: C.key, Authorization: 'Bearer ' + C.key, 'Content-Type': 'application/json' }, body: '{}' });
+      if (r.ok) (await r.json()).forEach(v => {
+        const o = L.find(x => x.id === v.campo), t = { par: v.par, si: v.si, hoyos: v.par.length, src: v.aprobada ? 'banderin' : 'jugadores', votos: v.votos };
+        if (o) Object.assign(o, t); else L.push(Object.assign({ id: v.campo, club: v.club, n: v.club, rec: v.rec }, t));
+      });
+    } catch (e) { }
+    L.forEach(x => { x.k = nrm([x.n, x.club, x.rec, x.prov].join(' ')); });
+    return L;
+  })();
+  return TJ;
+}
+const tName = x => x.n + (x.rec ? ' · ' + x.rec : '');
+function buscaT(L, q, lim = 6) {
+  const w = nrm(q).split(' ').filter(Boolean); if (!w.length) return [];
+  return L.filter(x => w.every(t => x.k.includes(t))).sort((a, b) => (b.si ? 1 : 0) - (a.si ? 1 : 0) || a.n.localeCompare(b.n)).slice(0, lim);
+}
+function aplicaT(x) {
+  const n = x.par.length;
+  if (n === 18) { G.par = x.par.slice(); if (x.si) G.si = x.si.slice(); }
+  else { // 9 hoyos: se juegan dos vueltas; hándicap impar en la ida y par en la vuelta (si viene del 1 al 9)
+    G.par = x.par.concat(x.par);
+    if (x.si) { const nine = x.si.every(v => v <= 9); G.si = nine ? x.si.map(v => v * 2 - 1).concat(x.si.map(v => v * 2)) : x.si.concat(x.si.map(v => v % 2 ? v + 1 : v - 1)); }
+  }
+  G.campo = { id: x.id, n: tName(x).slice(0, 90), src: x.src || 'osm', h9: n === 9 ? 1 : 0, sinsi: x.si ? 0 : 1 };
+}
+async function autoT() { // partida nueva: se carga la tarjeta si el nombre del campo coincide con una sola
+  if (!G.nuevo || G.campo || !V.p || !V.p.campo) return;
+  const L = await tarjetas(), k = nrm(V.p.campo); if (!k) return;
+  let c = L.filter(x => nrm(x.club) === k || nrm(x.n) === k); if (!c.length) c = buscaT(L, V.p.campo, 3);
+  const clubs = [...new Set(c.map(x => x.club || x.n))];
+  if (clubs.length !== 1) return;
+  if (c.length === 1) { aplicaT(c[0]); G.campo.auto = 1; } else G.campo = { opciones: c.map(x => x.id), n: clubs[0] };
+  if (V.tab === 'ajustes') paint(true);
+}
+
 function firstOpen() { for (let h = 0; h < 18; h++) if (!done(h)) return h; return 17; }
 
 async function vista(el, id, ctx) {
@@ -213,7 +260,7 @@ async function vista(el, id, ctx) {
   if (V.mode === 'local') { let s = null; try { s = JSON.parse(localStorage.getItem(lkey(id))); } catch (e) { } G = s && s.p ? s : null; }
   else G = j ? fromRow(j, golpes) : null;
   if (!G) { G = { f: '', juegan: 'Las cañas', par: PAR72.slice(), si: SI72.slice(), p: miembros(V.p), sc: [], terminada: false, nuevo: true }; G.sc = G.p.map(() => Array(18).fill(null)); G.f = (F.find(x => x.np.includes(G.p.length)) || F[3]).id; V.tab = 'ajustes'; }
-  V.cur = firstOpen(); paint();
+  V.cur = firstOpen(); paint(); autoT();
   if (V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000);
 }
 function miembros(p) {
@@ -244,7 +291,7 @@ function setGolpe(i, h, v) {
   }, 450));
 }
 async function saveJuego(extra = {}) {
-  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => ({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null })), campo: { par: G.par, si: G.si }, terminada: !!G.terminada, ...extra };
+  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => ({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null })), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9 } : {}), terminada: !!G.terminada, ...extra };
   if (V.mode !== 'db') { delete G.nuevo; saveLocal(); return true; }
   try { const r = await C.SB.from('social_juegos').upsert(row); if (r.error) throw r.error; delete G.nuevo; return true; } catch (e) { C.toast(C.errMsg ? C.errMsg(e) : 'No se ha podido guardar.'); return false; }
 }
@@ -355,14 +402,15 @@ async function enlace() {
 }
 function tAjustes(box) {
   const n = N(), groups = [...new Set(F.map(x => x.g))];
-  box.innerHTML = `<div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Jugadores</h2><p class="lede" style="margin:0 0 6px">Hándicap de juego de hoy (el del campo y las barras). Puedes añadir a alguien sin cuenta.</p>
+  box.innerHTML = `<div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">El campo</h2>${campoHTML()}
+      <p class="lede" style="margin:12px 0 6px"><b>Ajustar hoyo a hoyo.</b> Toca un hoyo para cambiar su par (3, 4 o 5).</p>
+      <div class="pars">${G.par.map((v, h) => `<button type="button" class="p${v}" data-par="${h}" aria-label="Hoyo ${h + 1}: par ${v}">${v}</button>`).join('')}</div><p class="lede" style="margin:0">Par ${G.par.reduce((a, b) => a + b, 0)}</p>
+      <details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;font-size:14px;padding:6px 0">Hándicap de cada hoyo (para repartir los golpes)</summary><div class="sis">${G.si.map((v, h) => `<input id="bjsi${h}" type="number" inputmode="numeric" min="1" max="18" value="${v}" aria-label="Hándicap del hoyo ${h + 1}">`).join('')}</div><p class="lede" style="margin:6px 0 0" id="bjsiMsg">Del 1 (el más difícil) al 18, sin repetir.</p></details>${V.mode === 'db' || V.mode === 'local' ? '<button type="button" class="btn soft block" id="bjProp" style="margin-top:10px">Proponer esta tarjeta para el campo</button>' : ''}</div>
+    <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Jugadores</h2><p class="lede" style="margin:0 0 6px">Hándicap de juego de hoy (el del campo y las barras). Puedes añadir a alguien sin cuenta.</p>
     ${G.p.map((p, i) => `<div class="prow"><span class="bav" style="background:${COL[i]}">${ini(p.n)}</span><input class="in" id="bjn${i}" maxlength="30" value="${esc(p.n)}" aria-label="Nombre del jugador ${i + 1}"><input class="in" id="bjh${i}" type="number" inputmode="numeric" min="-5" max="54" value="${esc(p.h)}" aria-label="Hándicap de juego de ${esc(p.n)}"><button type="button" class="ib" data-rm="${i}" aria-label="Quitar a ${esc(p.n)}" ${n <= 2 ? 'disabled' : ''}>×</button>${fmt().team ? `<button type="button" class="team" data-tm="${i}" style="background:${p.p ? '#B8862B' : '#1F6B45'}">Pareja ${p.p ? 'B' : 'A'}</button>` : ''}</div>`).join('')}
     ${n < 4 ? '<button type="button" class="btn soft block" id="bjAdd" style="margin-top:8px">Añadir jugador</button>' : ''}</div>
     <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Modalidad</h2><p class="lede" style="margin:0">Cada una aplica el porcentaje de hándicap que recomiendan las Reglas de Hándicap.</p>
     ${groups.map(gn => `<p class="grp">${esc(gn)}</p><div class="fmts">${F.filter(x => x.g === gn).map(x => { const ok = x.np.includes(n); return `<button type="button" class="fmt${x.id === G.f ? ' on' : ''}" data-f="${x.id}" ${ok ? '' : 'disabled'}><b>${x.n}</b><span>${x.d}</span><em>${ok ? 'Hándicap ' + Math.round(x.allow * 100) + ' %' : 'Necesita ' + x.np.join(' o ') + ' jugadores'}</em></button>`; }).join('')}</div>`).join('')}</div>
-    <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">El campo</h2><p class="lede" style="margin:0 0 6px">Copia el par de la tarjeta del campo: toca un hoyo para cambiarlo (3, 4 o 5).</p>
-      <div class="pars">${G.par.map((v, h) => `<button type="button" class="p${v}" data-par="${h}" aria-label="Hoyo ${h + 1}: par ${v}">${v}</button>`).join('')}</div><p class="lede" style="margin:0">Par ${G.par.reduce((a, b) => a + b, 0)}</p>
-      <details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;font-size:14px;padding:6px 0">Hándicap de cada hoyo (para repartir los golpes)</summary><div class="sis">${G.si.map((v, h) => `<input id="bjsi${h}" type="number" inputmode="numeric" min="1" max="18" value="${v}" aria-label="Hándicap del hoyo ${h + 1}">`).join('')}</div><p class="lede" style="margin:6px 0 0" id="bjsiMsg">Del 1 (el más difícil) al 18, sin repetir.</p></details></div>
     <div class="panel glass"><h2 style="margin:0 0 8px;font-size:17px">Qué os jugáis</h2><div class="chips">${STK.map(s => `<button type="button" class="${G.juegan === s ? 'on' : ''}">${s}</button>`).join('')}</div>
       <input class="in" id="bjStake" maxlength="60" value="${esc(G.juegan || '')}" placeholder="Las cañas, la comida, 1 € por punto…">
       <p class="lede" style="margin:8px 2px 0">Banderín solo dice quién gana y quién paga: lo que os juguéis lo arregláis entre vosotros.</p>
@@ -372,7 +420,8 @@ function tAjustes(box) {
   box.querySelectorAll('[data-tm]').forEach(b => b.onclick = () => { const i = +b.dataset.tm; G.p[i].p = G.p[i].p ? 0 : 1; paint(true); });
   const add = box.querySelector('#bjAdd'); if (add) add.onclick = () => { G.p.push({ n: 'Invitado', h: 18, p: G.p.length % 2, u: null }); G.sc.push(Array(18).fill(null)); fixF(); paint(true); };
   box.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { G.f = b.dataset.f; fixF(); paint(true); });
-  box.querySelectorAll('[data-par]').forEach(b => b.onclick = () => { const h = +b.dataset.par; G.par[h] = G.par[h] === 5 ? 3 : G.par[h] + 1; paint(true); });
+  box.querySelectorAll('[data-par]').forEach(b => b.onclick = () => { const h = +b.dataset.par; G.par[h] = G.par[h] === 5 ? 3 : G.par[h] + 1; if (G.campo) G.campo.src = 'ajustada'; paint(true); });
+  tarjetaUI(box);
   box.querySelectorAll('.chips button').forEach(b => b.onclick = () => { G.juegan = b.textContent; paint(true); });
   box.querySelector('#bjStake').oninput = e => { G.juegan = e.target.value; };
   box.querySelector('#bjSave').onclick = async () => {
@@ -380,6 +429,39 @@ function tAjustes(box) {
     if ([...new Set(si)].length === 18 && si.every(v => v >= 1 && v <= 18)) G.si = si; else { box.querySelector('#bjsiMsg').textContent = 'Revisa el hándicap de los hoyos: del 1 al 18 sin repetir. Se mantiene el anterior.'; }
     fixF(); if (fmt().team) { const [A, B] = teams(); if (A.length !== 2 || B.length !== 2) { C.toast('Haced dos parejas de dos.'); return; } }
     const nuevo = !!G.nuevo; if (await saveJuego()) { V.tab = 'juego'; V.cur = firstOpen(); paint(); C.toast(nuevo ? '¡A jugar! ' + fmt().n : 'Guardado'); if (nuevo && V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000); }
+  };
+}
+function campoHTML() {
+  const c = G.campo, srcTxt = { osm: 'Tarjeta de OpenStreetMap', jugadores: 'Tarjeta comprobada por jugadores de Banderín', banderin: 'Tarjeta revisada por Banderín', ajustada: 'Tarjeta ajustada a mano' };
+  let h = '';
+  if (c && c.id) h = `<div class="tjcur"><b>${esc(c.n)}</b><span>${esc(srcTxt[c.src] || 'Tarjeta del campo')}${c.h9 ? ' · 9 hoyos, se juegan dos vueltas' : ''} · par ${G.par.reduce((a, b) => a + b, 0)}</span>${c.sinsi ? '<em>Falta el hándicap de cada hoyo: cópialo de la tarjeta del club, abajo.</em>' : ''}${c.auto ? '<em class="ok">La hemos cargado por el nombre del campo de la partida. Compruébala.</em>' : ''}</div>`;
+  else if (c && c.opciones) h = `<p class="lede" style="margin:0 0 6px">${esc(c.n)} tiene varios recorridos. ¿Cuál jugáis?</p><div class="tjres" id="bjTop"></div>`;
+  else h = '<p class="lede" style="margin:0 0 6px">Busca el campo para cargar su tarjeta: par y hándicap de cada hoyo. Así salen bien los birdies, los bogeys y los golpes que recibe cada uno.</p>';
+  return h + `<input class="in" id="bjTq" type="search" autocomplete="off" placeholder="${c && c.id ? 'Cambiar de campo…' : 'Busca tu campo: nombre, pueblo o provincia'}" aria-label="Buscar campo"><div class="tjres" id="bjTr"></div>
+    <p class="tjsrc">Tarjetas: © colaboradores de OpenStreetMap y jugadores de Banderín. Si no está tu campo o algo no cuadra, ajústala abajo y proponla.</p>`;
+}
+function tarjetaUI(box) {
+  const q = box.querySelector('#bjTq'), res = box.querySelector('#bjTr'); if (!q) return;
+  const item = x => `<button type="button" data-tj="${esc(x.id)}"><b>${esc(tName(x))}</b><span>${esc([x.prov, (x.hoyos || x.par.length) + ' hoyos', 'par ' + x.par.reduce((a, b) => a + b, 0), x.si ? '' : 'sin hándicap por hoyo'].filter(Boolean).join(' · '))}</span></button>`;
+  const pick = async id => { const L = await tarjetas(), x = L.find(t => t.id === id); if (!x) return; aplicaT(x); paint(true); C.toast('Tarjeta cargada: ' + tName(x)); };
+  const wire = el => el.querySelectorAll('[data-tj]').forEach(b => b.onclick = () => pick(b.dataset.tj));
+  if (G.campo && G.campo.opciones) tarjetas().then(L => { const t = box.querySelector('#bjTop'); if (!t) return; t.innerHTML = G.campo.opciones.map(id => L.find(x => x.id === id)).filter(Boolean).map(item).join(''); wire(t); });
+  q.oninput = async () => {
+    const L = await tarjetas(), r = buscaT(L, q.value);
+    res.innerHTML = q.value.trim().length < 2 ? '' : r.length ? r.map(item).join('') : '<p class="lede" style="margin:6px 2px">Aún no tenemos la tarjeta de ese campo. Copia el par y el hándicap de cada hoyo abajo y proponla: en cuanto otro jugador la confirme, la tendrá todo el mundo.</p>';
+    wire(res);
+  };
+  const pr = box.querySelector('#bjProp'); if (pr) pr.onclick = async () => {
+    const si = G.si.map((_, h) => parseInt(box.querySelector('#bjsi' + h).value) || 0);
+    if (!([...new Set(si)].length === 18 && si.every(v => v >= 1 && v <= 18))) { C.toast('Revisa el hándicap de los hoyos: del 1 al 18 sin repetir.'); return; }
+    if (!C.ME) { C.toast('Entra en tu cuenta para proponer la tarjeta.'); return; }
+    const c = G.campo || {}, club = (c.n || (V.p && V.p.campo) || '').slice(0, 120); if (club.length < 2) { C.toast('Busca primero el campo o ponlo en la partida.'); return; }
+    const h9 = c.h9, row = { campo: (c.id || ('club:' + nrm(club))).slice(0, 80), club, rec: null, par: h9 ? G.par.slice(0, 9) : G.par, si: h9 ? si.slice(0, 9).map(v => Math.ceil(v / 2)) : si };
+    if (h9 && [...new Set(row.si)].length !== 9) { row.par = G.par; row.si = si; }
+    pr.disabled = true;
+    try { const r = await C.SB.from('social_tarjetas').upsert(row, { onConflict: 'campo,autor' }); if (r.error) throw r.error; G.si = si; C.toast('Gracias. Cuando otro jugador confirme la misma tarjeta, la verá todo el mundo.'); }
+    catch (e) { C.toast(C.isMissing && C.isMissing(e) ? 'Aún no se pueden proponer tarjetas: falta activarlo en Banderín.' : (e.message && /Demasiadas/.test(e.message) ? 'Has propuesto muchas tarjetas hoy. Prueba mañana.' : 'No se ha podido enviar. Inténtalo de nuevo.')); }
+    pr.disabled = false;
   };
 }
 function fixF() { if (!fmt().np.includes(N())) G.f = (F.find(x => x.np.includes(N())) || F[3]).id; if (fmt().team) { const [A, B] = teams(); if (A.length !== 2 || B.length !== 2) G.p.forEach((p, i) => p.p = i % 2); } }

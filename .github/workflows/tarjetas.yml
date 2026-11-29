@@ -1,0 +1,33 @@
+name: Tarjetas de los campos
+# Sin IA: cada lunes rehace site/data/tarjetas.json (par y hándicap de cada hoyo) desde OpenStreetMap.
+# Si OpenStreetMap no responde o sale vacío, no se toca el archivo anterior.
+on:
+  schedule:
+    - cron: "40 3 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: tarjetas, cancel-in-progress: false }
+jobs:
+  tarjetas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar
+        run: |
+          cp site/data/tarjetas.json /tmp/antes.json
+          python3 pipeline/tarjetas.py || cp /tmp/antes.json site/data/tarjetas.json
+          python3 - <<'EOF'
+          import json, shutil
+          a = len(json.load(open('/tmp/antes.json'))['campos']); b = len(json.load(open('site/data/tarjetas.json'))['campos'])
+          print('antes', a, 'ahora', b)
+          if b < a * 0.8: shutil.copy('/tmp/antes.json', 'site/data/tarjetas.json'); print('Demasiadas menos: se mantiene el anterior')
+          EOF
+      - name: Guardar
+        run: |
+          git config user.name "banderin-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/tarjetas.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Tarjetas de los campos $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
