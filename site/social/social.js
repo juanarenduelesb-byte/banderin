@@ -350,12 +350,14 @@ async function vPartida(id) {
     ${acc.map(s => pRow(s)).join('')}
     ${p.mia && acc.length ? acc.map(s => contactBtns(p.contactos.get(s.jugador)) ? `<div style="margin:6px 0 4px 56px">${contactBtns(p.contactos.get(s.jugador))}</div>` : '').join('') : ''}
     ${!acc.length ? `<p class="lede" style="margin:8px 0 0">Aún no se ha unido nadie.</p>` : ''}</div>
+  ${p.mia || yoDentro ? '<div id="bjSec"></div>' : ''}
   ${p.mia || yoDentro ? `<div class="sec"><h2>Chat de la partida</h2></div><div class="panel glass chat"><div class="msgs" id="msgs" aria-live="polite"><p class="lede" style="margin:0">Cargando…</p></div><form id="cf" class="cform"><input class="in" id="ct" maxlength="500" placeholder="Escribe un mensaje" autocomplete="off" aria-label="Mensaje"><button class="btn primary" type="submit" aria-label="Enviar">Enviar</button></form><p class="lede" style="margin:8px 0 0;font-size:12px">Solo lo leéis quien organiza y los jugadores aceptados.</p></div>` : `<p class="lock" style="margin:14px 4px 0;color:var(--on-page-m)">${I.lock}<span>El chat de la partida se abre cuando te aceptan.</span></p>`}
   ${p.mia ? `<div class="sec"><h2>Solicitudes${pend.length ? ' <span class="dot">' + pend.length + '</span>' : ''}</h2></div>
     <div class="panel glass">${pend.length ? pend.map(s => pRow(s, `<div style="display:flex;gap:6px"><button class="btn soft sm" data-rej="${esc(s.jugador)}">No</button><button class="btn primary sm" data-acc="${esc(s.jugador)}" ${full ? 'disabled' : ''}>Aceptar</button></div>`)).join('') : '<p class="lede" style="margin:0">Cuando alguien pida unirse, aparecerá aquí. Comparte la partida para que te encuentren.</p>'}</div>` : ''}
   <div class="cta glass">${cta}</div>
   <div class="more smore">${p.mia ? '<button data-del>Borrar partida</button>' : `<button data-report>Denunciar</button><button data-block>Bloquear a ${esc((a.nombre || '').split(' ')[0])}</button>`}</div>`;
   const reload = () => vPartida(id);
+  if ((p.mia || yoDentro) && window.BJ) window.BJ.seccion(view.querySelector('#bjSec'), p, bjCtx());
   if (p.mia || yoDentro) {
     const names = new Map([[p.autor, a], ...p.sol.map(x => [x.jugador, x.p])]); let last = 0, first = true;
     const box = view.querySelector('#msgs');
@@ -540,7 +542,8 @@ let MTAB = 'pub';
 async function vMias() {
   setTab('mias');
   if (DEMO) { view.innerHTML = `<div class="empty glass panel" style="margin-top:18px"><b>Aquí verás tus partidas.</b>Las que publicas y a las que te apuntas, con sus solicitudes.<br><button class="btn primary" data-login>Entrar</button></div>`; return; }
-  view.innerHTML = `<div class="sec" style="margin-top:18px"><h2>Mis partidas</h2></div><div class="sseg" role="tablist"><button role="tab" data-m="pub" aria-selected="${MTAB === 'pub'}">Publicadas</button><button role="tab" data-m="ap" aria-selected="${MTAB === 'ap'}">Me apunté</button></div><div id="mm">${skel(2)}</div>`;
+  view.innerHTML = `<div class="sec" style="margin-top:18px"><h2>Mis partidas</h2></div><div class="sseg" role="tablist"><button role="tab" data-m="pub" aria-selected="${MTAB === 'pub'}">Publicadas</button><button role="tab" data-m="ap" aria-selected="${MTAB === 'ap'}">Me apunté</button></div><div id="mm">${skel(2)}</div><div id="bjList"></div>`;
+  if (window.BJ) window.BJ.lista($('#bjList'), bjCtx());
   view.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { MTAB = b.dataset.m; vMias(); });
   try {
     if (MTAB === 'pub') {
@@ -703,21 +706,26 @@ function vPreparando() {
 }
 
 // ───────── Navegación ─────────
+// Juego en directo (juego.js): lo que necesita de aquí
+const bjCtx = () => ({ SB, ME, toast, isMissing, errMsg, share, backBtn, partida, url: CU.url, key: CU.key });
 async function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'partidas';
   const [v, ...rest] = h.split('/'); const arg = rest.join('/');
   window.scrollTo(0, 0); clearInterval(CHAT);
+  if (window.BJ && v === 'directo') { setTab(''); await window.BJ.publico(view, arg, bjCtx()); $('#fab').hidden = true; return; }
+  if (window.BJ && v === 'juego' && arg === 'demo') { setTab(''); await window.BJ.vista(view, 'demo', bjCtx()); $('#fab').hidden = true; return; }
   if (!ME || !SB) { vGate(); view.focus({ preventScroll: true }); return; }
   if (NOSQL) { vPreparando(); return; }
   try {
     if (v === 'partida') await vPartida(arg);
     else if (v === 'publicar') vPublicar(arg);
+    else if (v === 'juego' && window.BJ) { setTab(''); await window.BJ.vista(view, arg, bjCtx()); }
     else if (v === 'jugadores') await vJugadores(arg || null);
     else if (v === 'jugador') await vJugador(arg);
     else if (v === 'mias') await vMias();
     else if (v === 'perfil') await vPerfil(arg);
     else await vPartidas();
-    if (v === 'partida' || v === 'jugador') $('#fab').hidden = true;
+    if (v === 'partida' || v === 'jugador' || v === 'juego') $('#fab').hidden = true;
   } catch (e) { console.error(e); view.innerHTML = `<div class="empty"><b>Algo ha fallado.</b>${esc(errMsg(e))}</div>`; }
   view.focus({ preventScroll: true });
 }

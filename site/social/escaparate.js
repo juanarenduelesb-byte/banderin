@@ -10,7 +10,16 @@ const TR = { 'Banderín Social · Nuevo': 'Banderín Social · New', '¿Con qui�
   'Completa': 'Full', 'libre': 'free', 'libres': 'free', 'Hándicap': 'Handicap', 'Cualquiera': 'Any', 'Unirme': 'Join', 'Busco pareja': 'I need a partner', 'Hoy': 'Today', 'Mañana': 'Tomorrow', 'Torneo por parejas': 'Pairs tournament', 'Partidas y torneos: ¿te falta gente?': 'Rounds and tournaments: need players?',
   'Publica o elige una partida.': 'Post or pick a round.', ' Campo, día, plazas y el hándicap que buscas.': ' Course, day, places and the handicap you want.', 'Pide unirte.': 'Ask to join.', ' Quien organiza ve tu nombre y tu hándicap, y decide.': ' The organiser sees your name and handicap, and decides.',
   'Hablad y a jugar.': 'Chat and play.', ' Se abre el chat de la partida y veis el contacto del otro.': ' The round chat opens and you see each other\'s contact.', 'Ejemplo': 'Example', 'sáb': 'sat', '18 hoyos con buen ambiente': '18 friendly holes', 'Tu club · Hándicap 10 – 28': 'Your club · Handicap 10 – 28',
-  '2 plazas libres': '2 places free', '¿Quedamos a las 9 en la casa club?': 'Meet at 9 at the clubhouse?', 'Perfecto, llevo buggy': 'Perfect, I\'ll bring a buggy', 'Pedir unirme': 'Ask to join' };
+  '2 plazas libres': '2 places free', '¿Quedamos a las 9 en la casa club?': 'Meet at 9 at the clubhouse?', 'Perfecto, llevo buggy': 'Perfect, I\'ll bring a buggy', 'Pedir unirme': 'Ask to join',
+  'Nuevo · Juego en directo': 'New · Live scoring', 'Jugad la partida con marcador.': 'Play your round with a live scoreboard.',
+  'Dentro de cada partida elegís cómo competir. Cada uno apunta sus golpes desde el móvil y Banderín cuenta los puntos con el hándicap, hoyo a hoyo, a la vista de todos.': 'Inside each round you pick how to compete. Everyone enters their strokes on their phone and Banderín scores it with handicaps, hole by hole, for all to see.',
+  'Elegid la modalidad.': 'Pick the format.', ' Uno contra uno, entre tres, todos contra todos o por parejas.': ' One on one, three-way, everyone for themselves or in pairs.',
+  'Apuntad los golpes.': 'Enter the strokes.', ' Con + y −. El marcador, los golpes de ventaja y quién gana cada hoyo salen solos.': ' With + and −. The score, handicap strokes and who wins each hole are worked out for you.',
+  'Compartid el resultado.': 'Share the result.', ' Imagen para Instagram o WhatsApp, enlace para seguirlo en directo y queda en vuestro perfil.': ' An image for Instagram or WhatsApp, a live link, and it stays in your profile.',
+  'Pruébalo sin cuenta': 'Try it without an account', 'Crear una partida': 'Create a round', 'En directo · Mejor bola': 'Live · Better ball', 'Juan y Marta 2 arriba': 'Juan & Marta 2 up',
+  'Se juegan: las cañas · hándicap al 90 %': 'Playing for: drinks · 90 % handicap', 'Hoyo 11': 'Hole 11', 'Par 3 · hándicap 16': 'Par 3 · stroke index 16',
+  'Pareja A · recibe 1': 'Pair A · 1 stroke', 'Pareja B': 'Pair B', 'Pareja B · recibe 2': 'Pair B · 2 strokes', 'Birdie de Juan en el 11': 'Juan birdies the 11th',
+  'Sindicato': 'Sindicato (3-ball)', 'Mejor bola': 'Better ball', 'Mejor y peor': 'Best & worst', 'Suma y mejor': 'Sum & best', 'Stableford por parejas': 'Pairs Stableford' };
 const L = s => EN ? (TR[s] || s) : s;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const CU = window.CUENTA || {};
@@ -61,6 +70,30 @@ const CSS = `.bs-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x m
 .bs-chat p{margin:0;align-self:flex-start;background:var(--tint);border-radius:14px 14px 14px 4px;padding:6px 11px;font-size:13.5px}
 .bs-chat p.me{align-self:flex-end;background:var(--accent);color:var(--on-accent);border-radius:14px 14px 4px 14px}
 .bs-join{display:flex;align-items:center;justify-content:center;height:42px;border-radius:999px;background:var(--btn,var(--accent));color:var(--on-btn,#fff);font-weight:600;font-size:15px}
+
+.bs-live{position:relative;margin-top:14px;border-radius:30px;padding:26px;background:var(--card);border:1px solid var(--edge);box-shadow:var(--shadow,0 18px 50px -26px rgba(14,40,26,.4));color:var(--ink)}
+.bs-live .bs-cols{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.bs-live .eb{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.bs-live h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,40px);line-height:1.04;margin:0 0 8px;color:var(--ink)}
+.bs-live p.t{margin:0;color:var(--muted);font-size:16px;max-width:540px}
+.bs-live .bs-steps li{color:var(--muted)}.bs-live .bs-steps b{color:var(--ink)}.bs-live .bs-steps i{background:var(--tint);color:var(--accent)}
+.bs-mods{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.bs-mods span{font-size:12.5px;font-weight:600;border-radius:999px;padding:5px 10px;background:var(--tint);color:var(--accent)}
+.bs-live .bs-btn{color:var(--ink);border-color:var(--hair,rgba(0,0,0,.15))}
+.bs-live .bs-btn.p{background:var(--accent);color:var(--on-accent,#fff);border-color:transparent}
+.bs-sb{background:radial-gradient(120% 120% at 100% 0%,#1E5A3E 0%,var(--hero) 60%);color:var(--hero-ink);border-radius:26px;padding:18px;box-shadow:0 30px 60px -24px rgba(0,0,0,.55);transform:rotate(-1.2deg);max-width:380px;width:100%;justify-self:center;position:relative}
+.bs-sb .bs-ej{left:16px;right:auto}
+.bs-sb .lv{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#FF8A80}.bs-sb .lv i{width:7px;height:7px;border-radius:50%;background:#FF8A80}
+.bs-sb .st{font-size:24px;font-weight:700;letter-spacing:-.02em;margin:6px 0 2px}.bs-sb .sm{font-size:12.5px;color:var(--hero-muted);margin:0 0 10px}
+.bs-sb .hr{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid rgba(244,241,232,.14);font-size:14px}
+.bs-sb .hr .d{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:12px;flex:none}
+.bs-sb .hr .n{flex:1;min-width:0}.bs-sb .hr .n small{display:block;font-size:11.5px;color:var(--hero-muted)}
+.bs-sb .hr .g{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:700;background:rgba(244,241,232,.1)}
+.bs-sb .hr .g.b{background:#1F6B45}.bs-sb .hr .g.o{background:rgba(212,31,40,.35)}
+.bs-sb .ft{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--hero-muted)}
+.bs-sb .ft b{color:#E9C77E}
+.bs-sb .hh{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 2px}.bs-sb .hh b{font-size:30px;letter-spacing:-.03em}.bs-sb .hh span{font-size:12.5px;color:var(--hero-muted)}
+@media (max-width:820px){.bs-live{padding:22px 20px}.bs-live .bs-cols{grid-template-columns:1fr}.bs-sb{order:2;transform:rotate(-1deg)}}
 @media (max-width:820px){.bs-cols{grid-template-columns:1fr;gap:26px}.bs-hero{padding:22px 20px}.bs-demo{transform:rotate(1deg)}}`;
 function css() { if (document.getElementById('bs-css')) return; const s = document.createElement('style'); s.id = 'bs-css'; s.textContent = CSS; document.head.append(s); }
 const card = (f, h, tag, g, title, sub, foot, href) => `<a class="bs-card" href="${esc(href)}"><div class="bs-date"><small>${esc(dow(f))}</small><b>${D(f).getDate()}</b><span>${esc(mon(f))}${h ? ' · ' + esc(h.slice(0, 5)) : ''}</span></div><div><span class="bs-tag${g ? ' g' : ''}">${esc(tag)}</span><h4>${esc(title)}</h4><p>${esc(sub)}</p><div class="bs-foot">${foot}</div></div></a>`;
@@ -85,6 +118,22 @@ async function rails(el, o = {}) {
   el.innerHTML = items.length ? `<h3 class="bs-h">${L('Partidas y torneos: ¿te falta gente?')}</h3><div class="bs-rail">${items.map(x => x[1]).join('')}</div>` : '';
 }
 window.BanderinEscaparate = rails;
+// Portada: «Juego en directo» (juego.js) explicado con un marcador de ejemplo
+function live() {
+  const pl = [['J', '#1F6B45', 'Juan', L('Pareja A · recibe 1'), '3', 'b'], ['C', '#B8862B', 'Carlos', L('Pareja B'), '4', ''], ['M', '#2F5E8C', 'Marta', L('Pareja A · recibe 1'), '4', ''], ['L', '#B3412E', 'Luis', L('Pareja B · recibe 2'), '5', 'o']];
+  const step = (n, t, d) => `<li><i>${n}</i><span><b>${L(t)}</b>${L(d)}</span></li>`;
+  return `<div class="bs-live"><div class="bs-cols">
+    <div class="bs-sb" aria-hidden="true"><span class="bs-ej">${L('Ejemplo')}</span>
+      <div class="lv" style="margin-top:6px"><i></i>${L('En directo · Mejor bola')}</div><div class="st">${L('Juan y Marta 2 arriba')}</div><p class="sm">${L('Se juegan: las cañas · hándicap al 90 %')}</p>
+      <div class="hh"><b>${L('Hoyo 11')}</b><span>${L('Par 3 · hándicap 16')}</span></div>
+      ${pl.map(p => `<div class="hr"><span class="d" style="background:${p[1]}">${p[0]}</span><span class="n">${p[2]}<small>${p[3]}</small></span><span class="g ${p[5]}">${p[4]}</span></div>`).join('')}
+      <div class="ft"><span>${L('Birdie de Juan en el 11')}</span><b>banderín</b></div></div>
+    <div><p class="eb">${L('Nuevo · Juego en directo')}</p><h2>${L('Jugad la partida con marcador.')}</h2>
+      <p class="t">${L('Dentro de cada partida elegís cómo competir. Cada uno apunta sus golpes desde el móvil y Banderín cuenta los puntos con el hándicap, hoyo a hoyo, a la vista de todos.')}</p>
+      <ol class="bs-steps">${step(1, 'Elegid la modalidad.', ' Uno contra uno, entre tres, todos contra todos o por parejas.')}${step(2, 'Apuntad los golpes.', ' Con + y −. El marcador, los golpes de ventaja y quién gana cada hoyo salen solos.')}${step(3, 'Compartid el resultado.', ' Imagen para Instagram o WhatsApp, enlace para seguirlo en directo y queda en vuestro perfil.')}</ol>
+      <div class="bs-mods">${['Match play', 'Sindicato', 'Skins', 'Stableford', 'Medal', 'Nassau', 'Mejor bola', 'Mejor y peor', 'Suma y mejor', 'Las Vegas', 'Sixes', 'Stableford por parejas'].map(m => `<span>${L(m)}</span>`).join('')}</div>
+      <div class="bs-acts"><a class="bs-btn p" href="/social/#juego/demo">${L('Pruébalo sin cuenta')}</a><a class="bs-btn" href="/social/#publicar">${L('Crear una partida')}</a></div></div></div></div>`;
+}
 // Portada: bloque de Social con «cómo funciona», un ejemplo y la vista previa real
 const home = document.getElementById('bsoc');
 if (home) {
@@ -98,7 +147,7 @@ if (home) {
       <div class="bs-dm"><div class="bs-date"><small>${L('sáb')}</small><b>12</b><span>09:30</span></div><div><span class="bs-tag">${L('Partida')}</span><h4>${L('18 hoyos con buen ambiente')}</h4><p>${L('Tu club · Hándicap 10 – 28')}</p></div></div>
       <div class="bs-pl"><span class="bs-av" style="background:#8A6D3B">LM</span><span class="bs-av" style="background:#2F6F5E">JR</span><span class="bs-av e">+</span><span class="bs-av e">+</span><em>${L('2 plazas libres')}</em></div>
       <div class="bs-chat"><p>${L('¿Quedamos a las 9 en la casa club?')}</p><p class="me">${L('Perfecto, llevo buggy')}</p></div>
-      <span class="bs-join">${L('Pedir unirme')}</span></div></div></div><div id="bsocR"></div>`;
+      <span class="bs-join">${L('Pedir unirme')}</span></div></div></div>${live()}<div id="bsocR"></div>`;
   rails(document.getElementById('bsocR'));
 }
 })();
