@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a5416099b53488c464c7@banderin.es
-DTSTAMP:20261128T205255Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Campeonato Andalucía MASC Categoría Mid Amateur
-LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Mid-Amateur - Medal Play - Individual\nInscripción: abre el 3 
- de noviembre\, cierra el 25 de noviembre.\nPrecio: 100 €.\nFicha oficial
- : https://www.nextcaddy.com/tour/61247\nConfirma fechas y condiciones en l
- a web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/61247
-END:VEVENT
-BEGIN:VEVENT
 UID:571b33a32ba8bfb454a9@banderin.es
-DTSTAMP:20261128T205255Z
+DTSTAMP:20261129T010231Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Liga Abonados 29/11/26

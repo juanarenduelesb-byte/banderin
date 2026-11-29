@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5b31254eb077c2dcfd06@banderin.es
-DTSTAMP:20261128T205255Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:1º torneo III Liga CMS y Ventanas Kömmerling
-LOCATION:Antequera Golf\, Antequera\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de noviembre\, cierra el 27 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75470\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75470
-END:VEVENT
-BEGIN:VEVENT
 UID:58e89229caa085acd6a2@banderin.es
-DTSTAMP:20261128T205255Z
+DTSTAMP:20261129T010231Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:XV Memorial Vicente Jimenez & XXV Aniversario Antequera Golf
@@ -41,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75530
 END:VEVENT
 BEGIN:VEVENT
 UID:97b6bddf7fdedd0273e0@banderin.es
-DTSTAMP:20261128T205255Z
+DTSTAMP:20261129T010231Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Cudeca 2026
