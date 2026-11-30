@@ -11,7 +11,7 @@
    "ruta": "cerebro/01-fuentes-y-acuerdos.md",
    "titulo": "01 · Fuentes y acuerdos",
    "resumen": "Regla general (HECHO, pipeline/red.py): Banderín lee con el agente BanderinBot, respeta el robots.txt de cada",
-   "palabras": 317
+   "palabras": 350
   },
   {
    "ruta": "cerebro/02-arquitectura.md",
@@ -89,7 +89,7 @@
    "ruta": "cerebro/decisiones.md",
    "titulo": "Registro de decisiones",
    "resumen": "Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba una decisión; un agente puede proponerla.",
-   "palabras": 534
+   "palabras": 680
   },
   {
    "ruta": "cerebro/procesos.md",
@@ -100,8 +100,8 @@
   {
    "ruta": "cerebro/semana.md",
    "titulo": "Semana en Banderín",
-   "resumen": "Resumen: el fin de semana del sábado 28 nov y domingo 29 nov hay 184 torneos en juego; en los próximos 14 días, 403; en total en la web, 1151. Comunidad con más torneos este finde: Andalucía (60).",
-   "palabras": 2549
+   "resumen": "Resumen: el fin de semana del sábado 28 nov y domingo 29 nov hay 88 torneos en juego; en los próximos 14 días, 369; en total en la web, 952. Comunidad con más torneos este finde: Andalucía (23).",
+   "palabras": 2002
   }
  ]
 }
