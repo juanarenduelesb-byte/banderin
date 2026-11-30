@@ -1,0 +1,308 @@
+[
+ {
+  "prov": "Álava",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9198-alava/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Albacete",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9199-albacete/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Alicante",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9200-alicante/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Almería",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9201-almeria/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Asturias",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9202-asturias/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Ávila",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9203-avila/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Badajoz",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9204-badajoz/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Illes Balears",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9205-balearic-islands/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Barcelona",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9206-barcelona/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Bizkaia",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9207-biscay/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Burgos",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9208-burgos/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Cáceres",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9209-caceres/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Cádiz",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9210-cadiz/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Cantabria",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9211-cantabria/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Castellón",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9212-castellon/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Ciudad Real",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9213-ciudad-real/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Córdoba",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9214-cordoba/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Cuenca",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9215-cuenca/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Girona",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9216-gerona/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Granada",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9217-granada/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Guadalajara",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9218-guadalajara/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Gipuzkoa",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9219-guipuscoa/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Huelva",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9220-huelva/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Huesca",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9221-huesca/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Jaén",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9222-jaen/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "A Coruña",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9223-la-coruna/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "La Rioja",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9224-la-rioja/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Las Palmas",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9234-las-palmas/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "León",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9225-leon/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Lleida",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9226-lerida/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Lugo",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9227-lugo/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Madrid",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9228-madrid/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Málaga",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9229-malaga/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Melilla",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/11823-melilla/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Murcia",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9230-murcia/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Navarra",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9231-navarre/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Ourense",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9232-orense/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Palencia",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9233-palencia/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Pontevedra",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9235-pontevedra/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Salamanca",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9236-salamanca/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Santa Cruz de Tenerife",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9237-santa-cruz-de-tenerife/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Segovia",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9238-segovia/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Sevilla",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9239-seville/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Soria",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9240-soria/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Tarragona",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9241-tarragona/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Teruel",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9242-teruel/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Toledo",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9243-toledo/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Valencia",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9244-valencia/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Valladolid",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9245-valladolid/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Zamora",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9246-zamora/",
+  "estado": "pendiente",
+  "revisados": []
+ },
+ {
+  "prov": "Zaragoza",
+  "dir": "https://www.golfpass.com/travel-advisor/course-directory/9247-zaragoza/",
+  "estado": "pendiente",
+  "revisados": []
+ }
+]

@@ -3529,5 +3529,875 @@
 ],
 "quita": [],
 "nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-valderrama",
+"club": "Real Club Valderrama",
+"n": "Real Club Valderrama",
+"prov": "Cádiz",
+"url": "https://www.golfpass.com/travel-advisor/courses/23373",
+"rec": null,
+"par": [
+4,
+4,
+3,
+5,
+4,
+3,
+4,
+4,
+4,
+4,
+5,
+3,
+4,
+4,
+3,
+4,
+5,
+4
+],
+"si": [
+11,
+7,
+17,
+3,
+13,
+15,
+1,
+9,
+5,
+18,
+8,
+2,
+16,
+12,
+14,
+6,
+10,
+4
+],
+"barras": [
+{
+"b": "Profesionales",
+"sl": 147,
+"vc": 76.1,
+"par": 71,
+"m": 6392
+},
+{
+"b": "Campeonato",
+"sl": 142,
+"vc": 73.6,
+"par": 71,
+"m": 5921
+},
+{
+"b": "Ejecutivas",
+"sl": 136,
+"vc": 71.4,
+"par": 71,
+"m": 5520
+},
+{
+"b": "Profesionales · mujeres",
+"sl": 142,
+"vc": 76.3,
+"par": 71,
+"m": 5322
+},
+{
+"b": "Senior",
+"sl": 128,
+"vc": 68.3,
+"par": 71,
+"m": 5071
+},
+{
+"b": "Plata · mujeres",
+"sl": 133,
+"vc": 73.2,
+"par": 71,
+"m": 4874
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-sotogrande",
+"club": "Real Club de Golf Sotogrande",
+"n": "Real Club de Golf Sotogrande",
+"prov": "Cádiz",
+"url": "https://www.golfpass.com/travel-advisor/courses/23549",
+"rec": null,
+"par": [
+4,
+5,
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+4,
+5,
+3,
+5,
+4,
+4,
+3,
+4
+],
+"si": [
+7,
+1,
+17,
+13,
+11,
+3,
+5,
+15,
+9,
+4,
+18,
+2,
+14,
+10,
+6,
+12,
+16,
+8
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 142,
+"vc": 75.3,
+"par": 72,
+"m": 6492
+},
+{
+"b": "Blancas",
+"sl": 141,
+"vc": 73.7,
+"par": 72,
+"m": 6210
+},
+{
+"b": "Amarillas",
+"sl": 136,
+"vc": 69.4,
+"par": 72,
+"m": 5392
+},
+{
+"b": "Azules · mujeres",
+"sl": 140,
+"vc": 74.7,
+"par": 72,
+"m": 4922
+},
+{
+"b": "Rojas · mujeres",
+"sl": 136,
+"vc": 72.5,
+"par": 72,
+"m": 4591
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-moraleja-1",
+"club": "Real Club la Moraleja",
+"n": "Real Club La Moraleja",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23323",
+"rec": "Campo 1",
+"par": [
+4,
+3,
+4,
+3,
+4,
+5,
+4,
+4,
+5,
+4,
+4,
+5,
+4,
+4,
+3,
+4,
+3,
+5
+],
+"si": [
+7,
+3,
+13,
+11,
+17,
+15,
+5,
+1,
+9,
+2,
+14,
+6,
+4,
+18,
+16,
+12,
+10,
+8
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 140,
+"vc": 71.0,
+"par": 72,
+"m": 5867
+},
+{
+"b": "Azules · mujeres",
+"sl": 137,
+"vc": 72.9,
+"par": 72,
+"m": 5270
+},
+{
+"b": "Rojas · mujeres",
+"sl": 134,
+"vc": 71.4,
+"par": 72,
+"m": 4969
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-moraleja-2",
+"club": "Real Club la Moraleja",
+"n": "Real Club La Moraleja",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23324",
+"rec": "Campo 2",
+"par": [
+4,
+4,
+4,
+3,
+4,
+5,
+3,
+5,
+4,
+4,
+5,
+4,
+3,
+4,
+4,
+5,
+3,
+4
+],
+"si": [
+4,
+12,
+14,
+5,
+6,
+3,
+10,
+9,
+16,
+17,
+11,
+8,
+18,
+13,
+2,
+7,
+15,
+1
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 139,
+"vc": 72.0,
+"par": 72,
+"m": 6390
+},
+{
+"b": "Azules · mujeres",
+"sl": 131,
+"vc": 74.3,
+"par": 72,
+"m": 5450
+},
+{
+"b": "Rojas · mujeres",
+"sl": 129,
+"vc": 72.3,
+"par": 72,
+"m": 5149
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-moraleja-3",
+"club": "Real Club la Moraleja",
+"n": "Real Club La Moraleja",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/35198",
+"rec": "Campo 3",
+"par": [
+4,
+5,
+4,
+3,
+5,
+4,
+3,
+4,
+4,
+4,
+3,
+4,
+5,
+4,
+5,
+3,
+4,
+4
+],
+"si": [
+11,
+6,
+1,
+17,
+18,
+12,
+13,
+14,
+7,
+16,
+5,
+4,
+9,
+2,
+8,
+15,
+10,
+3
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 133,
+"vc": 75.6,
+"par": 72,
+"m": 6830
+},
+{
+"b": "Amarillas",
+"sl": 129,
+"vc": 70.6,
+"par": 72,
+"m": 5932
+},
+{
+"b": "Azules · mujeres",
+"sl": 132,
+"vc": 72.6,
+"par": 72,
+"m": 5241
+},
+{
+"b": "Rojas · mujeres",
+"sl": 126,
+"vc": 68.4,
+"par": 72,
+"m": 4635
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-moraleja-4",
+"club": "Real Club la Moraleja",
+"n": "Real Club La Moraleja",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/35199",
+"rec": "Campo 4",
+"par": [
+4,
+4,
+5,
+4,
+5,
+4,
+3,
+4,
+3,
+5,
+5,
+4,
+4,
+3,
+4,
+3,
+4,
+4
+],
+"si": [
+7,
+13,
+10,
+15,
+5,
+4,
+12,
+1,
+17,
+11,
+14,
+3,
+6,
+9,
+16,
+18,
+8,
+2
+],
+"barras": [
+{
+"b": "Negras",
+"sl": 136,
+"vc": 74.1,
+"par": 72,
+"m": 6487
+},
+{
+"b": "Blancas",
+"sl": 130,
+"vc": 72.1,
+"par": 72,
+"m": 6141
+},
+{
+"b": "Amarillas",
+"sl": 130,
+"vc": 69.3,
+"par": 72,
+"m": 5603
+},
+{
+"b": "Azules · mujeres",
+"sl": 130,
+"vc": 71.1,
+"par": 72,
+"m": 4982
+},
+{
+"b": "Rojas · mujeres",
+"sl": 121,
+"vc": 68.4,
+"par": 72,
+"m": 4507
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-puerta-hierro-abajo",
+"club": "Real Club de la Puerta de Hierro",
+"n": "Real Club Puerta de Hierro",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23551",
+"rec": "Campo de Abajo",
+"par": [
+3,
+4,
+4,
+4,
+5,
+3,
+4,
+5,
+4,
+4,
+5,
+4,
+3,
+5,
+4,
+4,
+3,
+4
+],
+"si": [
+11,
+5,
+7,
+13,
+1,
+15,
+9,
+17,
+3,
+2,
+16,
+6,
+12,
+8,
+18,
+14,
+10,
+4
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 136,
+"vc": 74.5,
+"par": 72,
+"m": 6504
+},
+{
+"b": "Amarillas",
+"sl": 136,
+"vc": 71.5,
+"par": 72,
+"m": 6003
+},
+{
+"b": "Azules",
+"sl": 126,
+"vc": 69.3,
+"par": 72,
+"m": 5528
+},
+{
+"b": "Rojas",
+"sl": 122,
+"vc": 67.3,
+"par": 72,
+"m": 5104
+},
+{
+"b": "Doradas · mujeres",
+"sl": 139,
+"vc": 75.3,
+"par": 72,
+"m": 5623
+},
+{
+"b": "Azules · mujeres",
+"sl": 138,
+"vc": 74.8,
+"par": 72,
+"m": 5528
+},
+{
+"b": "Rojas · mujeres",
+"sl": 131,
+"vc": 72.2,
+"par": 72,
+"m": 5104
+},
+{
+"b": "Rosas · mujeres",
+"sl": 129,
+"vc": 70.9,
+"par": 72,
+"m": 4865
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-puerta-hierro-arriba",
+"club": "Real Club de la Puerta de Hierro",
+"n": "Real Club Puerta de Hierro",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23552",
+"rec": "Campo de Arriba",
+"par": [
+3,
+5,
+4,
+4,
+5,
+3,
+4,
+4,
+4,
+4,
+3,
+4,
+4,
+4,
+5,
+4,
+3,
+5
+],
+"si": [
+9,
+3,
+5,
+7,
+13,
+15,
+11,
+17,
+1,
+6,
+10,
+2,
+8,
+4,
+18,
+12,
+16,
+14
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 138,
+"vc": 73.8,
+"par": 72,
+"m": 6402
+},
+{
+"b": "Amarillas",
+"sl": 135,
+"vc": 71.4,
+"par": 72,
+"m": 5956
+},
+{
+"b": "Azules",
+"sl": 121,
+"vc": 68.1,
+"par": 72,
+"m": 5341
+},
+{
+"b": "Rojas",
+"sl": 116,
+"vc": 66.4,
+"par": 72,
+"m": 5008
+},
+{
+"b": "Doradas · mujeres",
+"sl": 134,
+"vc": 74.8,
+"par": 72,
+"m": 5578
+},
+{
+"b": "Azules · mujeres",
+"sl": 128,
+"vc": 72.9,
+"par": 72,
+"m": 5341
+},
+{
+"b": "Rojas · mujeres",
+"sl": 127,
+"vc": 71.6,
+"par": 72,
+"m": 5008
+},
+{
+"b": "Rosas · mujeres",
+"sl": 121,
+"vc": 69.0,
+"par": 72,
+"m": 4565
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-club-campo-negro",
+"club": "Real Club de Campo Villa de Madrid",
+"n": "Club de Campo Villa de Madrid",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23251",
+"rec": "Recorrido Negro",
+"par": [
+4,
+4,
+3,
+5,
+4,
+4,
+5,
+4,
+3,
+4,
+3,
+4,
+4,
+5,
+4,
+4,
+3,
+4
+],
+"si": [
+7,
+5,
+15,
+3,
+11,
+1,
+13,
+9,
+17,
+8,
+10,
+2,
+6,
+4,
+14,
+16,
+18,
+12
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 144,
+"vc": 74.6,
+"par": 71,
+"m": 6412
+},
+{
+"b": "Amarillas",
+"sl": 140,
+"vc": 72.9,
+"par": 71,
+"m": 6053
+},
+{
+"b": "Azules · mujeres",
+"sl": 140,
+"vc": 75.4,
+"par": 71,
+"m": 5440
+},
+{
+"b": "Rojas · mujeres",
+"sl": 134,
+"vc": 73.5,
+"par": 71,
+"m": 5119
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-club-campo-amarillo",
+"club": "Real Club de Campo Villa de Madrid",
+"n": "Club de Campo Villa de Madrid",
+"prov": "Madrid",
+"url": "https://www.golfpass.com/travel-advisor/courses/23252",
+"rec": "Recorrido Amarillo",
+"par": [
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+4,
+3,
+4,
+4,
+4,
+5,
+4,
+3,
+5,
+4
+],
+"si": [
+4,
+12,
+2,
+14,
+6,
+16,
+18,
+8,
+10,
+13,
+7,
+15,
+9,
+5,
+1,
+17,
+11,
+3
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 136,
+"vc": 72.5,
+"par": 71,
+"m": 6015
+},
+{
+"b": "Amarillas",
+"sl": 133,
+"vc": 70.7,
+"par": 71,
+"m": 5670
+},
+{
+"b": "Azules · mujeres",
+"sl": 132,
+"vc": 73.0,
+"par": 71,
+"m": 5091
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 71.3,
+"par": 71,
+"m": 4831
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
 }
 ]

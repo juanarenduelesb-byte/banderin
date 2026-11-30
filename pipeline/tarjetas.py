@@ -55,6 +55,9 @@ def clubes():
 
 def main():
     holes, courses = {}, {}
+    if '--sin-osm' in sys.argv:  # solo vuelve a mezclar las tarjetas a mano con las de OSM ya guardadas
+        out = [o for o in json.load(open(OUT, encoding='utf-8'))['campos'] if o.get('src') == 'osm']
+        return guardar(out)
     for t in TILES:
         bb = f'({t[0]},{t[1]},{t[2]},{t[3]})'
         q = f'[out:json][timeout:80];(way["golf"="hole"]{bb};);out tags center;(way["leisure"="golf_course"]{bb};relation["leisure"="golf_course"]{bb};);out tags bb;'
@@ -131,6 +134,10 @@ def main():
             out.append(dict(id=f'osm{key[0][0]}{key[1]}' + (('-' + (norm(pref).replace(' ', '') or 'r')) if pref else ''),
                             club=best[0] if best else None, prov=prov, n=nombre, rec=recn,
                             lat=round(la, 4), lon=round(lo, 4), hoyos=n, par=par, si=si, src='osm'))
+    guardar(out)
+
+
+def guardar(out):
     # Tarjetas sacadas a mano de la web de cada club (con slope y VC de las barras): mandan sobre OpenStreetMap
     man_p = os.path.join(D, 'datos', 'tarjetas_club.json')
     man = json.load(open(man_p, encoding='utf-8')) if os.path.exists(man_p) else []
