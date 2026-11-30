@@ -70,8 +70,27 @@
  {
   "prov": "Asturias",
   "dir": "https://www.golfpass.com/travel-advisor/course-directory/9202-asturias/",
-  "estado": "pendiente",
-  "revisados": []
+  "estado": "hecha",
+  "revisados": [
+   "23269",
+   "23237",
+   "35943",
+   "23481",
+   "23238",
+   "23343",
+   "23312",
+   "23318",
+   "35987 descartado: 9 hoyos y barras de par 36 sin doblar; sin slope",
+   "36505 descartado: 9 hoyos y barras de par 35 sin doblar; sin slope",
+   "35955 descartado: 9 hoyos par 27 y barras de par 27 (no cuadra); barra (W) con par y metros cambiados",
+   "23325 descartado: 9 hoyos de par 37 y barras de par 73 (no cuadra)",
+   "23235 descartado: suma del par 73 y barras de par 72",
+   "35936 descartado: cerrado según GolfPass (2018); sin slope",
+   "35982 descartado: 9 hoyos y barras de par 33 sin doblar; valor de campo 119 (es el slope mal colocado)",
+   "23541 descartado: 19 pares en la tarjeta; barras sin slope",
+   "23378 descartado: 9 hoyos y barras de par 36 sin doblar; distancias en yardas",
+   "23379 descartado: par 3 (el club ya tiene el recorrido grande)"
+  ]
  },
  {
   "prov": "Ávila",

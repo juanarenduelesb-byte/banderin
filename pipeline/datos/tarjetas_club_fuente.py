@@ -266,3 +266,23 @@ R += [
   par=[4,3,4,5,4,3,4,4,5,5,4,3,4,3,4,4,4,4],si=[13,11,1,5,7,17,9,15,3,8,4,16,10,18,2,14,6,12],
   tees=[('White',71,5693,None,None),('Gold',71,5329,None,None),('Red (W)',71,4882,None,None)]),
 ]
+R += [
+ dict(id='m-deva-pitch-putt',club='Deva Golf Pitch & Putt',n='Deva Golf Pitch & Putt',prov='Asturias',url=GP+'35943',
+  par=[3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3],si=[13,15,7,17,11,5,9,3,1,6,16,10,4,2,14,18,12,8],
+  tees=[('Green',54,1361,50.1,62),('Green (W)',54,1361,51.4,69)]),
+ dict(id='m-la-rasa-de-berbes',club='Club de Golf la Rasa de Berbes',n='La Rasa de Berbes Golf',prov='Asturias',url=GP+'23481',
+  par=[4,4,4,3,4,5,3,4,5,4,4,4,3,4,4,4,4,4],si=[13,3,5,9,15,7,17,11,1,14,18,6,16,8,2,4,12,10],
+  tees=[('Gold',71,5518,70.1,131),('Red (W)',71,4751,71.1,123)]),
+ dict(id='m-las-caldas',club='Campo Municipal Golf las Caldas',n='Golf Municipal Las Caldas',prov='Asturias',url=GP+'23238',
+  par=[4,3,5,4,4,4,3,4,4,4,5,3,5,4,4,4,3,4],si=[13,17,1,3,11,5,15,7,9,6,14,12,2,18,4,8,16,10],
+  tees=[('White',71,5678,66.7,123),('Gold',71,5308,65.2,116),('Red',71,4512,63.3,108)]),
+ dict(id='m-madera-iii',club='Club de Golf Madera Iii',n='Madera III Golf (El Tragamón)',prov='Asturias',url=GP+'23343',
+  par=[3,4,4,4,4,5,3,4,3],si=[15,3,7,11,13,1,9,5,17],
+  tees=[('Gold',68,5184,68.7,124),('Gold (W)',68,5184,73.8,133),('Red (W)',68,4468,69.4,119),('Red',68,4468,64.5,120)]),
+ dict(id='m-la-barganiza',club='Real Club de Golf La Barganiza',n='Real Club de Golf La Barganiza',prov='Asturias',url=GP+'23312',
+  par=[3,4,4,4,5,3,5,3,4,4,4,3,4,4,4,3,5,4],si=[9,1,7,5,13,15,11,17,3,2,8,16,12,4,10,18,6,14],
+  tees=[('White',70,5607,70.7,138),('Yellow',70,5485,70.0,137),('Blue',70,5095,68.5,131),('Blue (W)',70,5095,73.0,129),('Red',70,4721,65.1,116),('Red (W)',70,4721,70.7,128)]),
+ dict(id='m-la-fresneda',club='La Fresneda Golf Club',n='La Fresneda Golf',prov='Asturias',url=GP+'23318',
+  par=[3,4,3,5,4,4,4,3,4],si=[2,6,5,1,3,7,9,8,4],
+  tees=[('Gold',68,4694,64.6,119),('Red (W)',68,4190,66.3,109)]),
+]
