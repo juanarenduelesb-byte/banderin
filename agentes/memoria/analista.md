@@ -5,3 +5,6 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 ## Lecciones
 
 - 2026-11-27 · Varios suscriptores de D1 son pruebas de Juan (mismo perfil, mismos seguimientos): cuéntalos aparte en el informe · conteo del 27/11
+- 2026-11-30 · Pruebas de Juan = las 3 con perfil idéntico y mismos seguimientos (ids b26f…, bdf8…, 2b99…); quedan 4 activos reales · conteo del 30/11
+- 2026-11-30 · Si «torneos» baja mucho, mira el reparto por mes de `s` antes de sospechar de la fuente: a fin de mes caen los ya jugados · W49
+- 2026-11-30 · El cron de Métricas (06:05 UTC) puede no haber corrido a las 07:16: calcula tú los datos con las mismas consultas y di la hora · W49
