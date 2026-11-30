@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b4f9b65c7f29d6acb68b@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Texas Scramble Champion Of Champions -105840
-LOCATION:Club de Golf de Bonalba\, Mutxamel\, Alicante
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 28 d
- e octubre\, cierra el 27 de noviembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/69b045e4d9295ef7aae544f1/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/69b045e4d9295ef7aae544f1/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:40d8b73d7f5ca4445ea1@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Liga Senior de Bonalba 2026 (Diciembre)
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6a26683d64a97bd26d354c5d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:20e738fb56c2f1eeac30@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final Liga Damas de Bonalba 2026 (Diciembre)

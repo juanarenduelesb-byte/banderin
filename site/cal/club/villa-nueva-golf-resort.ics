@@ -10,53 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:91a6b62053794b847a0e@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:4 J. Circuito Vng 2026. Categoria Bronce (26\,1 - 36)
-LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
-DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
- e el 29 de octubre\, cierra el 27 de noviembre.\nPrecio: Gratis.\nFicha of
- icial: https://www.nextcaddy.com/tour/75491\nConfirma fechas y condiciones
-  en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75491
-END:VEVENT
-BEGIN:VEVENT
-UID:08e988f366fa736f0145@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:4 J. Circuito Vng 2026. Categoria Oro (0 - 14)
-LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
-DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
- e el 29 de octubre\, cierra el 27 de noviembre.\nPrecio: Gratis.\nFicha of
- icial: https://www.nextcaddy.com/tour/75489\nConfirma fechas y condiciones
-  en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75489
-END:VEVENT
-BEGIN:VEVENT
-UID:97bec0f15721a1c0e2fc@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:4 J. Circuito Vng 2026. Categoria Plata (14\,1 - 26)
-LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
-DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
- e el 29 de octubre\, cierra el 27 de noviembre.\nPrecio: Gratis.\nFicha of
- icial: https://www.nextcaddy.com/tour/75490\nConfirma fechas y condiciones
-  en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75490
-END:VEVENT
-BEGIN:VEVENT
 UID:186b707436130a251927@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Vobs Competition

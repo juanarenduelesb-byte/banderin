@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:29f09c728b9f4b56d622@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:6ª Jornada Domingo Liga Interna Golf Otoño 2026-2027
-LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
-DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
- tps://www.nextcaddy.com/tour/75651\nConfirma fechas y condiciones en la we
- b del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75651
-END:VEVENT
-BEGIN:VEVENT
 UID:ebf21e9dba90ee9aa708@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:6ª Jornada Lunes Liga Interna Golf Otoño 2026-2027
@@ -39,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75653
 END:VEVENT
 BEGIN:VEVENT
 UID:93cef649a945b85f7b37@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo Fin de Escuela Golf Otoño 26-27

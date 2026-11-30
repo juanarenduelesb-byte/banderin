@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d0f8b67cd25ea513206f@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Sunday Competition
-LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b06d6ea2638d2328734564b/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b06d6ea2638d2328734564b/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:5d6c502fb92f5dfed835@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Thursday Competition

@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:42f02b4988859420a334@banderin.es
+DTSTAMP:20261130T015429Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Campeonato de Dobles Profesionales de la Comunitat Valenciana
+LOCATION:Campo de Golf Oliva-Nova\, Oliva\, Valencia
+DESCRIPTION:Profesional - Fourball - Parejas\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b09394597848ac1da09929c/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b09394597848ac1da09929c/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:7981621e0d004024ee51@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Navidad
@@ -26,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc37c4669bd90e39022a72/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:198995c57616a3a64775@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Oliva Nova Stableford

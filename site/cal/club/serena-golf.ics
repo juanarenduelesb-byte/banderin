@@ -10,36 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:86e0d43ba05c16dc7d14@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Celts' Club Championship 29/11/26
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b07e73fa705699f01accaba/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b07e73fa705699f01accaba/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:74dc78e2a4ee7d91e900@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Torneo Emboscaos 29/11
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b0a95dc8c7ce25ee6704be6/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0a95dc8c7ce25ee6704be6/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:b9e1e4e53d1fc75f29fa@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Sjgs Monday
@@ -53,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0a824c0a7cb5ba753cbde4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3b3129ef93f8e4013e@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Torneo Escuela 18/12/26

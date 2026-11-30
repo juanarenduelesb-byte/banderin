@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2bf87257404d192cb876@banderin.es
-DTSTAMP:20261129T211332Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:secret pairs ind. stableford
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 27
-  de noviembre\, cierra el 27 de noviembre.\nPrecio: Gratis.\nFicha oficial
- : https://www.nextcaddy.com/tour/75665\nConfirma fechas y condiciones en l
- a web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75665
-END:VEVENT
-BEGIN:VEVENT
 UID:464043f6b78c305c92f8@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Monday Club
@@ -41,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75711
 END:VEVENT
 BEGIN:VEVENT
 UID:606f90fb5b1aec8f479e@banderin.es
-DTSTAMP:20261129T211332Z
+DTSTAMP:20261130T015429Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Tuesday Ladies
