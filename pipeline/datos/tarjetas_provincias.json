@@ -2,8 +2,14 @@
  {
   "prov": "Álava",
   "dir": "https://www.golfpass.com/travel-advisor/course-directory/9198-alava/",
-  "estado": "pendiente",
-  "revisados": []
+  "estado": "hecha",
+  "revisados": [
+   "23466",
+   "23333",
+   "23586",
+   "35991",
+   "23467 descartado: cerrado según GolfPass (9 hoyos Lagran, sin slope)"
+  ]
  },
  {
   "prov": "Albacete",

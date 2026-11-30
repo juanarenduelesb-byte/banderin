@@ -4399,5 +4399,300 @@
 ],
 "quita": [],
 "nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-izki",
+"club": "Izki Golf",
+"n": "Izki Golf",
+"prov": "Álava",
+"url": "https://www.golfpass.com/travel-advisor/courses/23466",
+"rec": null,
+"par": [
+4,
+4,
+5,
+4,
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+5,
+4,
+3,
+4,
+4,
+3,
+5
+],
+"si": [
+10,
+4,
+16,
+2,
+14,
+18,
+6,
+8,
+12,
+7,
+17,
+11,
+3,
+15,
+9,
+1,
+13,
+5
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 141,
+"vc": 75.2,
+"par": 72,
+"m": 6516
+},
+{
+"b": "Blancas · mujeres",
+"sl": 149,
+"vc": 81.5,
+"par": 72,
+"m": 6516
+},
+{
+"b": "Amarillas",
+"sl": 137,
+"vc": 73.1,
+"par": 72,
+"m": 6096
+},
+{
+"b": "Amarillas · mujeres",
+"sl": 142,
+"vc": 79.1,
+"par": 72,
+"m": 6096
+},
+{
+"b": "Azules",
+"sl": 128,
+"vc": 68.3,
+"par": 72,
+"m": 5199
+},
+{
+"b": "Azules · mujeres",
+"sl": 134,
+"vc": 73.4,
+"par": 72,
+"m": 5199
+},
+{
+"b": "Rojas",
+"sl": 126,
+"vc": 67.5,
+"par": 72,
+"m": 5033
+},
+{
+"b": "Rojas · mujeres",
+"sl": 132,
+"vc": 72.4,
+"par": 72,
+"m": 5033
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-larrabea",
+"club": "Club de Golf Larrabea",
+"n": "Larrabea Golf Club",
+"prov": "Álava",
+"url": "https://www.golfpass.com/travel-advisor/courses/23333",
+"rec": null,
+"par": [
+4,
+4,
+3,
+5,
+3,
+5,
+4,
+4,
+4,
+4,
+4,
+3,
+4,
+5,
+3,
+4,
+5,
+4
+],
+"si": [
+3,
+7,
+11,
+1,
+15,
+5,
+17,
+13,
+9,
+4,
+6,
+18,
+14,
+12,
+16,
+8,
+2,
+10
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 145,
+"vc": 72.8,
+"par": 72,
+"m": 6177
+},
+{
+"b": "Amarillas",
+"sl": 143,
+"vc": 71.9,
+"par": 72,
+"m": 5978
+},
+{
+"b": "Azules · mujeres",
+"sl": 135,
+"vc": 73.7,
+"par": 72,
+"m": 5295
+},
+{
+"b": "Rojas · mujeres",
+"sl": 130,
+"vc": 71.6,
+"par": 72,
+"m": 4972
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-zuia",
+"club": "Zuia Club de Golf",
+"n": "Zuia Golf Club",
+"prov": "Álava",
+"url": "https://www.golfpass.com/travel-advisor/courses/23586",
+"rec": null,
+"par": [
+3,
+4,
+4,
+4,
+3,
+5,
+4,
+4,
+4
+],
+"si": [
+17,
+3,
+15,
+7,
+13,
+1,
+9,
+11,
+5
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 140,
+"vc": 70.6,
+"par": 70,
+"m": 5606
+},
+{
+"b": "Rojas · mujeres",
+"sl": 129,
+"vc": 71.2,
+"par": 70,
+"m": 4806
+},
+{
+"b": "Rojas",
+"sl": 127,
+"vc": 66.2,
+"par": 70,
+"m": 4806
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-jundiz",
+"club": "Golf Jundiz",
+"n": "Golf Jundiz",
+"prov": "Álava",
+"url": "https://www.golfpass.com/travel-advisor/courses/35991",
+"rec": null,
+"par": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"si": [
+13,
+15,
+1,
+9,
+17,
+5,
+11,
+7,
+3
+],
+"barras": [
+{
+"b": "Amarillas",
+"sl": 87,
+"vc": 52.6,
+"par": 54
+},
+{
+"b": "Rojas · mujeres",
+"sl": 89,
+"vc": 53.8,
+"par": 54
+},
+{
+"b": "Rojas",
+"sl": 86,
+"vc": 52.2,
+"par": 54
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
 }
 ]
