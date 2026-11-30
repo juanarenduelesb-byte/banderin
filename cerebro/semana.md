@@ -1,124 +1,100 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 28 nov y domingo 29 nov hay 88 torneos en juego; en los próximos 14 días, 369; en total en la web, 952. Comunidad con más torneos este finde: Andalucía (23).**
+**Resumen: el fin de semana del sábado 5 dic y domingo 6 dic hay 65 torneos en juego; en los próximos 14 días, 347; en total en la web, 1018. Comunidad con más torneos este finde: Andalucía (23).**
 
-Generado el domingo 29 nov de 2026 con los datos de la web (actualizados el 2026-11-29). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el lunes 30 nov de 2026 con los datos de la web (actualizados el 2026-11-30). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
-## Fin de semana del sábado 28 nov y domingo 29 nov
+## Fin de semana del sábado 5 dic y domingo 6 dic
 
-- 88 torneos en juego. En los próximos 14 días: 369. En total en la web: 952.
-- Por comunidad: Andalucía 23, Cataluña 12, Galicia 12, Región de Murcia 10, Comunitat Valenciana 8, Comunidad de Madrid 7, Castilla y León 5, Illes Balears 4, País Vasco 2, Castilla-La Mancha 2, Canarias 1, Extremadura 1, La Rioja 1.
-- Provincias con más torneos: Málaga 10, Murcia 10, Girona 8, Alicante 7, Madrid 7, Cádiz 7, Pontevedra 6, Almería 4.
-- Por tipo: Social de club 55, Juvenil 21, Circuito comercial 6, Profesional 3, Senior 1, Clubes y equipos 1.
+- 65 torneos en juego. En los próximos 14 días: 347. En total en la web: 1018.
+- Por comunidad: Andalucía 23, Comunitat Valenciana 9, Cataluña 7, Illes Balears 6, Galicia 6, Principado de Asturias 4, Región de Murcia 3, Comunidad de Madrid 3, La Rioja 2, Castilla y León 1, Canarias 1.
+- Provincias con más torneos: Almería 7, Alicante 7, Illes Balears 6, Málaga 6, Girona 6, Cádiz 4, Asturias 4, A Coruña 4.
+- Por tipo: Social de club 49, Juvenil 5, Absoluto 4, Circuito comercial 3, Benéfico 3, Senior 1.
 
 ## Torneos del fin de semana por comunidad
 
 ### Andalucía
-- jueves 26 nov: Andalucía Costa del Sol Open de España 2026 (La Cala Resort, Málaga) · Profesional · Medal Play
-- sábado 28 nov: Final Matchplay Parejas 2026 (Villa Padierna Golf Club, Málaga) · Social de club · Fourball
-- sábado 28 nov: Ryder Raufer Cup Aguilon By Reale Galpe Seguros Singles Individuales (Aguilon Golf, Almería) · Social de club · Fourball
-- domingo 29 nov: 11ª Jornada Camaleón Golf 26/27 (Isla Canela Old Course, Huelva) · Social de club · Stableford
-- domingo 29 nov: 11º Torneo Ranking Individual Cancelada Golf (La Hacienda Links Golf Resort, Cádiz) · Social de club · Stableford
-- domingo 29 nov: 1º torneo III Liga CMS y Ventanas Kömmerling (Antequera Golf, Málaga) · Social de club · Stableford
-- domingo 29 nov: 4 J. Circuito Vng 2026. Categoria Bronce (26,1 - 36) (Villa Nueva Golf Resort, Cádiz) · Circuito comercial · Stableford
-- domingo 29 nov: 4 J. Circuito Vng 2026. Categoria Oro (0 - 14) (Villa Nueva Golf Resort, Cádiz) · Circuito comercial · Medal Play
-- domingo 29 nov: 4 J. Circuito Vng 2026. Categoria Plata (14,1 - 26) (Villa Nueva Golf Resort, Cádiz) · Circuito comercial · Stableford
-- domingo 29 nov: 6ª Jornada Domingo Liga Interna Golf Otoño 2026-2027 (Escuela Pública la Cartuja, Sevilla) · Circuito comercial · Stableford
-- domingo 29 nov: Alamo Golf Society Team Championship Final Sponsored by Home Space. (Desert Springs Golf Club, Almería) · Social de club · Fourball
-- domingo 29 nov: Fourball Final Mp Parejas 2026 (Villa Padierna Golf Club, Málaga) · Social de club · Fourball
+- sábado 5 dic: 8ª Prueba Ranking Social Amigos de Sphg (Sancti Petri Hills Golf, Cádiz) · Social de club · Stableford
+- sábado 5 dic: Benefico Santa Barbara - Hermandad Amargura (Club de Golf la Cañada, Cádiz) · Benéfico · Stableford
+- sábado 5 dic: Campeonato Medal Almeria (Club de Golf Playa Serena, Almería) · Social de club · Medal Play
+- sábado 5 dic: Competicion Semanal 05/12 (Lauro Golf, Málaga) · Social de club · Stableford
+- sábado 5 dic: Copa Guadalhorce Final (Real Guadalhorce Club de Golf, Málaga) · Social de club · Medal Play
+- sábado 5 dic: Final Circuito Benjamín (Alborán Golf, Almería) · Juvenil · Medal Play
+- sábado 5 dic: Final Circuito Juvenil (Alborán Golf, Almería) · Juvenil · Medal Play
+- sábado 5 dic: Final Circuito Senior (Club de Golf Bellavista, Huelva) · Senior · Stableford
+- sábado 5 dic: III Torneo Sabores Almanzora 2026 (Desert Springs Golf Club, Almería) · Social de club · Stableford
+- sábado 5 dic: Ladies Ranking December Sponsored By Abbeygate (Members) (The San Roque Club, Cádiz) · Social de club · Stableford
+- sábado 5 dic: Men Ranking December Sponsored By Abbeygate (Members) (The San Roque Club, Cádiz) · Social de club · Stableford
+- sábado 5 dic: Torneo Benefico Anoreta Golf (Club Deportivo Añoreta Golf, Málaga) · Benéfico · Stableford
 - … y 11 más.
 
-### Cataluña
-- sábado 28 nov: Campionat de Catalunya Interclubs Absolut 2026 (Golf Club Peralada, Girona) · Clubes y equipos · Medal Play
-- sábado 28 nov: Campionat de Catalunya Interclubs Sènior 2026 (Camiral, Girona) · Senior · Greensome
-- sábado 28 nov: Final Junior & Baby Cup - Baby (Emporda Golf Club, Girona) · Juvenil · Medal Play
-- sábado 28 nov: Final Junior & Baby Cup Promeses (Emporda Golf Club, Girona) · Juvenil · Medal Play
-- sábado 28 nov: Final Junior & Baby Cup Stroke Play (Emporda Golf Club, Girona) · Juvenil · Medal Play
-- sábado 28 nov: Final del Circuit GalaxyGolf 2026 HILLS&LAKES (Infinitum Golf, Tarragona) · Social de club · Stableford
-- sábado 28 nov: Paral·lel - Baby Stroke Play Rm (Emporda Golf Club, Girona) · Social de club · Medal Play
-- sábado 28 nov: Paral·lel - Stroke Play Rm (Emporda Golf Club, Girona) · Social de club · Medal Play
-- domingo 29 nov: Final del Circuit GalaxyGolf 2026 LAKES (Infinitum Golf, Tarragona) · Social de club · Stableford
-- domingo 29 nov: Orden de Merito 2026 (Only Members) - Cancelado (Camiral, Girona) · Social de club · Stableford
-- domingo 29 nov: Torneo Infantil 4 Hoyos (Gaudí Golf Club, Tarragona) · Juvenil · Stableford
-- domingo 29 nov: Torneo Infantil 9 Hoyos (Gaudí Golf Club, Tarragona) · Juvenil · Stableford
-
-### Galicia
-- domingo 29 nov: 10ª Jornada Race To Barbanza (2ª Vuelta) (C.D. Barbanza Pitch And Putt, A Coruña) · Social de club · Stableford
-- domingo 29 nov: 2p XI Liga de Dobles (Club de Golf Lugo S.a., Lugo) · Social de club · Scramble
-- domingo 29 nov: 4ª Prueba IV Liga Juvenil Igualdebuenas (Real Montealegre Club de Golf, Ourense) · Juvenil · Medal Play
-- domingo 29 nov: 4ª Prueba Liga Juvenil 5 Hoyos (Real Montealegre Club de Golf, Ourense) · Juvenil · Medal Play
-- domingo 29 nov: 4ª Prueba Liga Juvenil Pich&Putt (Real Montealegre Club de Golf, Ourense) · Juvenil · Medal Play
-- domingo 29 nov: Circuito Barbanza Arousa. 3ª prueba. Boiro (C.D. Barbanza Pitch And Putt, A Coruña) · Circuito comercial · Stableford
-- domingo 29 nov: Liga Infantil 18 Hoyos (Club de Golf Ria de Vigo, Pontevedra) · Juvenil · Stableford
-- domingo 29 nov: Liga Infantil 5 Hoyos (Club de Golf Ria de Vigo, Pontevedra) · Juvenil · Stableford
-- domingo 29 nov: Liga Infantil 9 Hoyos (Club de Golf Ria de Vigo, Pontevedra) · Juvenil · Stableford
-- domingo 29 nov: Otoño Padres & Hijos 18 (Real Aero Club de Vigo, Pontevedra) · Social de club · Greensome
-- domingo 29 nov: Otoño Padres & Hijos 5 (Real Aero Club de Vigo, Pontevedra) · Social de club · Foursome
-- domingo 29 nov: Otoño Padres & Hijos 9 (Real Aero Club de Vigo, Pontevedra) · Social de club · Greensome
-
-### Región de Murcia
-- viernes 27 nov: Gran Final Santa Elena Golf PGA de España (Santa Elena Golf Club, Murcia) · Profesional · Medal Play
-- domingo 29 nov: Celts' Club Championship 29/11/26 (Serena Golf, Murcia) · Social de club · Stableford
-- domingo 29 nov: Mensual Juvenil - 9 Hoyos Stableford (New Sierra Golf, Murcia) · Juvenil · Stableford
-- domingo 29 nov: Mensual Juvenil - Benjamines Medal (New Sierra Golf, Murcia) · Juvenil · Medal Play
-- domingo 29 nov: Mensual Juvenil - New Sierra Golf (New Sierra Golf, Murcia) · Juvenil · Medal Play
-- domingo 29 nov: Mensual Juvenil - New Sierra Golf (New Sierra Golf, Murcia) · Juvenil · Medal Play
-- domingo 29 nov: Mensual Juvenil - Ns Golf Course Stableford 18 (New Sierra Golf, Murcia) · Juvenil · Stableford
-- domingo 29 nov: Rglmc Monthly Competition - 29.11.2026 North Course (Real la Manga Club, Murcia) · Social de club · Stableford
-- domingo 29 nov: Santa Elena - PGA tournament (Santa Elena Golf Club, Murcia) · Profesional · Stableford
-- domingo 29 nov: Torneo Emboscaos 29/11 (Serena Golf, Murcia) · Social de club · Stableford
-
 ### Comunitat Valenciana
-- viernes 27 nov: XXX Campeonato Absoluto de la Comunitat Valenciana (Club de Golf Font del Llop, Alicante) · Social de club · Medal Play
-- sábado 28 nov: Torneo Final Luns Golf 2026 (1º día) (La Sella Golf (Campo), Alicante) · Social de club · Stableford
-- domingo 29 nov: Golf Holanda 18 Hoyos (Vistabella Golf Club, Alicante) · Social de club · Stableford
-- domingo 29 nov: Golf Holanda 9 Hoyos (Vistabella Golf Club, Alicante) · Social de club · Stableford
-- domingo 29 nov: Sunday Competition (Campo de Golf Villamartin, Alicante) · Social de club · Stableford
-- domingo 29 nov: Texas Scramble Champion Of Champions -105840 (Club de Golf de Bonalba, Alicante) · Social de club · Scramble
-- domingo 29 nov: Torneo Iniciación - 5ªcategoría (Panoramica Golf, Sports & Resort, Castellón) · Social de club · Stableford
-- domingo 29 nov: XVI Orden de Mérito Bigastro (Vistabella Golf Club, Alicante) · Social de club · Stableford
+- sábado 5 dic: 17º Torneo Solidario de Navidad Rotary Club (Golf And Country Club la Marquesa, Alicante) · Benéfico · Stableford
+- sábado 5 dic: Golf Spain (Meliá Villaitana Golf, Alicante) · Social de club · Stableford
+- sábado 5 dic: The 12 - Round 12 - Las Colinas - 106397 (Las Colinas Golf & Country Club, Alicante) · Social de club · Stableford
+- sábado 5 dic: Torneo Infantil 9 Hoyos (Golf And Country Club la Marquesa, Alicante) · Juvenil · Stableford
+- sábado 5 dic: Torneo Om Individual (Panoramica Golf, Sports & Resort, Castellón) · Social de club · Stableford
+- domingo 6 dic: Cto 5ª Cat Masculino (Campo de Golf Parador El Saler, Valencia) · Absoluto · Sin indicar
+- domingo 6 dic: Golf Holanda 9 Hoyos (Vistabella Golf Club, Alicante) · Social de club · Stableford
+- domingo 6 dic: Las Colinas Trophy - V Edición (Las Colinas Golf & Country Club, Alicante) · Social de club · Stableford
+- domingo 6 dic: Torneo Navidad Vistabella Golf (Vistabella Golf Club, Alicante) · Social de club · Fourball
 
-### Comunidad de Madrid
-- domingo 29 nov: Copa 2 Escuelas (El Encin Golf, Madrid) · Juvenil · Stableford
-- domingo 29 nov: IX Torneo RKN 2026 1ª a 5ª Categoría - Turno Mañana 10:00 - Turno Tarde 12:30 (Escuela de la Real Federación de Golf de Madrid, Madrid) · Social de club · Medal Play
-- domingo 29 nov: Torneo Mixto de Golf Adaptado (Ciudad Deportiva Juan Antonio Samaranch, Madrid) · Adaptado · Stableford
-- domingo 29 nov: Torneo Simpatizantes (Real Club de Golf las Rozas de Madrid, Madrid) · Social de club · Stableford
-- domingo 29 nov: Torneo Social Individual (Club de Golf Aranjuez, Madrid) · Social de club · Stableford
-- domingo 29 nov: Torneo de Abonados Encín Golf (El Encin Golf, Madrid) · Social de club · Stableford
-- domingo 29 nov: Tres Cantos Vs Golfdegolfos (Golf Santander S.a., Madrid) · Social de club · Stableford
-
-### Castilla y León
-- sábado 28 nov: II Ryder Club de Campo la Galera (Club de Campo la Galera, Valladolid) · Social de club · Foursome
-- sábado 28 nov: Ryder Aldeamayor 2026 (Aldeamayor Club de Golf, Valladolid) · Social de club · Foursome
-- domingo 29 nov: LIGA INFANTIL 18 hoyos -1ª jornada (Club de Golf Entrepinos, Valladolid) · Juvenil · Stableford
-- domingo 29 nov: LIGA INFANTIL 9 hoyos 1ª jornada (Club de Golf Entrepinos, Valladolid) · Juvenil · Stableford
-- domingo 29 nov: Ranking 9 Hoyos (Club de Golf Zamora Valderrey, Zamora) · Social de club · Stableford
+### Cataluña
+- sábado 5 dic: Golf Party (Camiral, Girona) · Social de club · Stableford
+- sábado 5 dic: Lliga Mid & High at Gaudí Golf (Gaudí Golf Club, Tarragona) · Social de club · Stableford
+- sábado 5 dic: Ryder Cup Individual (Club de Golf D'Aro, Girona) · Social de club · Medal Play
+- sábado 5 dic: Ryder Parelles (Club de Golf D'Aro, Girona) · Social de club · Fourball
+- sábado 5 dic: Social Nadal 9h (Emporda Golf Club, Girona) · Social de club · Greensome
+- sábado 5 dic: Social de Nadal (Emporda Golf Club, Girona) · Social de club · Greensome
+- sábado 5 dic: Torneig de Nadal (Serres de Pals Golf & Sport Club, Girona) · Social de club · Fourball
 
 ### Illes Balears
-- domingo 29 nov: Sunday Funday (Club de Golf Capdepera, Illes Balears) · Social de club · Stableford
-- domingo 29 nov: Torneo 31 Aniversario (Club Esportiu Pula Golf, Illes Balears) · Social de club · Scramble
-- domingo 29 nov: VI Sheraton Mallorca Golf Tournament - 29th Nov. 2026 - Golf Son Vida (Son Vida Club de Golf, Illes Balears) · Circuito comercial · Stableford
-- domingo 29 nov: VIII Prueba Liga Social 2026 (Son Antem Golf Mallorca, Illes Balears) · Social de club · Stableford
+- viernes 4 dic: Copa de Baleares Masculina 2026 (Club de Golf Son Antem, Illes Balears) · Absoluto · Medal Play
+- sábado 5 dic: Final Golfos 2026 (Club de Golf Son Gual, Illes Balears) · Social de club · Medal Play
+- sábado 5 dic: IV Torneo Bodegas J.L. Ferrer (Club Esportiu Pula Golf, Illes Balears) · Social de club · Fourball
+- sábado 5 dic: Liga Social 2026 Final "El Caire Espai Cuina" (Son Muntaner Golf, Illes Balears) · Social de club · Stableford
+- sábado 5 dic: Torneo de Navidad (Golf Son Termens S.a, Illes Balears) · Social de club · Stableford
+- domingo 6 dic: Sunday Funday (Club de Golf Capdepera, Illes Balears) · Social de club · Stableford
 
-### País Vasco
-- domingo 29 nov: Premio Infantil Escuela 9 Hoyos (Real Nuevo Club S.sebastian Basozabal, Gipuzkoa) · Juvenil · Medal Play
-- domingo 29 nov: Premio Infantil Escuela 9 Hoyos (Real Nuevo Club S.sebastian Basozabal, Gipuzkoa) · Juvenil · Medal Play
+### Galicia
+- sábado 5 dic: 3ª Prueba Liga de Parejas Campomar 20/27 (Club Campomar, A Coruña) · Social de club · Fourball
+- sábado 5 dic: Asanog (Real Aero Club de Vigo, Pontevedra) · Social de club · Stableford
+- sábado 5 dic: Homenaje Sechu M.C (Club de Golf Ria de Vigo, Pontevedra) · Social de club · Stableford
+- sábado 5 dic: XVIII Torneo de Golf Opticalia - Casa de los Lentes (Real Aero Club de Santiago, A Coruña) · Social de club · Stableford
+- domingo 6 dic: 11ª Jornada Race To Barbanza (2ª Vuelta) (C.D. Barbanza Pitch And Putt, A Coruña) · Social de club · Stableford
+- domingo 6 dic: XI Torneo de Navidad Concello de Boiro (C.D. Barbanza Pitch And Putt, A Coruña) · Social de club · Stableford
 
-### Castilla-La Mancha
-- domingo 29 nov: Liga 9 Hoyos Cccgolf 8810. Jornada II (Cabanillas Casa de Campo Golf, Guadalajara) · Social de club · Stableford
-- domingo 29 nov: Torneo Domingo 29 (Campo de Golf Layos, Toledo) · Social de club · Stableford
+### Principado de Asturias
+- sábado 5 dic: III Trofeo Copa Presidente. (O.m.) (Club de Golf la Rasa de Berbes, Asturias) · Social de club · Medal Play
+- sábado 5 dic: IX Memorial Celia Barquín Arozamena - Copa Principado de Asturias Femenina (Real Club de Golf La Barganiza, Asturias) · Absoluto · Medal Play
+- sábado 5 dic: VI Liguilla Apartamentos la Necora J 2 (Club de Golf Luarca, Asturias) · Social de club · Stableford
+- domingo 6 dic: Torneo Puente de la Constitución (Club de Golf Cierro Grande, Asturias) · Social de club · Sin indicar
 
-### Canarias
-- domingo 29 nov: San Andres (Buenavista Golf, Santa Cruz de Tenerife) · Social de club · Stableford
+### Región de Murcia
+- viernes 4 dic: 22º Open La Manga (Real Golf La Manga Club, Murcia) · Circuito comercial · Sin indicar
+- sábado 5 dic: Medal (El Valle Golf, Murcia) · Social de club · Medal Play
+- domingo 6 dic: Alamo Golf Society (Santa Elena Golf Club, Murcia) · Social de club · Stableford
 
-### Extremadura
-- domingo 29 nov: Torneo "Joyeria Cuevas Moreno" (Golf Guadiana, Badajoz) · Social de club · Medal Play
+### Comunidad de Madrid
+- sábado 5 dic: Torneo de Navidad Olivar (Club de Golf Olivar de la Hinojosa, Madrid) · Social de club · Stableford
+- domingo 6 dic: Campeonato Social 06-12-26 (Real Club de Golf las Rozas de Madrid, Madrid) · Social de club · Stableford
+- domingo 6 dic: Torneo Roll & Golf (Club de Golf Aranjuez, Madrid) · Social de club · Stableford
 
 ### La Rioja
-- domingo 29 nov: Copa Piquillo & Crianza - Jornada 1 (Rioja Alta Golf Club, La Rioja) · Social de club · Stableford
+- sábado 5 dic: Torneo Cesta de Navidad (2026) (Rioja Alta Golf Club, La Rioja) · Social de club · Stableford
+- domingo 6 dic: Copa Piquillo & Crianza - Jornada 2 (Rioja Alta Golf Club, La Rioja) · Social de club · Stableford
+
+### Castilla y León
+- sábado 5 dic: IV Copa Valmuza (La Valmuza Golf, Salamanca) · Social de club · Medal Play
+
+### Canarias
+- sábado 5 dic: IX Puntuable Ranking las Palmeras Golf 2026 (Las Palmeras Golf Club, Las Palmas) · Absoluto · Stableford
 
 ## Cambios recientes
 
+- Retirado: Trofeo Primer Aniversario (Cabanillas Casa de Campo Golf)
+- Retirado: Otoño Padres & Hijos 5 (Real Aero Club de Vigo)
+- Retirado: Stableford (El Valle Golf)
 - Retirado: II Ryder Club de Campo la Galera (Club de Campo la Galera)
 - Retirado: Final del Circuit GalaxyGolf 2026 HILLS&LAKES (Infinitum Golf)
 - Retirado: Campionat de Catalunya Interclubs Absolut 2026 (Golf Club Peralada)
@@ -126,13 +102,10 @@ Generado el domingo 29 nov de 2026 con los datos de la web (actualizados el 2026
 - Retirado: Liga Atc (Cabanillas Casa de Campo Golf)
 - Retirado: Forumgs271126 (Aguilon Golf)
 - Retirado: friendly (Club de Golf de Bonalba)
-- Retirado: Final 13 Gt 2026 (Solo Comida y Entrega de Premios) (Mar Menor Golf)
-- Retirado: Nadal 2026 (Club de Golf Ria de Vigo)
-- Retirado: Christmas Party (Golf Lleida & Country Club)
 
 ## Métricas de la última semana
 
-- Fecha: 2026-11-27. Suscriptores activos a los avisos: 7 (altas esta semana: 3). Avisos enviados en la semana: 31.
+- Fecha: 2026-11-30. Suscriptores activos a los avisos: 9 (altas esta semana: 5). Avisos enviados en la semana: 37.
 - Meta propuesta: 300 suscriptores activos. Lo que no mueva esta cifra es secundario.
 
 ## Ideas de contenido que salen de estos datos
