@@ -23,8 +23,32 @@
  {
   "prov": "Alicante",
   "dir": "https://www.golfpass.com/travel-advisor/course-directory/9200-alicante/",
-  "estado": "pendiente",
-  "revisados": []
+  "estado": "hecha",
+  "revisados": [
+   "23194",
+   "23196",
+   "23287",
+   "23263",
+   "23296",
+   "35961",
+   "23309",
+   "23434",
+   "34864",
+   "23485",
+   "34865",
+   "23584",
+   "23498",
+   "23540",
+   "23583",
+   "23231",
+   "28854 descartado: academia de prácticas",
+   "23297 descartado: par 3 de práctica (el club ya tiene el recorrido grande)",
+   "23311 descartado: 18 pares en la tarjeta pero barras de par 36",
+   "23409 descartado: suma del par 71 y barras de par 72",
+   "23493 descartado: 9 hoyos par 27 y barra de par 27 (no cuadra)",
+   "39092 descartado: 9 hoyos y barras de par 36 sin doblar; sin slope",
+   "29523 descartado: cerrado en 2017"
+  ]
  },
  {
   "prov": "Almería",
