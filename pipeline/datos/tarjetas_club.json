@@ -4694,5 +4694,85 @@
 ],
 "quita": [],
 "nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-pinaillas",
+"club": "Las Pinaillas Golf Club",
+"n": "Las Pinaillas Golf Club",
+"prov": "Albacete",
+"url": "https://www.golfpass.com/travel-advisor/courses/23337",
+"rec": null,
+"par": [
+4,
+4,
+3,
+5,
+4,
+4,
+3,
+4,
+5,
+4,
+5,
+3,
+4,
+5,
+4,
+4,
+3,
+4
+],
+"si": [
+5,
+11,
+17,
+3,
+7,
+1,
+15,
+13,
+9,
+4,
+16,
+8,
+10,
+14,
+6,
+18,
+12,
+2
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 133,
+"vc": 73.4,
+"par": 72,
+"m": 6303
+},
+{
+"b": "Amarillas",
+"sl": 131,
+"vc": 72.0,
+"par": 72,
+"m": 6034
+},
+{
+"b": "Azules · mujeres",
+"sl": 137,
+"vc": 74.2,
+"par": 72,
+"m": 5369
+},
+{
+"b": "Rojas · mujeres",
+"sl": 134,
+"vc": 72.0,
+"par": 72,
+"m": 5154
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
 }
 ]

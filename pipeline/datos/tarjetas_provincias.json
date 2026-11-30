@@ -14,8 +14,11 @@
  {
   "prov": "Albacete",
   "dir": "https://www.golfpass.com/travel-advisor/course-directory/9199-albacete/",
-  "estado": "pendiente",
-  "revisados": []
+  "estado": "hecha",
+  "revisados": [
+   "23337",
+   "23289 descartado: GolfPass solo trae 9 hoyos y barras de 18 (6804 m) sin marcar señoras; datos contradictorios"
+  ]
  },
  {
   "prov": "Alicante",
