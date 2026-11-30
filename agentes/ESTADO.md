@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-11-30 07:19 UTC
+Actualizado: 2026-11-30 08:14 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Actualizado: 2026-11-30 07:19 UTC
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-11-30 06:54 | 🟡 aviso | 2 avisos: no pude leer robots.txt de Golf Directo (permiso caduca 3/12, pregunta a Juan); 15,6 % sin coordenadas (estable en número, inciden |
-| [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | — | sin ejecutar |  |
+| [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-11-30 08:14 | 🟢 ok | Sin correos nuevos. 2 hilos en 5 días: Golf Directo (último 26/11, ya tratado por Juan, D-009/D-010) y spam de indexregister.live (sin acció |
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-11-28 14:11 | 🟡 aviso | Productor: informe de la web rehecho con datos del 28/11 y PDF subido a la oficina (pasa a aprob). Carrusel «Qué es Banderín» sin programar: |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | — | sin ejecutar |  |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | — | sin ejecutar |  |
