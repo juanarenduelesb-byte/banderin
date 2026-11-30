@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-11-28 14:11 UTC
+Actualizado: 2026-11-30 06:54 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Actualizado: 2026-11-28 14:11 UTC
 | [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | — | sin ejecutar |  |
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
-| [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-11-27 16:45 | 🟢 ok | Equipo montado. Comprobación inicial: 1.151 torneos, 0,3 % sin provincia, Golf Directo 876 sin congelar, 5 avisos enviados hoy, web en línea |
+| [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-11-30 06:54 | 🟡 aviso | 2 avisos: no pude leer robots.txt de Golf Directo (permiso caduca 3/12, pregunta a Juan); 15,6 % sin coordenadas (estable en número, inciden |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | — | sin ejecutar |  |
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-11-28 14:11 | 🟡 aviso | Productor: informe de la web rehecho con datos del 28/11 y PDF subido a la oficina (pasa a aprob). Carrusel «Qué es Banderín» sin programar: |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | — | sin ejecutar |  |
@@ -22,4 +22,4 @@ Actualizado: 2026-11-28 14:11 UTC
 
 ## Incidencias abiertas
 
-- Ninguna
+- [2026-11-30-torneos-sin-coordenadas.md](incidencias/2026-11-30-torneos-sin-coordenadas.md)

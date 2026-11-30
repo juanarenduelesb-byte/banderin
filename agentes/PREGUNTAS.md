@@ -9,4 +9,6 @@ Los agentes apuntan aquí lo que necesitan que decidas. Contesta debajo de cada 
 
 - **2026-11-27 · Operaciones · ⚠️ Sigue activa la tarea programada antigua «Banderín · Actualización diaria de torneos» (cada día 06:43).** Publica data.js y pasados.js en el artefacto antiguo de Claude (TgbwqcaWny4B6eFzii2jRi) con los scripts viejos, que leen fichas de Golf Directo y pueden mostrar precios y resultados: eso choca con el acuerdo con Golf Directo, y ya no hace falta porque la web real se actualiza sola. **Recomendación: desactivarla** (claude.ai → Tareas programadas) y despublicar o dejar de compartir ese artefacto. Dímelo y lo apago yo.
 
+- **2026-11-30 · Operaciones · ⚠️ El permiso escrito de Golf Directo caduca el 3/12 y no he podido leer su robots.txt** (la lectura de https://www.golfdirecto.com/robots.txt no se autorizó en esta sesión). ¿Lo has confirmado con ellos o miras tú si permite a BanderinBot `/api/v2/public/tournament/last` y `/api/v2/public/club`? Si no lo permite, desde el 4/12 Golf Directo se congela (766 torneos). No amplío la fecha del permiso sin tu ok.
+
 ## Cerradas
