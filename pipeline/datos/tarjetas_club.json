@@ -6010,5 +6010,543 @@
 ],
 "quita": [],
 "nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-aguilon",
+"club": "Aguilon Golf",
+"n": "Aguilon Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/35997",
+"rec": null,
+"par": [
+4,
+4,
+3,
+4,
+5,
+4,
+4,
+3,
+5,
+5,
+4,
+3,
+4,
+3,
+4,
+4,
+3,
+5
+],
+"si": [
+7,
+11,
+9,
+3,
+15,
+5,
+13,
+17,
+1,
+10,
+18,
+6,
+8,
+4,
+14,
+12,
+16,
+2
+],
+"barras": [
+{
+"b": "The Eagle",
+"sl": 132,
+"vc": 72.6,
+"par": 71,
+"m": 6012
+},
+{
+"b": "The Falcon",
+"sl": 131,
+"vc": 71.4,
+"par": 71,
+"m": 5756
+},
+{
+"b": "The Partridge",
+"sl": 123,
+"vc": 67.6,
+"par": 71,
+"m": 5099
+},
+{
+"b": "The Partridge · mujeres",
+"sl": 137,
+"vc": 73.0,
+"par": 71,
+"m": 5099
+},
+{
+"b": "The Sparrow",
+"sl": 113,
+"vc": 64.5,
+"par": 71,
+"m": 4503
+},
+{
+"b": "The Sparrow · mujeres",
+"sl": 128,
+"vc": 68.9,
+"par": 71,
+"m": 4503
+},
+{
+"b": "The Red Lory · mujeres",
+"sl": 121,
+"vc": 67.2,
+"par": 71,
+"m": 4147
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-alboran",
+"club": "Alborán Golf",
+"n": "Alborán Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23191",
+"rec": null,
+"par": [
+4,
+3,
+5,
+4,
+4,
+3,
+4,
+5,
+4,
+4,
+4,
+3,
+5,
+4,
+4,
+4,
+3,
+5
+],
+"si": [
+15,
+13,
+7,
+9,
+11,
+5,
+1,
+3,
+17,
+8,
+4,
+18,
+12,
+2,
+14,
+10,
+16,
+6
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 132,
+"vc": 73.0,
+"par": 72,
+"m": 6278
+},
+{
+"b": "Amarillas",
+"sl": 128,
+"vc": 71.4,
+"par": 72,
+"m": 5956
+},
+{
+"b": "Azules · mujeres",
+"sl": 132,
+"vc": 75.7,
+"par": 72,
+"m": 5652
+},
+{
+"b": "Azules",
+"sl": 125,
+"vc": 69.8,
+"par": 72,
+"m": 5652
+},
+{
+"b": "Rojas · mujeres",
+"sl": 128,
+"vc": 74.0,
+"par": 72,
+"m": 5371
+},
+{
+"b": "Rojas",
+"sl": 124,
+"vc": 68.4,
+"par": 72,
+"m": 5371
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-almerimar",
+"club": "Golf Almerimar",
+"n": "Almerimar Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23412",
+"rec": null,
+"par": [
+5,
+4,
+3,
+4,
+4,
+4,
+4,
+3,
+5,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+5,
+4
+],
+"si": [
+5,
+1,
+13,
+9,
+11,
+17,
+15,
+7,
+3,
+12,
+8,
+10,
+2,
+18,
+16,
+14,
+6,
+4
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 73.1,
+"par": 72,
+"m": 6296
+},
+{
+"b": "Amarillas",
+"sl": 125,
+"vc": 72.3,
+"par": 72,
+"m": 6148
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-la-envia",
+"club": "la Envia Golf",
+"n": "La Envía Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23317",
+"rec": null,
+"par": [
+5,
+4,
+3,
+5,
+4,
+4,
+4,
+3,
+4,
+3,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+4
+],
+"si": [
+8,
+4,
+16,
+6,
+2,
+18,
+14,
+12,
+10,
+7,
+13,
+1,
+11,
+3,
+17,
+9,
+15,
+5
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 116,
+"vc": 69.9,
+"par": 70,
+"m": 5775
+},
+{
+"b": "Amarillas",
+"sl": 116,
+"vc": 69.6,
+"par": 70,
+"m": 5683
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-marina-golf-mojacar",
+"club": "Club Marina Golf-Mojacar",
+"n": "Marina Golf Mojácar",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23384",
+"rec": null,
+"par": [
+4,
+3,
+4,
+5,
+3,
+4,
+4,
+4,
+3,
+5,
+4,
+4,
+4,
+3,
+4,
+5,
+3,
+5
+],
+"si": [
+14,
+16,
+12,
+8,
+18,
+10,
+4,
+2,
+6,
+3,
+1,
+13,
+9,
+17,
+11,
+7,
+15,
+5
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 66.9,
+"par": 71,
+"m": 5272
+},
+{
+"b": "Amarillas",
+"sl": 126,
+"vc": 66.4,
+"par": 71,
+"m": 5171
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-playa-serena",
+"club": "Club de Golf Playa Serena",
+"n": "Playa Serena Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23355",
+"rec": null,
+"par": [
+4,
+3,
+5,
+4,
+4,
+4,
+5,
+3,
+4,
+4,
+3,
+4,
+5,
+5,
+4,
+4,
+3,
+4
+],
+"si": [
+15,
+17,
+11,
+1,
+9,
+13,
+3,
+5,
+7,
+6,
+14,
+2,
+12,
+4,
+16,
+8,
+10,
+18
+],
+"barras": [
+{
+"b": "Blancas",
+"sl": 126,
+"vc": 72.8,
+"par": 72,
+"m": 6262
+},
+{
+"b": "Amarillas",
+"sl": 123,
+"vc": 71.4,
+"par": 72,
+"m": 5997
+},
+{
+"b": "Azules",
+"sl": 118,
+"vc": 69.2,
+"par": 72,
+"m": 5566
+},
+{
+"b": "Azules · mujeres",
+"sl": 127,
+"vc": 74.8,
+"par": 72,
+"m": 5566
+},
+{
+"b": "Rojas",
+"sl": 117,
+"vc": 67.6,
+"par": 72,
+"m": 5276
+},
+{
+"b": "Rojas · mujeres",
+"sl": 122,
+"vc": 73.0,
+"par": 72,
+"m": 5276
+}
+],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
+},
+{
+"id": "m-valle-del-este",
+"club": "Valle del Este Hotel Golf Spa",
+"n": "Valle del Este Golf",
+"prov": "Almería",
+"url": "https://www.golfpass.com/travel-advisor/courses/23579",
+"rec": null,
+"par": [
+4,
+3,
+4,
+5,
+4,
+3,
+4,
+4,
+5,
+5,
+4,
+3,
+4,
+3,
+4,
+4,
+4,
+4
+],
+"si": [
+13,
+11,
+1,
+5,
+7,
+17,
+9,
+15,
+3,
+8,
+4,
+16,
+10,
+18,
+2,
+14,
+6,
+12
+],
+"barras": [],
+"quita": [],
+"nota": "Datos de fuentes públicas; compruébalos con la tarjeta del club."
 }
 ]

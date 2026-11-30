@@ -53,8 +53,19 @@
  {
   "prov": "Almería",
   "dir": "https://www.golfpass.com/travel-advisor/course-directory/9201-almeria/",
-  "estado": "pendiente",
-  "revisados": []
+  "estado": "hecha",
+  "revisados": [
+   "35997",
+   "23191",
+   "23412",
+   "23389",
+   "23317",
+   "23384",
+   "23355",
+   "23579",
+   "23591 descartado: 9 hoyos y barras de par 36 sin doblar",
+   "35960 descartado: cerrado (nota de GolfPass «Course closed for business»)"
+  ]
  },
  {
   "prov": "Asturias",
