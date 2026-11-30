@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:45b1158081e9fb15c1d0@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:VIII Torneo Padres e Hijos
@@ -25,14 +25,15 @@ URL:https://www.golfdirecto.com/micro/game/6974b1c2920bf1ea8daa2a55/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a28cb372a71e606e2afc@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:PRO-AM Felices Fiestas 2026
 LOCATION:Real Club de Golf de Manises\, Manises\, Valencia
-DESCRIPTION:Profesional - Scramble - Parejas\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6974dad4920bf1ea8d71ac10/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Profesional - Scramble - Parejas\nInscripción: abre el 1 de di
+ ciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6974dad4920bf1ea8d71ac10/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6974dad4920bf1ea8d71ac10/summary

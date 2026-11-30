@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:4e877aa0ab38a51fc911@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Monday Competition
+LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b091e5497848ac1da7ffe57/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b091e5497848ac1da7ffe57/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:7e893f4a307fe8c5bfbb@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Tuesday Competition
+LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b07f53c6549a3fb78c5064d/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b07f53c6549a3fb78c5064d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:5d6c502fb92f5dfed835@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Thursday Competition

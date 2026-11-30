@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a5b56912968e56279cdd@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Monday Yellow Plates 30.11
@@ -24,8 +24,36 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0c24c8c853517006fc10ba/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:4b5398325f6032e0b072@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Green Jackets 01.12
+LOCATION:Club de Golf Font del Llop\, Monforte del Cid\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0d587ddf5eec4afc319376/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d587ddf5eec4afc319376/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:72c2b03c9cb454594cf8@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Wilkinson Blue Plates 01.12.26
+LOCATION:Club de Golf Font del Llop\, Monforte del Cid\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0d5699df5eec4afce6e72d/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d5699df5eec4afce6e72d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:32c2ac8fc8cf0754a8e3@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:XVII Torneo Navidad Font del Llop 2026
@@ -40,7 +68,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae6fc4f8f4f6415e0ac88d9/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ac46267536003536d52d@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:XV Torneo Pav@ y UVA Embolsada Vinalopo
@@ -55,7 +83,7 @@ URL:https://www.golfdirecto.com/micro/game/6aea031e2267c6230f30b6ae/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe080615614ee54f2d12@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Golf Staff Trophy
@@ -69,7 +97,7 @@ URL:https://www.golfdirecto.com/micro/game/6b068d5b9b4f2a62b864dc0b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4b410f83c7ef4d34c157@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:Jugadores No LV Cto Absoluto de la CV
@@ -84,7 +112,7 @@ URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2778
 END:VEVENT
 BEGIN:VEVENT
 UID:70a8ade42c253b2d2cbc@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Rencontre AGFCB 06 – Font del Llop – Mardi 16 février – 63 
@@ -97,5 +125,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0c58cc8c7ce25ee6b257b9/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b598d979128708970de8@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Circuito Corporate 2027
+LOCATION:Club de Golf Font del Llop\, Monforte del Cid\, Alicante
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 30 de noviembre\, cierra el 30 de abril.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b0d6490f9b865b58b6d351d/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d6490f9b865b58b6d351d/summary
 END:VEVENT
 END:VCALENDAR

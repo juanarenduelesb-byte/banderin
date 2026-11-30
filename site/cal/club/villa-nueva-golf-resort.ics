@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:186b707436130a251927@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Vobs Competition
@@ -23,5 +23,65 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75721
+END:VEVENT
+BEGIN:VEVENT
+UID:c25cb5f6893df9338377@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Cadiz Golf - Torneo de Navidad
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de noviembre\, cierra el 10 de diciembre.\nPrecio: 50 €.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/75746\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75746
+END:VEVENT
+BEGIN:VEVENT
+UID:23eaa0a0bbf7680b6aff@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:5 J. Circuito Vng 2026. Categoria Bronce (26\,1 - 36)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 13 de noviembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha 
+ oficial: https://www.nextcaddy.com/tour/75759\nConfirma fechas y condicion
+ es en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75759
+END:VEVENT
+BEGIN:VEVENT
+UID:7df0bfe2f02f72d21a3f@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:5 J. Circuito Vng 2026. Categoria Oro (0 - 14)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
+ e el 13 de noviembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha 
+ oficial: https://www.nextcaddy.com/tour/75757\nConfirma fechas y condicion
+ es en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75757
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef828dabce9d380428c@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:5 J. Circuito Vng 2026. Categoria Plata (14\,1 - 26)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 13 de noviembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha 
+ oficial: https://www.nextcaddy.com/tour/75758\nConfirma fechas y condicion
+ es en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75758
 END:VEVENT
 END:VCALENDAR

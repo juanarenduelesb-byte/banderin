@@ -10,8 +10,38 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:6ac4da5517067c4e59f0@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:11ª Jornada Race To Barbanza
+LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de noviembre\, cierra el 3 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b0d339fdf5eec4afcab60e1/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d339fdf5eec4afcab60e1/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c048696ee0c0b3715@banderin.es
+DTSTAMP:20261130T153751Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:11ª Jornada Race To Barbanza (2ª Vuelta)
+LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de noviembre\, cierra el 6 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b0d33edf9b865b58b85382d/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d33edf9b865b58b85382d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:694c8fe6252b609f4d1a@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:XI Torneo de Navidad Concello de Boiro
@@ -26,14 +56,15 @@ URL:https://www.golfdirecto.com/micro/game/6afaed4b23d5370df09d3fd3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8454fe4b1f9e22c56f@banderin.es
-DTSTAMP:20261130T015429Z
+DTSTAMP:20261130T153751Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Circuito Barbanza Arousa. Final A Pobra Do Caramiñal
 LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
-DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
- tps://www.golfdirecto.com/micro/game/6ac4cc8f457edc1ace68df14/summary\nCon
- firma fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 6 de octubre\, cierra el 17 de diciembre.\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6ac4cc8f457edc1ace68df14/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6ac4cc8f457edc1ace68df14/summary
