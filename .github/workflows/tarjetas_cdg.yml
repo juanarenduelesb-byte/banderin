@@ -1,0 +1,34 @@
+name: Tarjetas de CamposDeGolf.es
+# Sin IA: lee la tarjeta de cada recorrido de España (par, hándicap y metros de cada hoyo) del servicio público
+# de impresión de CamposDeGolf.es, despacio y respetando su robots.txt. Una vez al mes y cuando se lance a mano.
+on:
+  schedule:
+    - cron: "10 4 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: tarjetas-cdg, cancel-in-progress: false }
+jobs:
+  cdg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q poppler-utils
+      - name: Leer tarjetas
+        run: python3 -u pipeline/tarjetas_cdg.py
+      - name: Guardar
+        run: |
+          git config user.name "banderin-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp pipeline/datos/tarjetas_cdg.json /tmp/cdg.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/cdg.json pipeline/datos/tarjetas_cdg.json
+            python3 pipeline/tarjetas_club.py && python3 pipeline/tarjetas.py --sin-osm
+            git add pipeline/datos/tarjetas_cdg.json site/data/tarjetas.json pipeline/datos/tarjetas_club.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "Tarjetas de CamposDeGolf.es $(date -u +%F)"
+            git push -q && exit 0
+            sleep 10
+          done
+          exit 1

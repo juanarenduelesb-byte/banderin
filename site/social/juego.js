@@ -242,7 +242,7 @@ function aplicaT(x) {
     if (x.si) { const nine = x.si.every(v => v <= 9); G.si = nine ? x.si.map(v => v * 2 - 1).concat(x.si.map(v => v * 2)) : x.si.concat(x.si.map(v => v % 2 ? v + 1 : v - 1)); }
   }
   G.campo = { id: x.id, n: tName(x).slice(0, 90), src: x.src || 'osm', h9: n === 9 ? 1 : 0, sinsi: x.si ? 0 : 1,
-    barras: Array.isArray(x.barras) && x.barras.length ? x.barras.slice(0, 8).map(b => [String(b.b).slice(0, 20), b.sl || null, b.vc != null ? b.vc : null, b.par || null]) : null };
+    barras: Array.isArray(x.barras) && x.barras.length ? x.barras.slice(0, 8).map(b => [String(b.b).slice(0, 20), b.sl || null, b.vc != null ? b.vc : null, b.par || null, b.m || null]) : null };
   G.p.forEach(p => { const B = barrasCampo(); if (B && p.b && !B.some(b => b[0] === p.b)) p.b = null; const c = chDe(p); if (c != null) p.h = c; });
 }
 async function autoT() { // partida nueva: se carga la tarjeta si el nombre del campo coincide con una sola
@@ -454,13 +454,13 @@ function barraRow(p, i) {
   return `<div class="pbar"><span class="bdot" style="background:${bCol(p.b)}"></span><select class="in" id="bjb${i}" aria-label="Barras de ${esc(p.n)}"><option value="">Barras…</option>${opts.map(o => `<option${o === p.b ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select><input class="in" id="bji${i}" inputmode="decimal" placeholder="Índice" value="${p.i != null ? esc(String(p.i).replace('.', ',')) : ''}" aria-label="Índice de hándicap de ${esc(p.n)}"><small>${esc(note)}</small></div>`;
 }
 function campoHTML() {
-  const c = G.campo, srcTxt = { club: 'Tarjeta de fuentes públicas, revisada por Banderín', osm: 'Tarjeta de OpenStreetMap', jugadores: 'Tarjeta comprobada por jugadores de Banderín', banderin: 'Tarjeta revisada por Banderín', ajustada: 'Tarjeta ajustada a mano' };
+  const c = G.campo, srcTxt = { cdg: 'Tarjeta de CamposDeGolf.es', club: 'Tarjeta de fuentes públicas, revisada por Banderín', osm: 'Tarjeta de OpenStreetMap', jugadores: 'Tarjeta comprobada por jugadores de Banderín', banderin: 'Tarjeta revisada por Banderín', ajustada: 'Tarjeta ajustada a mano' };
   let h = '';
-  if (c && c.id) h = `<div class="tjcur"><b>${esc(c.n)}</b><span>${esc(srcTxt[c.src] || 'Tarjeta del campo')}${c.h9 ? ' · 9 hoyos, se juegan dos vueltas' : ''} · par ${G.par.reduce((a, b) => a + b, 0)}</span>${c.barras ? '<div class="bchips">' + c.barras.map(b => `<span><i style="background:${bCol(b[0])}"></i>${esc(b[0])}${b[1] ? ' · slope ' + b[1] : ''}${b[2] != null ? ' · VC ' + String(b[2]).replace('.', ',') : ''}</span>`).join('') + '</div>' : ''}${c.sinsi ? '<em>Falta el hándicap de cada hoyo: cópialo de la tarjeta del club, abajo.</em>' : ''}${c.auto ? '<em class="ok">La hemos cargado por el nombre del campo de la partida. Compruébala.</em>' : ''}</div>`;
+  if (c && c.id) h = `<div class="tjcur"><b>${esc(c.n)}</b><span>${esc(srcTxt[c.src] || 'Tarjeta del campo')}${c.h9 ? ' · 9 hoyos, se juegan dos vueltas' : ''} · par ${G.par.reduce((a, b) => a + b, 0)}</span>${c.barras ? '<div class="bchips">' + c.barras.map(b => `<span><i style="background:${bCol(b[0])}"></i>${esc(b[0])}${b[4] ? ' · ' + Number(b[4]).toLocaleString('es-ES') + ' m' : ''}${b[1] ? ' · slope ' + b[1] : ''}${b[2] != null ? ' · VC ' + String(b[2]).replace('.', ',') : ''}</span>`).join('') + '</div>' : ''}${c.sinsi ? '<em>Falta el hándicap de cada hoyo: cópialo de la tarjeta del club, abajo.</em>' : ''}${c.auto ? '<em class="ok">La hemos cargado por el nombre del campo de la partida. Compruébala.</em>' : ''}</div>`;
   else if (c && c.opciones) h = `<p class="lede" style="margin:0 0 6px">${esc(c.n)} tiene varios recorridos. ¿Cuál jugáis?</p><div class="tjres" id="bjTop"></div>`;
   else h = '<p class="lede" style="margin:0 0 6px">Busca el campo para cargar su tarjeta: par y hándicap de cada hoyo. Así salen bien los birdies, los bogeys y los golpes que recibe cada uno.</p>';
   return h + `<input class="in" id="bjTq" type="search" autocomplete="off" placeholder="${c && c.id ? 'Cambiar de campo…' : 'Busca tu campo: nombre, pueblo o provincia'}" aria-label="Buscar campo"><div class="tjres" id="bjTr"></div>
-    <p class="tjsrc">Tarjetas: © colaboradores de OpenStreetMap y jugadores de Banderín. Si no está tu campo o algo no cuadra, ajústala abajo y proponla.</p>`;
+    <p class="tjsrc">Tarjetas: CamposDeGolf.es, © colaboradores de OpenStreetMap y jugadores de Banderín. Si no está tu campo o algo no cuadra, ajústala abajo y proponla.</p>`;
 }
 function tarjetaUI(box) {
   const q = box.querySelector('#bjTq'), res = box.querySelector('#bjTr'); if (!q) return;

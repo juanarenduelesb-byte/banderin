@@ -137,6 +137,63 @@ def main():
     guardar(out)
 
 
+def mezclar_cdg(out):
+    """Tarjetas de CamposDeGolf.es (pipeline/tarjetas_cdg.py): par, hándicap y metros de cada hoyo.
+    Mandan en par y hándicap; si ya había tarjeta del mismo recorrido con slope y VC (GolfPass), se conservan
+    sus barras y se les añaden los metros de cada hoyo."""
+    p = os.path.join(D, 'datos', 'tarjetas_cdg.json')
+    if not os.path.exists(p): return out
+    R = json.load(open(p, encoding='utf-8'))['recorridos']
+    CL = clubes()
+    def jac(a, b):
+        x, y = set(norm(a).split()), set(norm(b).split())
+        return len(x & y) / len(x | y) if x and y else 0
+    por_campo = {}
+    for k, v in R.items():
+        if 'par' in v and 'si' in v: por_campo.setdefault(v['campo'], []).append((k, v))
+    nuevos = []
+    for campo, recs in por_campo.items():
+        cname = re.sub(r'\s*-\s*(P&P|Pitch.*)$', '', campo).strip()
+        best, bs = None, 0
+        for c in CL:
+            j = jac(cname, c[0])
+            if j > bs: best, bs = c, j
+        club = best[0] if best and bs >= .5 else None
+        prov = best[2] if best and bs >= .5 else None
+        largos = [r for r in recs if len(r[1]['par']) == 18 and sum(r[1]['par']) > 60]
+        for k, v in recs:
+            rec = v['rec']
+            recn = None if (len(recs) == 1 or norm(rec) in norm(cname) or (len(largos) == 1 and (k, v) in largos)) else rec
+            e = dict(id='cdg' + k, club=club, prov=prov, n=cname, rec=recn, hoyos=len(v['par']), par=v['par'], si=v['si'],
+                     barras=[dict(b=b['b'], m=b['m'], mh=b['mh']) for b in v['barras']],
+                     src='cdg', url='https://www.camposdegolf.es/imprimir-tarjeta-campo-golf/')
+            if 'si_f' in v: e['si_f'] = v['si_f']
+            # ¿ya había una tarjeta de este recorrido?
+            cand = [o for o in out if (club and o.get('club') == club) or jac(o['n'], cname) >= .6]
+            if len(cand) > 1 and recn:
+                cand = [o for o in cand if o.get('rec') and (norm(o['rec']) in norm(recn) or norm(recn) in norm(o['rec']) or set(re.findall(r'\d', o['rec'])) == set(re.findall(r'\d', recn)) != set())]
+            elif len(cand) > 1 and not recn:
+                cand = [o for o in cand if not o.get('rec')] or cand[:0]
+            if not recn and len(largos) != 1 and len(recs) > 1 and sum(v['par']) <= 60:
+                cand = []  # pitch & putt / pares 3: tarjeta aparte
+            if len(cand) == 1 and sum(cand[0]['par']) == sum(v['par']) and len(cand[0]['par']) == len(v['par']):
+                o = cand[0]
+                o['par'], o['si'] = v['par'], v['si']
+                if 'si_f' in v: o['si_f'] = v['si_f']
+                for b in o.get('barras') or []:
+                    base = b['b'].split(' · ')[0]
+                    mm = next((x for x in v['barras'] if x['b'] == base), None)
+                    if mm: b['mh'] = mm['mh']
+                if not o.get('barras'): o['barras'] = e['barras']
+                o['src2'] = 'cdg'
+                if o.get('src') == 'osm': o['src'] = 'cdg'
+                continue
+            if len(cand) == 1 and cand[0].get('src') == 'osm':
+                out.remove(cand[0])
+            nuevos.append(e)
+    return out + nuevos
+
+
 def guardar(out):
     # Tarjetas sacadas a mano de la web de cada club (con slope y VC de las barras): mandan sobre OpenStreetMap
     man_p = os.path.join(D, 'datos', 'tarjetas_club.json')
@@ -150,6 +207,7 @@ def guardar(out):
         out = [o for o in out if not ((o['club'] and o['club'] == m.get('club')) or same(o['n'], m['n'])) or (o.get('rec') and m.get('rec') and norm(o['rec']) != norm(m['rec']))]
         out = [o for o in out if o.get('src') == 'club' or not any(q in norm(o['n']) for q in m.get('quita', []))]
         out.append(m)
+    out = mezclar_cdg(out)
     out.sort(key=lambda x: (x['prov'] or 'zz', x['n'], x['rec'] or ''))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({'fuente': '© colaboradores de OpenStreetMap (ODbL)', 'actualizado': time.strftime('%Y-%m-%d'), 'campos': out},

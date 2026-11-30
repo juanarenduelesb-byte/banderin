@@ -2,6 +2,9 @@
 
 Objetivo: que cada campo de golf de España tenga su tarjeta en `site/data/tarjetas.json` (par y hándicap de cada hoyo y, si se puede, slope y valor de campo de cada barra), para que el juego en directo de Banderín Social calcule bien birdies, bogeys y golpes de hándicap. Ver D-019.
 
+## Ojo (30/11/2026)
+El par, el hándicap de cada hoyo y los metros ya salen de CamposDeGolf.es (`pipeline/tarjetas_cdg.py`, todos los campos). Lo que aporta este lote de GolfPass es sobre todo **el slope y el valor de campo de cada barra**. Si al hacer `git pull --rebase` hay conflicto en `site/data/tarjetas.json` o en `pipeline/datos/tarjetas_club.json`, quédate con la versión remota de esos dos archivos y vuelve a generarlos con `python3 pipeline/tarjetas_club.py && python3 pipeline/tarjetas.py --sin-osm`.
+
 ## Cada lote (una provincia)
 1. `git pull --rebase`. Abre `pipeline/datos/tarjetas_provincias.json` y coge la **primera provincia con `estado: "pendiente"`**.
 2. Con WebFetch, lee su directorio (`dir`) y saca la lista «id nombre» de los recorridos (id = número de la URL `/courses/`).
