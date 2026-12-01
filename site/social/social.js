@@ -968,9 +968,13 @@ async function seccionPartidas(el, uid) {
   if (error) return;
   const items = data || [], prof = await perfilesDe(items.map(i => i.autor));
   let sigo = new Set(); try { (await q(SB.from('social_seguir').select('seguido').eq('seguidor', ME.id))).forEach(r => sigo.add(r.seguido)); } catch (e) { }
-  el.innerHTML = `<div class="sec"><h2>Partidas</h2></div>` + (items.length ? items.map(i => itemHtml(i, prof, sigo)).join('') : `<div class="empty glass panel"><b>${uid === ME.id ? 'Aún no tienes partidas.' : 'Todavía no ha publicado partidas.'}</b>${uid === ME.id ? `<br><a class="btn primary" href="#jugar">⛳ Jugar ahora</a>` : ''}</div>`);
+  el.innerHTML = `<div class="sec"><h2>Partidas</h2></div>` + (items.length ? items.map(i => itemHtml(i, prof, sigo, uid === ME.id)).join('') : `<div class="empty glass panel"><b>${uid === ME.id ? 'Aún no tienes partidas.' : 'Todavía no ha publicado partidas.'}</b>${uid === ME.id ? `<br><a class="btn primary" href="#jugar">⛳ Jugar ahora</a>` : ''}</div>`);
   el.querySelectorAll('[data-lk]').forEach(b => b.onclick = () => meGusta(b));
   el.querySelectorAll('[data-cm]').forEach(b => b.onclick = () => comentariosSheet(b.dataset.cm, n => { b.querySelector('span').textContent = n; }));
+  el.querySelectorAll('[data-vis]').forEach(b => b.onclick = async () => { const pub = b.dataset.pub === '1';
+    try { await q(SB.from('social_partidas').update({ oculta: !pub }).eq('id', b.dataset.vis)); toast(pub ? 'Publicada en el feed' : 'Ahora solo sale en tu perfil'); seccionPartidas(el, uid); } catch (e) { toast(errMsg(e)); } });
+  el.querySelectorAll('[data-delv]').forEach(b => b.onclick = () => confirmSheet('¿Eliminar esta vuelta?', 'Se borran la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.', 'Eliminar', async () => {
+    try { await q(SB.from('social_partidas').delete().eq('id', b.dataset.delv)); toast('Vuelta eliminada'); seccionPartidas(el, uid); } catch (e) { toast(errMsg(e)); } }));
 }
 async function seccionEstadisticas(el, uid, propia) {
   if (!el || !RED) return;
@@ -984,14 +988,15 @@ async function seccionEstadisticas(el, uid, propia) {
   const s = el.querySelector('#stvis'); if (s) s.onchange = async () => { try { await q(SB.from('social_perfiles').update({ estadisticas: s.value }).eq('user_id', ME.id)); toast('Guardado'); } catch (e) { toast(errMsg(e)); } };
 }
 
-function pubHtml(i, prof, sigo) { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
+function pubHtml(i, prof, sigo, gestion) { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
     return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
       ${i.oculta ? '<span class="tag mute">Solo para ti</span>' : ''}${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}</div>
       <a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
       <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
-      <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p></article>`; }
-function itemHtml(i, prof, sigo) { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return pubHtml(i, prof, sigo); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
+      <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p>
+      ${gestion && i.autor === ME.id ? `<div class="pubop"><button class="${i.oculta ? '' : 'on'}" data-vis="${esc(i.partida)}" data-pub="1">En el feed</button><button class="${i.oculta ? 'on' : ''}" data-vis="${esc(i.partida)}" data-pub="0">Solo mi perfil</button><button class="del" data-delv="${esc(i.partida)}">Eliminar</button></div>` : ''}</article>`; }
+function itemHtml(i, prof, sigo, gestion) { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return pubHtml(i, prof, sigo, gestion); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
       <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
