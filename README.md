@@ -109,3 +109,16 @@ Para instalarlo (una vez):
    `banderin`, permiso **Actions: Read and write**, caducidad de un año. Apunta en el calendario cuándo caduca.
 2. Repositorio → Settings → Secrets and variables → Actions → New secret: `GH_DISPATCH_TOKEN` con ese token.
 3. Actions → «Instalar el programador» → Run workflow.
+## Notificaciones push en la app de iPhone
+
+Los avisos de Social llegan como push a quien tenga la app: mensajes, solicitudes, aceptada, seguidores, me gusta, comentarios, partidas de quien sigues y partidas nuevas en tus clubes. Los manda la base de datos (`db/migracion-2026-12-01-avisos.sql`, ya ejecutada) a `/api/social/push`, que firma con la llave de Apple (`lib/apns.js`). Sin la llave no se envía nada.
+Mientras falte algo de esto, solo se manda el correo, como hasta ahora.
+
+1. Apple Developer → Certificates, IDs & Profiles → Keys → «+» → marcar *Apple Push Notifications service (APNs)*.
+   Descargar la llave `.p8` (solo se puede una vez) y apuntar su *Key ID*.
+2. Identifiers → `es.banderin.app` → activar *Push Notifications*.
+3. Supabase → SQL Editor: ejecutar `db/migracion-2026-11-24-push.sql`.
+4. Cloudflare Pages → Settings → Variables and Secrets (Production):
+   `APNS_KEY` (Secret: el texto completo de la `.p8`), `APNS_KEY_ID`, `APNS_TEAM_ID` = `X27PY796DJ`.
+5. Volver a desplegar. Los iPhone con la app instalada desde Xcode usan el entorno de pruebas de Apple
+   y los de TestFlight/App Store el de producción; la app lo indica sola al registrarse.
