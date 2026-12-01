@@ -307,7 +307,9 @@ function setGolpe(i, h, v) {
   if (V.mode !== 'db') return;
   const k = i + '-' + h; clearTimeout(V.pend.get(k));
   V.pend.set(k, setTimeout(async () => {
-    try { const r = await C.SB.from('social_golpes').upsert({ partida: V.id, jugador: i, hoyo: h + 1, golpes: v }); if (r.error) throw r.error; }
+    try { const r = await C.SB.from('social_golpes').upsert({ partida: V.id, jugador: i, hoyo: h + 1, golpes: v }); if (r.error) throw r.error;
+      // Vuelta ya terminada y corregida después: el resultado se recalcula y se guarda.
+      if (G.terminada) { await saveJuego({ resultado: resultadoTxt().slice(0, 140) }); C.toast('Vuelta corregida'); } }
     catch (e) { C.toast('No se ha guardado un golpe. Revisa la conexión.'); }
     V.pend.delete(k);
   }, 450));
