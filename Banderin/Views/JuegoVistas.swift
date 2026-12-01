@@ -345,10 +345,12 @@ private struct TarjetaTabla: View {
 // MARK: - Final
 
 private struct FinalJuego: View {
+    @EnvironmentObject var social: SocialStore
     @ObservedObject var store: JuegoStore
     @State private var imagen: Image?
     @State private var enlace: URL?
     @State private var ocupado = false
+    @State private var elegirPublicar = false
 
     var body: some View {
         if let e = store.e {
@@ -417,8 +419,16 @@ private struct FinalJuego: View {
                     }
                 }
 
-                BotonPrincipal(titulo: e.terminada ? "Reabrir la partida" : "Terminar y guardar en mi perfil", ocupado: ocupado) {
-                    Task { ocupado = true; await store.terminar(); ocupado = false }
+                BotonPrincipal(titulo: e.terminada ? "Reabrir la partida" : "Terminar partida", ocupado: ocupado) {
+                    if e.terminada || store.partida.autor != social.miId || store.demo { Task { ocupado = true; await store.terminar(); ocupado = false } }
+                    else { elegirPublicar = true }
+                }
+                .confirmationDialog("¿Qué hacemos con la partida?", isPresented: $elegirPublicar, titleVisibility: .visible) {
+                    Button("Publicar en el feed") { Task { ocupado = true; await store.terminar(publicar: true); ocupado = false } }
+                    Button("Solo para mí, en mi perfil") { Task { ocupado = true; await store.terminar(publicar: false); ocupado = false } }
+                    Button("Seguir jugando", role: .cancel) {}
+                } message: {
+                    Text("Si la publicas, tus seguidores verán la tarjeta con los resultados y podrán darle me gusta y comentar.")
                 }
                 Text("Al terminarla queda en «Partidas jugadas» de vuestros perfiles.").font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.7))
             }

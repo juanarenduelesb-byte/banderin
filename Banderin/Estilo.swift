@@ -212,3 +212,50 @@ struct FilaCrema: ViewModifier {
     }
 }
 extension View { func filaCrema() -> some View { modifier(FilaCrema()) } }
+
+// MARK: - Formularios con el diseño de Banderín (no la hoja blanca de iOS)
+
+/// Título de sección en dorado, como los antetítulos de la web.
+struct CabeceraForm: View {
+    let texto: String
+    init(_ t: String) { texto = t }
+    var body: some View {
+        Text(texto.uppercased()).font(Tema.sans(12, .bold)).tracking(1.2).foregroundStyle(Tema.oroClaro).textCase(nil)
+    }
+}
+/// Nota bajo una sección, en crema suave sobre el verde.
+struct PieForm: View {
+    let texto: String
+    init(_ t: String) { texto = t }
+    var body: some View { Text(texto).font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.7)) }
+}
+
+extension View {
+    /// Fondo verde con las curvas de nivel, filas crema, letra de la web y barra superior verde.
+    func formularioBanderin() -> some View {
+        self.scrollContentBackground(.hidden)
+            .environment(\.colorScheme, .light)
+            .fondoWeb()
+            .tint(Tema.acento)
+            .toolbarBackground(Tema.fondo, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbarColorScheme(.dark, for: .navigationBar)
+    }
+}
+
+/// Botón grande de acción al final de un formulario (verde, ancho completo).
+struct BotonFormulario: View {
+    let titulo: String
+    var ocupado = false
+    var activo = true
+    let accion: () -> Void
+    var body: some View {
+        Button(action: accion) {
+            HStack { Spacer(); if ocupado { ProgressView().tint(Tema.crema) } else { Text(titulo).font(Tema.sans(17, .semibold)) }; Spacer() }
+                .foregroundStyle(Tema.crema).padding(.vertical, 15)
+                .background(activo ? Tema.acento : Tema.apagado.opacity(0.5), in: Capsule())
+        }
+        .buttonStyle(.plain).disabled(!activo || ocupado)
+        .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
+    }
+}

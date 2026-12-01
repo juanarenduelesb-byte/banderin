@@ -71,7 +71,7 @@ struct PerfilView: View {
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .navigationDestination(for: Partida.self) { PartidaView(partida: $0) }
             .sheet(item: $acceso) { AccesoView(modo: $0) }
-            .sheet(isPresented: $perfilJugador) { PerfilJugadorForm() }
+            .fullScreenCover(isPresented: $perfilJugador) { PerfilJugadorForm() }
         }
     }
 
@@ -284,7 +284,7 @@ struct AjustesView: View {
         }
         .fondoWeb()
         .navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $perfilJugador) { PerfilJugadorForm() }
+        .fullScreenCover(isPresented: $perfilJugador) { PerfilJugadorForm() }
         .sheet(item: $acceso) { AccesoView(modo: $0) }
     }
 }

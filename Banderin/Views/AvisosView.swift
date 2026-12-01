@@ -66,33 +66,6 @@ struct AvisosView: View {
                     }
                 }
 
-                Panel(titulo: "Sonido") {
-                    ForEach(Array(AvisosStore.Sonido.allCases.enumerated()), id: \.element) { i, so in
-                        if i > 0 { Linea() }
-                        Button {
-                            Task { await avisos.cambiar(sonido: so, cuenta) }
-                        } label: {
-                            HStack(spacing: 12) {
-                                Image(systemName: so == .normal ? "iphone" : so == .putt ? "flag.fill" : "figure.golf")
-                                    .font(.system(size: 17, weight: .semibold)).foregroundStyle(Tema.acento).frame(width: 26)
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text(so.titulo + (so == .drive ? " · predeterminado" : "")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
-                                    Text(so.detalle).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
-                                }
-                                Spacer()
-                                Image(systemName: avisos.sonido == so ? "checkmark.circle.fill" : "play.circle")
-                                    .font(.system(size: 22)).foregroundStyle(avisos.sonido == so ? Tema.acento : Tema.apagado)
-                            }
-                            .contentShape(Rectangle())
-                            .padding(.horizontal, 18).padding(.vertical, 12)
-                        }
-                        .buttonStyle(.plain)
-                        .accessibilityAddTraits(avisos.sonido == so ? .isSelected : [])
-                        .accessibilityHint("Lo elige y lo hace sonar")
-                    }
-                }
-                Text("Al tocar un sonido lo oyes (si el iPhone no está en silencio). Las notificaciones de Social de otras personas llegan con el sonido que tú elijas.")
-                    .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.6)).padding(.horizontal, 8)
                 Text("Los avisos por correo de la web (banderin.es) son aparte y se gestionan allí.")
                     .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.6)).padding(.horizontal, 8)
             }

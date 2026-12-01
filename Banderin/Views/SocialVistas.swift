@@ -81,7 +81,7 @@ struct PartidasView: View {
             .navigationDestination(for: Jugador.self) { JugadorView(jugador: $0) }
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .sheet(item: $acceso) { AccesoView(modo: $0) }
-            .sheet(isPresented: $editarPerfil) { PerfilJugadorForm() }
+            .fullScreenCover(isPresented: $editarPerfil) { PerfilJugadorForm() }
         }
     }
 
@@ -761,7 +761,8 @@ struct PerfilJugadorForm: View {
                                 }
                             }
                         }
-                    } footer: { Text("Solo la ven golfistas con cuenta. Se recorta en cuadrado y se le quitan los datos de ubicación.") }
+                    } footer: { PieForm("Solo la ven golfistas con cuenta. Se recorta en cuadrado y se le quitan los datos de ubicación.") }
+            .filaCrema()
                 }
                 Section {
                     TextField("Nombre", text: $nombre)
@@ -792,7 +793,8 @@ struct PerfilJugadorForm: View {
                         Text("Sin indicar").tag("")
                         ForEach(Array(Capitales.porProvincia.keys).sorted(), id: \.self) { Text($0).tag($0) }
                     }
-                } footer: { Text("Es lo que ven los demás golfistas con cuenta. Tu correo nunca se muestra.") }
+                } footer: { PieForm("Es lo que ven los demás golfistas con cuenta. Tu correo nunca se muestra.") }
+            .filaCrema()
 
                 if social.estado?.edad != true {
                     Section {
@@ -800,7 +802,8 @@ struct PerfilJugadorForm: View {
                                    in: Calendar.current.date(from: DateComponents(year: 1910))!...Calendar.current.date(byAdding: .year, value: -16, to: Date())!,
                                    displayedComponents: .date)
                             .environment(\.locale, Locale(identifier: "es_ES"))
-                    } footer: { Text("Hay que tener 16 años o más. Solo la ves tú y no se puede cambiar después.") }
+                    } footer: { PieForm("Hay que tener 16 años o más. Solo la ves tú y no se puede cambiar después.") }
+            .filaCrema()
                 }
 
                 if !social.tienePerfil {
@@ -809,29 +812,34 @@ struct PerfilJugadorForm: View {
                             Text("Acepto las normas de Banderín Social y la política de privacidad.")
                         }
                         Link("Leer los términos y la privacidad", destination: URL(string: "https://banderin.es/#terminos")!)
-                    } footer: { Text("Respeto, nada de spam ni contenido ofensivo. Puedes denunciar y bloquear a cualquiera; revisamos cada denuncia.") }
+                    } footer: { PieForm("Respeto, nada de spam ni contenido ofensivo. Puedes denunciar y bloquear a cualquiera; revisamos cada denuncia.") }
+            .filaCrema()
                 }
 
                 Section {
                     TextField("Sobre ti (opcional)", text: $bio, axis: .vertical).lineLimit(2...5)
                     Toggle("Aparecer en búsquedas y sugerencias", isOn: $visible).tint(Tema.acento)
                 }
+            .filaCrema()
 
                 if social.tienePerfil && red.disponible {
                     Section {
                         Toggle("Cuenta privada", isOn: Binding(get: { red.privado }, set: { v in Task { await red.cambiarPrivado(v) } }))
                             .tint(Tema.acento)
                     } footer: {
-                        Text(red.privado ? "Solo te siguen las personas que aceptes, y solo ellas ven tus partidas y tus listas." : "Cualquiera con cuenta puede seguirte y ver tus partidas. Si la haces privada, tendrás que aceptar a cada seguidor.")
+                        PieForm(red.privado ? "Solo te siguen las personas que aceptes, y solo ellas ven tus partidas y tus listas." : "Cualquiera con cuenta puede seguirte y ver tus partidas. Si la haces privada, tendrás que aceptar a cada seguidor.")
                     }
+            .filaCrema()
                 }
 
-                if let error { Section { Text(error).foregroundStyle(Tema.critico) } }
+                if let error { Section { Text(error).foregroundStyle(Tema.critico) }
+            .filaCrema() }
             }
-            .navigationTitle(social.tienePerfil ? "Tu perfil de jugador" : "Crea tu perfil")
+            .formularioBanderin()
+            .navigationTitle(social.tienePerfil ? "Editar perfil" : "Crea tu perfil")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { cerrar() } }
+                ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { cerrar() }.tint(Tema.crema) }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Guardar") {
                         let n = nombre.trimmingCharacters(in: .whitespaces)
@@ -853,6 +861,7 @@ struct PerfilJugadorForm: View {
                             } catch { self.error = SocialStore.mensaje(error) }
                         }
                     }
+                    .tint(Tema.crema).fontWeight(.semibold)
                     .disabled(ocupado)
                 }
             }
@@ -900,6 +909,9 @@ struct CrearPartidaView: View {
     @State private var ocupado = false
     @State private var acceso: AccesoView.Modo?
     @State private var perfilJugador = false
+    enum ModoCrear: Hashable { case buscar, jugar }
+    @State private var modo: ModoCrear = .buscar
+    @State private var jugando: Partida?
 
     private var clubes: [String] { Array(Set(datos.torneos.compactMap(\.club) + perfil.clubs + perfil.clubsSocio)).sorted() }
     private var sugerencias: [String] {
@@ -919,14 +931,14 @@ struct CrearPartidaView: View {
                     formulario
                 }
             }
-            .navigationTitle("Nueva partida")
+            .navigationTitle(modo == .buscar ? "Nueva partida" : "Jugar ahora")
             .navigationBarTitleDisplayMode(.inline)
+            .navigationDestination(item: $jugando) { p in JuegoView(partida: p, social: social) }
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { cerrar() } } }
         }
         .tint(Tema.acento)
-        .preferredColorScheme(.light)
         .sheet(item: $acceso) { AccesoView(modo: $0) }
-        .sheet(isPresented: $perfilJugador) { PerfilJugadorForm() }
+        .fullScreenCover(isPresented: $perfilJugador) { PerfilJugadorForm() }
         .onAppear {
             #if DEBUG
             if UserDefaults.standard.bool(forKey: "modoVideo"), torneo == nil, n.campo.isEmpty {
@@ -944,7 +956,20 @@ struct CrearPartidaView: View {
 
     private var formulario: some View {
         Form {
-            Section("Dónde") {
+            Section {
+                Picker("Qué quieres", selection: $modo) {
+                    Text("Buscar gente").tag(ModoCrear.buscar)
+                    Text("Jugar ahora").tag(ModoCrear.jugar)
+                }
+                .pickerStyle(.segmented)
+                .padding(3).background(Tema.crema, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
+            } footer: {
+                PieForm(modo == .buscar ? "Publica dónde y cuándo juegas para que se apunte gente." : "Empieza ya el juego en directo con quien estés. Al terminar eliges si la publicas o la guardas solo para ti.")
+            }
+            if modo == .buscar {
+
+            Section {
                 TextField("Campo o club", text: $n.campo)
                 ForEach(sugerencias, id: \.self) { c in
                     Button { n.campo = c; n.provincia = datos.torneos.first { $0.club == c }?.prov } label: { Label(c, systemImage: "flag") }
@@ -956,12 +981,14 @@ struct CrearPartidaView: View {
                     Text("No, es una partida").tag(Torneo?.none)
                     ForEach(torneosElegibles) { t in Text("\(Fecha.corta(t.s)) · \(t.n)").tag(Torneo?.some(t)) }
                 }
-            }
-            Section("Cuándo") {
+            } header: { CabeceraForm("Dónde") }
+            .filaCrema()
+            Section {
                 DatePicker("Día", selection: $n.fecha, in: Date()...Calendar.current.date(byAdding: .day, value: 180, to: Date())!, displayedComponents: .date)
                 Toggle("Hora de salida", isOn: $conHora)
                 if conHora { DatePicker("Hora", selection: $hora, displayedComponents: .hourAndMinute) }
-            }
+            } header: { CabeceraForm("Cuándo") }
+            .filaCrema()
             .environment(\.locale, Locale(identifier: "es_ES"))
             Section {
                 Stepper("Busco \(n.plazas) jugador\(n.plazas == 1 ? "" : "es")", value: $n.plazas, in: 1...3)
@@ -971,7 +998,8 @@ struct CrearPartidaView: View {
                     Stepper("Hasta \(PerfilStore.hcpCorto(hmax))", value: $hmax, in: hmin...54, step: 1)
                 }
                 Toggle("Solo gente que sigo y me sigue", isOn: $n.soloAmigos)
-            } header: { Text("Con quién") }
+            } header: { CabeceraForm("Con quién") }
+            .filaCrema()
             Section {
                 HStack {
                     Text("Precio por jugador")
@@ -980,22 +1008,35 @@ struct CrearPartidaView: View {
                         .keyboardType(.numberPad).multilineTextAlignment(.trailing).frame(maxWidth: 90)
                     Text("€").foregroundStyle(Tema.apagado)
                 }
-            } header: { Text("Precio") } footer: {
-                Text("Lo que paga cada uno: green fee, buggy si va incluido o la inscripción del torneo. Pon 0 si no cuesta nada.")
+            } header: { CabeceraForm("Precio") } footer: {
+                PieForm("Lo que paga cada uno: green fee, buggy si va incluido o la inscripción del torneo. Pon 0 si no cuesta nada.")
             }
+            .filaCrema()
             Section {
                 TextField("Ej.: salimos del tee 1, vamos en buggy…", text: $n.nota, axis: .vertical).lineLimit(2...5)
-            } header: { Text("Nota (opcional)") }
-            if let error { Section { Text(error).foregroundStyle(Tema.critico) } }
+            } header: { CabeceraForm("Nota (opcional)") }
+            .filaCrema()
+            if let error { Section { Text(error).foregroundStyle(Tema.critico) }
+            .filaCrema() }
             Section {
-                Button {
-                    publicar()
-                } label: {
-                    HStack { Spacer(); if ocupado { ProgressView() } else { Text("Publicar partida").bold() }; Spacer() }
-                }
-                .disabled(ocupado || n.campo.trimmingCharacters(in: .whitespaces).count < 2)
-            } footer: { Text("La verán los golfistas con cuenta de banderín, en la app y en la web. Podrás aceptar o rechazar a quien se apunte.") }
+                BotonFormulario(titulo: "Publicar partida", ocupado: ocupado, activo: n.campo.trimmingCharacters(in: .whitespaces).count >= 2) { publicar() }
+            } footer: { PieForm("La verán los golfistas con cuenta de banderín, en la app y en la web. Podrás aceptar o rechazar a quien se apunte.") }
+        
+            } else {
+                Section {
+                    TextField("Campo o club", text: $n.campo)
+                    ForEach(sugerencias, id: \.self) { c in
+                        Button { n.campo = c; n.provincia = datos.torneos.first { $0.club == c }?.prov } label: { Label(c, systemImage: "flag") }
+                    }
+                } header: { CabeceraForm("¿Dónde juegas?") }
+                .filaCrema()
+                if let error { Section { Text(error).foregroundStyle(Tema.critico) }.filaCrema() }
+                Section {
+                    BotonFormulario(titulo: "Empezar a jugar", ocupado: ocupado, activo: n.campo.trimmingCharacters(in: .whitespaces).count >= 2) { jugarAhora() }
+                } footer: { PieForm("Después eliges la modalidad, los jugadores y sus hándicaps. Nadie la ve hasta que tú decidas publicarla.") }
+            }
         }
+            .formularioBanderin()
     }
 
     /// Torneos a los que tiene sentido ir en grupo: guardados y de lo que sigue, próximos.
@@ -1004,6 +1045,15 @@ struct CrearPartidaView: View {
         var r = datos.torneos.filter { $0.fin >= hoy && $0.s <= tope && (perfil.estaGuardado($0) || perfil.sigue($0)) }
         if let t = n.torneo, !r.contains(t) { r.insert(t, at: 0) }
         return Array(r.prefix(40))
+    }
+
+    private func jugarAhora() {
+        ocupado = true; error = nil
+        Task {
+            defer { ocupado = false }
+            do { jugando = try await social.jugarAhora(campo: n.campo, provincia: n.provincia) }
+            catch { self.error = SocialStore.mensaje(error) }
+        }
     }
 
     private func publicar() {

@@ -177,4 +177,16 @@ final class TourVideo: XCTestCase {
         print("MARCA puesto")
         pausa(3)
     }
+
+    /// Capturas de Crear (buscar gente / jugar ahora) y Editar perfil.
+    func testPantallas() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(8)
+        pestana("Crear"); foto("1-crear")
+        toca(app.buttons["Jugar ahora"], espera: 1); foto("2-jugar")
+        toca(app.buttons["Cancelar"], espera: 1.5)
+        pestana("Perfil")
+        toca(app.buttons["Editar perfil"], espera: 2); foto("3-perfil")
+    }
 }

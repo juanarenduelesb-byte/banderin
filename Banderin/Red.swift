@@ -23,6 +23,9 @@ struct ItemFeed: Decodable, Identifiable, Hashable {
     var likes: Int
     var comentarios: Int
     var me_gusta: Bool
+    /// Jugadas: nombre, golpes y hoyos jugados de cada uno, en el orden del juego.
+    var marcador: [Marca]?
+    struct Marca: Decodable, Hashable { var n: String; var g: Int; var h: Int }
 
     var id: String { partida }
     var jugada: Bool { tipo == "jugada" }

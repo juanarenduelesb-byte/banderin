@@ -202,9 +202,8 @@ struct RaizView: View {
                 }
             }
         }
-        .sheet(isPresented: $nav.crear) {
+        .fullScreenCover(isPresented: $nav.crear) {
             CrearPartidaView(torneo: nav.torneoParaPartida)
-                .presentationDragIndicator(.visible)
         }
     }
 }

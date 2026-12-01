@@ -132,7 +132,8 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
               let f = (try? JSONDecoder().decode([Fila].self, from: d))?.first else { return }
         pushApagados = Set((f.avisos_push ?? [:]).filter { !$0.value }.compactMap { Push(rawValue: $0.key) })
         if let z = f.avisos_zona.flatMap(Zona.init) { zona = z }
-        if let so = f.sonido.flatMap(Sonido.init) { sonido = so }
+        // De momento siempre el sonido normal de iOS (los de golf están en Sonidos-borrador hasta tener unos buenos).
+        sonido = .normal; _ = f.sonido
     }
 
     func cambiar(_ p: Push, activo: Bool, _ cuenta: CuentaStore) async {
@@ -156,7 +157,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
         let guardados = UserDefaults.standard.stringArray(forKey: "avisos.activos")
         activos = guardados.map { Set($0.compactMap(Tipo.init)) } ?? Set(Tipo.allCases)
         tokenPush = UserDefaults.standard.string(forKey: "avisos.tokenPush")
-        sonido = UserDefaults.standard.string(forKey: "avisos.sonido").flatMap(Sonido.init) ?? .drive
+        sonido = UserDefaults.standard.string(forKey: "avisos.sonido").flatMap(Sonido.init) ?? .normal
         super.init()
         centro.delegate = self
         Task { await actualizarPermiso() }

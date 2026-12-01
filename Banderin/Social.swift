@@ -41,6 +41,8 @@ struct Partida: Codable, Identifiable, Hashable {
     var creado: String?
     /// Euros por jugador (green fee o inscripción); 0 = sin coste; nil en partidas antiguas.
     var precio: Int?
+    /// Solo la ven quien organiza y quien juega (partidas de «Jugar ahora» que no se publican).
+    var oculta: Bool?
 
     var esTorneo: Bool { tipo == "torneo" }
     var precioTexto: String? { Partida.textoPrecio(precio) }
@@ -98,7 +100,7 @@ struct EstadoSocial: Codable { var edad: Bool; var mayor: Bool; var perfil: Bool
 
 @MainActor
 final class SocialStore: ObservableObject {
-    static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio"
+    static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio,oculta"
     static let colJugador = "user_id,nombre,usuario,hcp,provincia,campos,bio,visible,foto"
 
     @Published private(set) var estado: EstadoSocial?
@@ -335,6 +337,25 @@ final class SocialStore: ObservableObject {
         let id = (try? JSONDecoder().decode([[String: String]].self, from: d))?.first?["id"] ?? ""
         await cargar()
         return id
+    }
+
+    /// «Jugar ahora»: partida de hoy, cerrada y solo para ti hasta que al terminar decidas publicarla.
+    func jugarAhora(campo: String, provincia: String?) async throws -> Partida {
+        let h = DateFormatter(); h.dateFormat = "HH:mm"; h.locale = Locale(identifier: "en_US_POSIX")
+        let fila: [String: Any] = [
+            "campo": String(campo.trimmingCharacters(in: .whitespaces).prefix(80)), "provincia": provincia ?? yo?.provincia ?? NSNull(),
+            "fecha": Fecha.hoy, "hora": h.string(from: Date()), "tipo": "partida", "plazas": 1, "precio": 0,
+            "cerrada": true, "oculta": true, "solo_amigos": false,
+        ]
+        let d = try await cuenta.api("rest/v1/social_partidas?select=\(Self.colPartida)", metodo: "POST", cuerpo: fila, prefer: "return=representation")
+        guard let p = try JSONDecoder().decode([Partida].self, from: d).first else { throw CuentaStore.Fallo("No se ha podido crear la partida.") }
+        await cargar()
+        return p
+    }
+
+    /// Publicar en el feed o dejarla solo para ti (la puede cambiar quien la organiza).
+    func cambiarVisibilidad(_ id: String, publicar: Bool) async throws {
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(id)", metodo: "PATCH", cuerpo: ["oculta": !publicar], prefer: "return=minimal")
     }
 
     func solicitudes(de p: Partida) async throws -> [Solicitud] {

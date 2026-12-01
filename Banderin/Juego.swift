@@ -477,11 +477,17 @@ final class JuegoStore: ObservableObject {
         } catch { aviso = SocialStore.mensaje(error); return false }
     }
 
-    func terminar() async {
+    /// Termina (o reabre) el juego. Al terminar, quien organiza elige publicarla en el feed o dejarla solo para él.
+    func terminar(publicar: Bool? = nil) async {
         guard var x = e else { return }
         x.terminada.toggle(); e = x
         if await guardar(extra: ["resultado": x.terminada ? String(x.resultadoTexto().prefix(140)) : NSNull()]) {
-            aviso = x.terminada ? "Guardada en vuestros perfiles" : "Partida reabierta"
+            if x.terminada, let publicar, !demo, partida.autor == social.miId {
+                try? await social.cambiarVisibilidad(partida.id, publicar: publicar)
+                aviso = publicar ? "Publicada: ya sale en el feed" : "Guardada solo para ti, en tu perfil"
+            } else {
+                aviso = x.terminada ? "Guardada en vuestros perfiles" : "Partida reabierta"
+            }
         } else { e?.terminada.toggle() }
     }
 
