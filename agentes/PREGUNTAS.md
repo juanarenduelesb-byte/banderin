@@ -11,4 +11,6 @@ Los agentes apuntan aquí lo que necesitan que decidas. Contesta debajo de cada 
 
 - **2026-11-30 · Operaciones · ⚠️ El permiso escrito de Golf Directo caduca el 3/12 y no he podido leer su robots.txt** (la lectura de https://www.golfdirecto.com/robots.txt no se autorizó en esta sesión). ¿Lo has confirmado con ellos o miras tú si permite a BanderinBot `/api/v2/public/tournament/last` y `/api/v2/public/club`? Si no lo permite, desde el 4/12 Golf Directo se congela (766 torneos). No amplío la fecha del permiso sin tu ok.
 
+- **2026-12-01 · Posicionamiento · ¿Fusionas la PR #8 (páginas «Torneos de golf este fin de semana» por provincia)?** `validar.sh` sale con código 1 solo por avisos 🟡 que ya están en main (permiso Golf Directo 3/12, coordenadas), 0 🔴; como la regla es no subir si falla, la dejo en rama. Y una decisión de fondo: ¿los 🟡 deben bloquear la subida o solo los 🔴? Hoy el `set -e` hace que cualquier aviso pare a todos los agentes.
+
 ## Cerradas
