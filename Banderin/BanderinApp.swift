@@ -49,6 +49,7 @@ struct BanderinApp: App {
                     #if DEBUG
                     if UserDefaults.standard.bool(forKey: "pruebaSocial") { await PruebaSocial.ejecutar(social) }
                     if UserDefaults.standard.bool(forKey: "pruebaFoto") { await PruebaSocial.foto(social) }
+                    if UserDefaults.standard.bool(forKey: "capturaWidgets") { CapturaWidgets.guardar() }
                     if UserDefaults.standard.bool(forKey: "pruebaAvisos") {
                         await avisos.pedirPermiso()
                         await programarAvisos()
@@ -91,12 +92,27 @@ struct BanderinApp: App {
 
     @MainActor private func alDia() async {
         await avisos.registrarDispositivo(cuenta)
+        await avisos.cargarPreferencias(cuenta)
         await programarAvisos()
         await avisos.comprobarSocial(social, solicitudesMias: social.solicitudesMias)
     }
 
     @MainActor private func programarAvisos() async {
         await avisos.programar(torneos: datos.torneos, guardados: perfil.estaGuardado, partidas: social.proximasMias)
+        actualizarWidgets()
+    }
+
+    /// Deja a los widgets tus próximas partidas y favoritos.
+    @MainActor private func actualizarWidgets() {
+        let hoy = Fecha.hoy
+        let partidas = social.proximasMias.prefix(6).map { p in
+            Instantanea.Partida(id: p.id, titulo: p.torneo ?? p.campo, campo: p.campo, fecha: p.fecha, hora: p.horaCorta,
+                                plazas: p.plazas, dentro: social.aceptados[p.id] ?? 0, mia: p.autor == social.miId)
+        }
+        let favoritos = datos.torneos.filter { $0.fin >= hoy && perfil.estaGuardado($0) }.sorted { $0.s < $1.s }.prefix(8).map { t in
+            Instantanea.Torneo(id: t.id, nombre: t.n, club: t.nombreClub, fecha: t.s, cierra: t.cl, url: t.url)
+        }
+        Instantanea(partidas: Array(partidas), favoritos: Array(favoritos), actualizado: Date()).guardar()
     }
 }
 
@@ -129,8 +145,8 @@ struct RaizView: View {
     @EnvironmentObject var avisos: AvisosStore
     @EnvironmentObject var datos: DataStore
     @State private var abierto: Abierto?
-    enum Abierto: Identifiable { case torneo(Torneo), partida(Partida)
-        var id: String { switch self { case .torneo(let t): return t.id; case .partida(let p): return p.id } } }
+    enum Abierto: Identifiable { case torneo(Torneo), partida(Partida), jugador(Jugador)
+        var id: String { switch self { case .torneo(let t): return t.id; case .partida(let p): return p.id; case .jugador(let j): return j.id } } }
 
     var body: some View {
         TabView(selection: Binding(get: { nav.pestana }, set: { nueva in
@@ -161,6 +177,20 @@ struct RaizView: View {
             case .torneo(let u): if let t = datos.torneos.first(where: { $0.url == u }) { abierto = .torneo(t) }
             case .partida(let id): Task { if let p = try? await social.partida(id) { abierto = .partida(p) } }
             case .amigos: nav.pestana = .partidas
+            case .perfil(let id): Task { await social.cargarJugadores([id]); abierto = .jugador(social.jugadores[id] ?? Jugador(user_id: id, nombre: "Jugador")) }
+            }
+        }
+        // Enlaces banderin:// (widgets): banderin://partida/ID · banderin://torneo?u=URL · banderin://crear · banderin://explorar
+        .onOpenURL { u in
+            guard u.scheme == "banderin" else { return }
+            switch u.host {
+            case "partida": let id = u.lastPathComponent; Task { if let p = try? await social.partida(id) { abierto = .partida(p) } }
+            case "torneo":
+                let q = URLComponents(url: u, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "u" }?.value
+                if let t = datos.torneos.first(where: { $0.url == q }) { abierto = .torneo(t) } else { nav.explorar() }
+            case "crear": nav.crearPartida()
+            case "explorar": nav.explorar()
+            default: break
             }
         }
         .sheet(item: $abierto) { a in
@@ -168,6 +198,7 @@ struct RaizView: View {
                 switch a {
                 case .torneo(let t): DetalleTorneoView(torneo: t)
                 case .partida(let p): PartidaView(partida: p)
+                case .jugador(let j): JugadorView(jugador: j)
                 }
             }
         }
@@ -244,6 +275,31 @@ enum PruebaSocial {
             try await s.alternarCerrada(p); log("cerrar OK cerrada=\((try await s.partida(id))?.cerrada ?? false)")
             try await s.borrar(p); log("borrar OK queda=\((try await s.partida(id)) != nil)")
         } catch { log("ERROR \(error) -> \(SocialStore.mensaje(error))") }
+    }
+}
+#endif
+
+#if DEBUG
+import WidgetKit
+/// Pinta los widgets en imágenes (Documents/widget-*.png) para revisarlos sin colocarlos a mano.
+enum CapturaWidgets {
+    @MainActor static func guardar() {
+        let e = Entrada(date: Date(), datos: Instantanea.leer() ?? Entrada.ejemplo.datos)
+        let ej = Entrada.ejemplo
+        let casos: [(String, CGSize, AnyView)] = [
+            ("pequeno", CGSize(width: 170, height: 170), AnyView(VistaProxima(e: ej, forzada: .systemSmall))),
+            ("mediano", CGSize(width: 364, height: 170), AnyView(VistaProxima(e: ej, forzada: .systemMedium))),
+            ("agenda", CGSize(width: 364, height: 382), AnyView(VistaAgenda(e: e, forzada: .systemLarge))),
+            ("vacio", CGSize(width: 170, height: 170), AnyView(VistaProxima(e: Entrada(date: Date(), datos: nil), forzada: .systemSmall))),
+        ]
+        let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        for (n, tam, v) in casos {
+            let vista = v.padding(16).frame(width: tam.width, height: tam.height)
+                .background(CW.fondo).clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            let r = ImageRenderer(content: vista); r.scale = 3
+            if let d = r.uiImage?.pngData() { try? d.write(to: dir.appendingPathComponent("widget-\(n).png")) }
+        }
+        NSLog("WIDGETS \(dir.path)")
     }
 }
 #endif

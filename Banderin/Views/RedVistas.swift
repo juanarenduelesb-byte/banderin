@@ -5,6 +5,8 @@ import SwiftUI
 /// Feed de la red: partidas jugadas (con resultado, likes y comentarios), partidas abiertas para unirse,
 /// torneos por parejas que buscan gente y «Gente que quizá conozcas».
 struct FeedView: View {
+    @EnvironmentObject var avisos: AvisosStore
+    @AppStorage("feed.cartaAvisos") private var cartaAvisosVista = false
     @EnvironmentObject var red: RedStore
     @EnvironmentObject var social: SocialStore
     @EnvironmentObject var nav: Navegacion
@@ -24,6 +26,7 @@ struct FeedView: View {
                            boton: "Ver partidas") { nav.pestana = .partidas }
             } else {
                 selectorModo
+                if avisos.permiso == .notDetermined && !cartaAvisosVista { cartaAvisos.padding(.horizontal, 16) }
                 let items = red.feed[modo] ?? []
                 if items.isEmpty && red.cargando {
                     ProgressView().tint(Tema.crema).frame(maxWidth: .infinity).padding(30)
@@ -58,6 +61,33 @@ struct FeedView: View {
         .sheet(item: $comentando) { ComentariosView(partida: $0.partida).presentationDetents([.medium, .large]) }
         .sheet(item: $acceso) { AccesoView(modo: $0) }
         .sensoryFeedback(.selection, trigger: modo)
+    }
+
+    /// Antes del aviso de iOS, explicamos para qué sirven (iOS solo lo pregunta una vez).
+    private var cartaAvisos: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 12) {
+                Image(systemName: "bell.badge.fill").font(.system(size: 20, weight: .semibold)).foregroundStyle(Tema.acento)
+                    .frame(width: 44, height: 44).background(Tema.tinte, in: Circle())
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Entérate al momento").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                    Text("Mensajes de tus partidas, quién quiere jugar contigo y partidas nuevas en tu club. Con sonido de drive.")
+                        .font(Tema.sans(14)).foregroundStyle(Tema.apagado).fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            HStack(spacing: 10) {
+                Button { Task { await avisos.pedirPermiso(); cartaAvisosVista = true; avisos.probar(avisos.sonido) } } label: {
+                    Text("Activar avisos").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.crema)
+                        .frame(maxWidth: .infinity).padding(.vertical, 10).background(Tema.acento, in: Capsule())
+                }
+                Button { cartaAvisosVista = true } label: {
+                    Text("Ahora no").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.apagado)
+                        .padding(.horizontal, 16).padding(.vertical, 10)
+                }
+            }
+            .buttonStyle(.plain)
+        }
+        .padding(16).tarjetaCrema(radio: 22)
     }
 
     private var selectorModo: some View {

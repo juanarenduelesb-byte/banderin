@@ -16,7 +16,17 @@
 4. Clasificación por edades: tiene chat y contenido de otros usuarios → 16+ (Social exige 16 años).
 5. Capturas de pantalla de iPhone 6,9" (y 6,5" si las pide): Inicio, Explorar, mapa, una partida y el Perfil.
 6. Notas para la revisión: una cuenta de prueba con perfil de Social y una partida publicada, y explicar que la casilla de Cloudflare es la comprobación anti-robots.
-7. Para el push: activar Push Notifications en el identificador y seguir el README de banderin-web.
+7. Push e identificadores (con la cuenta de pago):
+   - En Identifiers → `es.banderin.app`: activar **Push Notifications** y **App Groups** (`group.es.banderin.app`).
+   - Crear el identificador `es.banderin.app.widgets` (el de los widgets) con **App Groups** (`group.es.banderin.app`).
+   - Keys → «+» → *Apple Push Notifications service (APNs)* → descargar la `.p8` (solo se puede una vez).
+   - Cloudflare Pages → banderin → Settings → Variables: `APNS_KEY` (texto de la .p8, como secreto), `APNS_KEY_ID`, `APNS_TEAM_ID`.
+   - En `Banderin.entitlements`, `aps-environment` pasa a `production` al subir a la App Store (Xcode lo hace al archivar).
+
+## Notificaciones, sonidos y widgets
+- Push de Social: mensajes, te piden plaza, te aceptan, seguidores, me gusta, comentarios, partidas de quien sigues y partidas nuevas en tus clubes o provincia. Cada tipo se apaga en Perfil → Ajustes → Notificaciones.
+- Sonidos propios (sintetizados, sin derechos de terceros): Drive (predeterminado), Hierro y Putt; o el normal del iPhone.
+- Widgets: «Tu próxima partida» (pequeño, mediano y pantalla de bloqueo) y «Agenda de torneos» (mediano y grande).
 
 ## Antes de enviar
 - Probar en un iPhone real: arranque, acceso, publicar/apuntarse/chat con dos cuentas, fotos, avisos.

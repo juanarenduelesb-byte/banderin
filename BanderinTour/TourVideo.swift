@@ -153,4 +153,28 @@ final class TourVideo: XCTestCase {
         desliza(desde: (200, 720), hasta: (200, 380), espera: 2)
         print("MARCA calfin \(Date().timeIntervalSince1970)")
     }
+
+    /// Pone el widget «Tu próxima partida» (mediano) en la pantalla de inicio para hacerle una captura.
+    func testWidget() {
+        let sb = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        XCUIDevice.shared.press(.home); pausa(1)
+        sb.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.62)).press(forDuration: 1.6); pausa(1.5)
+        let editar = sb.buttons.matching(NSPredicate(format: "label IN {'Editar', 'Edit'}")).firstMatch
+        if editar.waitForExistence(timeout: 3) { editar.tap(); pausa(1) }
+        let anadir = sb.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Añadir widget' OR label BEGINSWITH 'Add Widget'")).firstMatch
+        if anadir.waitForExistence(timeout: 3) { anadir.tap(); pausa(1.5) }
+        let buscar = sb.searchFields.firstMatch
+        if buscar.waitForExistence(timeout: 3) { buscar.tap(); buscar.typeText("Banderín"); pausa(1.5) }
+        let app = sb.cells.matching(NSPredicate(format: "label CONTAINS 'Banderín'")).firstMatch
+        if app.waitForExistence(timeout: 3) { app.tap() } else { sb.buttons.matching(NSPredicate(format: "label CONTAINS 'Banderín'")).firstMatch.tap() }
+        pausa(2)
+        print("MARCA galeria")
+        sb.swipeLeft(); pausa(1.5)
+        print("MARCA mediano")
+        let poner = sb.buttons.matching(NSPredicate(format: "label IN {'Añadir widget', 'Add Widget'}")).firstMatch
+        if poner.waitForExistence(timeout: 3) { poner.tap(); pausa(2) }
+        XCUIDevice.shared.press(.home); pausa(2)
+        print("MARCA puesto")
+        pausa(3)
+    }
 }

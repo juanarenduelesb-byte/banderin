@@ -2,6 +2,7 @@ import Foundation
 import UserNotifications
 import BackgroundTasks
 import UIKit
+import AVFoundation
 
 /// Notificaciones de Banderín.
 ///
@@ -46,7 +47,107 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
 
     /// Lo que pidió abrir la persona al tocar un aviso (lo lee la navegación).
     @Published var destino: Destino?
-    enum Destino: Equatable { case torneo(String), partida(String), amigos }
+    enum Destino: Equatable { case torneo(String), partida(String), amigos, perfil(String) }
+
+    // MARK: Sonido y avisos de Social (push)
+
+    /// Sonido de los avisos. Los de golf van dentro de la app (Sonidos/*.caf); «default» es el normal del iPhone.
+    enum Sonido: String, CaseIterable, Identifiable {
+        case drive, hierro, putt, normal = "default"
+        var id: String { rawValue }
+        var titulo: String {
+            switch self {
+            case .drive: return "Drive"
+            case .hierro: return "Hierro"
+            case .putt: return "Putt al hoyo"
+            case .normal: return "El normal del iPhone"
+            }
+        }
+        var detalle: String {
+            switch self {
+            case .drive: return "Golpe de madera y la bola que se aleja"
+            case .hierro: return "Impacto seco de hierro"
+            case .putt: return "Toque suave, rueda y cae al hoyo"
+            case .normal: return "El sonido de avisos de tu iPhone"
+            }
+        }
+        var notificacion: UNNotificationSound {
+            self == .normal ? .default : UNNotificationSound(named: UNNotificationSoundName(rawValue + ".caf"))
+        }
+    }
+
+    /// Avisos de Social que llegan al instante (push). La preferencia se guarda en tu perfil, así vale en todos tus iPhone.
+    enum Push: String, CaseIterable, Identifiable {
+        case mensaje, solicitud, aceptada, seguidor, me_gusta, comentario, seguidos, cerca
+        var id: String { rawValue }
+        var titulo: String {
+            switch self {
+            case .mensaje: return "Mensajes del chat"
+            case .solicitud: return "Te piden plaza"
+            case .aceptada: return "Te aceptan en una partida"
+            case .seguidor: return "Nuevos seguidores"
+            case .me_gusta: return "Me gusta en tus partidas"
+            case .comentario: return "Comentarios en tus partidas"
+            case .seguidos: return "Partidas de quien sigues"
+            case .cerca: return "Partidas nuevas cerca"
+            }
+        }
+        var detalle: String {
+            switch self {
+            case .mensaje: return "En las partidas en las que juegas"
+            case .solicitud: return "Alguien quiere unirse a tu partida"
+            case .aceptada: return "Ya tienes partida"
+            case .seguidor: return "Y solicitudes si tu cuenta es privada"
+            case .me_gusta: return "Como mucho uno cada diez minutos"
+            case .comentario: return "Lo que te escriben debajo de tus partidas"
+            case .seguidos: return "Cuando publican una partida"
+            case .cerca: return "En tus clubes o en tu provincia"
+            }
+        }
+    }
+    enum Zona: String, CaseIterable, Identifiable {
+        case clubes, provincia, nada
+        var id: String { rawValue }
+        var titulo: String { self == .clubes ? "Mis clubes" : self == .provincia ? "Mis clubes y mi provincia" : "Ninguna" }
+    }
+
+    @Published var sonido: Sonido { didSet { ud.set(sonido.rawValue, forKey: "avisos.sonido") } }
+    @Published private(set) var pushApagados: Set<Push> = []
+    @Published private(set) var zona: Zona = .clubes
+    private var reproductor: AVAudioPlayer?
+
+    /// Suena el sonido elegido para probarlo (respeta el modo silencio del iPhone).
+    func probar(_ s: Sonido) {
+        if s == .normal { AudioServicesPlaySystemSound(1007); return }
+        guard let u = Bundle.main.url(forResource: s.rawValue, withExtension: "caf") else { return }
+        try? AVAudioSession.sharedInstance().setCategory(.ambient)
+        reproductor = try? AVAudioPlayer(contentsOf: u); reproductor?.play()
+    }
+
+    /// Lee del perfil el sonido y qué avisos de Social quieres.
+    func cargarPreferencias(_ cuenta: CuentaStore) async {
+        guard let me = cuenta.usuario?.id else { return }
+        struct Fila: Decodable { var avisos_push: [String: Bool]?; var sonido: String?; var avisos_zona: String? }
+        guard let d = try? await cuenta.api("rest/v1/social_perfiles?select=avisos_push,sonido,avisos_zona&user_id=eq.\(me)"),
+              let f = (try? JSONDecoder().decode([Fila].self, from: d))?.first else { return }
+        pushApagados = Set((f.avisos_push ?? [:]).filter { !$0.value }.compactMap { Push(rawValue: $0.key) })
+        if let z = f.avisos_zona.flatMap(Zona.init) { zona = z }
+        if let so = f.sonido.flatMap(Sonido.init) { sonido = so }
+    }
+
+    func cambiar(_ p: Push, activo: Bool, _ cuenta: CuentaStore) async {
+        if activo { pushApagados.remove(p) } else { pushApagados.insert(p) }
+        await guardarPreferencias(cuenta)
+    }
+    func cambiar(zona z: Zona, _ cuenta: CuentaStore) async { zona = z; await guardarPreferencias(cuenta) }
+    func cambiar(sonido so: Sonido, _ cuenta: CuentaStore) async { sonido = so; probar(so); await guardarPreferencias(cuenta) }
+
+    private func guardarPreferencias(_ cuenta: CuentaStore) async {
+        guard let me = cuenta.usuario?.id else { return }
+        let mapa = Dictionary(uniqueKeysWithValues: pushApagados.map { ($0.rawValue, false) })
+        _ = try? await cuenta.api("rest/v1/social_perfiles?user_id=eq.\(me)", metodo: "PATCH",
+                                  cuerpo: ["avisos_push": mapa, "sonido": sonido.rawValue, "avisos_zona": zona.rawValue], prefer: "return=minimal")
+    }
 
     private let ud = UserDefaults.standard
     private let centro = UNUserNotificationCenter.current()
@@ -55,6 +156,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
         let guardados = UserDefaults.standard.stringArray(forKey: "avisos.activos")
         activos = guardados.map { Set($0.compactMap(Tipo.init)) } ?? Set(Tipo.allCases)
         tokenPush = UserDefaults.standard.string(forKey: "avisos.tokenPush")
+        sonido = UserDefaults.standard.string(forKey: "avisos.sonido").flatMap(Sonido.init) ?? .drive
         super.init()
         centro.delegate = self
         Task { await actualizarPermiso() }
@@ -109,7 +211,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
         func añadir(_ id: String, _ cuando: Date?, _ titulo: String, _ cuerpo: String, _ info: [String: String]) {
             guard let cuando, cuando > ahora else { return }
             let c = UNMutableNotificationContent()
-            c.title = titulo; c.body = cuerpo; c.sound = .default; c.userInfo = info
+            c.title = titulo; c.body = cuerpo; c.sound = sonido.notificacion; c.userInfo = info
             c.threadIdentifier = info["tipo"] ?? "banderin"
             let comp = Calendar(identifier: .gregorian).dateComponents(in: TimeZone(identifier: "Europe/Madrid")!, from: cuando)
             let disparo = UNCalendarNotificationTrigger(dateMatching: DateComponents(year: comp.year, month: comp.month, day: comp.day, hour: comp.hour, minute: comp.minute), repeats: false)
@@ -171,7 +273,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
         var enviados = 0
         func avisar(_ id: String, _ titulo: String, _ cuerpo: String, _ info: [String: String]) {
             let c = UNMutableNotificationContent()
-            c.title = titulo; c.body = cuerpo; c.sound = .default; c.userInfo = info; c.threadIdentifier = "social"
+            c.title = titulo; c.body = cuerpo; c.sound = sonido.notificacion; c.userInfo = info; c.threadIdentifier = "social"
             centro.add(UNNotificationRequest(identifier: "social." + id, content: c, trigger: nil))
             enviados += 1
         }
@@ -215,6 +317,7 @@ final class AvisosStore: NSObject, ObservableObject, UNUserNotificationCenterDel
             case "torneo": if let u = info["url"], !u.isEmpty { destino = .torneo(u) }
             case "partida": if let id = info["id"] { destino = .partida(id) }
             case "amigos": destino = .amigos
+            case "perfil": if let id = info["id"] { destino = .perfil(id) }
             default: break
             }
         }

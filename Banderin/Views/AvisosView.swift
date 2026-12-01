@@ -3,6 +3,8 @@ import SwiftUI
 /// Ajustes de notificaciones: permiso, qué avisos quieres y cuántos hay programados.
 struct AvisosView: View {
     @EnvironmentObject var avisos: AvisosStore
+    @EnvironmentObject var cuenta: CuentaStore
+    @EnvironmentObject var social: SocialStore
     @Environment(\.openURL) private var abrir
     @Environment(\.scenePhase) private var fase
 
@@ -37,9 +39,60 @@ struct AvisosView: View {
                 Panel(titulo: "Torneos favoritos") {
                     fila(.abre); Linea(); fila(.cierra); Linea(); fila(.torneo)
                 }
-                Panel(titulo: "Partidas") {
-                    fila(.partida); Linea(); fila(.social)
+                Panel(titulo: "Tus partidas") {
+                    fila(.partida)
                 }
+
+                if social.conectado {
+                    Panel(titulo: "Banderín Social, al instante") {
+                        ForEach(Array(AvisosStore.Push.allCases.enumerated()), id: \.element) { i, t in
+                            if i > 0 { Linea() }
+                            filaPush(t)
+                        }
+                        Linea()
+                        HStack {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Partidas cerca: dónde").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                                Text("Tus clubes salen de tu perfil de jugador").font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+                            }
+                            Spacer()
+                            Picker("Zona", selection: Binding(get: { avisos.zona }, set: { z in Task { await avisos.cambiar(zona: z, cuenta) } })) {
+                                ForEach(AvisosStore.Zona.allCases) { Text($0.titulo).tag($0) }
+                            }
+                            .labelsHidden().tint(Tema.acento)
+                        }
+                        .padding(.horizontal, 18).padding(.vertical, 10)
+                        .disabled(!permitido || avisos.pushApagados.contains(.cerca))
+                    }
+                }
+
+                Panel(titulo: "Sonido") {
+                    ForEach(Array(AvisosStore.Sonido.allCases.enumerated()), id: \.element) { i, so in
+                        if i > 0 { Linea() }
+                        Button {
+                            Task { await avisos.cambiar(sonido: so, cuenta) }
+                        } label: {
+                            HStack(spacing: 12) {
+                                Image(systemName: so == .normal ? "iphone" : so == .putt ? "flag.fill" : "figure.golf")
+                                    .font(.system(size: 17, weight: .semibold)).foregroundStyle(Tema.acento).frame(width: 26)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text(so.titulo + (so == .drive ? " · predeterminado" : "")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                                    Text(so.detalle).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+                                }
+                                Spacer()
+                                Image(systemName: avisos.sonido == so ? "checkmark.circle.fill" : "play.circle")
+                                    .font(.system(size: 22)).foregroundStyle(avisos.sonido == so ? Tema.acento : Tema.apagado)
+                            }
+                            .contentShape(Rectangle())
+                            .padding(.horizontal, 18).padding(.vertical, 12)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(avisos.sonido == so ? .isSelected : [])
+                        .accessibilityHint("Lo elige y lo hace sonar")
+                    }
+                }
+                Text("Al tocar un sonido lo oyes (si el iPhone no está en silencio). Las notificaciones de Social de otras personas llegan con el sonido que tú elijas.")
+                    .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.6)).padding(.horizontal, 8)
                 Text("Los avisos por correo de la web (banderin.es) son aparte y se gestionan allí.")
                     .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.6)).padding(.horizontal, 8)
             }
@@ -48,6 +101,21 @@ struct AvisosView: View {
         .fondoWeb()
         .navigationBarTitleDisplayMode(.inline)
         .onChange(of: fase) { _, f in if f == .active { Task { await avisos.actualizarPermiso() } } }
+        .task { await avisos.cargarPreferencias(cuenta) }
+    }
+
+    private var permitido: Bool { avisos.permiso == .authorized || avisos.permiso == .provisional }
+
+    private func filaPush(_ t: AvisosStore.Push) -> some View {
+        Toggle(isOn: Binding(get: { !avisos.pushApagados.contains(t) }, set: { on in Task { await avisos.cambiar(t, activo: on, cuenta) } })) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(t.titulo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                Text(t.detalle).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+            }
+        }
+        .tint(Tema.acento)
+        .padding(.horizontal, 18).padding(.vertical, 12)
+        .disabled(!permitido)
     }
 
     private func fila(_ t: AvisosStore.Tipo) -> some View {

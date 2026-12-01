@@ -12,7 +12,9 @@ targets:
   Banderin:
     type: application
     platform: iOS
-    sources: [Banderin]
+    sources: [Banderin, BanderinWidgets/BanderinWidgets.swift]
+    dependencies:
+      - target: BanderinWidgets
     scheme:
       testTargets: [BanderinTour]
     info:
@@ -22,6 +24,9 @@ targets:
           UIColorName: Fondo
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [es.banderin.app.social]
+        CFBundleURLTypes:
+          - CFBundleURLName: es.banderin.app
+            CFBundleURLSchemes: [banderin]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: es.banderin.app
@@ -35,11 +40,30 @@ targets:
         INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
         INFOPLIST_KEY_UIViewControllerBasedStatusBarAppearance: NO
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
-        INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription: "Para añadir los torneos que te interesan a tu calendario."
-        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Para enseñarte los torneos cerca de ti."
+        INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription: "Para añadir a tu calendario los torneos que elijas. Banderín no lee tu calendario."
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Banderín usa tu ubicación solo mientras miras el mapa, para enseñarte los torneos y campos que tienes cerca. No se guarda ni se comparte."
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  BanderinWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [BanderinWidgets, Banderin/Compartido]
+    info:
+      path: BanderinWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: Banderín
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.banderin.app.widgets
+        DEVELOPMENT_TEAM: X27PY796DJ
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: BanderinWidgets/BanderinWidgets.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+        GENERATE_INFOPLIST_FILE: YES
   BanderinTour:
     type: bundle.ui-testing
     platform: iOS

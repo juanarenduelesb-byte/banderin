@@ -26,6 +26,8 @@ struct MapaView: View {
     @State private var plazo: Plazo = .mes
     @State private var soloAbiertas = false
     @State private var ubicacion = CLLocationManager()
+    @State private var sinUbicacion = false
+    @Environment(\.openURL) private var abrirURL
     @State private var ruta = NavigationPath()
     @State private var posicion: MapCameraPosition = .region(MKCoordinateRegion(
         center: CLLocationCoordinate2D(latitude: 39.9, longitude: -3.6),
@@ -108,7 +110,26 @@ struct MapaView: View {
             .animation(.snappy, value: seleccion)
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
-            .onAppear { ubicacion.requestWhenInUseAuthorization() }
+            .overlay(alignment: .top) {
+                if sinUbicacion {
+                    Button { if let u = URL(string: UIApplication.openSettingsURLString) { abrirURL(u) } } label: {
+                        Label("Activa la ubicación para ver lo que tienes cerca", systemImage: "location.slash")
+                            .font(Tema.sans(13, .semibold)).foregroundStyle(Tema.tinta)
+                            .padding(.horizontal, 14).padding(.vertical, 9)
+                            .background(Tema.crema, in: Capsule()).shadow(color: .black.opacity(0.2), radius: 6, y: 2)
+                    }
+                    .buttonStyle(.plain).padding(.top, 60)
+                    .accessibilityHint("Abre los Ajustes del iPhone")
+                }
+            }
+            .onAppear {
+                // Solo se pregunta una vez (iOS no vuelve a enseñar el aviso); si dijo que no, se explica cómo activarla.
+                switch ubicacion.authorizationStatus {
+                case .notDetermined: ubicacion.requestWhenInUseAuthorization()
+                case .denied, .restricted: sinUbicacion = true
+                default: sinUbicacion = false
+                }
+            }
         }
     }
 }
