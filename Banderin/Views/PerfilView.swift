@@ -3,67 +3,57 @@ import SwiftUI
 /// Perfil: todo lo tuyo en un sitio. Tu tarjeta de golfista (hándicap, provincia), tus partidas,
 /// favoritos, lo que sigues, lo que has jugado y, al final, los ajustes.
 struct PerfilView: View {
+    enum Seccion: String, CaseIterable, Identifiable {
+        case partidas = "Partidas", favoritos = "Favoritos", siguiendo = "Siguiendo"
+        var id: String { rawValue }
+        var icono: String { self == .partidas ? "person.2" : self == .favoritos ? "star" : "flag" }
+    }
+
     @EnvironmentObject var datos: DataStore
     @EnvironmentObject var perfil: PerfilStore
     @EnvironmentObject var social: SocialStore
     @EnvironmentObject var cuenta: CuentaStore
     @EnvironmentObject var nav: Navegacion
-    @Environment(\.openURL) private var abrir
     @State private var acceso: AccesoView.Modo?
     @State private var perfilJugador = false
+    @State private var seccion: Seccion = .partidas
 
     var body: some View {
         NavigationStack {
             let hoy = Fecha.hoy
-            let favoritos = datos.torneos.filter { $0.fin >= hoy && perfil.estaGuardado($0) }
+            let favoritos = datos.torneos.filter { $0.fin >= hoy && perfil.estaGuardado($0) }.sorted { $0.s < $1.s }
             let proximas = social.proximasMias
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    tarjeta
-                    HStack(spacing: 10) {
-                        Cifra(n: proximas.count, texto: "Partidas") { nav.pestana = .partidas }
-                        NavigationLink { FavoritosView() } label: { CifraEtiqueta(n: favoritos.count, texto: "Favoritos") }.buttonStyle(.plain)
-                        NavigationLink { ResultadosView() } label: { CifraEtiqueta(n: perfil.jugados.count, texto: "Jugados") }.buttonStyle(.plain)
-                    }
-                    .padding(.horizontal, 16)
+                    barraSuperior
+                    cabecera(partidas: proximas.count, favoritos: favoritos.count)
+                    botones
 
-                    if !proximas.isEmpty {
-                        VStack(alignment: .leading, spacing: 8) {
-                            HStack {
-                                Antetitulo(texto: "Tus próximas partidas")
-                                Spacer()
-                                Button("Ver todas") { nav.pestana = .partidas }.font(Tema.sans(14, .semibold)).foregroundStyle(Tema.oroClaro)
+                    // Pestañas de contenido, como la rejilla de Instagram
+                    HStack(spacing: 0) {
+                        ForEach(Seccion.allCases) { s in
+                            Button { withAnimation(.snappy) { seccion = s } } label: {
+                                VStack(spacing: 6) {
+                                    Image(systemName: s.icono + (seccion == s ? ".fill" : "")).font(.system(size: 18, weight: .semibold))
+                                    Text(s.rawValue).font(Tema.sans(12, .semibold))
+                                }
+                                .foregroundStyle(seccion == s ? Tema.crema : Tema.crema.opacity(0.5))
+                                .frame(maxWidth: .infinity).padding(.bottom, 8)
+                                .overlay(alignment: .bottom) { Rectangle().fill(seccion == s ? Tema.crema : .clear).frame(height: 2) }
                             }
-                            .padding(.horizontal, 24)
-                            ListaPartidas(partidas: Array(proximas.prefix(3)))
+                            .buttonStyle(.plain)
+                            .accessibilityAddTraits(seccion == s ? .isSelected : [])
                         }
                     }
-
-                    Panel(titulo: "Lo tuyo") {
-                        Fila(icono: "star", titulo: "Favoritos", detalle: favoritos.isEmpty ? "Guarda torneos con la estrella" : "\(favoritos.count) torneos") { FavoritosView() }
-                        Linea()
-                        Fila(icono: "flag", titulo: "Siguiendo", detalle: seguidos) { SiguiendoView() }
-                        Linea()
-                        Fila(icono: "trophy", titulo: "Historial y resultados", detalle: perfil.jugados.isEmpty ? "Marca los torneos que has jugado" : "\(perfil.jugados.count) jugados") { ResultadosView() }
-                    }
+                    .overlay(alignment: .bottom) { Rectangle().fill(Tema.crema.opacity(0.15)).frame(height: 0.5) }
                     .padding(.horizontal, 16)
 
-                    Panel(titulo: "Ajustes") {
-                        Fila(icono: "bell", titulo: "Notificaciones", detalle: "Inscripciones, torneos y partidas") { AvisosView() }
-                        Linea()
-                        Fila(icono: "figure.golf", titulo: "Perfil de golfista", detalle: "Hándicap, edad y federación: para «Encajan contigo»") { DatosGolfistaView() }
-                        if social.conectado {
-                            Linea()
-                            Button { perfilJugador = true } label: {
-                                FilaContenido(icono: "person.2", titulo: "Perfil de jugador", detalle: social.tienePerfil ? "Lo que ven en Partidas" : "Créalo para jugar con otros")
-                            }.buttonStyle(.plain)
+                    Group {
+                        switch seccion {
+                        case .partidas: contenidoPartidas(proximas)
+                        case .favoritos: contenidoFavoritos(favoritos)
+                        case .siguiendo: contenidoSiguiendo
                         }
-                        Linea()
-                        Fila(icono: "person.crop.circle", titulo: "Cuenta", detalle: cuenta.usuario?.email ?? "Sin entrar") {
-                            ScrollView { CuentaPanel().padding(16) }.fondoWeb().navigationTitle("Cuenta").navigationBarTitleDisplayMode(.inline)
-                        }
-                        Linea()
-                        Button { abrir(DataStore.base) } label: { FilaContenido(icono: "safari", titulo: "banderin.es", detalle: "Aviso legal, privacidad y fuentes", externo: true) }.buttonStyle(.plain)
                     }
                     .padding(.horizontal, 16)
 
@@ -81,60 +71,209 @@ struct PerfilView: View {
         }
     }
 
-    private var seguidos: String {
-        let t = perfil.provincias + perfil.clubs
-        return t.isEmpty ? "Clubes y provincias que te interesan" : t.prefix(3).joined(separator: ", ") + (t.count > 3 ? "…" : "")
+    private var nombre: String { social.yo?.nombre ?? cuenta.usuario?.email?.components(separatedBy: "@").first ?? "Tu perfil" }
+
+    /// Arriba: tu nombre y el engranaje de ajustes (como Instagram).
+    private var barraSuperior: some View {
+        HStack {
+            Text(cuenta.usuario == nil ? "Perfil" : nombre).font(Tema.sans(22, .bold)).foregroundStyle(Tema.crema).lineLimit(1)
+            Spacer()
+            NavigationLink { AjustesView() } label: {
+                Image(systemName: "gearshape").font(.system(size: 20, weight: .semibold)).foregroundStyle(Tema.crema)
+                    .frame(width: 44, height: 44)
+            }
+            .accessibilityLabel("Ajustes")
+        }
+        .padding(.horizontal, 16)
     }
 
-    /// La tarjeta de arriba: quién eres y tu hándicap, bien grande.
-    @ViewBuilder private var tarjeta: some View {
-        let nombre = social.yo?.nombre ?? cuenta.usuario?.email?.components(separatedBy: "@").first ?? "Tu perfil"
+    private func cabecera(partidas: Int, favoritos: Int) -> some View {
         let hcp = social.yo?.hcp ?? perfil.handicap
-        VStack(alignment: .leading, spacing: 16) {
-            HStack(alignment: .center, spacing: 14) {
-                if cuenta.usuario == nil {
-                    Image(systemName: "person.fill").font(.system(size: 26)).foregroundStyle(Tema.crema)
-                        .frame(width: 60, height: 60).background(Tema.acento, in: Circle())
-                } else {
-                    Button { perfilJugador = true } label: {
-                        AvatarMini(jugador: social.yo ?? Jugador(user_id: "", nombre: nombre), tam: 60)
-                            .overlay(alignment: .bottomTrailing) {
-                                Image(systemName: "camera.fill").font(.system(size: 10, weight: .bold)).foregroundStyle(Tema.tinta)
-                                    .frame(width: 22, height: 22).background(Tema.arena, in: Circle())
-                                    .overlay(Circle().strokeBorder(Tema.crema, lineWidth: 2))
-                            }
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 18) {
+                Button { if cuenta.usuario == nil { acceso = .entrar } else { perfilJugador = true } } label: {
+                    Group {
+                        if cuenta.usuario == nil {
+                            Image(systemName: "person.fill").font(.system(size: 34)).foregroundStyle(Tema.crema)
+                                .frame(width: 86, height: 86).background(Tema.acento, in: Circle())
+                        } else {
+                            AvatarMini(jugador: social.yo ?? Jugador(user_id: "", nombre: nombre), tam: 86)
+                        }
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel("Cambiar foto de perfil")
+                    .overlay(Circle().strokeBorder(Tema.oroClaro, lineWidth: 2).padding(-4))
                 }
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(nombre).font(Tema.serif(28)).foregroundStyle(Tema.tinta).lineLimit(1)
-                    Text([social.yo?.provincia ?? perfil.provincias.first, perfil.federacion.map { "Federado en \($0)" }].compactMap { $0 }.joined(separator: " · "))
-                        .font(Tema.sans(14)).foregroundStyle(Tema.apagado).lineLimit(2)
-                }
-                Spacer(minLength: 0)
-            }
-            HStack(alignment: .lastTextBaseline) {
-                VStack(alignment: .leading, spacing: 0) {
-                    Text("HÁNDICAP").font(Tema.sans(12, .semibold)).tracking(1.4).foregroundStyle(Tema.oro)
-                    if let hcp { Text(PerfilStore.formatoHcp(hcp)).font(Tema.serif(46)).foregroundStyle(Tema.tinta) }
-                    else { Text("Sin indicar").font(Tema.serif(26)).foregroundStyle(Tema.apagado).padding(.top, 4) }
-                }
-                Spacer()
-                if cuenta.usuario == nil {
-                    Button("Entrar") { acceso = .entrar }.buttonStyle(.borderedProminent).tint(Tema.acento).font(Tema.sans(15, .semibold))
-                } else {
-                    NavigationLink("Editar") { DatosGolfistaView() }.font(Tema.sans(15, .semibold)).foregroundStyle(Tema.acento)
+                .buttonStyle(.plain)
+                .accessibilityLabel(cuenta.usuario == nil ? "Entrar" : "Cambiar foto de perfil")
+
+                HStack(spacing: 0) {
+                    cifra(partidas, "Partidas") { seccion = .partidas }
+                    cifra(favoritos, "Favoritos") { seccion = .favoritos }
+                    cifra(perfil.clubs.count + perfil.provincias.count, "Siguiendo") { seccion = .siguiendo }
                 }
             }
-            if cuenta.usuario == nil {
-                Text("Entra con tu cuenta de banderin.es para tenerlo todo igual en la web y en el teléfono.")
-                    .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(cuenta.usuario == nil ? "Invitado" : nombre).font(Tema.serif(26)).foregroundStyle(Tema.superficie)
+                let linea = [social.yo?.provincia ?? perfil.provincias.first, perfil.federacion.map { "Federado en \($0)" }].compactMap { $0 }
+                if !linea.isEmpty { Text(linea.joined(separator: " · ")).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75)) }
+                HStack(spacing: 6) {
+                    Text("HÁNDICAP").font(Tema.sans(11, .bold)).tracking(1.2).foregroundStyle(Tema.oroClaro)
+                    Text(hcp.map(PerfilStore.formatoHcp) ?? "sin indicar").font(Tema.sans(15, .bold)).foregroundStyle(Tema.crema)
+                }
+                .padding(.top, 4)
+                if let bio = social.yo?.bio, !bio.isEmpty { Text(bio).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.9)).padding(.top, 2) }
             }
         }
-        .padding(20)
-        .tarjetaCrema()
         .padding(.horizontal, 16)
+    }
+
+    private func cifra(_ n: Int, _ t: String, _ accion: @escaping () -> Void) -> some View {
+        Button(action: accion) {
+            VStack(spacing: 2) {
+                Text("\(n)").font(Tema.sans(20, .bold)).foregroundStyle(Tema.crema)
+                Text(t).font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.75))
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .buttonStyle(.plain)
+    }
+
+    @ViewBuilder private var botones: some View {
+        HStack(spacing: 8) {
+            if cuenta.usuario == nil {
+                botonPerfil("Entrar", lleno: true) { acceso = .entrar }
+                botonPerfil("Crear cuenta", lleno: false) { acceso = .crear }
+            } else {
+                botonPerfil("Editar perfil", lleno: false) { perfilJugador = true }
+                NavigationLink { DatosGolfistaView() } label: { etiquetaBoton("Perfil de golfista", lleno: false) }.buttonStyle(.plain)
+            }
+        }
+        .padding(.horizontal, 16)
+    }
+
+    private func botonPerfil(_ t: String, lleno: Bool, _ a: @escaping () -> Void) -> some View {
+        Button(action: a) { etiquetaBoton(t, lleno: lleno) }.buttonStyle(.plain)
+    }
+
+    private func etiquetaBoton(_ t: String, lleno: Bool) -> some View {
+        Text(t).font(Tema.sans(14, .semibold)).foregroundStyle(lleno ? Tema.tinta : Tema.crema)
+            .frame(maxWidth: .infinity).padding(.vertical, 10)
+            .background(lleno ? Tema.arena : Color.white.opacity(0.1), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+    }
+
+    // MARK: Contenido de cada pestaña
+
+    @ViewBuilder private func contenidoPartidas(_ proximas: [Partida]) -> some View {
+        if !social.conectado {
+            Invitacion(icono: "person.2", titulo: "Juega con otros golfistas", texto: "Entra para apuntarte a partidas, publicar las tuyas y jugarlas con marcador.", boton: "Entrar") { acceso = .entrar }
+                .padding(.horizontal, -16)
+        } else {
+            VStack(alignment: .leading, spacing: 10) {
+                if proximas.isEmpty {
+                    Invitacion(icono: "flag", titulo: "No tienes partidas próximas", texto: "Publica dónde y cuándo juegas, o apúntate a una abierta.", boton: "Ver partidas") { nav.pestana = .partidas }
+                        .padding(.horizontal, -16)
+                } else {
+                    ListaPartidas(partidas: Array(proximas.prefix(5))).padding(.horizontal, -16)
+                }
+                NavigationLink { PartidasJugadasView() } label: { filaEnlace("flag.2.crossed", "Partidas jugadas", "Las que habéis terminado con marcador") }.buttonStyle(.plain)
+            }
+        }
+    }
+
+    @ViewBuilder private func contenidoFavoritos(_ lista: [Torneo]) -> some View {
+        if lista.isEmpty {
+            Invitacion(icono: "star", titulo: "Aún no tienes favoritos", texto: "Pulsa «Guardar» en cualquier torneo y lo tendrás aquí, también en la web.", boton: "Explorar torneos") { nav.explorar() }
+                .padding(.horizontal, -16)
+        } else {
+            VStack(spacing: 0) {
+                ForEach(lista) { t in
+                    NavigationLink(value: t) { FilaTorneo(torneo: t) }.buttonStyle(.plain)
+                    if t.id != lista.last?.id { Linea() }
+                }
+            }
+            .tarjetaCrema(radio: 22)
+        }
+    }
+
+    @ViewBuilder private var contenidoSiguiendo: some View {
+        let t = perfil.provincias.map { ("map", $0) } + perfil.clubs.map { ("flag", $0) }
+        VStack(alignment: .leading, spacing: 10) {
+            if t.isEmpty {
+                Invitacion(icono: "flag", titulo: "Sigue tu club o tu provincia", texto: "Sus torneos te aparecerán en Inicio nada más publicarse.", boton: "Elegir") {}
+                    .padding(.horizontal, -16).allowsHitTesting(false)
+            } else {
+                VStack(spacing: 0) {
+                    ForEach(Array(t.enumerated()), id: \.offset) { k, x in
+                        HStack(spacing: 12) {
+                            Image(systemName: x.0).foregroundStyle(Tema.acento).frame(width: 20)
+                            Text(x.1).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                            Spacer()
+                        }
+                        .padding(.horizontal, 18).padding(.vertical, 13)
+                        if k < t.count - 1 { Linea() }
+                    }
+                }
+                .tarjetaCrema(radio: 22)
+            }
+            NavigationLink { SiguiendoView() } label: { filaEnlace("slider.horizontal.3", "Gestionar lo que sigues", "Añadir o quitar clubes y provincias") }.buttonStyle(.plain)
+        }
+    }
+
+    private func filaEnlace(_ icono: String, _ titulo: String, _ detalle: String) -> some View {
+        FilaContenido(icono: icono, titulo: titulo, detalle: detalle).tarjetaCrema(radio: 18)
+    }
+}
+
+/// Ajustes, detrás del engranaje del perfil y ordenados por grupos (como Instagram).
+struct AjustesView: View {
+    @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var cuenta: CuentaStore
+    @Environment(\.openURL) private var abrir
+    @State private var perfilJugador = false
+    @State private var acceso: AccesoView.Modo?
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Text("Ajustes").font(Tema.serif(32)).foregroundStyle(Tema.superficie).padding(.horizontal, 8)
+
+                Panel(titulo: "Tu cuenta") {
+                    Fila(icono: "person.crop.circle", titulo: "Cuenta", detalle: cuenta.usuario?.email ?? "Sin entrar") {
+                        ScrollView { CuentaPanel().padding(16) }.fondoWeb().navigationTitle("Cuenta").navigationBarTitleDisplayMode(.inline)
+                    }
+                    if social.conectado {
+                        Linea()
+                        Button { perfilJugador = true } label: {
+                            FilaContenido(icono: "person.2", titulo: "Perfil de jugador", detalle: social.tienePerfil ? "Nombre, foto y hándicap que ven en Partidas" : "Créalo para jugar con otros")
+                        }.buttonStyle(.plain)
+                    }
+                    Linea()
+                    Fila(icono: "figure.golf", titulo: "Perfil de golfista", detalle: "Hándicap, edad y federación: para «Encajan contigo»") { DatosGolfistaView() }
+                }
+
+                Panel(titulo: "Avisos") {
+                    Fila(icono: "bell", titulo: "Notificaciones", detalle: "Inscripciones, torneos y partidas") { AvisosView() }
+                }
+
+                Panel(titulo: "Información") {
+                    Button { abrir(DataStore.base) } label: { FilaContenido(icono: "safari", titulo: "banderin.es", detalle: "La web de Banderín", externo: true) }.buttonStyle(.plain)
+                    Linea()
+                    Button { abrir(URL(string: "https://banderin.es/#aviso-legal")!) } label: { FilaContenido(icono: "doc.text", titulo: "Aviso legal", detalle: "Quién está detrás de Banderín", externo: true) }.buttonStyle(.plain)
+                    Linea()
+                    Button { abrir(URL(string: "https://banderin.es/#privacidad")!) } label: { FilaContenido(icono: "lock", titulo: "Privacidad", detalle: "Qué datos guardamos y para qué", externo: true) }.buttonStyle(.plain)
+                }
+
+                if cuenta.usuario == nil {
+                    BotonPrincipal(titulo: "Entrar o crear cuenta") { acceso = .entrar }
+                }
+                Text("Banderín · versión \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0")")
+                    .font(Tema.sans(12)).foregroundStyle(Tema.crema.opacity(0.5)).frame(maxWidth: .infinity)
+            }
+            .padding(16)
+        }
+        .fondoWeb()
+        .navigationBarTitleDisplayMode(.inline)
+        .sheet(isPresented: $perfilJugador) { PerfilJugadorForm() }
+        .sheet(item: $acceso) { AccesoView(modo: $0) }
     }
 }
 

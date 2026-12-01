@@ -32,13 +32,10 @@ final class DataStore: ObservableObject {
         let dir = cache
         Task.detached(priority: .userInitiated) {
             let d = try? Data(contentsOf: dir.appendingPathComponent("data.js"))
-            let p = try? Data(contentsOf: dir.appendingPathComponent("pasados.js"))
             let l = d.map(Self.leerData)
-            let ps = p.flatMap(Self.leerPasados)
             await MainActor.run {
                 // Si mientras tanto ya ha llegado la descarga, no la pisamos con la copia antigua.
                 if self.ultimoData == nil, let l, let d { self.ultimoData = d; self.aplicar(l) }
-                if self.ultimoPasados == nil, let ps, let p { self.ultimoPasados = p; self.pasados = ps }
             }
         }
     }
@@ -55,12 +52,6 @@ final class DataStore: ObservableObject {
                 aplicar(l)
                 let dir = cache
                 Task.detached(priority: .utility) { try? data.write(to: dir.appendingPathComponent("data.js")) }
-            }
-            if let p = try? await descargar("pasados.js"), p != ultimoPasados {
-                ultimoPasados = p
-                if let ps = await Task.detached(priority: .utility, operation: { Self.leerPasados(p) }).value { pasados = ps }
-                let dir = cache
-                Task.detached(priority: .utility) { try? p.write(to: dir.appendingPathComponent("pasados.js")) }
             }
             error = nil
         } catch {

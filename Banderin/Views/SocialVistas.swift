@@ -37,7 +37,7 @@ struct PartidasView: View {
                                             SelloFecha(fecha: p.fecha).scaleEffect(0.75).frame(width: 40, height: 42)
                                             VStack(alignment: .leading, spacing: 3) {
                                                 Text(p.torneo ?? p.campo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
-                                                Text([p.hora.map { String($0.prefix(5)) }, p.torneo == nil ? p.provincia : p.campo].compactMap { $0 }.joined(separator: " · "))
+                                                Text([p.hora.map { String($0.prefix(5)) }, p.torneo == nil ? p.provincia : p.campo, p.precioTexto].compactMap { $0 }.joined(separator: " · "))
                                                     .font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                                             }
                                             Spacer()
@@ -51,6 +51,7 @@ struct PartidasView: View {
                             .tarjetaCrema(radio: 22).padding(.horizontal, 16)
                         }
                         ComoFunciona()
+                        ProbarJuego().padding(.horizontal, 16)
                     } else if !social.tienePerfil && !social.cargando {
                         Invitacion(icono: "person.crop.circle.badge.plus", titulo: "Crea tu perfil de jugador",
                                    texto: "Tu nombre y tu hándicap, para que sepan con quién juegan. Solo lo ven otros golfistas con cuenta.",
@@ -66,6 +67,7 @@ struct PartidasView: View {
                         case .mias: mias
                         case .amigos: AmigosLista()
                         }
+                        ProbarJuego().padding(.horizontal, 16)
                     }
                     if let e = social.error { Text(e).font(Tema.sans(13)).foregroundStyle(Tema.arena).padding(.horizontal, 24) }
                     Color.clear.frame(height: 30)
@@ -210,7 +212,7 @@ struct FilaPartida: View {
             else { AvatarMini(jugador: social.jugadores[partida.autor], tam: 40) }
             VStack(alignment: .leading, spacing: 3) {
                 Text(partida.torneo ?? partida.campo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
-                Text([partida.horaCorta, partida.esTorneo ? partida.campo : partida.provincia, partida.rangoHcp].compactMap { $0 }.joined(separator: " · "))
+                Text([partida.horaCorta, partida.esTorneo ? partida.campo : partida.provincia, partida.rangoHcp, partida.precioTexto].compactMap { $0 }.joined(separator: " · "))
                     .font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                 Text(quien).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
             }
@@ -273,6 +275,7 @@ struct PartidaView: View {
                             Etiqueta(texto: partida.cerrada ? "Cerrada" : "\(social.libres(partida)) de \(partida.plazas) plazas libres",
                                      color: partida.cerrada || social.libres(partida) == 0 ? Tema.apagado : Tema.acento)
                             if let r = partida.rangoHcp { Etiqueta(texto: r, color: Tema.oro) }
+                            if let pr = partida.precioTexto { Etiqueta(texto: pr, color: Tema.tinta) }
                             if partida.solo_amigos { Etiqueta(texto: "Solo amigos", color: Tema.apagado) }
                         }
                         .padding(.top, 4)
@@ -298,6 +301,7 @@ struct PartidaView: View {
                 accion
 
                 if soyAutor { gestion }
+                if dentro { SeccionJuego(partida: partida) }
                 if dentro { ChatPartida(partida: partida) }
 
                 if let aviso { Text(aviso).font(Tema.sans(14, .medium)).foregroundStyle(Tema.arena) }
@@ -857,6 +861,17 @@ struct CrearPartidaView: View {
                 Toggle("Solo para mis amigos", isOn: $n.soloAmigos)
             } header: { Text("Con quién") }
             Section {
+                HStack {
+                    Text("Precio por jugador")
+                    Spacer()
+                    TextField("Ej.: 65", value: $n.precio, format: .number)
+                        .keyboardType(.numberPad).multilineTextAlignment(.trailing).frame(maxWidth: 90)
+                    Text("€").foregroundStyle(Tema.apagado)
+                }
+            } header: { Text("Precio") } footer: {
+                Text("Lo que paga cada uno: green fee, buggy si va incluido o la inscripción del torneo. Pon 0 si no cuesta nada.")
+            }
+            Section {
                 TextField("Ej.: salimos del tee 1, vamos en buggy…", text: $n.nota, axis: .vertical).lineLimit(2...5)
             } header: { Text("Nota (opcional)") }
             if let error { Section { Text(error).foregroundStyle(Tema.critico) } }
@@ -880,6 +895,8 @@ struct CrearPartidaView: View {
     }
 
     private func publicar() {
+        guard let pr = n.precio else { error = "Pon el precio por jugador (0 si no cuesta nada)."; return }
+        guard (0...2000).contains(pr) else { error = "El precio tiene que estar entre 0 y 2.000 €."; return }
         n.hora = conHora ? hora : nil
         n.hcpMin = conHcp ? hmin : nil
         n.hcpMax = conHcp ? hmax : nil

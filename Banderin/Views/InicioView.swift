@@ -72,8 +72,6 @@ struct InicioView: View {
                                    boton: "Elegir") { nav.pestana = .perfil }
                     }
 
-                    ResultadosInicio()
-
                     Button { nav.explorar(mapa: true) } label: {
                         HStack(spacing: 14) {
                             Image(systemName: "map").font(.system(size: 20, weight: .semibold)).foregroundStyle(Tema.acento)
@@ -101,7 +99,6 @@ struct InicioView: View {
             }
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .navigationDestination(for: Partida.self) { PartidaView(partida: $0) }
-            .navigationDestination(for: Pasado.self) { _ in ResultadosView() }
             .toolbar(.hidden, for: .navigationBar)
         }
     }
@@ -212,9 +209,10 @@ struct TarjetaTorneo: View {
                 Text(torneo.n).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(2, reservesSpace: true)
                 Text(torneo.nombreClub).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                 HStack {
+                    if torneo.esGolfDirecto { FuenteGD() }
                     Text(torneo.provincia).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                     Spacer()
-                    if let p = torneo.price { Text(DetalleTorneoView.euros(p)).font(Tema.sans(14, .bold)).foregroundStyle(Tema.tinta) }
+                    if let p = torneo.precioVisible { Text(DetalleTorneoView.euros(p)).font(Tema.sans(14, .bold)).foregroundStyle(Tema.tinta) }
                 }
             }
             .padding(14)
@@ -256,7 +254,7 @@ struct TarjetaPartida: View {
             VStack(alignment: .leading, spacing: 5) {
                 Text(partida.horaCorta.map { "Salida a las \($0)" } ?? "Hora por concretar").font(Tema.sans(13, .semibold)).foregroundStyle(Tema.acento)
                 Text(partida.torneo ?? partida.campo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(2, reservesSpace: true)
-                Text(partida.esTorneo ? partida.campo : (partida.provincia ?? " ")).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
+                Text([partida.esTorneo ? partida.campo : partida.provincia, partida.precioTexto].compactMap { $0 }.joined(separator: " · ").ifEmpty(" ")).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                 HStack(spacing: 6) {
                     if mia { Text("La organizas tú").font(Tema.sans(13)).foregroundStyle(Tema.apagado) }
                     else if let o = social.jugadores[partida.autor] { AvatarMini(jugador: o, tam: 20); Text(o.nombre).font(Tema.sans(13)).foregroundStyle(Tema.tinta).lineLimit(1) }
@@ -291,42 +289,6 @@ private struct PartidasInicio: View {
         } else {
             Seccion(titulo: "Partidas abiertas", subtitulo: "Golfistas buscando compañeros", verTodos: { nav.pestana = .partidas }) {
                 ForEach(social.abiertas.prefix(10)) { p in NavigationLink(value: p) { TarjetaPartida(partida: p) }.buttonStyle(.plain) }
-            }
-        }
-    }
-}
-
-/// Últimos resultados publicados (enlace a Resultados).
-private struct ResultadosInicio: View {
-    @EnvironmentObject var datos: DataStore
-    var body: some View {
-        let ultimos = datos.pasados.filter { $0.res == true }.prefix(3)
-        if !ultimos.isEmpty {
-            VStack(alignment: .leading, spacing: 12) {
-                HStack(alignment: .firstTextBaseline) {
-                    Text("Resultados").font(Tema.serif(24)).foregroundStyle(Tema.superficie)
-                    Spacer()
-                    NavigationLink("Ver todos") { ResultadosView() }.font(Tema.sans(14, .semibold)).foregroundStyle(Tema.oroClaro)
-                }
-                .padding(.horizontal, 24)
-                VStack(spacing: 0) {
-                    ForEach(Array(ultimos)) { p in
-                        Link(destination: p.url.flatMap(URL.init(string:)) ?? DataStore.base) {
-                            HStack(spacing: 12) {
-                                Image(systemName: "trophy.fill").foregroundStyle(Tema.oro).frame(width: 18)
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text(p.n).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
-                                    Text([p.club, Fecha.corta(p.s)].compactMap { $0 }.joined(separator: " · ")).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
-                                }
-                                Spacer()
-                                Image(systemName: "arrow.up.right").font(.system(size: 12, weight: .semibold)).foregroundStyle(Tema.apagado)
-                            }
-                            .padding(.horizontal, 16).padding(.vertical, 13)
-                        }
-                        if p.id != ultimos.last?.id { Linea() }
-                    }
-                }
-                .tarjetaCrema(radio: 22).padding(.horizontal, 16)
             }
         }
     }

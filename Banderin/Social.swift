@@ -37,8 +37,12 @@ struct Partida: Codable, Identifiable, Hashable {
     var solo_amigos: Bool
     var cerrada: Bool
     var creado: String?
+    /// Euros por jugador (green fee o inscripción); 0 = sin coste; nil en partidas antiguas.
+    var precio: Int?
 
     var esTorneo: Bool { tipo == "torneo" }
+    var precioTexto: String? { Partida.textoPrecio(precio) }
+    static func textoPrecio(_ p: Int?) -> String? { p.map { $0 == 0 ? "Sin coste" : "\($0) € / jugador" } }
     var horaCorta: String? { hora.map { String($0.prefix(5)) } }
     var rangoHcp: String? {
         switch (hcp_min, hcp_max) {
@@ -83,6 +87,8 @@ struct PartidaPublica: Codable, Hashable, Identifiable {
     var libres: Int
     var hcp_min: Double?
     var hcp_max: Double?
+    var precio: Int?
+    var precioTexto: String? { Partida.textoPrecio(precio) }
     var id: String { campo + fecha + (hora ?? "") + (torneo ?? "") }
 }
 
@@ -90,7 +96,7 @@ struct EstadoSocial: Codable { var edad: Bool; var mayor: Bool; var perfil: Bool
 
 @MainActor
 final class SocialStore: ObservableObject {
-    static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado"
+    static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio"
     static let colJugador = "user_id,nombre,hcp,provincia,campos,bio,visible,foto"
 
     @Published private(set) var estado: EstadoSocial?
@@ -163,7 +169,7 @@ final class SocialStore: ObservableObject {
            let r = try? JSONDecoder().decode([PartidaPublica].self, from: d) { escaparate = r }
     }
 
-    private let cuenta: CuentaStore
+    let cuenta: CuentaStore
     init(cuenta: CuentaStore) { self.cuenta = cuenta }
 
     var conectado: Bool { cuenta.usuario != nil }
@@ -273,6 +279,8 @@ final class SocialStore: ObservableObject {
         var hcpMax: Double?
         var nota = ""
         var soloAmigos = false
+        /// Obligatorio al publicar, como en la web (0 = no cuesta nada).
+        var precio: Int?
     }
 
     @discardableResult
@@ -285,6 +293,7 @@ final class SocialStore: ObservableObject {
             "hcp_min": n.hcpMin ?? NSNull(), "hcp_max": n.hcpMax ?? NSNull(),
             "nota": n.nota.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? NSNull() : n.nota.trimmingCharacters(in: .whitespacesAndNewlines),
             "solo_amigos": n.soloAmigos,
+            "precio": n.precio.map { min(max($0, 0), 2000) } ?? NSNull(),
             "torneo": n.torneo.map { String($0.n.prefix(160)) } ?? NSNull(),
             "torneo_url": n.torneo?.url.flatMap { $0.hasPrefix("https://") ? $0 : nil } ?? NSNull(),
         ]

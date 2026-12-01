@@ -53,6 +53,11 @@ struct Torneo: Codable, Identifiable, Hashable {
         return CLLocationCoordinate2D(latitude: c.0, longitude: c.1)
     }
 
+    /// Golf Directo pide que en cada torneo suyo se vea que la fuente es golfdirecto.com, sin precios ni resultados.
+    var esGolfDirecto: Bool { src == "Golf Directo" }
+    /// Precio que se puede mostrar (nunca el de Golf Directo).
+    var precioVisible: Double? { esGolfDirecto ? nil : price }
+
     var link: URL? { url.flatMap(URL.init(string:)) }
 }
 
@@ -201,4 +206,8 @@ enum Capitales {
         "Toledo": (39.863, -4.027), "Valencia": (39.470, -0.376), "Valladolid": (41.652, -4.724), "Álava": (42.847, -2.672),
         "Zamora": (41.503, -5.745), "Zaragoza": (41.649, -0.889),
     ]
+}
+
+extension String {
+    func ifEmpty(_ otro: String) -> String { isEmpty ? otro : self }
 }

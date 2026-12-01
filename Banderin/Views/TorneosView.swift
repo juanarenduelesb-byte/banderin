@@ -235,13 +235,14 @@ struct FilaTorneo: View {
                 Text(torneo.n).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
                 Text([torneo.nombreClub, torneo.city ?? torneo.provincia].joined(separator: " · "))
                     .font(Tema.sans(14)).foregroundStyle(Tema.apagado).lineLimit(1)
+                if torneo.esGolfDirecto { FuenteGD() }
             }
             Spacer(minLength: 4)
             VStack(alignment: .trailing, spacing: 3) {
                 Text(est.corto).font(Tema.sans(14, .semibold)).foregroundStyle(color(est)).lineLimit(1)
                 if perfil.estaGuardado(torneo) {
                     Image(systemName: "star.fill").font(.caption2).foregroundStyle(Tema.oro)
-                } else if let p = torneo.price {
+                } else if let p = torneo.precioVisible {
                     Text(DetalleTorneoView.euros(p)).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
                 }
             }
@@ -269,5 +270,17 @@ struct Etiqueta: View {
             .padding(.horizontal, 10).padding(.vertical, 4)
             .foregroundStyle(color)
             .background(color.opacity(0.1), in: Capsule())
+    }
+}
+
+
+/// Etiqueta «golfdirecto.com» que pide Golf Directo en cada torneo suyo (lista, tarjetas y ficha).
+struct FuenteGD: View {
+    var body: some View {
+        Text("golfdirecto.com").font(Tema.sans(12, .bold)).foregroundStyle(Tema.tinta)
+            .padding(.horizontal, 9).padding(.vertical, 2)
+            .background(Tema.tinte, in: Capsule())
+            .overlay(Capsule().strokeBorder(Tema.linea))
+            .accessibilityLabel("Fuente: golfdirecto.com")
     }
 }

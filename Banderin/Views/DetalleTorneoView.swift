@@ -4,6 +4,14 @@ import EventKit
 import EventKitUI
 
 struct DetalleTorneoView: View {
+    /// Mismo texto que la web: en Golf Directo siempre se nombra golfdirecto.com.
+    private func textoBoton(_ e: EstadoInscripcion) -> String {
+        let pasado: Bool = { if case .finalizado = e { return true }; return e.esCerrada }()
+        if torneo.esGolfDirecto { return pasado ? "Ver en golfdirecto.com" : "Inscribirme en golfdirecto.com" }
+        if pasado { return "Ver torneo" }
+        return torneo.direct == false ? "Web del organizador" : "Inscribirme en \(torneo.src ?? "la web")"
+    }
+
     /// Como eur() en la web: «Gratis» si es 0 y decimales solo cuando los hay.
     static func euros(_ p: Double) -> String {
         p == 0 ? "Gratis" : p.formatted(.number.precision(.fractionLength(p.truncatingRemainder(dividingBy: 1) == 0 ? 0 : 2)).locale(Locale(identifier: "es_ES"))) + " €"
@@ -31,11 +39,18 @@ struct DetalleTorneoView: View {
                         Text(est.largo).font(Tema.sans(16, .semibold)).foregroundStyle(est.estaAbierta ? Tema.acento : (est.esCerrada ? Tema.critico : Tema.apagado))
                         Text(torneo.n).font(Tema.serif(28)).foregroundStyle(Tema.tinta).fixedSize(horizontal: false, vertical: true)
                         Text(fechas).font(Tema.sans(15)).foregroundStyle(Tema.apagado)
+                        if torneo.esGolfDirecto {
+                            HStack(spacing: 4) {
+                                Text("Fuente:").font(Tema.sans(14, .semibold)).foregroundStyle(Tema.tinta)
+                                Link("golfdirecto.com", destination: URL(string: "https://www.golfdirecto.com/")!)
+                                    .font(Tema.sans(14, .semibold)).underline().foregroundStyle(Tema.tinta)
+                            }
+                        }
                         if let aviso = torneo.aviso { Etiqueta(texto: aviso, color: Tema.critico) }
                         HStack {
                             Text(torneo.provincia).font(Tema.sans(15)).foregroundStyle(Tema.tinta)
                             Spacer()
-                            if let p = torneo.price { Text(Self.euros(p)).font(Tema.sans(17, .bold)).foregroundStyle(Tema.tinta) }
+                            if let p = torneo.precioVisible { Text(Self.euros(p)).font(Tema.sans(17, .bold)).foregroundStyle(Tema.tinta) }
                         }
                         .padding(.top, 6)
                     }
@@ -46,7 +61,7 @@ struct DetalleTorneoView: View {
                 if let link = torneo.link {
                     Button { abrir(link) } label: {
                         HStack {
-                            Text("Ver e inscribirse en \(torneo.src ?? "la web")")
+                            Text(textoBoton(est))
                             Image(systemName: "arrow.up.right")
                         }
                         .font(Tema.sans(16, .semibold))
@@ -107,7 +122,7 @@ struct DetalleTorneoView: View {
                     if let f = perfil.encaja(torneo) {
                         Dato("Tu perfil", f.ok ? "Encaja con lo publicado" : "No encaja: " + f.motivos.joined(separator: ", "))
                     }
-                    if let v = torneo.priceNote { Nota(v) }
+                    if !torneo.esGolfDirecto, let v = torneo.priceNote { Nota(v) }
                     if let v = torneo.insNote { Nota(v) }
                 }
 
