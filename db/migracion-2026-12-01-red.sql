@@ -241,6 +241,10 @@ drop trigger if exists social_seguir_aviso on public.social_seguir;
 
 revoke execute on function public.social_seguir_guard(), public.social_privado_cambio(), public.social_comentario_guard() from public, anon, authenticated;
 
+-- Las funciones de ayuda las usan las reglas de seguridad: solo usuarios con cuenta.
+revoke execute on function social_priv.social_sigue(uuid, uuid), social_priv.social_privado(uuid), social_priv.social_ve_perfil(uuid, uuid) from public, anon;
+grant execute on function social_priv.social_sigue(uuid, uuid), social_priv.social_privado(uuid), social_priv.social_ve_perfil(uuid, uuid) to authenticated;
+
 -- DESHACER (si hiciera falta):
 -- drop table public.social_comentarios, public.social_me_gusta, public.social_seguir cascade;
 -- drop function public.social_feed(text, timestamptz, int), public.social_sugerencias(int), public.social_cifras(uuid);
