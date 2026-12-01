@@ -302,6 +302,15 @@ body[data-view=social]:not(.logged) nav.subnav{display:none!important}
 .swrap>.btn.ghost{color:var(--on-page);border-color:rgba(244,241,232,.3)}
 .empty:not(.glass){color:var(--on-page-m)}.empty:not(.glass) b{color:var(--on-page)}
 .subnav .dot{margin-left:6px;vertical-align:1px}
+.solored{display:none}body.red .solored{display:inline-block}
+.fcard{padding:0;margin-bottom:12px;overflow:hidden}.fcard .fhead{padding:12px 14px;border:0}.fcard .tag{white-space:nowrap}
+.fbody{display:block;padding:0 14px 6px;color:inherit;text-decoration:none}.fbody h3{margin:2px 0 4px;font-size:24px;line-height:1.15}.fbody .meta{margin:0;color:var(--muted);font-size:14px}.fbody .eb{margin:0;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.react{display:flex;align-items:center;gap:16px;padding:8px 14px 12px}.react button{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:6px 0;font:inherit;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer}
+.react svg{width:22px;height:22px}.react .lk.on{color:var(--crit)}.react .lk.on svg{fill:currentColor}.react .lk:active svg{transform:scale(1.25)}
+.cms{display:flex;flex-direction:column;gap:12px;margin:6px 0 10px;max-height:50vh;overflow:auto}.cm{display:flex;gap:10px;align-items:flex-start}.cm p{margin:2px 0 0;font-size:15px}.cm time{color:var(--muted);font-size:12px}.cm .x{border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer}
+.pcard{flex-basis:44%;max-width:170px;align-items:center;text-align:center}.pcard a{color:inherit;text-decoration:none}.pcard .btn{width:100%}
+.stats a{color:inherit;text-decoration:none;display:block;border-radius:18px;background:var(--tint);padding:10px 6px}.sseg a.segl{flex:1;text-align:center;padding:8px 10px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none}.sseg a.segl[aria-selected=true]{background:var(--glass2);color:var(--ink)}
+
 :focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
 #view:focus,#view:focus-visible{outline:none}
 body{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
@@ -360,7 +369,7 @@ a{color:var(--accent)}
   <div class="seg tabs"><a href="/#inicio">Inicio</a><a href="/#lista">Torneos</a><a href="/social/" class="on" aria-current="page">Social</a><a id="me" href="/#perfil">Mi cuenta<i class="medot" aria-hidden="true"></i></a></div>
   <button class="icon-btn" id="theme" title="Cambiar entre modo claro y oscuro" aria-label="Cambiar tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg></button>
 </div></nav>
-<nav class="subnav" aria-label="Secciones de Social"><div class="sub glass"><a href="#partidas" data-tab="partidas">Partidas</a><a href="#jugadores" data-tab="jugadores">Jugadores<i class="dot" id="dotJ" hidden></i></a><a href="#mias" data-tab="mias">Mis partidas<i class="dot" id="dotM" hidden></i></a><a href="#perfil" data-tab="perfil">Mi perfil</a></div></nav>
+<nav class="subnav" aria-label="Secciones de Social"><div class="sub glass"><a href="#feed" data-tab="feed" class="solored">Feed</a><a href="#partidas" data-tab="partidas">Partidas</a><a href="#jugadores" data-tab="jugadores">Jugadores<i class="dot" id="dotJ" hidden></i></a><a href="#mias" data-tab="mias">Mis partidas<i class="dot" id="dotM" hidden></i></a><a href="#perfil" data-tab="perfil">Mi perfil</a></div></nav>
 <nav class="tabbar" aria-label="Secciones"><div class="tabs tabin"><a href="/#inicio" class="tb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.6 12 3.8l8.5 6.8V19a1.6 1.6 0 0 1-1.6 1.6h-4.2v-5.4a.9.9 0 0 0-.9-.9h-3.6a.9.9 0 0 0-.9.9v5.4H5.1A1.6 1.6 0 0 1 3.5 19z"/></svg><span>Inicio</span></a><a href="/#lista" class="tb"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16.5" rx="3.2"/><path d="M7.5 9.2h9M7.5 13h9M7.5 16.8h5.5"/></svg><span>Torneos</span></a><a href="/social/" class="tb on" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.3" r="3.4"/><path d="M2.8 19.8c.8-3.5 3.3-5.4 6.2-5.4s5.4 1.9 6.2 5.4"/><circle cx="17.2" cy="9.2" r="2.6"/><path d="M16.6 14.5c2.4.3 4 2 4.6 5"/></svg><span>Social</span></a><a href="/#perfil" class="tb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.9"/><path d="M4.6 20.2c.9-3.9 3.9-6 7.4-6s6.5 2.1 7.4 6"/></svg><span>Mi cuenta</span></a></div></nav>
 <main class="swrap" id="view" tabindex="-1"></main>
 <a class="fab" id="fab" href="#publicar" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a>
@@ -373,6 +382,6 @@ a{color:var(--accent)}
 <script src="/clubes.js"></script>
 <script src="/social/escaparate.js?v=4"></script>
 <script src="/social/juego.js?v=4"></script>
-<script src="/social/social.js?v=15"></script>
+<script src="/social/social.js?v=16"></script>
 </body>
 </html>

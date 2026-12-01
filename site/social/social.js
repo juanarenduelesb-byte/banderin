@@ -47,6 +47,8 @@ const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
 
 // ───────── Estado ─────────
 let ME = null, EST = null, MYP = null, MYC = null, DEMO = true, NOSQL = false;
+// Red (seguir, privado, me gusta, comentarios, feed): RED = false si la migración del 1/12 aún no está.
+let RED = false, MYX = null, PRIV = false;
 let CHAT = 0;
 let FIL = { prov: '', cuando: 'todas', hcp: false, tipo: '' };
 
@@ -88,6 +90,8 @@ const I = {
   lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
   back: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
   plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
+  bubble: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
 };
 let tT = 0;
@@ -229,12 +233,15 @@ async function estado() {
     MYP = (await firmar(await q(SB.from('social_perfiles').select(PCOLS).eq('user_id', ME.id).limit(1))))[0] || null;
     MYC = (await q(SB.from('social_contacto').select('user_id,whatsapp,email,publico').eq('user_id', ME.id).limit(1)))[0] || null;
   }
+  const r = await SB.rpc('social_cifras', { u: ME.id });
+  RED = !r.error; MYX = r.data || null; PRIV = !!(MYX && MYX.privado);
 }
 async function badges() {
   const dj = $('#dotJ'), dm = $('#dotM'); dj.hidden = dm.hidden = true;
   if (DEMO || !ME || NOSQL) return;
   try {
-    const r = await q(SB.from('social_amistades').select('de').eq('para', ME.id).eq('estado', 'pendiente'));
+    const r = RED ? await q(SB.from('social_seguir').select('seguidor').eq('seguido', ME.id).eq('estado', 'pendiente'))
+      : await q(SB.from('social_amistades').select('de').eq('para', ME.id).eq('estado', 'pendiente'));
     if (r.length) { dj.hidden = false; dj.textContent = r.length; }
     const mine = await q(SB.from('social_partidas').select('id').eq('autor', ME.id).gte('fecha', TODAY));
     if (mine.length) {
@@ -245,7 +252,7 @@ async function badges() {
 }
 
 // ───────── Cabecera ─────────
-function chrome() { document.body.classList.toggle('logged', !!ME); }
+function chrome() { document.body.classList.toggle('logged', !!ME); document.body.classList.toggle('red', RED); }
 document.addEventListener('click', e => { if (e.target.closest('[data-login]')) { e.preventDefault(); openLogin(); } });
 { const th = $('#theme'); if (th) th.onclick = () => { const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; r.dataset.theme = dark ? 'light' : 'dark';
   try { if (localStorage.getItem('banderin.tema') !== null) localStorage.setItem('banderin.tema', JSON.stringify(r.dataset.theme)); } catch (e) { } }; }
@@ -279,7 +286,7 @@ function matchCard(p) {
   const st = p.mia ? `<span class="tag gold">Tuya${p.pendientes ? ' · ' + p.pendientes + ' solicitud' + (p.pendientes > 1 ? 'es' : '') : ''}</span>` :
     p.yo ? (p.yo.estado === 'aceptada' ? '<span class="tag">Estás dentro</span>' : p.yo.estado === 'pendiente' ? '<span class="tag mute">Solicitud enviada</span>' : '') : '';
   return `<a class="match glass" href="#partida/${esc(p.id)}">${dateBox(p.fecha, p.hora)}<div>
-    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:4px">${p.tipo === 'torneo' ? '<span class="tag gold">Busca pareja · Torneo</span>' : '<span class="tag">Partida</span>'}${p.solo_amigos ? '<span class="tag mute">Solo amigos</span>' : ''}${st}</div>
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:4px">${p.tipo === 'torneo' ? '<span class="tag gold">Busca pareja · Torneo</span>' : '<span class="tag">Partida</span>'}${p.solo_amigos ? `<span class="tag mute">${RED ? 'Solo mutuos' : 'Solo amigos'}</span>` : ''}${st}</div>
     <h3>${esc(p.tipo === 'torneo' && p.torneo ? p.torneo : p.campo)}</h3>
     <div class="meta"><span>${esc(p.tipo === 'torneo' ? p.campo : (p.provincia || ''))}</span><span>Hándicap: ${esc(hcpRange(p))}</span>${p.precio != null ? `<span>${esc(precioTxt(p))}</span>` : ''}</div>
     <div class="foot"><span class="who">${av(a)}<span>${esc(a.nombre || '')}</span><span class="hcp" style="font-weight:600;color:var(--muted)">${hcpTxt(a.hcp)}</span></span>${seats(n, on)}</div></div></a>`;
@@ -341,7 +348,7 @@ async function vPartida(id) {
     <div class="meta" style="color:var(--muted);font-size:14px;margin-top:4px">${esc(when(p.fecha))}${p.hora ? ' · ' + esc(hhmm(p.hora)) : ''}${p.tipo === 'torneo' ? ' · ' + esc(p.campo) : ''}</div></div></div>
   <div class="facts"><div><small>Plazas</small>${seats(n, on)}</div><div><small>Precio</small><b>${esc(precioTxt(p) || 'Sin indicar')}</b></div>
     <div><small>Hándicap</small><b>${esc(hcpRange(p))}</b></div><div><small>Dónde</small><b>${esc(whereOf(p.campo) || p.provincia || '—')}</b></div></div>
-  ${p.solo_amigos ? '<p class="lock" style="margin:-6px 0 12px">' + I.lock + 'Solo la ven tus amigos.</p>' : ''}
+  ${p.solo_amigos ? '<p class="lock" style="margin:-6px 0 12px">' + I.lock + (RED ? 'Solo la ve gente que se sigue mutuamente con quien organiza.' : 'Solo la ven tus amigos.') + '</p>' : ''}
   <a class="btn ghost block" style="margin-bottom:8px" href="${esc(mapsUrl(p.campo))}" target="_blank" rel="noopener">Cómo llegar a ${esc(p.campo)}</a>
   ${p.torneo_url ? `<a class="btn ghost block" href="${esc(safeUrl(p.torneo_url))}" target="_blank" rel="noopener">Ver el torneo y la inscripción</a>` : ''}
   ${p.nota ? `<p class="note">${esc(p.nota)}</p>` : ''}
@@ -350,6 +357,7 @@ async function vPartida(id) {
     ${acc.map(s => pRow(s)).join('')}
     ${p.mia && acc.length ? acc.map(s => contactBtns(p.contactos.get(s.jugador)) ? `<div style="margin:6px 0 4px 56px">${contactBtns(p.contactos.get(s.jugador))}</div>` : '').join('') : ''}
     ${!acc.length ? `<p class="lede" style="margin:8px 0 0">Aún no se ha unido nadie.</p>` : ''}</div>
+  ${RED ? '<div id="reac"></div>' : ''}
   ${p.mia || yoDentro ? '<div id="bjSec"></div>' : ''}
   ${p.mia || yoDentro ? `<div class="sec"><h2>Chat de la partida</h2></div><div class="panel glass chat"><div class="msgs" id="msgs" aria-live="polite"><p class="lede" style="margin:0">Cargando…</p></div><form id="cf" class="cform"><input class="in" id="ct" maxlength="500" placeholder="Escribe un mensaje" autocomplete="off" aria-label="Mensaje"><button class="btn primary" type="submit" aria-label="Enviar">Enviar</button></form><p class="lede" style="margin:8px 0 0;font-size:12px">Solo lo leéis quien organiza y los jugadores aceptados.</p></div>` : `<p class="lock" style="margin:14px 4px 0;color:var(--on-page-m)">${I.lock}<span>El chat de la partida se abre cuando te aceptan.</span></p>`}
   ${p.mia ? `<div class="sec"><h2>Solicitudes${pend.length ? ' <span class="dot">' + pend.length + '</span>' : ''}</h2></div>
@@ -357,6 +365,7 @@ async function vPartida(id) {
   <div class="cta glass">${cta}</div>
   <div class="more smore">${p.mia ? '<button data-del>Borrar partida</button>' : `<button data-report>Denunciar</button><button data-block>Bloquear a ${esc((a.nombre || '').split(' ')[0])}</button>`}</div>`;
   const reload = () => vPartida(id);
+  if (RED) reacciones(view.querySelector('#reac'), p);
   if ((p.mia || yoDentro) && window.BJ) window.BJ.seccion(view.querySelector('#bjSec'), p, bjCtx());
   if (p.mia || yoDentro) {
     const names = new Map([[p.autor, a], ...p.sol.map(x => [x.jugador, x.p])]); let last = 0, first = true;
@@ -434,7 +443,7 @@ function vPublicar(arg) {
     <div class="field"><span>Hándicap que buscas <small style="display:inline;color:var(--muted)">(opcional)</small></span><div class="two"><input class="in" type="number" name="hmin" step="0.1" min="-10" max="54" placeholder="Desde"><input class="in" type="number" name="hmax" step="0.1" min="-10" max="54" placeholder="Hasta"></div></div>
     <label class="field"><span>Precio por jugador</span><div class="eur"><input class="in" type="number" name="precio" required min="0" max="2000" step="1" inputmode="numeric" placeholder="Ej.: 65"><b>€</b></div><small>Lo que paga cada uno: green fee, buggy si va incluido o la inscripción del torneo. Pon 0 si no cuesta nada.</small></label>
     <label class="field"><span>Nota</span><textarea class="in" name="nota" maxlength="280" placeholder="Ritmo de juego, si vais en buggy, tercer tiempo…"></textarea></label>
-    <div class="switch"><div><b>Solo para mis amigos</b><small>Si no, la ve cualquier jugador con cuenta.</small></div><input type="checkbox" name="am" aria-label="Solo para mis amigos"></div>
+    <div class="switch"><div><b>${RED ? 'Solo gente que sigo y me sigue' : 'Solo para mis amigos'}</b><small>Si no, la ve cualquier jugador con cuenta${RED && PRIV ? ' que te siga' : ''}.</small></div><input type="checkbox" name="am" aria-label="${RED ? 'Solo gente que sigo y me sigue' : 'Solo para mis amigos'}"></div>
     <p class="err" id="perr" hidden></p>
     <button class="btn primary block" type="submit" style="margin-top:14px">Publicar</button>
   </form>`;
@@ -474,6 +483,7 @@ function demoForm() {
 const playerRow = (p, extra = '') => `<div class="row">${av(p, 'm')}<a class="grow" href="#jugador/${esc(p.user_id)}"><b>${esc(p.nombre)}</b><span>Hándicap ${hcpTxt(p.hcp)}${p.provincia ? ' · ' + esc(p.provincia) : ''}${p.campos && p.campos[0] ? ' · ' + esc(p.campos[0]) : ''}</span></a>${extra}</div>`;
 let JTAB = 'buscar', JF = { prov: '', nombre: '', h: '' };
 async function vJugadores(sub) {
+  if (RED) return vPersonas(sub);
   setTab('jugadores'); if (sub) JTAB = sub;
   let am = { amigos: [], recibidas: [], enviadas: [] };
   try { if (ME || DEMO) am = await amistades(); } catch (e) { /* sigue */ }
@@ -511,14 +521,17 @@ async function vJugadores(sub) {
 
 function profileBlock(p, c, opts = {}) {
   const contact = c && (c.whatsapp || c.email) ? `<div class="contact" style="justify-content:center;margin-top:12px">${c.whatsapp ? `<a class="btn primary sm" href="https://wa.me/${esc(waNum(c.whatsapp))}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>` : ''}${c.email ? `<a class="btn soft sm" href="mailto:${esc(c.email)}">${I.mail}Correo</a>` : ''}</div>` :
-    opts.self ? '' : `<p class="lock" style="justify-content:center;margin-top:12px">${I.lock}<span>Su contacto se ve cuando sois amigos o jugáis una partida juntos.</span></p>`;
+    opts.self ? '' : `<p class="lock" style="justify-content:center;margin-top:12px">${I.lock}<span>Su contacto se ve cuando ${RED ? 'os seguís mutuamente' : 'sois amigos'} o jugáis una partida juntos.</span></p>`;
   return `<div class="panel glass prof">${av(p, 'l')}<h1>${esc(p.nombre)}</h1><p class="sub">${p.provincia ? esc(p.provincia) : 'Golfista'}${opts.self && !p.visible ? ' · Oculto en Jugadores' : ''}</p>
-    <div class="stats"><div><b>${hcpTxt(p.hcp)}</b><span>Hándicap</span></div><div><b>${(p.campos || []).length}</b><span>Campos</span></div><div><b>${opts.n != null ? opts.n : '—'}</b><span>Partidas</span></div></div>
+    ${opts.red ? `<div class="stats"><div><b>${opts.red.partidas}</b><span>Partidas</span></div><a href="#seguidores/${esc(p.user_id)}"><b>${opts.red.seguidores}</b><span>Seguidores</span></a><a href="#siguiendo/${esc(p.user_id)}"><b>${opts.red.siguiendo}</b><span>Siguiendo</span></a></div>
+      <p class="sub" style="margin-top:6px">Hándicap ${hcpTxt(p.hcp)}${opts.red.privado ? ' · ' + I.lock.replace('<svg', '<svg width="13" height="13" style="vertical-align:-2px"') + ' Cuenta privada' : ''}</p>` :
+    `<div class="stats"><div><b>${hcpTxt(p.hcp)}</b><span>Hándicap</span></div><div><b>${(p.campos || []).length}</b><span>Campos</span></div><div><b>${opts.n != null ? opts.n : '—'}</b><span>Partidas</span></div></div>`}
     ${p.bio ? `<p class="bio">${esc(p.bio)}</p>` : ''}
     ${(p.campos || []).length ? `<div class="chips" style="justify-content:center">${p.campos.map(x => `<span class="chip" style="padding-right:12px">${esc(x)}</span>`).join('')}</div>` : ''}
     ${contact}${opts.acts ? `<div class="acts">${opts.acts}</div>` : ''}</div>`;
 }
 async function vJugador(id) {
+  if (RED) return vPersona(id);
   setTab('jugadores');
   if (ME && id === ME.id) { location.hash = '#perfil'; return; }
   view.innerHTML = backBtn() + skel(1);
@@ -571,7 +584,8 @@ async function vPerfil(sub) {
   if (NOSQL) { view.innerHTML = `<div class="empty glass panel" style="margin-top:18px"><b>Falta preparar la base de datos.</b>Cuando esté lista podrás crear tu perfil de jugador.<br><button class="btn ghost" id="lo">Cerrar sesión</button></div>`; $('#lo').onclick = () => SB.auth.signOut(); return; }
   if (sub === 'editar' || !MYP) return await vEditar();
   let n = 0; try { n = (await q(SB.from('social_partidas').select('id').eq('autor', ME.id).gte('fecha', TODAY))).length; } catch (e) { }
-  view.innerHTML = `<div style="margin-top:14px">${profileBlock(MYP, MYC, { self: true, n, acts: `<a class="btn primary" href="#perfil/editar">Editar perfil</a><button class="btn ghost" data-sh>${I.share}Compartir</button>` })}</div>
+  if (RED) { const x = await cifras(ME.id); if (x) MYX = x; }
+  view.innerHTML = `<div style="margin-top:14px">${profileBlock(MYP, MYC, { self: true, n, red: RED ? MYX : null, acts: `<a class="btn primary" href="#perfil/editar">Editar perfil</a><button class="btn ghost" data-sh>${I.share}Compartir</button>` })}</div>
     <div class="panel glass" style="margin-top:10px"><div class="lock">${I.lock}<span>${MYC && MYC.publico ? 'Tu contacto es visible para cualquier jugador con cuenta.' : 'Tu contacto solo lo ven tus amigos y quien juega una partida contigo.'} Tu fecha de nacimiento no la ve nadie.</span></div></div>
     <div class="more smore"><button id="lo">Cerrar sesión</button><button id="unb">Desbloquear jugadores</button><button id="delp">Borrar mi perfil social</button></div>`;
   view.querySelector('[data-sh]').onclick = () => share('Juega conmigo en Banderín Social', location.origin + '/social/#jugador/' + ME.id);
@@ -629,6 +643,7 @@ async function vEditar() {
       <label class="field"><span>Correo</span><input class="in" type="email" name="em" maxlength="120" value="${esc(c.email || '')}"></label></div>
     <div class="switch"><div><b>Contacto visible para todos</b><small>${EST && EST.mayor ? 'Cualquier jugador con cuenta lo verá.' : 'Solo para mayores de 18. Así protegemos a los más jóvenes.'}</small></div><input type="checkbox" name="pub" aria-label="Contacto visible para todos"${c.publico ? ' checked' : ''}${EST && EST.mayor ? '' : ' disabled'}></div>
     <div class="switch"><div><b>Aparecer en «Jugadores»</b><small>Si lo apagas, solo te verán tus amigos y con quien juegues.</small></div><input type="checkbox" name="vis" aria-label="Aparecer en Jugadores"${p.visible !== false ? ' checked' : ''}></div>
+    ${RED ? `<div class="switch"><div><b>Cuenta privada</b><small>Tendrás que aceptar a cada seguidor, y solo ellos verán tus partidas y tus listas.</small></div><input type="checkbox" name="priv" aria-label="Cuenta privada"${PRIV ? ' checked' : ''}></div>` : ''}
     <div class="switch"><div><b>Avisarme por correo</b><small>Cuando alguien pida unirse a tu partida, te acepten o te pidan amistad. Como mucho 12 al día.</small></div><input type="checkbox" name="av" aria-label="Avisarme por correo"${!EST || EST.avisos !== false ? ' checked' : ''}></div>
     ${nuevo && pre ? '</details>' : '</div>'}
     ${nuevo ? `<label class="okrow"><input type="checkbox" name="ok"><span>Tengo 16 años o más y acepto las <a href="/#terminos" target="_blank" rel="noopener">normas de Banderín Social</a> y la <a href="/#privacidad" target="_blank" rel="noopener">política de privacidad</a>. Los demás jugadores verán mi nombre, hándicap, provincia y campos.</span></label>` : ''}
@@ -674,7 +689,7 @@ async function vEditar() {
         if (up.error) throw new Error('No se ha podido subir la foto. Inténtalo de nuevo.');
         fotoPath = path;
       } else if (foto === null) fotoPath = null;
-      await q(SB.from('social_perfiles').upsert({ user_id: ME.id, nombre, hcp, provincia: f.prov.value || null, campos, bio: f.bio.value.trim() || null, visible: f.vis.checked, avisos: f.av.checked, foto: fotoPath }));
+      await q(SB.from('social_perfiles').upsert({ user_id: ME.id, nombre, hcp, provincia: f.prov.value || null, campos, bio: f.bio.value.trim() || null, visible: f.vis.checked, avisos: f.av.checked, foto: fotoPath, ...(RED && f.priv ? { privado: f.priv.checked } : {}) }));
       if (foto !== 'keep') borrarFotos(fotoPath);
       if (wa || em) await q(SB.from('social_contacto').upsert({ user_id: ME.id, whatsapp: wa || null, email: em || null, publico: !!f.pub.checked }));
       else await q(SB.from('social_contacto').delete().eq('user_id', ME.id));
@@ -687,6 +702,167 @@ async function vEditar() {
       await refresh(); toast(nuevo ? (pre ? '¡Ya estás en Social!' : '¡Perfil creado!') : 'Guardado'); location.hash = nuevo ? '#partidas' : '#perfil';
     } catch (e2) { er.hidden = false; er.textContent = errMsg(e2); btn.disabled = false; }
   };
+}
+
+// ───────── Red: seguir, feed, me gusta y comentarios (db/migracion-2026-12-01-red.sql) ─────────
+const hace = iso => { const d = new Date(iso), s = (Date.now() - d) / 1000; if (isNaN(d)) return ''; if (s < 60) return 'ahora';
+  const rt = F.rt || (F.rt = new Intl.RelativeTimeFormat('es-ES', { numeric: 'auto', style: 'short' }));
+  for (const [u, n] of [['day', 86400], ['hour', 3600], ['minute', 60]]) if (s >= n) return rt.format(-Math.floor(s / n), u);
+  return ''; };
+async function cifras(id) { const { data, error } = await SB.rpc('social_cifras', { u: id }); if (error) throw error; return data; }
+async function seguirA(id) { if (!MYP) { askProfile(); return null; }
+  const r = await q(SB.from('social_seguir').insert({ seguido: id }).select('estado')); return (r[0] || {}).estado || 'aceptado'; }
+async function dejarA(id) { await q(SB.from('social_seguir').delete().eq('seguidor', ME.id).eq('seguido', id)); }
+const btnSeguir = (id, st, meSigue, sm) => `<button class="btn ${st ? 'soft' : 'primary'}${sm ? ' sm' : ''}" data-seg="${esc(id)}" data-st="${st || ''}">${st === 'aceptado' ? 'Siguiendo' : st === 'pendiente' ? 'Solicitado' : meSigue ? 'Seguir también' : 'Seguir'}</button>`;
+// Botones Seguir de cualquier vista (delegado): seguir al momento; dejar de seguir con confirmación.
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-seg]'); if (!b) return; e.preventDefault(); if (needReal()) return;
+  const id = b.dataset.seg, st = b.dataset.st;
+  const pinta = x => { b.dataset.st = x || ''; b.className = 'btn ' + (x ? 'soft' : 'primary') + (b.classList.contains('sm') ? ' sm' : ''); b.textContent = x === 'aceptado' ? 'Siguiendo' : x === 'pendiente' ? 'Solicitado' : 'Seguir'; };
+  if (!st) { b.disabled = true; seguirA(id).then(x => { if (x) { pinta(x); toast(x === 'pendiente' ? 'Solicitud enviada' : 'Siguiendo'); } }).catch(er => toast(errMsg(er))).finally(() => b.disabled = false); return; }
+  confirmSheet(st === 'pendiente' ? '¿Retirar la solicitud?' : '¿Dejar de seguir?', st === 'pendiente' ? 'Podrás volver a pedirlo cuando quieras.' : 'Dejarás de ver sus partidas en tu feed.', st === 'pendiente' ? 'Retirar' : 'Dejar de seguir',
+    async () => { try { await dejarA(id); pinta(''); } catch (er) { toast(errMsg(er)); } });
+});
+
+let FMODO = 'siguiendo';
+async function vFeed(arg) {
+  setTab('feed'); if (arg === 'parati') FMODO = 'para_ti'; else if (arg === 'siguiendo') FMODO = 'siguiendo';
+  const nombre = MYP ? MYP.nombre.split(' ')[0] : '';
+  view.innerHTML = `<section class="shero"><p class="eb">Banderín Social</p><h1>${nombre ? 'Hola, ' + esc(nombre) + '.' : 'Tu red de golf.'}</h1>
+    <p>Lo que juega la gente que sigues, las partidas que buscan compañeros y quién se ha apuntado a qué.</p></section>
+    <div class="sseg" role="tablist"><button role="tab" data-fm="siguiendo" aria-selected="${FMODO === 'siguiendo'}">Siguiendo</button><button role="tab" data-fm="para_ti" aria-selected="${FMODO === 'para_ti'}">Para ti</button></div>
+    <div id="fsol"></div><div id="fl">${skel(3)}</div>`;
+  view.querySelectorAll('[data-fm]').forEach(b => b.onclick = () => { FMODO = b.dataset.fm; vFeed(); });
+  solicitudesSeguir($('#fsol'));
+  let items = [], sug = [];
+  try {
+    const [a, b] = await Promise.all([SB.rpc('social_feed', { modo: FMODO, cuantos: 30 }), SB.rpc('social_sugerencias', { cuantos: 12 })]);
+    if (a.error) throw a.error; items = a.data || []; sug = await firmar(b.data || []);
+  } catch (e) { $('#fl').innerHTML = `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
+  const prof = await perfilesDe(items.map(i => i.autor));
+  const sugHtml = sug.length ? `<div class="sec"><h2>Gente que quizá conozcas</h2><a href="#jugadores">Ver más</a></div><div class="rail">${sug.map(u => `<div class="tcard glass pcard">${av(u, 'l')}<a href="#jugador/${esc(u.user_id)}"><h4>${esc(u.nombre)}</h4></a><p>${esc(u.motivo || u.provincia || '')}</p>${btnSeguir(u.user_id, null, false, true)}</div>`).join('')}</div>` : '';
+  const card = i => { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
+    const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
+    return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
+      <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
+      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? `${i.modalidad ? `<p class="eb">${esc(MODN[i.modalidad] || i.modalidad)}</p>` : ''}<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>`
+        : `<h3 class="serif">${esc(i.torneo || i.campo)}</h3><p class="meta">${i.torneo ? esc(i.campo) + ' · ' : ''}${esc(when(i.fecha))}${i.hora ? ' · ' + esc(hhmm(i.hora)) : ''} · <b>${libres}</b>${i.precio != null ? ' · ' + esc(precioTxt(i)) : ''}</p>${i.nota ? `<p class="note">${esc(i.nota)}</p>` : ''}`}</a>
+      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
+      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
+      ${jug ? '' : `<a class="btn primary sm" style="margin-left:auto" href="#partida/${esc(i.partida)}">${i.libres > 0 ? 'Unirme' : 'Ver'}</a>`}</div></article>`; };
+  const L = items.map(card); if (L.length) L.splice(Math.min(3, L.length), 0, sugHtml);
+  $('#fl').innerHTML = items.length ? L.join('') : `<div class="empty glass panel"><b>${FMODO === 'siguiendo' ? 'Sigue a gente con la que juegas.' : 'Aún no hay nada por aquí.'}</b>${FMODO === 'siguiendo' ? 'Verás sus partidas, sus resultados y cuándo buscan compañeros.' : 'Publica tu próxima partida y aparecerá aquí.'}<br>${FMODO === 'siguiendo' ? '<button class="btn primary" data-fm2>Ver «Para ti»</button>' : `<a class="btn primary" href="#publicar">${I.plus}Publicar partida</a>`}</div>` + sugHtml;
+  const f2 = $('#fl [data-fm2]'); if (f2) f2.onclick = () => { FMODO = 'para_ti'; vFeed(); };
+  $('#fl').querySelectorAll('[data-lk]').forEach(b => b.onclick = () => meGusta(b));
+  $('#fl').querySelectorAll('[data-cm]').forEach(b => b.onclick = () => comentariosSheet(b.dataset.cm, n => { b.querySelector('span').textContent = n; }));
+}
+const MODN = { match: 'Match play', nassau: 'Nassau', sindicato: 'Sindicato', stableford: 'Stableford', medal: 'Medal', skins: 'Skins', mejorbola: 'Mejor bola', fbstable: 'Stableford por parejas', mejorpeor: 'Mejor y peor', sumamejor: 'Suma y mejor', vegas: 'Vegas', sixes: 'Sixes' };
+async function meGusta(b) {
+  if (needReal()) return; const on = b.getAttribute('aria-pressed') !== 'true', n = b.querySelector('span');
+  b.setAttribute('aria-pressed', on); b.classList.toggle('on', on); n.textContent = +n.textContent + (on ? 1 : -1);
+  try { if (on) await q(SB.from('social_me_gusta').insert({ partida: b.dataset.lk })); else await q(SB.from('social_me_gusta').delete().eq('partida', b.dataset.lk).eq('usuario', ME.id)); }
+  catch (e) { b.setAttribute('aria-pressed', !on); b.classList.toggle('on', !on); n.textContent = +n.textContent + (on ? -1 : 1); toast(errMsg(e)); }
+}
+async function listaComentarios(pid) {
+  const cs = await q(SB.from('social_comentarios').select('id,autor,texto,creado').eq('partida', pid).order('id').limit(300));
+  return { cs, prof: await perfilesDe(cs.map(c => c.autor)) };
+}
+const comentarioHtml = (c, prof, puedeBorrar) => { const w = prof.get(c.autor) || { nombre: 'Jugador', user_id: c.autor };
+  return `<div class="cm">${av(w, 's')}<div class="grow"><b>${esc(w.nombre)}</b> <time>${esc(hace(c.creado))}</time><p>${esc(c.texto)}</p></div>${puedeBorrar(c) ? `<button class="x" data-cdel="${c.id}" aria-label="Borrar comentario">×</button>` : ''}</div>`; };
+function comentariosSheet(pid, alCambiar) {
+  openSheet(`<h2 id="sheetT">Comentarios</h2><div id="cms" class="cms"><p class="lede">Cargando…</p></div>
+    <form id="cmf" class="cform"><input class="in" id="cmt" maxlength="400" placeholder="Añade un comentario…" autocomplete="off" aria-label="Comentario"><button class="btn primary" type="submit">Publicar</button></form>`, s => pintarComentarios(s, pid, alCambiar));
+}
+async function pintarComentarios(root, pid, alCambiar, autorPartida) {
+  const box = root.querySelector('.cms'), f = root.querySelector('.cform'), inp = f.querySelector('input');
+  if (autorPartida === undefined) { try { autorPartida = (await q(SB.from('social_partidas').select('autor').eq('id', pid).limit(1)))[0]?.autor; } catch (e) { } }
+  const pinta = async () => { const { cs, prof } = await listaComentarios(pid);
+    box.innerHTML = cs.length ? cs.map(c => comentarioHtml(c, prof, x => x.autor === ME.id || autorPartida === ME.id)).join('') : '<p class="lede" style="margin:0">Sé el primero en comentar.</p>';
+    if (alCambiar) alCambiar(cs.length);
+    box.querySelectorAll('[data-cdel]').forEach(b => b.onclick = async () => { try { await q(SB.from('social_comentarios').delete().eq('id', b.dataset.cdel)); pinta(); } catch (e) { toast(errMsg(e)); } }); };
+  try { await pinta(); } catch (e) { box.innerHTML = `<p class="lede">${esc(errMsg(e))}</p>`; }
+  f.onsubmit = async e => { e.preventDefault(); if (needReal()) return; if (!MYP) return askProfile(); const t = inp.value.trim(); if (!t) return; inp.value = '';
+    try { await q(SB.from('social_comentarios').insert({ partida: pid, texto: t })); pinta(); } catch (er) { inp.value = t; toast(errMsg(er)); } };
+}
+async function reacciones(el, p) {
+  if (!el) return;
+  let lk = []; try { lk = await q(SB.from('social_me_gusta').select('usuario').eq('partida', p.id).limit(1000)); } catch (e) { return; }
+  const mio = lk.some(x => x.usuario === ME.id);
+  el.innerHTML = `<div class="panel glass" style="margin-top:14px"><div class="react" style="padding:0 0 8px"><button class="lk${mio ? ' on' : ''}" data-lk="${esc(p.id)}" aria-pressed="${mio}" aria-label="Me gusta">${I.heart}<span>${lk.length}</span></button><b style="font-size:15px">Comentarios</b></div>
+    <div class="cms"><p class="lede" style="margin:0">Cargando…</p></div><form class="cform"><input class="in" maxlength="400" placeholder="Añade un comentario…" autocomplete="off" aria-label="Comentario"><button class="btn primary" type="submit">Publicar</button></form>
+    <p class="lede" style="margin:8px 0 0;font-size:12px">Los comentarios los ve quien puede ver la partida. El chat sigue siendo solo de los jugadores.</p></div>`;
+  el.querySelector('[data-lk]').onclick = e => meGusta(e.currentTarget);
+  pintarComentarios(el, p.id, null, p.autor);
+}
+async function solicitudesSeguir(el) {
+  if (!el) return;
+  let r = []; try { r = await q(SB.from('social_seguir').select('seguidor').eq('seguido', ME.id).eq('estado', 'pendiente')); } catch (e) { return; }
+  if (!r.length) { el.innerHTML = ''; return; }
+  const prof = await perfilesDe(r.map(x => x.seguidor));
+  el.innerHTML = `<div class="sec"><h2>Quieren seguirte <span class="dot">${r.length}</span></h2></div><div class="panel glass">${r.map(x => prof.get(x.seguidor)).filter(Boolean).map(u => playerRow(u, `<div style="display:flex;gap:6px"><button class="btn soft sm" data-sno="${esc(u.user_id)}">No</button><button class="btn primary sm" data-sok="${esc(u.user_id)}">Aceptar</button></div>`)).join('')}</div>`;
+  el.querySelectorAll('[data-sok],[data-sno]').forEach(b => b.onclick = async () => { const id = b.dataset.sok || b.dataset.sno;
+    try { if (b.dataset.sok) await q(SB.from('social_seguir').update({ estado: 'aceptado' }).eq('seguidor', id).eq('seguido', ME.id)); else await q(SB.from('social_seguir').delete().eq('seguidor', id).eq('seguido', ME.id));
+      toast(b.dataset.sok ? 'Ahora te sigue' : 'Solicitud rechazada'); solicitudesSeguir(el); badges(); } catch (e) { toast(errMsg(e)); } });
+}
+async function vPersona(id) {
+  setTab('jugadores');
+  if (ME && id === ME.id) { location.hash = '#perfil'; return; }
+  view.innerHTML = backBtn() + skel(1);
+  let p, c, x, ps = [];
+  try {
+    p = (await firmar(await q(SB.from('social_perfiles').select(PCOLS).eq('user_id', id).limit(1))))[0];
+    if (!p) { view.innerHTML = backBtn() + `<div class="empty glass panel"><b>Este perfil no está disponible.</b>Puede que ya no exista.</div>`; return; }
+    [c, x] = await Promise.all([q(SB.from('social_contacto').select('user_id,whatsapp,email,publico').eq('user_id', id).limit(1)).then(r => r[0] || null), cifras(id)]);
+    if (x && x.ve) ps = await q(SB.from('social_partidas').select(MCOLS).eq('autor', id).order('fecha', { ascending: false }).limit(30));
+  } catch (e) { view.innerHTML = backBtn() + `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
+  const prox = ps.filter(m => m.fecha >= TODAY).reverse(), pas = ps.filter(m => m.fecha < TODAY);
+  const card = m => matchCard({ ...m, autorP: p, ocupadas: 0 });
+  view.innerHTML = backBtn() + `<div style="margin-top:12px">${profileBlock(p, c, { red: x, acts: btnSeguir(id, x && x.yo_sigo, x && x.me_sigue) + (x && x.me_sigue ? '<span class="tag" style="align-self:center">Te sigue</span>' : '') })}</div>
+    ${x && !x.ve ? `<div class="empty glass panel">${I.lock}<b>Esta cuenta es privada.</b>Síguela para ver sus partidas.</div>` :
+      (prox.length ? `<div class="sec"><h2>Próximas partidas</h2></div><div class="list">${prox.map(card).join('')}</div>` : '') +
+      (pas.length ? `<div class="sec"><h2>Partidas jugadas</h2></div><div class="list">${pas.map(card).join('')}</div>` : '') +
+      (!ps.length ? '<p class="lede" style="text-align:center;margin-top:14px">Todavía no ha publicado partidas.</p>' : '')}
+    <div class="more smore">${x && x.me_sigue ? '<button data-qs>Quitar de mis seguidores</button>' : ''}<button data-report>Denunciar</button><button data-block>Bloquear</button></div>`;
+  const on1 = (s, fn) => { const b = view.querySelector(s); if (b) b.onclick = fn; };
+  on1('[data-qs]', () => confirmSheet('¿Quitar de tus seguidores?', 'No se le avisa. Podrá volver a seguirte.', 'Quitar', async () => { try { await q(SB.from('social_seguir').delete().eq('seguidor', id).eq('seguido', ME.id)); vPersona(id); } catch (e) { toast(errMsg(e)); } }));
+  on1('[data-report]', () => report(id, null));
+  on1('[data-block]', () => block(id, p.nombre));
+}
+async function vLista(tipo, id) {
+  setTab('perfil'); id = id || ME.id;
+  view.innerHTML = backBtn() + skel(2);
+  const seg = tipo === 'seguidores';
+  let rows = [], prof = new Map(), mios = new Map();
+  try {
+    rows = await q(SB.from('social_seguir').select('seguidor,seguido').eq(seg ? 'seguido' : 'seguidor', id).eq('estado', 'aceptado').order('creado', { ascending: false }).limit(300));
+    const ids = rows.map(r => seg ? r.seguidor : r.seguido); prof = await perfilesDe(ids);
+    if (ids.length) (await q(SB.from('social_seguir').select('seguido,estado').eq('seguidor', ME.id).in('seguido', ids))).forEach(r => mios.set(r.seguido, r.estado));
+  } catch (e) { view.innerHTML = backBtn() + `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
+  const L = rows.map(r => prof.get(seg ? r.seguidor : r.seguido)).filter(Boolean);
+  view.innerHTML = backBtn() + `<div class="sseg" role="tablist"><a role="tab" class="segl" href="#seguidores/${esc(id)}" aria-selected="${seg}">Seguidores</a><a role="tab" class="segl" href="#siguiendo/${esc(id)}" aria-selected="${!seg}">Siguiendo</a></div>
+    ${L.length ? `<div class="panel glass">${L.map(u => playerRow(u, u.user_id === ME.id ? '' : btnSeguir(u.user_id, mios.get(u.user_id), false, true))).join('')}</div>` : `<div class="empty glass panel"><b>${seg ? 'Todavía no hay seguidores.' : 'Todavía no sigue a nadie.'}</b></div>`}`;
+}
+let PQ = '';
+async function vPersonas() {
+  setTab('jugadores');
+  view.innerHTML = `<div class="sec" style="margin-top:18px"><h2>Personas</h2></div>
+    <input class="in" id="pq" type="search" placeholder="Buscar golfistas por nombre" value="${esc(PQ)}" style="margin:4px 0 10px;border-radius:999px">
+    <div id="psol"></div><div id="pr">${skel(3)}</div>`;
+  solicitudesSeguir($('#psol'));
+  let tq = 0; $('#pq').oninput = e => { clearTimeout(tq); tq = setTimeout(() => { PQ = e.target.value.trim(); load(); }, 250); };
+  async function load() {
+    const box = $('#pr'); if (!box) return;
+    try {
+      let L, mot = new Map();
+      if (PQ.length >= 2) L = await firmar(await q(SB.from('social_perfiles').select(PCOLS).neq('user_id', ME.id).ilike('nombre', '%' + PQ.replace(/[%_,()]/g, '') + '%').order('nombre').limit(40)));
+      else { const { data, error } = await SB.rpc('social_sugerencias', { cuantos: 30 }); if (error) throw error; L = await firmar(data || []); L.forEach(u => mot.set(u.user_id, u.motivo)); }
+      const st = new Map(); if (L.length) (await q(SB.from('social_seguir').select('seguido,estado').eq('seguidor', ME.id).in('seguido', L.map(u => u.user_id)))).forEach(r => st.set(r.seguido, r.estado));
+      box.innerHTML = (PQ.length < 2 ? '<div class="sec"><h2>Gente que quizá conozcas</h2></div>' : '') + (L.length ? `<div class="panel glass">${L.map(u => playerRow(u, btnSeguir(u.user_id, st.get(u.user_id), false, true))).join('')}</div>`
+        : `<div class="empty glass panel"><b>${PQ.length >= 2 ? 'Nadie con ese nombre.' : 'Aún no hay sugerencias.'}</b>Invita a tus compañeros de partida a Banderín Social.<br><button class="btn primary" data-inv>Invitar</button></div>`);
+      const inv = box.querySelector('[data-inv]'); if (inv) inv.onclick = () => share('Únete a Banderín Social y juguemos juntos', location.origin + '/social/');
+    } catch (e) { box.innerHTML = `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; }
+  }
+  load();
 }
 
 // ───────── Solo con cuenta ─────────
@@ -709,7 +885,7 @@ function vPreparando() {
 // Juego en directo (juego.js): lo que necesita de aquí
 const bjCtx = () => ({ SB, ME, toast, isMissing, errMsg, share, backBtn, partida, url: CU.url, key: CU.key });
 async function route() {
-  const h = decodeURIComponent(location.hash.slice(1)) || 'partidas';
+  const h = decodeURIComponent(location.hash.slice(1)) || (RED ? 'feed' : 'partidas');
   const [v, ...rest] = h.split('/'); const arg = rest.join('/');
   window.scrollTo(0, 0); clearInterval(CHAT);
   if (window.BJ && v === 'directo') { setTab(''); await window.BJ.publico(view, arg, bjCtx()); $('#fab').hidden = true; return; }
@@ -722,10 +898,12 @@ async function route() {
     else if (v === 'juego' && window.BJ) { setTab(''); await window.BJ.vista(view, arg, bjCtx()); }
     else if (v === 'jugadores') await vJugadores(arg || null);
     else if (v === 'jugador') await vJugador(arg);
+    else if (v === 'feed' && RED) await vFeed(arg);
+    else if ((v === 'seguidores' || v === 'siguiendo') && RED) await vLista(v, arg);
     else if (v === 'mias') await vMias();
     else if (v === 'perfil') await vPerfil(arg);
     else await vPartidas();
-    if (v === 'partida' || v === 'jugador' || v === 'juego') $('#fab').hidden = true;
+    if (v === 'partida' || v === 'jugador' || v === 'juego' || v === 'seguidores' || v === 'siguiendo') $('#fab').hidden = true;
   } catch (e) { console.error(e); view.innerHTML = `<div class="empty"><b>Algo ha fallado.</b>${esc(errMsg(e))}</div>`; }
   view.focus({ preventScroll: true });
 }
