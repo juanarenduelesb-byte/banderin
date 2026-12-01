@@ -111,7 +111,7 @@ Para instalarlo (una vez):
 3. Actions → «Instalar el programador» → Run workflow.
 ## Notificaciones push en la app de iPhone
 
-Los mismos avisos de Social (solicitud, aceptada, amistad) llegan también como push a quien tenga la app.
+Los avisos de Social llegan como push a quien tenga la app: mensajes, solicitudes, aceptada, seguidores, me gusta, comentarios, partidas de quien sigues y partidas nuevas en tus clubes. Los manda la base de datos (`db/migracion-2026-12-01-avisos.sql`, ya ejecutada) a `/api/social/push`, que firma con la llave de Apple (`lib/apns.js`). Sin la llave no se envía nada.
 Mientras falte algo de esto, solo se manda el correo, como hasta ahora.
 
 1. Apple Developer → Certificates, IDs & Profiles → Keys → «+» → marcar *Apple Push Notifications service (APNs)*.
