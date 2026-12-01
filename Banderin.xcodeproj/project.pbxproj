@@ -12,6 +12,7 @@
 		0D7BF96954DD840D50BE55CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B832483A1B73C1F1ADB971B2 /* Assets.xcassets */; };
 		11AD6E8A22F9532992264A51 /* public-sans-latin-500-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2553690ECC85AD71DE7A6402 /* public-sans-latin-500-normal.ttf */; };
 		169964E758E579DF94D28A49 /* AvisosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E61A95F6F18919F67BD81BB /* AvisosView.swift */; };
+		19BAC53D6D1CFDD69D13DE88 /* RedVistas.swift in Sources */ = {isa = PBXBuildFile; fileRef = A82C59811DF815573DBEEB0A /* RedVistas.swift */; };
 		1D47DA3F1399E3B6A74CA2FD /* public-sans-latin-400-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D51B4127FAC9A91AB5FBE968 /* public-sans-latin-400-normal.ttf */; };
 		1EF9931157F5EBD55655CB35 /* Toques.swift in Sources */ = {isa = PBXBuildFile; fileRef = B33D15A7955050B1177D60BD /* Toques.swift */; };
 		26519E4DD3A930A4FE64CBA1 /* public-sans-latin-700-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DEBC05BF4167AC895E8E9D67 /* public-sans-latin-700-normal.ttf */; };
@@ -34,6 +35,7 @@
 		B2BEE4560B4226284FB024BE /* Juego.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42335CDE2F74F1C72038035 /* Juego.swift */; };
 		B69FEAE26F95D5D59AA52D2D /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 597AD5374FCB6AFE6C15DC80 /* DataStore.swift */; };
 		C4F53C0DF47755A68ACD615C /* BanderinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25439D1446B7F4F545C20558 /* BanderinApp.swift */; };
+		C543D605BB149A92D1AD4125 /* Red.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B59BF6786D6C88630829BD /* Red.swift */; };
 		EEA780327AE33701667819FB /* Turnstile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31306F153A937C95C55725CA /* Turnstile.swift */; };
 		EFB369A0571BECB0EBA85A17 /* OtrasVistas.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9519F4C86FE3871A0728A5B /* OtrasVistas.swift */; };
 		F8792530A62CAF9E9729B721 /* instrument-sans-latin-700-normal.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C7206672D25D9D0DECB0263B /* instrument-sans-latin-700-normal.ttf */; };
@@ -52,6 +54,7 @@
 
 /* Begin PBXFileReference section */
 		022DB8E86975D01BA807D026 /* Avisos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Avisos.swift; sourceTree = "<group>"; };
+		03B59BF6786D6C88630829BD /* Red.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Red.swift; sourceTree = "<group>"; };
 		048423452DF036F7EAC91078 /* Banderin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Banderin.entitlements; sourceTree = "<group>"; };
 		127D87148B584B091B6E0F2E /* Cuenta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cuenta.swift; sourceTree = "<group>"; };
 		17FD7DBD61325E0B66EB0972 /* CuentaVistas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuentaVistas.swift; sourceTree = "<group>"; };
@@ -72,6 +75,7 @@
 		8E61A95F6F18919F67BD81BB /* AvisosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvisosView.swift; sourceTree = "<group>"; };
 		8F03B9C6B5BAB428B7B05146 /* ExplorarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorarView.swift; sourceTree = "<group>"; };
 		8FE4F0BE1ACE5E006A115758 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A82C59811DF815573DBEEB0A /* RedVistas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedVistas.swift; sourceTree = "<group>"; };
 		B33D15A7955050B1177D60BD /* Toques.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toques.swift; sourceTree = "<group>"; };
 		B7BFAE0B328C971237E6FEBA /* JSON.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSON.swift; sourceTree = "<group>"; };
 		B832483A1B73C1F1ADB971B2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -116,6 +120,7 @@
 				8FE4F0BE1ACE5E006A115758 /* Models.swift */,
 				6B3C8D85A84ED33F6D502957 /* Perfil.swift */,
 				78EDF3686CD46C2C4B966965 /* PrivacyInfo.xcprivacy */,
+				03B59BF6786D6C88630829BD /* Red.swift */,
 				73879B09C83A7695A6AFD67F /* Social.swift */,
 				B33D15A7955050B1177D60BD /* Toques.swift */,
 				31306F153A937C95C55725CA /* Turnstile.swift */,
@@ -166,6 +171,7 @@
 				8A5A3CD77514393BB2CF7402 /* JuegoVistas.swift */,
 				C9519F4C86FE3871A0728A5B /* OtrasVistas.swift */,
 				842E883EE677B88D0BA1692F /* PerfilView.swift */,
+				A82C59811DF815573DBEEB0A /* RedVistas.swift */,
 				F61027BEDBEC7861341A87DF /* SocialVistas.swift */,
 				CD3897381312DEABEAF0C5A4 /* TorneosView.swift */,
 			);
@@ -298,6 +304,8 @@
 				EFB369A0571BECB0EBA85A17 /* OtrasVistas.swift in Sources */,
 				2BF064F9377834CC1444BF39 /* Perfil.swift in Sources */,
 				2A0EFD87DB41A3E3CD7ADAFE /* PerfilView.swift in Sources */,
+				C543D605BB149A92D1AD4125 /* Red.swift in Sources */,
+				19BAC53D6D1CFDD69D13DE88 /* RedVistas.swift in Sources */,
 				8CEB7C785B0A20560FDFF5AA /* Social.swift in Sources */,
 				9B7FFB654ECB6D567D06BB40 /* SocialVistas.swift in Sources */,
 				1EF9931157F5EBD55655CB35 /* Toques.swift in Sources */,

@@ -129,7 +129,7 @@ struct TarjetaFeed: View {
                 Spacer()
                 if !item.jugada {
                     NavigationLink { CargarPartida(id: item.partida) } label: {
-                        Text(item.libres > 0 ? "Unirme" : "Ver").font(Tema.sans(14, .semibold)).foregroundStyle(Tema.crema)
+                        Text(item.autor == social.miId ? "Ver" : item.libres > 0 ? "Unirme" : "Ver").font(Tema.sans(14, .semibold)).foregroundStyle(Tema.crema)
                             .padding(.horizontal, 16).padding(.vertical, 8).background(Tema.acento, in: Capsule())
                     }
                     .buttonStyle(.plain)
@@ -366,6 +366,8 @@ struct ComentariosView: View {
             .background(Tema.crema)
             .navigationTitle("Comentarios")
             .navigationBarTitleDisplayMode(.inline)
+            .toolbarColorScheme(.light, for: .navigationBar)
+            .environment(\.colorScheme, .light)
             .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Cerrar") { cerrar() } } }
             .task {
                 lista = await red.comentarios(partida); cargado = true
