@@ -8,6 +8,8 @@ import UIKit
 struct Jugador: Codable, Identifiable, Hashable {
     var user_id: String
     var nombre: String
+    /// @usuario único (sin la @). nil solo en datos de ejemplo.
+    var usuario: String? = nil
     var hcp: Double?
     var provincia: String?
     var campos: [String]?
@@ -97,7 +99,7 @@ struct EstadoSocial: Codable { var edad: Bool; var mayor: Bool; var perfil: Bool
 @MainActor
 final class SocialStore: ObservableObject {
     static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio"
-    static let colJugador = "user_id,nombre,hcp,provincia,campos,bio,visible,foto"
+    static let colJugador = "user_id,nombre,usuario,hcp,provincia,campos,bio,visible,foto"
 
     @Published private(set) var estado: EstadoSocial?
     @Published private(set) var yo: Jugador?
@@ -282,15 +284,17 @@ final class SocialStore: ObservableObject {
 
     // MARK: Perfil de jugador (mismo alta que la web: primero la fecha de nacimiento, que no se puede cambiar)
 
-    func guardarPerfil(nombre: String, hcp: Double?, provincia: String?, bio: String?, visible: Bool, nacimiento: Date?) async throws {
+    func guardarPerfil(nombre: String, usuario: String? = nil, hcp: Double?, provincia: String?, bio: String?, visible: Bool, nacimiento: Date?) async throws {
         guard let me = miId else { return }
         if estado?.edad != true {
             guard let nacimiento else { throw CuentaStore.Fallo("edad: falta la fecha de nacimiento") }
             _ = try await cuenta.api("rest/v1/social_privado", metodo: "POST",
                                      cuerpo: ["user_id": me, "nacimiento": Fecha.iso.string(from: nacimiento)], prefer: "return=minimal")
         }
-        let fila: [String: Any] = ["user_id": me, "nombre": nombre.trimmingCharacters(in: .whitespaces), "hcp": hcp as Any? ?? NSNull(),
+        var fila: [String: Any] = ["user_id": me, "nombre": nombre.trimmingCharacters(in: .whitespaces), "hcp": hcp as Any? ?? NSNull(),
                                    "provincia": provincia as Any? ?? NSNull(), "bio": bio as Any? ?? NSNull(), "visible": visible]
+        // Sin usuario no se toca el que ya tiene (la base de datos pone uno si es nuevo).
+        if let u = usuario?.lowercased().trimmingCharacters(in: .whitespaces), !u.isEmpty { fila["usuario"] = u }
         _ = try await cuenta.api("rest/v1/social_perfiles?on_conflict=user_id", metodo: "POST", cuerpo: fila,
                                  prefer: "resolution=merge-duplicates,return=minimal")
         await cargar()
@@ -422,6 +426,12 @@ final class SocialStore: ObservableObject {
         return js
     }
 
+    /// ¿Está libre ese @usuario? (o es el mío)
+    func usuarioLibre(_ u: String) async -> Bool? {
+        guard let d = try? await cuenta.api("rest/v1/rpc/social_usuario_libre", metodo: "POST", cuerpo: ["u": u]) else { return nil }
+        return try? JSONDecoder().decode(Bool.self, from: d)
+    }
+
     // MARK: Utilidades
 
     private func get<T: Decodable>(_ ruta: String) async throws -> T {
@@ -440,6 +450,8 @@ final class SocialStore: ObservableObject {
         if m.contains("plazas") { return "La partida ya está completa." }
         if m.contains("fecha") { return "La fecha tiene que estar entre hoy y dentro de 6 meses." }
         if m.contains("hcp") { return "El hándicap mínimo no puede ser mayor que el máximo." }
+        if m.contains("usuario: ocupado") { return "Ese nombre de usuario ya lo tiene otra persona. Prueba con otro." }
+        if m.contains("usuario: formato") { return "El usuario solo puede llevar letras minúsculas, números, punto y guion bajo (de 3 a 20)." }
         if m.hasPrefix("perfil:") { return "Primero crea tu perfil de jugador." }
         if m.range(of: "permission denied|row-level security", options: [.regularExpression, .caseInsensitive]) != nil {
             return "No se ha podido guardar. Inténtalo de nuevo; si sigue, escríbenos."

@@ -225,6 +225,7 @@ struct TarjetaSugerencia: View {
                 VStack(spacing: 6) {
                     AvatarMini(jugador: s.jugador, tam: 64)
                     Text(s.nombre).font(Tema.sans(14, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
+                    if let u = s.usuario { Text("@" + u).font(Tema.sans(12)).foregroundStyle(Tema.oro).lineLimit(1) }
                     Text(s.motivo ?? s.provincia ?? "").font(Tema.sans(11)).foregroundStyle(Tema.apagado)
                         .lineLimit(2).multilineTextAlignment(.center).frame(height: 28, alignment: .top)
                 }
@@ -454,7 +455,7 @@ struct PersonasView: View {
                     } else {
                         HStack(spacing: 8) {
                             Image(systemName: "magnifyingglass").foregroundStyle(Tema.apagado)
-                            TextField("", text: $busqueda, prompt: Text("Buscar por nombre").foregroundStyle(Tema.apagado))
+                            TextField("", text: $busqueda, prompt: Text("Buscar por nombre o @usuario").foregroundStyle(Tema.apagado))
                                 .font(Tema.sans(16)).foregroundStyle(Tema.tinta).autocorrectionDisabled().submitLabel(.search)
                             if !busqueda.isEmpty {
                                 Button { busqueda = "" } label: { Image(systemName: "xmark.circle.fill").foregroundStyle(Tema.apagado) }
@@ -508,7 +509,7 @@ struct PersonasView: View {
                     AvatarMini(jugador: j, tam: 46)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(j.nombre).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
-                        Text(motivo ?? [j.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, j.provincia].compactMap { $0 }.joined(separator: " · "))
+                        Text(motivo ?? [j.usuario.map { "@" + $0 }, j.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, j.provincia].compactMap { $0 }.joined(separator: " · "))
                             .font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                     }
                     Spacer(minLength: 0)

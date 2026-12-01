@@ -450,7 +450,7 @@ struct FilaJugador: View {
             AvatarMini(jugador: jugador, tam: 40)
             VStack(alignment: .leading, spacing: 2) {
                 Text([jugador?.nombre ?? "Golfista", sufijo].compactMap { $0 }.joined(separator: " ")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
-                Text([jugador?.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, jugador?.provincia].compactMap { $0 }.joined(separator: " · "))
+                Text([jugador?.usuario.map { "@" + $0 }, jugador?.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, jugador?.provincia].compactMap { $0 }.joined(separator: " · "))
                     .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
             }
             Spacer(minLength: 0)
@@ -625,6 +625,7 @@ struct JugadorView: View {
                         Text(j.nombre).font(Tema.serif(28)).foregroundStyle(Tema.superficie)
                         if cifras?.privado == true { Image(systemName: "lock.fill").font(.system(size: 14)).foregroundStyle(Tema.oroClaro).accessibilityLabel("Cuenta privada") }
                     }
+                    if let u = j.usuario { Text("@" + u).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.oroClaro) }
                     Text([j.hcp.map { "Hándicap \(PerfilStore.formatoHcp($0))" }, j.provincia].compactMap { $0 }.joined(separator: " · "))
                         .font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.8))
                     if let b = j.bio, !b.isEmpty { Text(b).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.9)).padding(.top, 2) }
@@ -727,6 +728,8 @@ struct PerfilJugadorForm: View {
     @EnvironmentObject var perfil: PerfilStore
     @Environment(\.dismiss) private var cerrar
     @State private var nombre = ""
+    @State private var usuario = ""
+    @State private var usuarioLibre: Bool?
     @State private var hcp: Double?
     @State private var provincia = ""
     @State private var bio = ""
@@ -762,6 +765,27 @@ struct PerfilJugadorForm: View {
                 }
                 Section {
                     TextField("Nombre", text: $nombre)
+                    HStack(spacing: 2) {
+                        Text("@").foregroundStyle(Tema.apagado)
+                        TextField("usuario", text: $usuario)
+                            .textInputAutocapitalization(.never).autocorrectionDisabled().keyboardType(.asciiCapable)
+                            .onChange(of: usuario) { _, v in
+                                let limpio = String(v.lowercased().filter { $0.isLetter && $0.isASCII || $0.isNumber || $0 == "." || $0 == "_" }.prefix(20))
+                                if limpio != v { usuario = limpio }
+                            }
+                        if let l = usuarioLibre, !usuario.isEmpty {
+                            Image(systemName: l ? "checkmark.circle.fill" : "xmark.circle.fill")
+                                .foregroundStyle(l ? Tema.acento : Tema.critico)
+                                .accessibilityLabel(l ? "Disponible" : "No disponible")
+                        }
+                    }
+                    .task(id: usuario) {
+                        usuarioLibre = nil
+                        guard usuario.count >= 3 else { return }
+                        try? await Task.sleep(for: .milliseconds(350))
+                        guard !Task.isCancelled else { return }
+                        usuarioLibre = await social.usuarioLibre(usuario)
+                    }
                     TextField("Hándicap", value: $hcp, format: .number.precision(.fractionLength(0...1)))
                         .keyboardType(.numbersAndPunctuation)
                     Picker("Provincia", selection: $provincia) {
@@ -812,13 +836,15 @@ struct PerfilJugadorForm: View {
                     Button("Guardar") {
                         let n = nombre.trimmingCharacters(in: .whitespaces)
                         guard n.count >= 2 else { error = "Escribe tu nombre (2 letras o más)."; return }
+                        if !usuario.isEmpty && usuario.count < 3 { error = "El usuario tiene que tener al menos 3 caracteres."; return }
+                        if usuarioLibre == false { error = "Ese nombre de usuario ya lo tiene otra persona. Prueba con otro."; return }
                         if !social.tienePerfil && !aceptaNormas { error = "Para crear tu perfil tienes que aceptar las normas y la política de privacidad."; return }
                         if let h = hcp, !(-10...54).contains(h) { error = "El hándicap tiene que estar entre +10 y 54."; return }
                         ocupado = true
                         Task {
                             defer { ocupado = false }
                             do {
-                                try await social.guardarPerfil(nombre: String(n.prefix(40)), hcp: hcp, provincia: provincia.isEmpty ? nil : provincia,
+                                try await social.guardarPerfil(nombre: String(n.prefix(40)), usuario: usuario.isEmpty ? nil : usuario, hcp: hcp, provincia: provincia.isEmpty ? nil : provincia,
                                                                bio: bio.isEmpty ? nil : String(bio.prefix(280)), visible: visible,
                                                                nacimiento: social.estado?.edad == true ? nil : nacimiento)
                                 if let f = fotoNueva { try await social.cambiarFoto(f) }
@@ -832,7 +858,7 @@ struct PerfilJugadorForm: View {
             }
             .onAppear {
                 if let y = social.yo {
-                    nombre = y.nombre; hcp = y.hcp; provincia = y.provincia ?? ""; bio = y.bio ?? ""; visible = y.visible ?? true
+                    nombre = y.nombre; usuario = y.usuario ?? ""; hcp = y.hcp; provincia = y.provincia ?? ""; bio = y.bio ?? ""; visible = y.visible ?? true
                 } else {
                     // Lo que ya sabemos de su perfil de golfista.
                     hcp = perfil.handicap

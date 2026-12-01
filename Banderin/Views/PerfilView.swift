@@ -80,7 +80,7 @@ struct PerfilView: View {
     /// Arriba: tu nombre y el engranaje de ajustes (como Instagram).
     private var barraSuperior: some View {
         HStack {
-            Text(cuenta.usuario == nil ? "Perfil" : nombre).font(Tema.sans(22, .bold)).foregroundStyle(Tema.crema).lineLimit(1)
+            Text(cuenta.usuario == nil ? "Perfil" : social.yo?.usuario ?? nombre).font(Tema.sans(22, .bold)).foregroundStyle(Tema.crema).lineLimit(1)
             Spacer()
             NavigationLink { AjustesView() } label: {
                 Image(systemName: "gearshape").font(.system(size: 20, weight: .semibold)).foregroundStyle(Tema.crema)

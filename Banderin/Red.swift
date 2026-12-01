@@ -33,13 +33,14 @@ struct ItemFeed: Decodable, Identifiable, Hashable {
 struct Sugerencia: Decodable, Identifiable, Hashable {
     var user_id: String
     var nombre: String
+    var usuario: String?
     var hcp: Double?
     var provincia: String?
     var foto: String?
     var privado: Bool?
     var motivo: String?
     var id: String { user_id }
-    var jugador: Jugador { Jugador(user_id: user_id, nombre: nombre, hcp: hcp, provincia: provincia, foto: foto) }
+    var jugador: Jugador { Jugador(user_id: user_id, nombre: nombre, usuario: usuario, hcp: hcp, provincia: provincia, foto: foto) }
 }
 
 struct Cifras: Decodable, Hashable {
@@ -209,11 +210,11 @@ final class RedStore: ObservableObject {
     }
 
     func buscar(_ texto: String) async -> [Jugador] {
-        let t = texto.trimmingCharacters(in: .whitespaces)
+        let t = texto.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: "@", with: "")
         guard t.count >= 2, let me else { return [] }
         let patron = t.replacingOccurrences(of: "[,()*%]", with: " ", options: .regularExpression)
             .addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? ""
-        guard let js: [Jugador] = try? await get("social_perfiles?select=\(SocialStore.colJugador)&nombre=ilike.*\(patron)*&user_id=neq.\(me)&order=nombre&limit=30") else { return [] }
+        guard let js: [Jugador] = try? await get("social_perfiles?select=\(SocialStore.colJugador)&or=(nombre.ilike.*\(patron)*,usuario.ilike.*\(patron)*)&user_id=neq.\(me)&order=nombre&limit=30") else { return [] }
         await social.cargarJugadores(Set(js.map(\.user_id)))
         await social.firmarFotos(js.compactMap(\.foto))
         return js
