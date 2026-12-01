@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e03e0f3e028f295e6553@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CBGS December Medal
+LOCATION:Club de Golf de Bonalba\, Mutxamel\, Alicante
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0e8f57f9b865b58b7a231f/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0e8f57f9b865b58b7a231f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:40d8b73d7f5ca4445ea1@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Liga Senior de Bonalba 2026 (Diciembre)
@@ -26,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6a26683d64a97bd26d354c5d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:20e738fb56c2f1eeac30@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Final Liga Damas de Bonalba 2026 (Diciembre)
@@ -38,5 +52,35 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6964acca7205a3564dbd0e3f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a2963e1f8f24de375b69@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Liga Senior 2027 (Enero)
+LOCATION:Club de Golf de Bonalba\, Mutxamel\, Alicante
+DESCRIPTION:Senior - Stableford - Individual\nInscripción: abre el 1 de di
+ ciembre\, cierra el 7 de enero.\nFicha oficial: https://www.golfdirecto.co
+ m/micro/game/6b0ebd5bc64eb432a9f58d9f/summary\nConfirma fechas y condicion
+ es en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ebd5bc64eb432a9f58d9f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3fdbbafccd24f463455f@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Liga Senior 2027 (Febrero)
+LOCATION:Club de Golf de Bonalba\, Mutxamel\, Alicante
+DESCRIPTION:Senior - Stableford - Individual\nInscripción: abre el 1 de di
+ ciembre\, cierra el 4 de febrero.\nFicha oficial: https://www.golfdirecto.
+ com/micro/game/6b0ec212f9b865b58bd7a54d/summary\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ec212f9b865b58bd7a54d/summary
 END:VEVENT
 END:VCALENDAR

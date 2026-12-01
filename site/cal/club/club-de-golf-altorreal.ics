@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:9c406dff7764b00c5e0d@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Amigos José Carlos
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b0ebae0f9b865b58b070c05/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ebae0f9b865b58b070c05/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:8019cb5e6f17547577e8@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Campeonato Absoluto Juvenil - Golf Altorreal

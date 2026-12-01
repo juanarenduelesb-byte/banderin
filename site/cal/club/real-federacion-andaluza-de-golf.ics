@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:5dcd9abf106ab50db192@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Campeonato Andalucía Match Play
-LOCATION:Real Federacion Andaluza de Golf
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
 DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
  /www.nextcaddy.com/tour/61256\nConfirma fechas y condiciones en la web del
   organizador. Vía Banderín.

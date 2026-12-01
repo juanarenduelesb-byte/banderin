@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:606f90fb5b1aec8f479e@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Tuesday Ladies
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75715
+END:VEVENT
+BEGIN:VEVENT
+UID:800eb3a54013d6d55a1b@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Monthly Medal 02/12/2026
+LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  1 de diciembre\, cierra el 1 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75785\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75785
 END:VEVENT
 END:VCALENDAR

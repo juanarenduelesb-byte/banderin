@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:5f7327269007a8f9a4e0@banderin.es
+DTSTAMP:20261201T152918Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Fourball Fresnillo
+LOCATION:Naturavila Golf
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b0ecdcb1ac2172b97722456/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ecdcb1ac2172b97722456/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:7d496860ac473123eb22@banderin.es
-DTSTAMP:20261201T033117Z
+DTSTAMP:20261201T152918Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Lcsc Fin de Semana Match Play Jornada 1
