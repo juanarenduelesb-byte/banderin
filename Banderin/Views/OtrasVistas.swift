@@ -5,81 +5,154 @@ import MapKit
 
 struct MapaView: View {
     enum Plazo: String, CaseIterable, Identifiable {
-        case mes = "30 días", trimestre = "3 meses", todo = "Todo"
+        case semana = "7 días", mes = "30 días", trimestre = "3 meses"
         var id: String { rawValue }
-        var dias: Int? { self == .mes ? 30 : self == .trimestre ? 90 : nil }
+        var dias: Int { self == .semana ? 7 : self == .mes ? 30 : 90 }
+    }
+
+    /// Un punto por club: varios torneos en el mismo campo van juntos.
+    struct Punto: Identifiable, Hashable {
+        let id: String
+        let coordenada: CLLocationCoordinate2D
+        let club: String
+        let torneos: [Torneo]
+        var abiertos: Int { torneos.filter { $0.estado().estaAbierta }.count }
+        static func == (a: Punto, b: Punto) -> Bool { a.id == b.id }
+        func hash(into h: inout Hasher) { h.combine(id) }
     }
 
     @EnvironmentObject var datos: DataStore
-    @State private var seleccion: Torneo?
+    @State private var seleccion: String?
     @State private var plazo: Plazo = .mes
     @State private var soloAbiertas = false
     @State private var ubicacion = CLLocationManager()
+    @State private var ruta = NavigationPath()
     @State private var posicion: MapCameraPosition = .region(MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 39.6, longitude: -3.7),
-        span: MKCoordinateSpan(latitudeDelta: 11, longitudeDelta: 12)))
+        center: CLLocationCoordinate2D(latitude: 39.9, longitude: -3.6),
+        span: MKCoordinateSpan(latitudeDelta: 9, longitudeDelta: 9)))
 
-    private var visibles: [Torneo] {
-        let hoy = Fecha.hoy
-        let limite = plazo.dias.map { Fecha.sumar(dias: $0, a: hoy) } ?? "9999"
-        return datos.torneos.filter { $0.fin >= hoy && $0.s <= limite && $0.coordenada != nil && (!soloAbiertas || $0.estado().estaAbierta) }
+    private var puntos: [Punto] {
+        let hoy = Fecha.hoy, limite = Fecha.sumar(dias: plazo.dias, a: hoy)
+        let ts = datos.torneos.filter { t in
+            guard t.fin >= hoy, t.s <= limite, t.coordenada != nil else { return false }
+            let e = t.estado(hoy: hoy)
+            return !e.esCerrada && (!soloAbiertas || e.estaAbierta)
+        }
+        let grupos = Dictionary(grouping: ts) { t in t.club ?? String(format: "%.3f,%.3f", t.coordenada!.latitude, t.coordenada!.longitude) }
+        return grupos.map { k, v in
+            Punto(id: k, coordenada: v[0].coordenada!, club: v[0].nombreClub, torneos: v.sorted { $0.s < $1.s })
+        }
     }
 
     var body: some View {
-        NavigationStack {
-            let lista = visibles
-            VStack(alignment: .leading, spacing: 14) {
-                VStack(alignment: .leading, spacing: 8) {
-                    Antetitulo(texto: "Mapa de torneos")
-                    Text("El golf de España, campo a campo.").font(Tema.serif(28)).foregroundStyle(Tema.superficie)
-                }
-                .padding(.horizontal, 24)
-
-                ScrollView(.horizontal, showsIndicators: false) {
-                    HStack(spacing: 8) {
-                        ForEach(Plazo.allCases) { p in
-                            Pastilla(titulo: p.rawValue, activa: plazo == p) { plazo = p }
-                        }
-                        Pastilla(titulo: "Solo abiertas", activa: soloAbiertas) { soloAbiertas.toggle() }
-                    }
-                    .padding(.horizontal, 24)
-                }
-
+        NavigationStack(path: $ruta) {
+            let P = puntos, elegido = P.first { $0.id == seleccion }
+            ZStack {
                 Map(position: $posicion, selection: $seleccion) {
-                    ForEach(lista) { t in
-                        Annotation(t.n, coordinate: t.coordenada!, anchor: .center) {
-                            Circle()
-                                .fill(t.estado().estaAbierta ? Tema.acento : Tema.fondoOscuro)
-                                .frame(width: 12, height: 12)
-                                .overlay(Circle().strokeBorder(Tema.crema, lineWidth: 1.5))
+                    ForEach(P) { p in
+                        Annotation(p.club, coordinate: p.coordenada, anchor: .center) {
+                            Marca(n: p.torneos.count, abierta: p.abiertos > 0, elegida: p.id == seleccion)
                         }
                         .annotationTitles(.hidden)
-                        .tag(t)
+                        .tag(p.id)
                     }
                     UserAnnotation()
                 }
                 .mapStyle(.standard(emphasis: .muted, pointsOfInterest: .excludingAll))
                 .mapControls { MapUserLocationButton(); MapCompass() }
-                .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-                .overlay(alignment: .bottomLeading) {
-                    Text("\(lista.count) torneos")
-                        .font(Tema.sans(13, .semibold)).foregroundStyle(Tema.tinta)
-                        .padding(.horizontal, 12).padding(.vertical, 6)
-                        .background(Tema.crema, in: Capsule())
-                        .padding(14)
+                .environment(\.colorScheme, .light)
+                .ignoresSafeArea(edges: .top)
+
+                VStack(spacing: 0) {
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(Plazo.allCases) { p in PildoraMapa(titulo: p.rawValue, activa: plazo == p) { plazo = p; seleccion = nil } }
+                            PildoraMapa(titulo: "Solo abiertas", activa: soloAbiertas) { soloAbiertas.toggle(); seleccion = nil }
+                        }
+                        .padding(.horizontal, 16)
+                    }
+                    .padding(.top, 8)
+                    HStack {
+                        Text("\(P.reduce(0) { $0 + $1.torneos.count }) torneos en \(P.count) campos")
+                            .font(Tema.sans(13, .semibold)).foregroundStyle(Tema.tinta)
+                            .padding(.horizontal, 12).padding(.vertical, 6)
+                            .background(Tema.crema.opacity(0.95), in: Capsule())
+                            .shadow(color: .black.opacity(0.12), radius: 4, y: 2)
+                        Spacer()
+                    }
+                    .padding(.horizontal, 16).padding(.top, 8)
+                    Spacer()
+                    if let elegido {
+                        TabView {
+                            ForEach(elegido.torneos) { t in
+                                Button { ruta.append(t) } label: {
+                                    VStack(alignment: .leading, spacing: 6) {
+                                        Text(Fecha.cabecera(t.s)).font(Tema.sans(12, .bold)).tracking(0.6).foregroundStyle(Tema.oro).padding(.leading, 12)
+                                        TarjetaLista(torneo: t)
+                                    }
+                                    .padding(.top, 12).padding(.horizontal, 6)
+                                    .background(Tema.crema, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+                                    .shadow(color: .black.opacity(0.25), radius: 12, y: 4)
+                                }
+                                .buttonStyle(Pulsable())
+                                .padding(.horizontal, 16)
+                            }
+                        }
+                        .tabViewStyle(.page(indexDisplayMode: elegido.torneos.count > 1 ? .always : .never))
+                        .frame(height: 175)
+                        .padding(.bottom, 70)
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
+                    }
                 }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 8)
             }
-            .padding(.top, 8)
-            .fondoWeb()
+            .animation(.snappy, value: seleccion)
             .toolbar(.hidden, for: .navigationBar)
+            .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .onAppear { ubicacion.requestWhenInUseAuthorization() }
-            .sheet(item: $seleccion) { t in
-                NavigationStack { DetalleTorneoView(torneo: t) }
-                    .presentationDetents([.medium, .large])
+        }
+    }
+}
+
+/// Marcador del mapa: verde si hay inscripción abierta, con el número de torneos del campo.
+private struct Marca: View {
+    let n: Int, abierta: Bool, elegida: Bool
+    var body: some View {
+        let color = elegida ? Tema.arena : abierta ? Tema.acento : Tema.fondoOscuro
+        Group {
+            if n > 1 || elegida {
+                Text("\(n)").font(.system(size: elegida ? 14 : 11, weight: .bold, design: .rounded))
+                    .foregroundStyle(elegida ? Tema.tinta : Tema.crema)
+                    .frame(minWidth: elegida ? 30 : 22, minHeight: elegida ? 30 : 22)
+                    .background(color, in: Circle())
+            } else {
+                Circle().fill(color).frame(width: 12, height: 12)
             }
         }
+        .overlay(Circle().strokeBorder(Tema.crema, lineWidth: 1.5))
+        .shadow(color: .black.opacity(0.3), radius: 2, y: 1)
+        .animation(.snappy, value: elegida)
+        .accessibilityLabel("\(n) torneo\(n == 1 ? "" : "s")")
+    }
+}
+
+private struct Triangulo: Shape {
+    func path(in r: CGRect) -> Path {
+        var p = Path(); p.move(to: CGPoint(x: r.minX, y: r.minY)); p.addLine(to: CGPoint(x: r.maxX, y: r.minY)); p.addLine(to: CGPoint(x: r.midX, y: r.maxY)); p.closeSubpath(); return p
+    }
+}
+
+private struct PildoraMapa: View {
+    let titulo: String, activa: Bool
+    let accion: () -> Void
+    var body: some View {
+        Button(action: accion) {
+            Text(titulo).font(Tema.sans(14, .semibold)).foregroundStyle(activa ? Tema.crema : Tema.tinta)
+                .padding(.horizontal, 14).padding(.vertical, 9)
+                .background(activa ? Tema.tinta : Tema.crema, in: Capsule())
+                .shadow(color: .black.opacity(0.15), radius: 4, y: 2)
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(activa ? .isSelected : [])
     }
 }
 
