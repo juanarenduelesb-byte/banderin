@@ -11,6 +11,7 @@ const PAR72 = [4, 5, 3, 4, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 4, 5, 4];
 const SI72 = [7, 3, 15, 1, 11, 17, 5, 9, 13, 8, 16, 4, 2, 12, 18, 6, 10, 14];
 const COL = ['#1F6B45', '#B8862B', '#2F5E8C', '#B3412E'];
 const F = [
+  { id: 'solo', n: 'Solo', g: 'Tú solo', np: [1], allow: 1, d: 'Tu tarjeta de siempre: cuenta a la vez tus puntos Stableford y tu Medal (golpes netos y brutos).' },
   { id: 'match', n: 'Match play', g: '1 contra 1', np: [2], allow: 1, rel: 1, d: 'Hoyo a hoyo. El de más hándicap recibe la diferencia en los hoyos más difíciles.' },
   { id: 'nassau', n: 'Nassau', g: '1 contra 1', np: [2, 4], allow: 1, rel: 1, d: 'Tres apuestas en una: la ida, la vuelta y el total, por hoyos. Con 4, por parejas a mejor bola.' },
   { id: 'sindicato', n: 'Sindicato', g: 'Entre 3', np: [3], allow: 1, rel: 1, d: 'Cada hoyo reparte 6 puntos: 4-2-0; empate arriba 3-3-0; ganador y empate detrás 4-1-1; los tres iguales, 2-2-2.' },
@@ -36,7 +37,7 @@ const STK = ['Las cañas', 'La comida', 'Un café', 'Honor y gloria', '1 € por
 
 // ───────── Motor: G = { f, p:[{n,h,p}], par[], si[], sc:[[18]], juegan } ─────────
 let G = null;
-const fmt = () => F.find(x => x.id === G.f) || F[3];
+const fmt = () => F.find(x => x.id === G.f) || F.find(x => x.id === 'stableford');
 const N = () => G.p.length;
 const ph = i => Math.round((+G.p[i].h || 0) * fmt().allow);
 function strokes(i) { if (!fmt().rel) return ph(i); let m = Infinity; for (let k = 0; k < N(); k++) m = Math.min(m, ph(k)); return ph(i) - m; }
@@ -62,7 +63,15 @@ function calc() {
   const f = fmt(), n = N(), H = [...Array(18).keys()], notes = Array(18).fill(''); let rows = [], line = '', segs = null, fin = H.every(done);
   const indiv = (vals, hi, fv) => G.p.map((p, i) => ({ n: p.n, c: COL[i], v: vals[i], s: 'Juega con ' + strokes(i) + ' golpes' })).sort((a, b) => hi ? b.v - a.v : a.v - b.v).map(r => Object.assign(r, { txt: fv(r.v) }));
   const tieTop = () => rows[1] && rows[1].v === rows[0].v;
-  if (f.id === 'stableford' || f.id === 'medal') {
+  if (f.id === 'solo') {
+    // Un jugador: Stableford (puntos) y Medal (neto respecto al par y golpes brutos).
+    const jug = H.filter(h => g(0, h) != null), ptsT = jug.reduce((s, h) => s + (pts(0, h) || 0), 0);
+    const netoPar = jug.reduce((s, h) => s + (net(0, h) - G.par[h]), 0), bruto = jug.reduce((s, h) => s + g(0, h), 0);
+    const medal = netoPar > 0 ? '+' + netoPar : netoPar === 0 ? 'Par' : '−' + Math.abs(netoPar);
+    rows = [{ n: G.p[0].n, c: COL[0], v: ptsT, s: 'Medal ' + medal + ' neto · ' + bruto + ' golpes · juega con ' + strokes(0), txt: ptsT + ' pts' }];
+    line = !jug.length ? 'Sin empezar' : ptsT + (ptsT === 1 ? ' punto' : ' puntos') + ' · Medal ' + medal + ' neto (' + bruto + ' golpes)' + (jug.length < 18 ? ' en ' + jug.length + ' hoyos' : '');
+    H.forEach(h => { if (done(h)) notes[h] = 'Neto ' + net(0, h) + ' · ' + pts(0, h) + ' pts'; });
+  } else if (f.id === 'stableford' || f.id === 'medal') {
     const v = G.p.map((_, i) => H.reduce((s, h) => s + (f.id === 'stableford' ? (pts(i, h) || 0) : (net(i, h) == null ? 0 : net(i, h) - G.par[h])), 0));
     rows = indiv(v, f.id === 'stableford', x => f.id === 'stableford' ? x + ' pts' : (x > 0 ? '+' + x : x === 0 ? 'Par' : '−' + Math.abs(x)));
     line = tieTop() ? rows[0].n + ' y ' + rows[1].n + ' empatan con ' + rows[0].txt : rows[0].n + ' manda con ' + rows[0].txt;
@@ -119,7 +128,7 @@ function calc() {
   return { rows, line, notes, segs, fin };
 }
 const jugados = () => [...Array(18).keys()].filter(done).length;
-function resultadoTxt() { const c = calc(), w = c.rows[0], tie = c.rows[1] && c.rows[1].v === w.v; return fmt().n + ' · ' + (tie ? 'Empate' : w.n + ' ' + gana(w.n)) + ' · ' + c.line; }
+function resultadoTxt() { const c = calc(), w = c.rows[0], tie = c.rows[1] && c.rows[1].v === w.v; if (fmt().id === 'solo') return 'Solo · ' + w.n + ' · ' + c.line; return fmt().n + ' · ' + (tie ? 'Empate' : w.n + ' ' + gana(w.n)) + ' · ' + c.line; }
 
 // ───────── Estilos ─────────
 const CSS = `.bj{--p3:#8A6400;--p3b:rgba(250,200,68,.24);--p5:#B3141C;--p5b:rgba(212,31,40,.12);--p4b:color-mix(in srgb,var(--ink) 8%,transparent)}
@@ -272,7 +281,7 @@ async function vista(el, id, ctx) {
   } catch (e) { if (C.isMissing(e)) V.mode = 'local'; else { el.innerHTML = '<div class="empty"><b>No se ha podido cargar el marcador.</b>Inténtalo de nuevo en un momento.</div>'; return; } }
   if (V.mode === 'local') { let s = null; try { s = JSON.parse(localStorage.getItem(lkey(id))); } catch (e) { } G = s && s.p ? s : null; }
   else G = j ? fromRow(j, golpes) : null;
-  if (!G) { G = { f: '', juegan: 'Las cañas', par: PAR72.slice(), si: SI72.slice(), p: miembros(V.p), sc: [], terminada: false, nuevo: true }; G.sc = G.p.map(() => Array(18).fill(null)); G.f = (F.find(x => x.np.includes(G.p.length)) || F[3]).id; V.tab = 'ajustes'; }
+  if (!G) { G = { f: '', juegan: 'Las cañas', par: PAR72.slice(), si: SI72.slice(), p: miembros(V.p), sc: [], terminada: false, nuevo: true }; G.sc = G.p.map(() => Array(18).fill(null)); G.f = (F.find(x => x.np.includes(G.p.length)) || F.find(x => x.id === 'stableford')).id; V.tab = 'ajustes'; }
   V.cur = firstOpen(); paint(); autoT();
   if (V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000);
 }
@@ -439,10 +448,10 @@ function tAjustes(box) {
       <div class="pars">${G.par.map((v, h) => `<button type="button" class="p${v}" data-par="${h}" aria-label="Hoyo ${h + 1}: par ${v}">${v}</button>`).join('')}</div><p class="lede" style="margin:0">Par ${G.par.reduce((a, b) => a + b, 0)}</p>
       <details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;font-size:14px;padding:6px 0">Hándicap de cada hoyo (para repartir los golpes)</summary><div class="sis">${G.si.map((v, h) => `<input id="bjsi${h}" type="number" inputmode="numeric" min="1" max="18" value="${v}" aria-label="Hándicap del hoyo ${h + 1}">`).join('')}</div><p class="lede" style="margin:6px 0 0" id="bjsiMsg">Del 1 (el más difícil) al 18, sin repetir.</p></details>${V.mode === 'db' || V.mode === 'local' ? '<button type="button" class="btn soft block" id="bjProp" style="margin-top:10px">Proponer esta tarjeta para el campo</button>' : ''}</div>
     <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Jugadores</h2><p class="lede" style="margin:0 0 6px">Elige las barras de cada uno y su hándicap (índice): calculamos el hándicap de campo con el slope de esas barras. Si el campo no tiene esos datos, escribe el hándicap de campo a mano. Puedes añadir a alguien sin cuenta.</p>
-    ${G.p.map((p, i) => `<div class="prow"><span class="bav" style="background:${COL[i]}">${ini(p.n)}</span><input class="in" id="bjn${i}" maxlength="30" value="${esc(p.n)}" aria-label="Nombre del jugador ${i + 1}"><input class="in" id="bjh${i}" type="number" inputmode="numeric" min="-5" max="54" value="${esc(p.h)}" aria-label="Hándicap de juego de ${esc(p.n)}"><button type="button" class="ib" data-rm="${i}" aria-label="Quitar a ${esc(p.n)}" ${n <= 2 ? 'disabled' : ''}>×</button>${barraRow(p, i)}${fmt().team ? `<button type="button" class="team" data-tm="${i}" style="background:${p.p ? '#B8862B' : '#1F6B45'}">Pareja ${p.p ? 'B' : 'A'}</button>` : ''}</div>`).join('')}
+    ${G.p.map((p, i) => `<div class="prow"><span class="bav" style="background:${COL[i]}">${ini(p.n)}</span><input class="in" id="bjn${i}" maxlength="30" value="${esc(p.n)}" aria-label="Nombre del jugador ${i + 1}"><input class="in" id="bjh${i}" type="number" inputmode="numeric" min="-5" max="54" value="${esc(p.h)}" aria-label="Hándicap de juego de ${esc(p.n)}"><button type="button" class="ib" data-rm="${i}" aria-label="Quitar a ${esc(p.n)}" ${n <= 1 ? 'disabled' : ''}>×</button>${barraRow(p, i)}${fmt().team ? `<button type="button" class="team" data-tm="${i}" style="background:${p.p ? '#B8862B' : '#1F6B45'}">Pareja ${p.p ? 'B' : 'A'}</button>` : ''}</div>`).join('')}
     ${n < 4 ? '<button type="button" class="btn soft block" id="bjAdd" style="margin-top:8px">Añadir jugador</button>' : ''}</div>
     <div class="panel glass"><h2 style="margin:0 0 4px;font-size:17px">Modalidad</h2><p class="lede" style="margin:0">Cada una aplica el porcentaje de hándicap que recomiendan las Reglas de Hándicap.</p>
-    ${groups.map(gn => `<p class="grp">${esc(gn)}</p><div class="fmts">${F.filter(x => x.g === gn).map(x => { const ok = x.np.includes(n); return `<button type="button" class="fmt${x.id === G.f ? ' on' : ''}" data-f="${x.id}" ${ok ? '' : 'disabled'}><b>${x.n}</b><span>${x.d}</span><em>${ok ? 'Hándicap ' + Math.round(x.allow * 100) + ' %' : 'Necesita ' + x.np.join(' o ') + ' jugadores'}</em></button>`; }).join('')}</div>`).join('')}</div>
+    ${groups.map(gn => `<p class="grp">${esc(gn)}</p><div class="fmts">${F.filter(x => x.g === gn).map(x => { const ok = x.np.includes(n); return `<button type="button" class="fmt${x.id === G.f ? ' on' : ''}" data-f="${x.id}" ${ok ? '' : 'disabled'}><b>${x.n}</b><span>${x.d}</span><em>${ok ? 'Hándicap ' + Math.round(x.allow * 100) + ' %' : 'Necesita ' + x.np.join(' o ') + (x.np.join() === '1' ? ' jugador' : ' jugadores')}</em></button>`; }).join('')}</div>`).join('')}</div>
     <div class="panel glass"><h2 style="margin:0 0 8px;font-size:17px">Qué os jugáis</h2><div class="chips">${STK.map(s => `<button type="button" class="${G.juegan === s ? 'on' : ''}">${s}</button>`).join('')}</div>
       <input class="in" id="bjStake" maxlength="60" value="${esc(G.juegan || '')}" placeholder="Las cañas, la comida, 1 € por punto…">
       <p class="lede" style="margin:8px 2px 0">Banderín solo dice quién gana y quién paga: lo que os juguéis lo arregláis entre vosotros.</p>
@@ -504,7 +513,7 @@ function tarjetaUI(box) {
     pr.disabled = false;
   };
 }
-function fixF() { if (!fmt().np.includes(N())) G.f = (F.find(x => x.np.includes(N())) || F[3]).id; if (fmt().team) { const [A, B] = teams(); if (A.length !== 2 || B.length !== 2) G.p.forEach((p, i) => p.p = i % 2); } }
+function fixF() { if (!fmt().np.includes(N())) G.f = (F.find(x => x.np.includes(N())) || F.find(x => x.id === 'stableford')).id; if (fmt().team) { const [A, B] = teams(); if (A.length !== 2 || B.length !== 2) G.p.forEach((p, i) => p.p = i % 2); } }
 
 // ───────── Enlace público en directo ─────────
 async function publico(el, token, ctx) {
