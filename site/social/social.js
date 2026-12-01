@@ -591,8 +591,9 @@ async function vPerfil(sub) {
   if (RED) { const x = await cifras(ME.id); if (x) MYX = x; }
   view.innerHTML = `<div style="margin-top:14px">${profileBlock(MYP, MYC, { self: true, n, red: RED ? MYX : null, acts: `<a class="btn primary" href="#perfil/editar">Editar perfil</a><button class="btn ghost" data-sh>${I.share}Compartir</button>` })}</div>
     <div class="panel glass" style="margin-top:10px"><div class="lock">${I.lock}<span>${MYC && MYC.publico ? 'Tu contacto es visible para cualquier jugador con cuenta.' : 'Tu contacto solo lo ven tus amigos y quien juega una partida contigo.'} Tu fecha de nacimiento no la ve nadie.</span></div></div>
-    <div id="stats"></div>
+    <div id="mpart"></div><div id="stats"></div>
     <div class="more smore"><button id="lo">Cerrar sesión</button><button id="unb">Desbloquear jugadores</button><button id="delp">Borrar mi perfil social</button></div>`;
+  seccionPartidas(view.querySelector('#mpart'), ME.id);
   seccionEstadisticas(view.querySelector('#stats'), ME.id, true);
   view.querySelector('[data-sh]').onclick = () => share('Juega conmigo en Banderín Social', location.origin + '/social/#jugador/' + ME.id);
   $('#lo').onclick = () => SB.auth.signOut();
@@ -760,22 +761,7 @@ async function vFeed(arg) {
   const prof = await perfilesDe(items.map(i => i.autor));
   const sugHtml = sug.length ? `<div class="sec"><h2>Gente que quizá conozcas</h2><a href="#jugadores">Ver más</a></div><div class="rail">${sug.map(u => `<div class="tcard glass pcard">${av(u, 'l')}<a href="#jugador/${esc(u.user_id)}"><h4>${esc(u.nombre)}</h4>${u.usuario ? `<p class="handle">@${esc(u.usuario)}</p>` : ''}</a><p>${esc(u.motivo || u.provincia || '')}</p>${btnSeguir(u.user_id, null, false, true)}</div>`).join('')}</div>` : '';
   let sigo = new Set(); try { (await q(SB.from('social_seguir').select('seguido').eq('seguidor', ME.id))).forEach(r => sigo.add(r.seguido)); } catch (e) { }
-  const publicacion = i => { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
-    return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
-      ${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}</div>
-      <a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
-      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
-      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
-      <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p></article>`; };
-  const card = i => { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return publicacion(i); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
-    const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
-    return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
-      <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
-      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? (i.marcador && i.marcador.juego ? marcadorHtml(i.marcador, i.campo, i.fecha) : `<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>`)
-        : `<h3 class="serif">${esc(i.torneo || i.campo)}</h3><p class="meta">${i.torneo ? esc(i.campo) + ' · ' : ''}${esc(when(i.fecha))}${i.hora ? ' · ' + esc(hhmm(i.hora)) : ''} · <b>${libres}</b>${i.precio != null ? ' · ' + esc(precioTxt(i)) : ''}</p>${i.nota ? `<p class="note">${esc(i.nota)}</p>` : ''}`}</a>
-      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
-      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
-      ${jug ? '' : `<a class="btn primary sm" style="margin-left:auto" href="#partida/${esc(i.partida)}">${i.libres > 0 ? 'Unirme' : 'Ver'}</a>`}</div></article>`; };
+  const card = i => itemHtml(i, prof, sigo);
   const L = items.map(card); if (L.length) L.splice(Math.min(3, L.length), 0, sugHtml);
   $('#fl').innerHTML = items.length ? L.join('') : `<div class="empty glass panel"><b>${FMODO === 'siguiendo' ? 'Sigue a gente con la que juegas.' : 'Aún no hay nada por aquí.'}</b>${FMODO === 'siguiendo' ? 'Verás sus partidas, sus resultados y cuándo buscan compañeros.' : 'Publica tu próxima partida y aparecerá aquí.'}<br>${FMODO === 'siguiendo' ? '<button class="btn primary" data-fm2>Ver «Para ti»</button>' : `<a class="btn primary" href="#publicar">${I.plus}Publicar partida</a>`}</div>` + sugHtml;
   const f2 = $('#fl [data-fm2]'); if (f2) f2.onclick = () => { FMODO = 'para_ti'; vFeed(); };
@@ -844,12 +830,10 @@ async function vPersona(id) {
   const prox = ps.filter(m => m.fecha >= TODAY).reverse(), pas = ps.filter(m => m.fecha < TODAY);
   const card = m => matchCard({ ...m, autorP: p, ocupadas: 0 });
   view.innerHTML = backBtn() + `<div style="margin-top:12px">${profileBlock(p, c, { red: x, acts: btnSeguir(id, x && x.yo_sigo, x && x.me_sigue) + (x && x.me_sigue ? '<span class="tag" style="align-self:center">Te sigue</span>' : '') })}</div>
-    ${x && !x.ve ? `<div class="empty glass panel">${I.lock}<b>Esta cuenta es privada.</b>Síguela para ver sus partidas.</div>` :
-      (prox.length ? `<div class="sec"><h2>Próximas partidas</h2></div><div class="list">${prox.map(card).join('')}</div>` : '') +
-      (pas.length ? `<div class="sec"><h2>Partidas jugadas</h2></div><div class="list">${pas.map(card).join('')}</div>` : '') +
-      (!ps.length ? '<p class="lede" style="text-align:center;margin-top:14px">Todavía no ha publicado partidas.</p>' : '')}
-    <div id="stats"></div>
+    ${x && !x.ve ? `<div class="empty glass panel">${I.lock}<b>Esta cuenta es privada.</b>Síguela para ver sus partidas.</div>` : ''}
+    <div id="ppart"></div><div id="stats"></div>
     <div class="more smore">${x && x.me_sigue ? '<button data-qs>Quitar de mis seguidores</button>' : ''}<button data-report>Denunciar</button><button data-block>Bloquear</button></div>`;
+  if (x && x.ve) seccionPartidas(view.querySelector('#ppart'), id);
   seccionEstadisticas(view.querySelector('#stats'), id, false);
   const on1 = (s, fn) => { const b = view.querySelector(s); if (b) b.onclick = fn; };
   on1('[data-qs]', () => confirmSheet('¿Quitar de tus seguidores?', 'No se le avisa. Podrá volver a seguirte.', 'Quitar', async () => { try { await q(SB.from('social_seguir').delete().eq('seguidor', id).eq('seguido', ME.id)); vPersona(id); } catch (e) { toast(errMsg(e)); } }));
@@ -978,6 +962,16 @@ function estadisticasHtml(rondas, uid) {
   ${comp.length ? `<div class="panel glass"><p class="eb">Vueltas de 18 hoyos</p>${comp.slice(0, 12).map(v => `<a class="row" href="#partida/${esc(v.id)}" style="color:inherit;text-decoration:none"><div class="grow"><b>${esc(v.campo)}</b><span>${esc(when(v.fecha))}</span></div><span style="color:var(--accent);margin-right:10px">${v.pt} pts</span><b class="serif" style="font-size:24px">${v.g}</b></a>`).join('')}</div>` : ''}
   <div class="panel glass"><p class="eb">Campos jugados · ${Object.keys(campos).length}</p>${Object.entries(campos).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<div class="row"><div class="grow"><b>${esc(c)}</b></div><span>${n === 1 ? '1 vuelta' : n + ' vueltas'}</span></div>`).join('')}</div>`;
 }
+async function seccionPartidas(el, uid) {
+  if (!el || !RED) return;
+  const { data, error } = await SB.rpc('social_perfil_feed', { u: uid, cuantos: 60 });
+  if (error) return;
+  const items = data || [], prof = await perfilesDe(items.map(i => i.autor));
+  let sigo = new Set(); try { (await q(SB.from('social_seguir').select('seguido').eq('seguidor', ME.id))).forEach(r => sigo.add(r.seguido)); } catch (e) { }
+  el.innerHTML = `<div class="sec"><h2>Partidas</h2></div>` + (items.length ? items.map(i => itemHtml(i, prof, sigo)).join('') : `<div class="empty glass panel"><b>${uid === ME.id ? 'Aún no tienes partidas.' : 'Todavía no ha publicado partidas.'}</b>${uid === ME.id ? `<br><a class="btn primary" href="#jugar">⛳ Jugar ahora</a>` : ''}</div>`);
+  el.querySelectorAll('[data-lk]').forEach(b => b.onclick = () => meGusta(b));
+  el.querySelectorAll('[data-cm]').forEach(b => b.onclick = () => comentariosSheet(b.dataset.cm, n => { b.querySelector('span').textContent = n; }));
+}
 async function seccionEstadisticas(el, uid, propia) {
   if (!el || !RED) return;
   let vis = 'seguidores';
@@ -989,6 +983,23 @@ async function seccionEstadisticas(el, uid, propia) {
   el.innerHTML = `<div class="sec"><h2>Estadísticas</h2></div>${sel}${cuerpo}`;
   const s = el.querySelector('#stvis'); if (s) s.onchange = async () => { try { await q(SB.from('social_perfiles').update({ estadisticas: s.value }).eq('user_id', ME.id)); toast('Guardado'); } catch (e) { toast(errMsg(e)); } };
 }
+
+function pubHtml(i, prof, sigo) { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
+    return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
+      ${i.oculta ? '<span class="tag mute">Solo para ti</span>' : ''}${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}</div>
+      <a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
+      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
+      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
+      <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p></article>`; }
+function itemHtml(i, prof, sigo) { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return pubHtml(i, prof, sigo); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
+    const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
+    return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
+      <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
+      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? (i.marcador && i.marcador.juego ? marcadorHtml(i.marcador, i.campo, i.fecha) : `<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>`)
+        : `<h3 class="serif">${esc(i.torneo || i.campo)}</h3><p class="meta">${i.torneo ? esc(i.campo) + ' · ' : ''}${esc(when(i.fecha))}${i.hora ? ' · ' + esc(hhmm(i.hora)) : ''} · <b>${libres}</b>${i.precio != null ? ' · ' + esc(precioTxt(i)) : ''}</p>${i.nota ? `<p class="note">${esc(i.nota)}</p>` : ''}`}</a>
+      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
+      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
+      ${jug ? '' : `<a class="btn primary sm" style="margin-left:auto" href="#partida/${esc(i.partida)}">${i.libres > 0 ? 'Unirme' : 'Ver'}</a>`}</div></article>`; }
 
 const marcadorHtml = (m, campo, fecha) => m && m.juego ? tarjetaHtml(m, campo, fecha) : '';
 
