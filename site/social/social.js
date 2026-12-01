@@ -106,6 +106,8 @@ $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet' || e.ta
 addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
 function errMsg(e) {
   const m = String((e && (e.message || e.error_description)) || e || '');
+  if (/usuario: ocupado/.test(m)) return 'Ese nombre de usuario ya lo tiene otra persona. Prueba con otro.';
+  if (/usuario: formato/.test(m)) return 'El usuario solo puede llevar minúsculas, números, punto y guion bajo (de 3 a 20).';
   if (/limite/.test(m)) return 'Has llegado al límite de hoy. Prueba mañana.';
   if (/edad/.test(m)) return 'Hay que tener al menos 16 años para usar Banderín Social.';
   if (/plazas/.test(m)) return 'La partida ya está completa.';
@@ -155,7 +157,7 @@ const DEMOD = (() => {
 const demoP = id => DEMOD.U.find(u => u.user_id === id);
 
 // ───────── Acceso a datos ─────────
-const PCOLS = 'user_id,nombre,hcp,provincia,campos,bio,visible,creado,foto';
+const PCOLS = 'user_id,nombre,usuario,hcp,provincia,campos,bio,visible,creado,foto';
 // Fotos de perfil: almacén privado, enlaces firmados que caducan en 2 h (se renuevan al recargar).
 const FOTO = new Map();
 async function firmar(rows) {
@@ -480,7 +482,7 @@ function demoForm() {
   <div class="field"><span>¿Cuántos buscas?</span><div class="choice"><label><input type="radio"><span>1 jugador</span></label><label><input type="radio"><span>2 jugadores</span></label><label><input type="radio" checked><span>3 jugadores</span></label></div></div></div>`;
 }
 
-const playerRow = (p, extra = '') => `<div class="row">${av(p, 'm')}<a class="grow" href="#jugador/${esc(p.user_id)}"><b>${esc(p.nombre)}</b><span>Hándicap ${hcpTxt(p.hcp)}${p.provincia ? ' · ' + esc(p.provincia) : ''}${p.campos && p.campos[0] ? ' · ' + esc(p.campos[0]) : ''}</span></a>${extra}</div>`;
+const playerRow = (p, extra = '') => `<div class="row">${av(p, 'm')}<a class="grow" href="#jugador/${esc(p.user_id)}"><b>${esc(p.nombre)}</b><span>${p.usuario ? '@' + esc(p.usuario) + ' · ' : ''}Hándicap ${hcpTxt(p.hcp)}${p.provincia ? ' · ' + esc(p.provincia) : ''}${p.campos && p.campos[0] ? ' · ' + esc(p.campos[0]) : ''}</span></a>${extra}</div>`;
 let JTAB = 'buscar', JF = { prov: '', nombre: '', h: '' };
 async function vJugadores(sub) {
   if (RED) return vPersonas(sub);
@@ -522,7 +524,7 @@ async function vJugadores(sub) {
 function profileBlock(p, c, opts = {}) {
   const contact = c && (c.whatsapp || c.email) ? `<div class="contact" style="justify-content:center;margin-top:12px">${c.whatsapp ? `<a class="btn primary sm" href="https://wa.me/${esc(waNum(c.whatsapp))}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>` : ''}${c.email ? `<a class="btn soft sm" href="mailto:${esc(c.email)}">${I.mail}Correo</a>` : ''}</div>` :
     opts.self ? '' : `<p class="lock" style="justify-content:center;margin-top:12px">${I.lock}<span>Su contacto se ve cuando ${RED ? 'os seguís mutuamente' : 'sois amigos'} o jugáis una partida juntos.</span></p>`;
-  return `<div class="panel glass prof">${av(p, 'l')}<h1>${esc(p.nombre)}</h1><p class="sub">${p.provincia ? esc(p.provincia) : 'Golfista'}${opts.self && !p.visible ? ' · Oculto en Jugadores' : ''}</p>
+  return `<div class="panel glass prof">${av(p, 'l')}<h1>${esc(p.nombre)}</h1>${p.usuario ? `<p class="handle">@${esc(p.usuario)}</p>` : ''}<p class="sub">${p.provincia ? esc(p.provincia) : 'Golfista'}${opts.self && !p.visible ? ' · Oculto en Jugadores' : ''}</p>
     ${opts.red ? `<div class="stats"><div><b>${opts.red.partidas}</b><span>Partidas</span></div><a href="#seguidores/${esc(p.user_id)}"><b>${opts.red.seguidores}</b><span>Seguidores</span></a><a href="#siguiendo/${esc(p.user_id)}"><b>${opts.red.siguiendo}</b><span>Siguiendo</span></a></div>
       <p class="sub" style="margin-top:6px">Hándicap ${hcpTxt(p.hcp)}${opts.red.privado ? ' · ' + I.lock.replace('<svg', '<svg width="13" height="13" style="vertical-align:-2px"') + ' Cuenta privada' : ''}</p>` :
     `<div class="stats"><div><b>${hcpTxt(p.hcp)}</b><span>Hándicap</span></div><div><b>${(p.campos || []).length}</b><span>Campos</span></div><div><b>${opts.n != null ? opts.n : '—'}</b><span>Partidas</span></div></div>`}
@@ -626,6 +628,7 @@ async function vEditar() {
       ${matchMedia('(pointer:coarse)').matches ? '<label class="btn soft sm">Hacer foto<input type="file" accept="image/*" capture="user" id="fcam" hidden></label>' : ''}
       <button type="button" class="btn ghost sm" id="fdel"${p.foto ? '' : ' hidden'}>Quitar</button></div></div></div>
     <label class="field"><span>Nombre que verán los demás</span><input class="in" name="nombre" maxlength="40" required value="${esc(p.nombre)}" placeholder="Ej.: Lucía M."><small>Puedes poner solo tu nombre y la inicial del apellido.</small></label>
+    <label class="field"><span>Nombre de usuario</span><div class="arroba"><b>@</b><input class="in" name="usuario" maxlength="20" autocapitalize="none" autocomplete="off" spellcheck="false" value="${esc(p.usuario || '')}" placeholder="lucia.m"></div><small id="uok">Único: nadie más puede tenerlo. Minúsculas, números, punto y guion bajo.</small></label>
     ${EST && !EST.edad ? `<label class="field"><span>Fecha de nacimiento</span><input class="in" type="date" name="nac" required max="${addDays(-365 * 16 - 4)}"><small>No la ve nadie. Hay que tener al menos 16 años. No se puede cambiar después.</small></label>` : ''}
     ${nuevo && pre ? '<details class="rest"><summary>Revisar el resto de tu perfil <small>(ya relleno con tu cuenta)</small></summary>' : '<div>'}
     <div class="two"><label class="field"><span>Hándicap</span><input class="in" type="number" name="hcp" step="0.1" min="-10" max="54" inputmode="decimal" value="${p.hcp ?? ''}" placeholder="18,4"></label>
@@ -653,6 +656,13 @@ async function vEditar() {
   const f = view.querySelector('#ef'), cq = f.querySelector('#cq'), cs = f.querySelector('#cs'), cc = f.querySelector('#cc');
   const drawC = () => { cc.innerHTML = campos.map((x, i) => `<span class="chip">${esc(x)}<button type="button" data-rm="${i}" aria-label="Quitar ${esc(x)}">×</button></span>`).join(''); cq.disabled = campos.length >= 8; };
   drawC();
+  // Usuario: se limpia al escribir y se comprueba si está libre.
+  let uLibre = null, tu = 0; const uok = f.querySelector('#uok'), uokTxt = uok.textContent;
+  f.usuario.oninput = () => { const v = f.usuario.value.toLowerCase().replace(/[^a-z0-9._]/g, '').slice(0, 20); if (v !== f.usuario.value) f.usuario.value = v;
+    clearTimeout(tu); uLibre = null; uok.textContent = uokTxt; uok.className = '';
+    if (v.length < 3) return;
+    tu = setTimeout(async () => { const { data, error } = await SB.rpc('social_usuario_libre', { u: v }); if (error || f.usuario.value !== v) return;
+      uLibre = !!data; uok.textContent = data ? '@' + v + ' está libre.' : '@' + v + ' no está disponible. Prueba con otro.'; uok.className = data ? 'ok' : 'bad'; }, 350); };
   // Foto: 'keep' sin cambios, Blob nueva, null para quitarla.
   let foto = 'keep';
   const fprev = f.querySelector('#fprev'), fdel = f.querySelector('#fdel');
@@ -676,6 +686,9 @@ async function vEditar() {
     e.preventDefault(); const er = f.querySelector('#eerr'); er.hidden = true;
     const nombre = f.nombre.value.trim(), hcp = f.hcp.value === '' ? null : Math.round(+f.hcp.value * 10) / 10;
     const wa = f.wa.value.trim(), em = f.em.value.trim();
+    const usu = f.usuario.value.trim().toLowerCase();
+    if (usu && usu.length < 3) { er.hidden = false; er.textContent = 'El usuario tiene que tener al menos 3 caracteres.'; return; }
+    if (uLibre === false) { er.hidden = false; er.textContent = 'Ese nombre de usuario ya lo tiene otra persona. Prueba con otro.'; return; }
     const bad = f.ok && !f.ok.checked ? 'Para crear tu perfil tienes que aceptar las normas y la política de privacidad.' : nombre.length < 2 ? 'Escribe tu nombre.' : f.nac && !f.nac.value ? 'Pon tu fecha de nacimiento.' : f.nac && f.nac.value > addDays(-365 * 16 - 4) ? 'Hay que tener al menos 16 años.' :
       hcp != null && (hcp < -10 || hcp > 54) ? 'El hándicap va de -10 a 54.' : wa && !/^\+?[0-9 ]{9,17}$/.test(wa) ? 'El WhatsApp no parece válido.' : em && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) ? 'El correo no parece válido.' : '';
     if (bad) { er.hidden = false; er.textContent = bad; const d = f.querySelector('details.rest'); if (d && /hándicap|WhatsApp|correo no/i.test(bad)) d.open = true; return; }
@@ -689,7 +702,7 @@ async function vEditar() {
         if (up.error) throw new Error('No se ha podido subir la foto. Inténtalo de nuevo.');
         fotoPath = path;
       } else if (foto === null) fotoPath = null;
-      await q(SB.from('social_perfiles').upsert({ user_id: ME.id, nombre, hcp, provincia: f.prov.value || null, campos, bio: f.bio.value.trim() || null, visible: f.vis.checked, avisos: f.av.checked, foto: fotoPath, ...(RED && f.priv ? { privado: f.priv.checked } : {}) }));
+      await q(SB.from('social_perfiles').upsert({ user_id: ME.id, nombre, hcp, provincia: f.prov.value || null, campos, bio: f.bio.value.trim() || null, visible: f.vis.checked, avisos: f.av.checked, foto: fotoPath, ...(usu ? { usuario: usu } : {}), ...(RED && f.priv ? { privado: f.priv.checked } : {}) }));
       if (foto !== 'keep') borrarFotos(fotoPath);
       if (wa || em) await q(SB.from('social_contacto').upsert({ user_id: ME.id, whatsapp: wa || null, email: em || null, publico: !!f.pub.checked }));
       else await q(SB.from('social_contacto').delete().eq('user_id', ME.id));
@@ -740,7 +753,7 @@ async function vFeed(arg) {
     if (a.error) throw a.error; items = a.data || []; sug = await firmar(b.data || []);
   } catch (e) { $('#fl').innerHTML = `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
   const prof = await perfilesDe(items.map(i => i.autor));
-  const sugHtml = sug.length ? `<div class="sec"><h2>Gente que quizá conozcas</h2><a href="#jugadores">Ver más</a></div><div class="rail">${sug.map(u => `<div class="tcard glass pcard">${av(u, 'l')}<a href="#jugador/${esc(u.user_id)}"><h4>${esc(u.nombre)}</h4></a><p>${esc(u.motivo || u.provincia || '')}</p>${btnSeguir(u.user_id, null, false, true)}</div>`).join('')}</div>` : '';
+  const sugHtml = sug.length ? `<div class="sec"><h2>Gente que quizá conozcas</h2><a href="#jugadores">Ver más</a></div><div class="rail">${sug.map(u => `<div class="tcard glass pcard">${av(u, 'l')}<a href="#jugador/${esc(u.user_id)}"><h4>${esc(u.nombre)}</h4>${u.usuario ? `<p class="handle">@${esc(u.usuario)}</p>` : ''}</a><p>${esc(u.motivo || u.provincia || '')}</p>${btnSeguir(u.user_id, null, false, true)}</div>`).join('')}</div>` : '';
   const card = i => { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
@@ -846,7 +859,7 @@ let PQ = '';
 async function vPersonas() {
   setTab('jugadores');
   view.innerHTML = `<div class="sec" style="margin-top:18px"><h2>Personas</h2></div>
-    <input class="in" id="pq" type="search" placeholder="Buscar golfistas por nombre" value="${esc(PQ)}" style="margin:4px 0 10px;border-radius:999px">
+    <input class="in" id="pq" type="search" placeholder="Buscar por nombre o @usuario" value="${esc(PQ)}" style="margin:4px 0 10px;border-radius:999px">
     <div id="psol"></div><div id="pr">${skel(3)}</div>`;
   solicitudesSeguir($('#psol'));
   let tq = 0; $('#pq').oninput = e => { clearTimeout(tq); tq = setTimeout(() => { PQ = e.target.value.trim(); load(); }, 250); };
@@ -854,7 +867,7 @@ async function vPersonas() {
     const box = $('#pr'); if (!box) return;
     try {
       let L, mot = new Map();
-      if (PQ.length >= 2) L = await firmar(await q(SB.from('social_perfiles').select(PCOLS).neq('user_id', ME.id).ilike('nombre', '%' + PQ.replace(/[%_,()]/g, '') + '%').order('nombre').limit(40)));
+      if (PQ.length >= 2) { const w = PQ.replace(/[@%_,()*]/g, ''); L = await firmar(await q(SB.from('social_perfiles').select(PCOLS).neq('user_id', ME.id).or(`nombre.ilike.*${w}*,usuario.ilike.*${w}*`).order('nombre').limit(40))); }
       else { const { data, error } = await SB.rpc('social_sugerencias', { cuantos: 30 }); if (error) throw error; L = await firmar(data || []); L.forEach(u => mot.set(u.user_id, u.motivo)); }
       const st = new Map(); if (L.length) (await q(SB.from('social_seguir').select('seguido,estado').eq('seguidor', ME.id).in('seguido', L.map(u => u.user_id)))).forEach(r => st.set(r.seguido, r.estado));
       box.innerHTML = (PQ.length < 2 ? '<div class="sec"><h2>Gente que quizá conozcas</h2></div>' : '') + (L.length ? `<div class="panel glass">${L.map(u => playerRow(u, btnSeguir(u.user_id, st.get(u.user_id), false, true))).join('')}</div>`
