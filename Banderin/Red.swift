@@ -238,6 +238,19 @@ final class RedStore: ObservableObject {
         await social.cargarJugadores(Set(l.map(\.autor)))
     }
 
+    /// Publicar en el feed o dejarla solo en el perfil (la cambia quien la organiza).
+    func cambiarVisibilidad(_ partida: String, publicar: Bool) async throws {
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(partida)", metodo: "PATCH", cuerpo: ["oculta": !publicar], prefer: "return=minimal")
+        for k in perfil.keys { if let i = perfil[k]?.firstIndex(where: { $0.partida == partida }) { perfil[k]?[i].oculta = !publicar } }
+        if !publicar { for m in Modo.allCases { feed[m]?.removeAll { $0.partida == partida } } }
+    }
+
+    /// Borra la partida para siempre (con su tarjeta, golpes, me gusta y comentarios).
+    func borrar(_ partida: String) async throws {
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(partida)", metodo: "DELETE")
+        quitar(partida)
+    }
+
     /// Tras borrar una partida: fuera del feed y de los perfiles.
     func quitar(_ partida: String) {
         for m in Modo.allCases { feed[m]?.removeAll { $0.partida == partida } }

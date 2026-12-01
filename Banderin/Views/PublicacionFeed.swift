@@ -8,7 +8,11 @@ struct PublicacionFeed: View {
     let item: ItemFeed
     let datos: DatosTarjeta
     let comentar: () -> Void
+    /// En tu perfil: debajo, publicar en el feed, dejarla solo en tu perfil o eliminarla.
+    var gestion = false
     @State private var latido = false
+    @State private var confirmarBorrar = false
+    @State private var ocupado = false
 
     var body: some View {
         let autor = social.jugadores[item.autor]
@@ -20,8 +24,12 @@ struct PublicacionFeed: View {
                 .buttonStyle(.plain)
                 .padding(.horizontal, 12)
             reacciones
+            if gestion && item.autor == social.miId { opciones }
         }
         .tarjetaCrema(radio: 24)
+        .confirmationDialog("¿Eliminar esta vuelta?", isPresented: $confirmarBorrar, titleVisibility: .visible) {
+            Button("Eliminar para siempre", role: .destructive) { Task { try? await red.borrar(item.partida) } }
+        } message: { Text("Se borran la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.") }
         .sensoryFeedback(.impact(weight: .light), trigger: latido)
     }
 
@@ -125,6 +133,44 @@ struct PublicacionFeed: View {
         }
         .padding(.horizontal, 6).padding(.vertical, 9)
         .background(Color.black.opacity(0.12))
+    }
+
+    // MARK: Opciones de tu partida (en tu perfil)
+
+    private var opciones: some View {
+        let enFeed = item.oculta != true
+        return HStack(spacing: 6) {
+            opcion("En el feed", "globe", activa: enFeed) { cambiar(true) }
+            opcion("Solo mi perfil", "lock", activa: !enFeed) { cambiar(false) }
+            Spacer(minLength: 4)
+            Button { confirmarBorrar = true } label: {
+                Label("Eliminar", systemImage: "trash").font(Tema.sans(13, .semibold)).foregroundStyle(Tema.critico)
+                    .padding(.horizontal, 10).padding(.vertical, 8)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Eliminar vuelta")
+        }
+        .padding(.horizontal, 12).padding(.bottom, 12)
+        .overlay(alignment: .top) { Rectangle().fill(Tema.linea).frame(height: 0.5).padding(.horizontal, 12).offset(y: -6) }
+        .disabled(ocupado)
+    }
+
+    private func opcion(_ t: String, _ icono: String, activa: Bool, _ accion: @escaping () -> Void) -> some View {
+        Button(action: accion) {
+            Label(t, systemImage: activa ? icono + ".fill" : icono).font(Tema.sans(13, .semibold))
+                .foregroundStyle(activa ? Tema.crema : Tema.tinta)
+                .padding(.horizontal, 10).padding(.vertical, 8)
+                .background(activa ? Tema.acento : Tema.tinte, in: Capsule())
+                .lineLimit(1).fixedSize()
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(activa ? .isSelected : [])
+    }
+
+    private func cambiar(_ publicar: Bool) {
+        guard (item.oculta != true) != publicar else { return }
+        ocupado = true
+        Task { try? await red.cambiarVisibilidad(item.partida, publicar: publicar); ocupado = false }
     }
 
     // MARK: Me gusta y comentarios

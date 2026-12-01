@@ -638,6 +638,7 @@ enum RedFecha {
 /// Las partidas de una persona en su perfil, tal como salen en el feed (lo más reciente arriba).
 struct PartidasPerfil: View {
     @EnvironmentObject var red: RedStore
+    @EnvironmentObject var social: SocialStore
     let usuario: String
     var vacio: AnyView? = nil
     @State private var comentando: ItemFeed?
@@ -650,7 +651,7 @@ struct PartidasPerfil: View {
             if cargado && lista.isEmpty, let vacio { vacio }
             ForEach(lista) { item in
                 if item.jugada, let d = item.marcador {
-                    PublicacionFeed(item: item, datos: d) { comentando = item }
+                    PublicacionFeed(item: item, datos: d, comentar: { comentando = item }, gestion: usuario == social.miId)
                 } else {
                     TarjetaFeed(item: item) { comentando = item }
                 }

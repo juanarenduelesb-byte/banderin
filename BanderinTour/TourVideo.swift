@@ -264,4 +264,14 @@ final class TourVideo: XCTestCase {
         for _ in 0..<3 { app.swipeUp(); pausa(0.5) }
         foto("f2")
     }
+
+    func testOpcionesPerfil() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        app.launch(); pausa(9)
+        pestana("Perfil"); pausa(3)
+        let el = app.buttons["Solo mi perfil"].firstMatch
+        for _ in 0..<6 where !(el.exists && el.isHittable) { app.swipeUp(); pausa(0.6) }
+        app.swipeUp(); pausa(1.5)
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/o1.png"))
+    }
 }
