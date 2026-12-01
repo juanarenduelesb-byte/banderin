@@ -4,7 +4,7 @@ import SwiftUI
 /// favoritos, lo que sigues, lo que has jugado y, al final, los ajustes.
 struct PerfilView: View {
     enum Seccion: String, CaseIterable, Identifiable {
-        case partidas = "Partidas", favoritos = "Favoritos", siguiendo = "Siguiendo"
+        case partidas = "Partidas", favoritos = "Favoritos", clubes = "Clubes"
         var id: String { rawValue }
         var icono: String { self == .partidas ? "person.2" : self == .favoritos ? "star" : "flag" }
     }
@@ -14,6 +14,7 @@ struct PerfilView: View {
     @EnvironmentObject var social: SocialStore
     @EnvironmentObject var cuenta: CuentaStore
     @EnvironmentObject var nav: Navegacion
+    @EnvironmentObject var red: RedStore
     @State private var acceso: AccesoView.Modo?
     @State private var perfilJugador = false
     @State private var seccion: Seccion = .partidas
@@ -28,6 +29,7 @@ struct PerfilView: View {
                     barraSuperior
                     cabecera(partidas: proximas.count, favoritos: favoritos.count)
                     botones
+                    if !red.solicitudes.isEmpty { SolicitudesSeguir().padding(.horizontal, 16) }
 
                     // Pestañas de contenido, como la rejilla de Instagram
                     HStack(spacing: 0) {
@@ -52,7 +54,7 @@ struct PerfilView: View {
                         switch seccion {
                         case .partidas: contenidoPartidas(proximas)
                         case .favoritos: contenidoFavoritos(favoritos)
-                        case .siguiendo: contenidoSiguiendo
+                        case .clubes: contenidoSiguiendo
                         }
                     }
                     .padding(.horizontal, 16)
@@ -63,7 +65,9 @@ struct PerfilView: View {
             }
             .fondoWeb()
             .toolbar(.hidden, for: .navigationBar)
-            .refreshable { await cuenta.sincronizar(); await social.cargar() }
+            .refreshable { await cuenta.sincronizar(); await social.cargar(); await red.cargar() }
+            .task { await red.cargar() }
+            .navigationDestination(for: Jugador.self) { JugadorView(jugador: $0) }
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .navigationDestination(for: Partida.self) { PartidaView(partida: $0) }
             .sheet(item: $acceso) { AccesoView(modo: $0) }
@@ -106,9 +110,16 @@ struct PerfilView: View {
                 .accessibilityLabel(cuenta.usuario == nil ? "Entrar" : "Cambiar foto de perfil")
 
                 HStack(spacing: 0) {
-                    cifra(partidas, "Partidas") { seccion = .partidas }
-                    cifra(favoritos, "Favoritos") { seccion = .favoritos }
-                    cifra(perfil.clubs.count + perfil.provincias.count, "Siguiendo") { seccion = .siguiendo }
+                    cifra(red.misCifras?.partidas ?? partidas, "Partidas") { seccion = .partidas }
+                    if let me = social.miId {
+                        NavigationLink { ListaSeguidoresView(id: me, nombre: nombre, seguidores: true) } label: { etiquetaCifra(red.misCifras?.seguidores ?? 0, "Seguidores") }
+                            .buttonStyle(.plain)
+                        NavigationLink { ListaSeguidoresView(id: me, nombre: nombre, seguidores: false) } label: { etiquetaCifra(red.misCifras?.siguiendo ?? 0, "Siguiendo") }
+                            .buttonStyle(.plain)
+                    } else {
+                        cifra(0, "Seguidores") { acceso = .entrar }
+                        cifra(0, "Siguiendo") { acceso = .entrar }
+                    }
                 }
             }
             VStack(alignment: .leading, spacing: 3) {
@@ -127,14 +138,15 @@ struct PerfilView: View {
     }
 
     private func cifra(_ n: Int, _ t: String, _ accion: @escaping () -> Void) -> some View {
-        Button(action: accion) {
-            VStack(spacing: 2) {
-                Text("\(n)").font(Tema.sans(20, .bold)).foregroundStyle(Tema.crema)
-                Text(t).font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.75))
-            }
-            .frame(maxWidth: .infinity)
+        Button(action: accion) { etiquetaCifra(n, t) }.buttonStyle(.plain)
+    }
+
+    private func etiquetaCifra(_ n: Int, _ t: String) -> some View {
+        VStack(spacing: 2) {
+            Text("\(n)").font(Tema.sans(20, .bold)).foregroundStyle(Tema.crema)
+            Text(t).font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.75))
         }
-        .buttonStyle(.plain)
+        .frame(maxWidth: .infinity).contentShape(Rectangle())
     }
 
     @ViewBuilder private var botones: some View {

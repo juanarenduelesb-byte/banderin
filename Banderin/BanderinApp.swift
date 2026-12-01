@@ -8,6 +8,7 @@ struct BanderinApp: App {
     @StateObject private var perfil = PerfilStore()
     @StateObject private var cuenta: CuentaStore
     @StateObject private var social: SocialStore
+    @StateObject private var red: RedStore
     @StateObject private var nav = Navegacion()
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @ObservedObject private var avisos = AvisosStore.compartido
@@ -20,7 +21,9 @@ struct BanderinApp: App {
         #endif
         let c = CuentaStore()
         _cuenta = StateObject(wrappedValue: c)
-        _social = StateObject(wrappedValue: SocialStore(cuenta: c))
+        let so = SocialStore(cuenta: c)
+        _social = StateObject(wrappedValue: so)
+        _red = StateObject(wrappedValue: RedStore(social: so))
     }
 
     var body: some Scene {
@@ -30,6 +33,7 @@ struct BanderinApp: App {
                 .environmentObject(perfil)
                 .environmentObject(cuenta)
                 .environmentObject(social)
+                .environmentObject(red)
                 .environmentObject(nav)
                 .environmentObject(avisos)
                 .tint(Tema.acento)
@@ -40,6 +44,7 @@ struct BanderinApp: App {
                     async let b: Void = cuenta.sincronizar()
                     async let c: Void = social.cargar()
                     _ = await (a, b, c)
+                    await red.cargar()
                     await alDia()
                     #if DEBUG
                     if UserDefaults.standard.bool(forKey: "pruebaSocial") { await PruebaSocial.ejecutar(social) }
@@ -69,7 +74,7 @@ struct BanderinApp: App {
                     }
                     if nueva == .background { avisos.programarFondo() }
                 }
-                .onChange(of: cuenta.usuario) { _, _ in Task { await social.cargar(); await alDia() } }
+                .onChange(of: cuenta.usuario) { _, _ in Task { await social.cargar(); await red.cargar(); await alDia() } }
                 .onChange(of: perfil.revision) { _, _ in Task { await programarAvisos() } }
                 .onChange(of: avisos.activos) { _, _ in Task { await programarAvisos() } }
                 .onChange(of: avisos.permiso) { _, _ in Task { await programarAvisos() } }

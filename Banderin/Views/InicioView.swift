@@ -8,6 +8,14 @@ struct InicioView: View {
     @EnvironmentObject var social: SocialStore
     @EnvironmentObject var cuenta: CuentaStore
     @EnvironmentObject var nav: Navegacion
+    @EnvironmentObject var red: RedStore
+    @AppStorage("inicioVista") private var vista: Vista = .feed
+
+    /// Inicio tiene dos caras: la red (Feed) y lo de siempre (Torneos).
+    enum Vista: String, CaseIterable, Identifiable {
+        case feed = "Feed", torneos = "Torneos"
+        var id: String { rawValue }
+    }
 
     var body: some View {
         NavigationStack {
@@ -23,6 +31,10 @@ struct InicioView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 30) {
                     cabecera(total: futuros.count)
+
+                    if vista == .feed {
+                        FeedView()
+                    } else {
 
                     if datos.torneos.isEmpty && datos.cargando {
                         ProgressView().tint(Tema.crema).frame(maxWidth: .infinity).padding(40)
@@ -86,6 +98,7 @@ struct InicioView: View {
                         .padding(16).tarjetaCrema(radio: 22)
                     }
                     .buttonStyle(.plain).padding(.horizontal, 16)
+                    }
 
                     Color.clear.frame(height: 20)
                 }
@@ -96,7 +109,10 @@ struct InicioView: View {
                 async let a: Void = datos.refrescar()
                 async let b: Void = social.cargar()
                 _ = await (a, b)
+                await red.cargar()
+                if vista == .feed { await red.cargarFeed(.siguiendo); await red.cargarFeed(.paraTi); await red.cargarSugerencias() }
             }
+            .navigationDestination(for: Jugador.self) { JugadorView(jugador: $0) }
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
             .navigationDestination(for: Partida.self) { PartidaView(partida: $0) }
             .toolbar(.hidden, for: .navigationBar)
@@ -115,17 +131,28 @@ struct InicioView: View {
                     Text("banderín").font(Tema.logo(22)).foregroundStyle(Tema.crema)
                 }
                 Spacer()
-                Button { nav.explorar() } label: {
-                    Image(systemName: "magnifyingglass").font(.system(size: 17, weight: .semibold)).foregroundStyle(Tema.crema)
-                        .frame(width: 42, height: 42).background(Color.white.opacity(0.1), in: Circle())
+                HStack(spacing: 2) {
+                    ForEach(Vista.allCases) { v in
+                        Button { withAnimation(.snappy) { vista = v } } label: {
+                            Text(v.rawValue).font(Tema.sans(14, .semibold))
+                                .foregroundStyle(vista == v ? Tema.tinta : Tema.crema)
+                                .padding(.horizontal, 14).padding(.vertical, 8)
+                                .background(vista == v ? Tema.crema : .clear, in: Capsule())
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityAddTraits(vista == v ? .isSelected : [])
+                    }
                 }
-                .accessibilityLabel("Buscar torneos")
+                .padding(3).background(Color.white.opacity(0.1), in: Capsule())
+                .sensoryFeedback(.selection, trigger: vista)
             }
-            .padding(.bottom, 12)
+            .padding(.bottom, vista == .feed ? 0 : 12)
+            if vista == .torneos {
             Antetitulo(texto: Fecha.cabecera(Fecha.hoy))
             Text(saludo).font(Tema.serif(32)).foregroundStyle(Tema.superficie).fixedSize(horizontal: false, vertical: true)
             Text(resumen(total: total))
                 .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.75))
+            }
         }
         .padding(.horizontal, 24).padding(.top, 8)
     }

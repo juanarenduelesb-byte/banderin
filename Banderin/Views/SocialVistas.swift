@@ -302,6 +302,7 @@ struct PartidaView: View {
 
                 if soyAutor { gestion }
                 if dentro { SeccionJuego(partida: partida) }
+                if social.conectado && UUID(uuidString: partida.id) != nil { BarraReacciones(partida: partida.id) }
                 if dentro { ChatPartida(partida: partida) }
 
                 if let aviso { Text(aviso).font(Tema.sans(14, .medium)).foregroundStyle(Tema.arena) }
@@ -591,62 +592,130 @@ private struct AmigosLista: View {
 
 struct JugadorView: View {
     @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var red: RedStore
     let jugador: Jugador
     @State private var aviso: String?
     @State private var denunciar = false
+    @State private var cifras: Cifras?
+    @State private var partidas: [Partida] = []
+    @State private var cargado = false
 
     var body: some View {
-        let amigo = social.amigos.contains(jugador.user_id)
-        let pendiente = social.amistades.contains { $0.estado == "pendiente" && ($0.de == jugador.user_id || $0.para == jugador.user_id) }
-        let suyas = social.abiertas.filter { $0.autor == jugador.user_id }
+        let j = social.jugadores[jugador.user_id] ?? jugador
+        let esYo = j.user_id == social.miId
+        let ve = cifras?.ve ?? true
+        let hoy = Fecha.hoy
+        let proximas = partidas.filter { $0.fecha >= hoy }.sorted { $0.fecha < $1.fecha }
+        let pasadas = partidas.filter { $0.fecha < hoy }
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                VStack(spacing: 10) {
-                    AvatarMini(jugador: jugador, tam: 84)
-                    Text(jugador.nombre).font(Tema.serif(30)).foregroundStyle(Tema.superficie)
-                    Text([jugador.hcp.map { "Hándicap \(PerfilStore.formatoHcp($0))" }, jugador.provincia].compactMap { $0 }.joined(separator: " · "))
-                        .font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.8))
-                    if let b = jugador.bio { Text(b).font(Tema.sans(15)).foregroundStyle(Tema.superficie.opacity(0.85)).multilineTextAlignment(.center) }
+                HStack(spacing: 18) {
+                    AvatarMini(jugador: j, tam: 86)
+                        .overlay(Circle().strokeBorder(Tema.oroClaro, lineWidth: 2).padding(-4))
+                    HStack(spacing: 0) {
+                        cifra(cifras?.partidas ?? pasadas.count, "Partidas")
+                        NavigationLink { ListaSeguidoresView(id: j.user_id, nombre: j.nombre, seguidores: true) } label: { cifra(cifras?.seguidores, "Seguidores") }
+                            .buttonStyle(.plain).disabled(!ve)
+                        NavigationLink { ListaSeguidoresView(id: j.user_id, nombre: j.nombre, seguidores: false) } label: { cifra(cifras?.siguiendo, "Siguiendo") }
+                            .buttonStyle(.plain).disabled(!ve)
+                    }
                 }
-                .frame(maxWidth: .infinity).padding(.top, 10)
-
-                if amigo {
-                    Label("Sois amigos", systemImage: "checkmark").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.arena).frame(maxWidth: .infinity)
-                } else if social.peticionesAmistad.contains(jugador.user_id) {
-                    BotonPrincipal(titulo: "Aceptar amistad") { Task { do { try await social.aceptarAmistad(jugador.user_id) } catch { aviso = SocialStore.mensaje(error) } } }
-                } else if pendiente {
-                    Text("Solicitud de amistad enviada").font(Tema.sans(15)).foregroundStyle(Tema.arena).frame(maxWidth: .infinity)
-                } else {
-                    BotonPrincipal(titulo: "Añadir como amigo") { Task { do { try await social.pedirAmistad(jugador.user_id) } catch { aviso = SocialStore.mensaje(error) } } }
+                VStack(alignment: .leading, spacing: 3) {
+                    HStack(spacing: 6) {
+                        Text(j.nombre).font(Tema.serif(28)).foregroundStyle(Tema.superficie)
+                        if cifras?.privado == true { Image(systemName: "lock.fill").font(.system(size: 14)).foregroundStyle(Tema.oroClaro).accessibilityLabel("Cuenta privada") }
+                    }
+                    Text([j.hcp.map { "Hándicap \(PerfilStore.formatoHcp($0))" }, j.provincia].compactMap { $0 }.joined(separator: " · "))
+                        .font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.8))
+                    if let b = j.bio, !b.isEmpty { Text(b).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.9)).padding(.top, 2) }
+                    if cifras?.me_sigue == true && !esYo {
+                        Text("Te sigue").font(Tema.sans(12, .semibold)).foregroundStyle(Tema.tinta)
+                            .padding(.horizontal, 8).padding(.vertical, 3).background(Tema.arena, in: Capsule()).padding(.top, 4)
+                    }
                 }
 
-                if let c = jugador.campos, !c.isEmpty {
+                if !esYo {
+                    if red.disponible {
+                        if red.solicitudes.contains(j.user_id) {
+                            HStack(spacing: 8) {
+                                BotonPrincipal(titulo: "Aceptar solicitud") { Task { await red.responder(j.user_id, aceptar: true); await recargar() } }
+                                Button("Rechazar") { Task { await red.responder(j.user_id, aceptar: false) } }.foregroundStyle(Tema.arena)
+                            }
+                        }
+                        BotonSeguir(id: j.user_id, meSigue: cifras?.me_sigue == true)
+                            .onChange(of: red.estado(de: j.user_id)) { _, _ in Task { await recargar() } }
+                    } else {
+                        Text("Seguir a otros golfistas llegará muy pronto.").font(Tema.sans(14)).foregroundStyle(Tema.arena)
+                    }
+                }
+
+                if let c = j.campos, !c.isEmpty {
                     Bloque(titulo: "Suele jugar en") { Text(c.joined(separator: ", ")).font(Tema.sans(15)).foregroundStyle(Tema.tinta) }
                 }
-                if !suyas.isEmpty {
-                    Antetitulo(texto: "Sus partidas abiertas")
-                    ListaPartidas(partidas: suyas).padding(.horizontal, -16)
+
+                if !ve {
+                    VStack(spacing: 10) {
+                        Image(systemName: "lock").font(.system(size: 30, weight: .light)).foregroundStyle(Tema.crema)
+                            .frame(width: 64, height: 64).overlay(Circle().strokeBorder(Tema.crema, lineWidth: 1.5))
+                        Text("Esta cuenta es privada").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
+                        Text("Síguela para ver sus partidas.").font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75))
+                    }
+                    .frame(maxWidth: .infinity).padding(.vertical, 30)
+                } else {
+                    if !proximas.isEmpty {
+                        Antetitulo(texto: "Próximas partidas")
+                        ListaPartidas(partidas: proximas).padding(.horizontal, -16)
+                    }
+                    if !pasadas.isEmpty {
+                        Antetitulo(texto: "Partidas jugadas")
+                        ListaPartidas(partidas: pasadas).padding(.horizontal, -16)
+                    }
+                    if cargado && partidas.isEmpty {
+                        Text("Todavía no ha publicado partidas.").font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75))
+                            .frame(maxWidth: .infinity).padding(.vertical, 20)
+                    }
                 }
                 if let aviso { Text(aviso).font(Tema.sans(14)).foregroundStyle(Tema.arena) }
             }
             .padding(16)
         }
         .fondoWeb()
+        .navigationTitle(j.nombre)
         .navigationBarTitleDisplayMode(.inline)
+        .task { await social.cargarJugadores([jugador.user_id]); await recargar() }
+        .refreshable { await recargar() }
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                Menu {
-                    if amigo { Button("Quitar de amigos") { Task { try? await social.quitarAmistad(jugador.user_id) } } }
-                    Button("Denunciar", role: .destructive) { denunciar = true }
-                    Button("Bloquear", role: .destructive) { Task { try? await social.bloquear(jugador.user_id); aviso = "Has bloqueado a \(jugador.nombre)." } }
-                } label: { Image(systemName: "ellipsis.circle") }
+            if !esYo {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        if cifras?.me_sigue == true { Button("Quitar de mis seguidores") { Task { await red.quitarSeguidor(j.user_id); await recargar() } } }
+                        Button("Denunciar", role: .destructive) { denunciar = true }
+                        Button("Bloquear", role: .destructive) { Task { try? await social.bloquear(j.user_id); await red.cargar(); aviso = "Has bloqueado a \(j.nombre)." } }
+                    } label: { Image(systemName: "ellipsis.circle") }
+                }
             }
         }
         .confirmationDialog("¿Por qué lo denuncias?", isPresented: $denunciar, titleVisibility: .visible) {
             ForEach([("acoso", "Acoso"), ("spam", "Spam"), ("suplantacion", "Suplantación"), ("contenido", "Contenido inapropiado"), ("menor", "Parece menor"), ("otro", "Otro motivo")], id: \.0) { m in
-                Button(m.1) { Task { try? await social.denunciar(jugador: jugador.user_id, partida: nil, motivo: m.0, texto: nil); aviso = "Gracias. Lo revisaremos." } }
+                Button(m.1) { Task { try? await social.denunciar(jugador: j.user_id, partida: nil, motivo: m.0, texto: nil); aviso = "Gracias. Lo revisaremos." } }
             }
         }
+    }
+
+    private func recargar() async {
+        async let c = red.cifras(jugador.user_id)
+        async let p = red.partidas(de: jugador.user_id)
+        cifras = await c
+        partidas = await p
+        cargado = true
+    }
+
+    private func cifra(_ n: Int?, _ t: String) -> some View {
+        VStack(spacing: 2) {
+            Text(n.map(String.init) ?? "–").font(Tema.sans(20, .bold)).foregroundStyle(Tema.crema)
+            Text(t).font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.75))
+        }
+        .frame(maxWidth: .infinity)
     }
 }
 
@@ -654,6 +723,7 @@ struct JugadorView: View {
 
 struct PerfilJugadorForm: View {
     @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var red: RedStore
     @EnvironmentObject var perfil: PerfilStore
     @Environment(\.dismiss) private var cerrar
     @State private var nombre = ""
@@ -720,7 +790,16 @@ struct PerfilJugadorForm: View {
 
                 Section {
                     TextField("Sobre ti (opcional)", text: $bio, axis: .vertical).lineLimit(2...5)
-                    Toggle("Aparecer en «Golfistas»", isOn: $visible).tint(Tema.acento)
+                    Toggle("Aparecer en búsquedas y sugerencias", isOn: $visible).tint(Tema.acento)
+                }
+
+                if social.tienePerfil && red.disponible {
+                    Section {
+                        Toggle("Cuenta privada", isOn: Binding(get: { red.privado }, set: { v in Task { await red.cambiarPrivado(v) } }))
+                            .tint(Tema.acento)
+                    } footer: {
+                        Text(red.privado ? "Solo te siguen las personas que aceptes, y solo ellas ven tus partidas y tus listas." : "Cualquiera con cuenta puede seguirte y ver tus partidas. Si la haces privada, tendrás que aceptar a cada seguidor.")
+                    }
                 }
 
                 if let error { Section { Text(error).foregroundStyle(Tema.critico) } }
@@ -865,7 +944,7 @@ struct CrearPartidaView: View {
                     Stepper("Desde \(PerfilStore.hcpCorto(hmin))", value: $hmin, in: -10...hmax, step: 1)
                     Stepper("Hasta \(PerfilStore.hcpCorto(hmax))", value: $hmax, in: hmin...54, step: 1)
                 }
-                Toggle("Solo para mis amigos", isOn: $n.soloAmigos)
+                Toggle("Solo gente que sigo y me sigue", isOn: $n.soloAmigos)
             } header: { Text("Con quién") }
             Section {
                 HStack {

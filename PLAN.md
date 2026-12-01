@@ -68,7 +68,45 @@ En la web desde el 29 y 30 de noviembre (`site/social/juego.js`, `db/migracion-2
 - [x] Los filtros se quedan como pastillas con menú, que ya funcionaban bien.
 - [ ] Comprobar en el iPhone el retraso de los toques que se ve en el simulador.
 
-## Fase 4: App Store
+## Fase 4: red social de golf (app y web)
+
+Pedido el 1 de diciembre. Cambia Banderín Social de «amigos» a «seguir», al estilo Instagram.
+
+### Base de datos (Supabase, una migración nueva)
+- `social_perfiles.privado`. Si el perfil es público, se te sigue al instante. Si es privado, hay que aceptar la solicitud.
+- `social_seguir` (seguidor, seguido, estado). Las amistades que ya existen se convierten en seguimiento mutuo, así nadie pierde nada.
+- «Solo amigos» en las partidas pasa a «Solo gente que sigo y me sigue».
+- Las partidas de un perfil privado solo las ven sus seguidores.
+- `social_me_gusta` y `social_comentarios` en las partidas. Los comentarios son públicos para quien ve la partida; el chat sigue siendo solo para los jugadores.
+- Funciones: `social_feed(modo)` («Siguiendo» o «Para ti»), `social_sugerencias()` (misma provincia y contactos en común) y `social_contadores(usuario)`.
+
+### App
+- **Inicio** con selector arriba a la derecha: **Feed · Torneos**.
+  - **Feed**, con «Siguiendo» o «Para ti»:
+    - partidas jugadas, con resultado, like y comentarios;
+    - partidas abiertas a las que puedes unirte;
+    - torneos por parejas que buscan gente;
+    - «Gente que quizá conozcas», con el botón Seguir.
+  - **Torneos**: lo que tiene ahora Inicio.
+- **Perfil**: arriba **Partidas · Seguidores · Siguiendo**. Abajo, como Instagram:
+  - pestaña **Partidas**, con las jugadas y las próximas; al tocar una se abre con likes y comentarios;
+  - pestaña **Favoritos**;
+  - pestaña **Clubes**.
+  - «Cuenta privada» en Editar perfil.
+- **Perfil de otra persona**: botón Seguir, Siguiendo o Solicitado, sus cifras y sus partidas, si las puedes ver.
+- **Explorar**: el selector pasa a solo iconos (lista · mapa · calendario · **personas**). En Personas hay un buscador de jugadores y sugerencias.
+- **Partida**: corazón, número de likes y comentarios debajo.
+
+### Web (rama y PR en banderin, no se publica hasta que lo apruebes)
+- Lo mismo en `site/social/`: seguir, seguidores, perfil privado, feed en la portada de Social, likes y comentarios.
+
+### Orden
+1. Migración SQL. La ejecutas tú en Supabase → SQL Editor, como las anteriores.
+2. App.
+3. Web en una rama con PR.
+4. Probar con dos cuentas.
+
+## Fase 5: App Store
 
 - Cuenta de Apple Developer de pago (99 €/año): avisos push desde el servidor, TestFlight y publicación.
 - Seguir `APP-STORE.md`: ficha, capturas, privacidad, edad 16+ y cuenta de prueba para la revisión.

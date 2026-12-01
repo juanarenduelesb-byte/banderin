@@ -4,15 +4,17 @@ import SwiftUI
 /// (como Airbnb o las apps de mapas).
 struct ExplorarView: View {
     enum Modo: String, CaseIterable, Identifiable {
-        case lista = "Lista", mapa = "Mapa", calendario = "Calendario"
+        case lista = "Lista", mapa = "Mapa", calendario = "Calendario", personas = "Personas"
         var id: String { rawValue }
-        var icono: String { self == .lista ? "list.bullet" : self == .mapa ? "map" : "calendar" }
+        var icono: String {
+            switch self { case .lista: "list.bullet"; case .mapa: "map"; case .calendario: "calendar"; case .personas: "person.2" }
+        }
     }
 
     @EnvironmentObject var nav: Navegacion
-    @State private var calendario = false
+    @State private var otro: Modo?
 
-    private var modo: Modo { nav.explorarEnMapa ? .mapa : calendario ? .calendario : .lista }
+    private var modo: Modo { nav.explorarEnMapa ? .mapa : otro ?? .lista }
 
     var body: some View {
         ZStack(alignment: .bottom) {
@@ -20,19 +22,21 @@ struct ExplorarView: View {
             case .lista: TorneosView()
             case .mapa: MapaView()
             case .calendario: CalendarioView()
+            case .personas: PersonasView()
             }
             HStack(spacing: 2) {
                 ForEach(Modo.allCases) { m in
                     Button {
-                        withAnimation(.snappy) { nav.explorarEnMapa = m == .mapa; calendario = m == .calendario }
+                        withAnimation(.snappy) { nav.explorarEnMapa = m == .mapa; otro = m == .calendario || m == .personas ? m : nil }
                     } label: {
-                        Label(m.rawValue, systemImage: m.icono)
-                            .font(Tema.sans(14, .semibold))
+                        Image(systemName: m.icono)
+                            .font(.system(size: 16, weight: .semibold))
                             .foregroundStyle(modo == m ? Tema.tinta : Tema.crema)
-                            .padding(.horizontal, 14).padding(.vertical, 10)
+                            .frame(width: 46, height: 38)
                             .background(modo == m ? Tema.crema : .clear, in: Capsule())
                     }
                     .buttonStyle(.plain)
+                    .accessibilityLabel(m.rawValue)
                     .accessibilityAddTraits(modo == m ? .isSelected : [])
                 }
             }
