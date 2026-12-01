@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:464043f6b78c305c92f8@banderin.es
-DTSTAMP:20261130T174424Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Monday Club
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  28 de noviembre\, cierra el 28 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75711\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75711
-END:VEVENT
-BEGIN:VEVENT
 UID:606f90fb5b1aec8f479e@banderin.es
-DTSTAMP:20261130T174424Z
+DTSTAMP:20261201T033117Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Tuesday Ladies

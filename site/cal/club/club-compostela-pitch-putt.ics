@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Compostela Pitch & Putt
+X-WR-CALDESC:Torneos de golf: Club Compostela Pitch & Putt. Se actualiza ca
+ da mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:756324d5029e00c3166a@banderin.es
+DTSTAMP:20261201T033117Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo de Navidad - Xacobeo
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 1 de
+  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b040a119bf25f6176cd26ef/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b040a119bf25f6176cd26ef/summary
+END:VEVENT
+END:VCALENDAR

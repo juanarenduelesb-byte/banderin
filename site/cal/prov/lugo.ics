@@ -10,18 +10,18 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cee677f80204e59f7885@banderin.es
-DTSTAMP:20261130T174424Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Abierto de Parejas - Casa dos Muros
+UID:6903c6b25cdddb3db011@banderin.es
+DTSTAMP:20261201T033117Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Abierto de Parejas - Calzados Losal
 LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
-DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 25 
- de noviembre\, cierra el 29 de noviembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/6b0733dc6549a3fb78953ac2/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 30 
+ de noviembre\, cierra el 6 de diciembre.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0733dc6549a3fb78953ac2/summary
+URL:https://www.golfdirecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary
 END:VEVENT
 END:VCALENDAR
