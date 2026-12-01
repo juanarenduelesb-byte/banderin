@@ -135,8 +135,8 @@ struct TarjetaFeed: View {
                         AvatarMini(jugador: autor, tam: 38)
                         VStack(alignment: .leading, spacing: 1) {
                             HStack(spacing: 4) {
-                                Text(autor?.nombre ?? "Jugador").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta)
-                                if autor?.verificado == true { Verificado(tam: 13) }
+                                Text(autor?.usuario ?? autor?.nombre ?? "Jugador").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta)
+                                if autor?.verificado == true { Verificado(tam: 15) }
                             }
                             Text(subtitulo).font(Tema.sans(12)).foregroundStyle(Tema.apagado).lineLimit(1)
                         }
@@ -662,5 +662,28 @@ struct PartidasPerfil: View {
         }
         .task(id: usuario) { await red.cargarPerfil(usuario); cargado = true }
         .sheet(item: $comentando) { ComentariosView(partida: $0.partida).presentationDetents([.medium, .large]) }
+    }
+}
+
+
+/// Abre el juego en directo de una partida para corregir golpes (también si ya está terminada).
+/// Al salir se vuelven a cargar el feed y el perfil para que la tarjeta salga actualizada.
+struct CargarJuego: View {
+    @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var red: RedStore
+    let id: String
+    @State private var partida: Partida?
+    var body: some View {
+        Group {
+            if let partida { JuegoView(partida: partida, social: social) }
+            else { ProgressView().tint(Tema.crema).frame(maxWidth: .infinity, maxHeight: .infinity).fondoWeb() }
+        }
+        .task { partida = try? await social.partida(id) }
+        .onDisappear {
+            Task {
+                await red.cargarFeed(.siguiendo); await red.cargarFeed(.paraTi)
+                if let me = social.miId { await red.cargarPerfil(me) }
+            }
+        }
     }
 }

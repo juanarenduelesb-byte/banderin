@@ -475,6 +475,11 @@ final class JuegoStore: ObservableObject {
                 _ = try await social.cuenta.api("rest/v1/social_golpes", metodo: "POST",
                                                 cuerpo: ["partida": partida.id, "jugador": i, "hoyo": h + 1, "golpes": v],
                                                 prefer: "resolution=merge-duplicates,return=minimal")
+                // Vuelta ya terminada y corregida después: el resultado se recalcula y se guarda.
+                if let x = self.e, x.terminada {
+                    _ = await self.guardar(extra: ["resultado": String(x.resultadoTexto().prefix(140))])
+                    self.aviso = "Vuelta corregida"
+                }
             } catch { self.aviso = "No se ha guardado un golpe. Revisa la conexión." }
             self.pendientes[k] = nil
         }

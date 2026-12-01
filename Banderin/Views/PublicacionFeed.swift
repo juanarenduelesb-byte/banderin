@@ -14,6 +14,7 @@ struct PublicacionFeed: View {
     @State private var confirmarBorrar = false
     @State private var ocupado = false
     @State private var editando = false
+    @State private var corrigiendo = false
     @State private var imagen: Image?
 
     var body: some View {
@@ -35,6 +36,7 @@ struct PublicacionFeed: View {
         .confirmationDialog("¿Eliminar esta vuelta?", isPresented: $confirmarBorrar, titleVisibility: .visible) {
             Button("Eliminar para siempre", role: .destructive) { Task { try? await red.borrar(item.partida) } }
         } message: { Text("Se borran la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.") }
+        .navigationDestination(isPresented: $corrigiendo) { CargarJuego(id: item.partida) }
         .sheet(isPresented: $editando) {
             EditarPie(texto: item.nota ?? "") { t in try await red.editarPie(item.partida, t) }
                 .presentationDetents([.medium])
@@ -52,8 +54,8 @@ struct PublicacionFeed: View {
                         .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                     VStack(alignment: .leading, spacing: 1) {
                         HStack(spacing: 4) {
-                            Text(autor?.nombre ?? "Jugador").font(Tema.sans(17, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
-                            if autor?.verificado == true { Verificado(tam: 14) }
+                            Text(autor?.usuario ?? autor?.nombre ?? "Jugador").font(Tema.sans(17, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
+                            if autor?.verificado == true { Verificado(tam: 16) }
                         }
                         Text(item.campo).font(Tema.sans(14, .semibold)).foregroundStyle(Tema.acento).lineLimit(1)
                         Text(Fecha.corta(item.fecha) + (RedFecha.hace(item.cuando).map { " · \($0)" } ?? ""))
@@ -164,7 +166,8 @@ struct PublicacionFeed: View {
                 Button { cambiar(true) } label: { Label("En el feed", systemImage: enFeed ? "checkmark" : "globe") }
                 Button { cambiar(false) } label: { Label("Solo mi perfil", systemImage: enFeed ? "lock" : "checkmark") }
             }
-            Button { editando = true } label: { Label(item.nota?.isEmpty == false ? "Editar el texto" : "Añadir un texto", systemImage: "pencil") }
+            Button { corrigiendo = true } label: { Label("Editar la vuelta", systemImage: "square.and.pencil") }
+            Button { editando = true } label: { Label(item.nota?.isEmpty == false ? "Editar el texto" : "Añadir un texto", systemImage: "text.bubble") }
             Button(role: .destructive) { confirmarBorrar = true } label: { Label("Eliminar vuelta", systemImage: "trash") }
         } label: {
             Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(Tema.tinta)

@@ -261,13 +261,49 @@ struct BotonFormulario: View {
 }
 
 
-/// Insignia de cuenta verificada, junto al nombre.
+/// Insignia de cuenta verificada: roseta verde con la bandera de Banderín. Va a la derecha del nombre de usuario.
 struct Verificado: View {
     var tam: CGFloat = 15
-    var color: Color = Color(hex: 0x3B8FE0)
+    /// Sobre fondos verdes oscuros, un borde blanco fino para que se distinga.
+    var sobreOscuro = false
     var body: some View {
-        Image(systemName: "checkmark.seal.fill").font(.system(size: tam, weight: .semibold))
-            .symbolRenderingMode(.palette).foregroundStyle(.white, color)
-            .accessibilityLabel("Cuenta verificada")
+        ZStack {
+            Roseta().fill(LinearGradient(colors: [Color(hex: 0x0B7236), Color(hex: 0x04522A)], startPoint: .topLeading, endPoint: .bottomTrailing))
+            if sobreOscuro { Roseta().stroke(Color.white.opacity(0.9), lineWidth: max(1, tam * 0.07)) }
+            BanderaVerificado().fill(.white).padding(tam * 0.26)
+        }
+        .frame(width: tam, height: tam)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Cuenta verificada")
+    }
+}
+
+/// Círculo ondulado de 10 picos (como un sello).
+struct Roseta: Shape {
+    func path(in r: CGRect) -> Path {
+        var p = Path()
+        let c = CGPoint(x: r.midX, y: r.midY), R = min(r.width, r.height) / 2, n = 10.0, pasos = 200
+        for k in 0...pasos {
+            let t = Double(k) / Double(pasos) * 2 * .pi
+            let radio = R * (0.9 + 0.1 * cos(n * t))
+            let pt = CGPoint(x: c.x + radio * cos(t - .pi / 2), y: c.y + radio * sin(t - .pi / 2))
+            if k == 0 { p.move(to: pt) } else { p.addLine(to: pt) }
+        }
+        p.closeSubpath()
+        return p
+    }
+}
+
+/// Mástil y banderín ondeando, en blanco.
+struct BanderaVerificado: Shape {
+    func path(in r: CGRect) -> Path {
+        let w = r.width, h = r.height, x0 = r.minX, y0 = r.minY
+        var p = Path()
+        p.addRoundedRect(in: CGRect(x: x0 + w * 0.2, y: y0, width: w * 0.12, height: h), cornerSize: CGSize(width: w * 0.06, height: w * 0.06))
+        p.move(to: CGPoint(x: x0 + w * 0.28, y: y0 + h * 0.02))
+        p.addCurve(to: CGPoint(x: x0 + w * 0.92, y: y0 + h * 0.2), control1: CGPoint(x: x0 + w * 0.5, y: y0 - h * 0.02), control2: CGPoint(x: x0 + w * 0.68, y: y0 + h * 0.2))
+        p.addCurve(to: CGPoint(x: x0 + w * 0.28, y: y0 + h * 0.48), control1: CGPoint(x: x0 + w * 0.78, y: y0 + h * 0.42), control2: CGPoint(x: x0 + w * 0.5, y: y0 + h * 0.38))
+        p.closeSubpath()
+        return p
     }
 }

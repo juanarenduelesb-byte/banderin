@@ -293,4 +293,15 @@ final class TourVideo: XCTestCase {
         app.coordinate(withNormalizedOffset: CGVector(dx: 355.0 / 402, dy: 629.0 / 874)).tap(); pausa(5)
         try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/c2.png"))
     }
+
+    func testVerificado() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(10); foto("v1")
+        let m = app.buttons["Opciones de la publicación"].firstMatch
+        if m.waitForExistence(timeout: 5) { m.tap(); pausa(1.5) }
+        foto("v2")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.05)).tap(); pausa(1)
+        pestana("Perfil"); pausa(3); foto("v3")
+    }
 }

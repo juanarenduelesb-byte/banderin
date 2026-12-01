@@ -264,8 +264,8 @@ struct PartidaView: View {
                 AvatarMini(jugador: autor, tam: 42)
                 VStack(alignment: .leading, spacing: 1) {
                     HStack(spacing: 4) {
-                        Text(autor?.nombre ?? "Jugador").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
-                        if autor?.verificado == true { Verificado(tam: 14) }
+                        Text(autor?.usuario ?? autor?.nombre ?? "Jugador").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
+                        if autor?.verificado == true { Verificado(tam: 16, sobreOscuro: true) }
                     }
                     Text([autor?.usuario.map { "@" + $0 }, partida.oculta == true ? "Solo para ti" : nil].compactMap { $0 }.joined(separator: " · "))
                         .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.7))
@@ -513,12 +513,15 @@ struct FilaJugador: View {
         HStack(spacing: 12) {
             AvatarMini(jugador: jugador, tam: 40)
             VStack(alignment: .leading, spacing: 2) {
-                HStack(spacing: 4) {
-                    Text([jugador?.nombre ?? "Golfista", sufijo].compactMap { $0 }.joined(separator: " ")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
-                    if jugador?.verificado == true { Verificado(tam: 13) }
+                Text([jugador?.nombre ?? "Golfista", sufijo].compactMap { $0 }.joined(separator: " ")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                HStack(spacing: 3) {
+                    if let u = jugador?.usuario {
+                        Text("@" + u).font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+                        if jugador?.verificado == true { Verificado(tam: 12) }
+                    }
+                    let resto = [jugador?.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, jugador?.provincia].compactMap { $0 }.joined(separator: " · ")
+                    Text((jugador?.usuario != nil && !resto.isEmpty ? "· " : "") + resto).font(Tema.sans(13)).foregroundStyle(Tema.apagado).lineLimit(1)
                 }
-                Text([jugador?.usuario.map { "@" + $0 }, jugador?.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, jugador?.provincia].compactMap { $0 }.joined(separator: " · "))
-                    .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
             }
             Spacer(minLength: 0)
         }
@@ -690,10 +693,14 @@ struct JugadorView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(spacing: 6) {
                         Text(j.nombre).font(Tema.serif(28)).foregroundStyle(Tema.superficie)
-                        if j.verificado == true { Verificado(tam: 18) }
                         if cifras?.privado == true { Image(systemName: "lock.fill").font(.system(size: 14)).foregroundStyle(Tema.oroClaro).accessibilityLabel("Cuenta privada") }
                     }
-                    if let u = j.usuario { Text("@" + u).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.oroClaro) }
+                    if let u = j.usuario {
+                        HStack(spacing: 5) {
+                            Text("@" + u).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.oroClaro)
+                            if j.verificado == true { Verificado(tam: 16, sobreOscuro: true) }
+                        }
+                    }
                     Text([j.hcp.map { "Hándicap \(PerfilStore.formatoHcp($0))" }, j.provincia].compactMap { $0 }.joined(separator: " · "))
                         .font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.8))
                     if let b = j.bio, !b.isEmpty { Text(b).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.9)).padding(.top, 2) }

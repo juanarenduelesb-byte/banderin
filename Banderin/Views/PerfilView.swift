@@ -84,7 +84,7 @@ struct PerfilView: View {
     private var barraSuperior: some View {
         HStack {
             Text(cuenta.usuario == nil ? "Perfil" : social.yo?.usuario ?? nombre).font(Tema.sans(22, .bold)).foregroundStyle(Tema.crema).lineLimit(1)
-            if social.yo?.verificado == true { Verificado(tam: 18) }
+            if social.yo?.verificado == true { Verificado(tam: 20, sobreOscuro: true) }
             Spacer()
             NavigationLink { AjustesView() } label: {
                 Image(systemName: "gearshape").font(.system(size: 20, weight: .semibold)).foregroundStyle(Tema.crema)
@@ -127,10 +127,7 @@ struct PerfilView: View {
                 }
             }
             VStack(alignment: .leading, spacing: 3) {
-                HStack(spacing: 6) {
-                    Text(cuenta.usuario == nil ? "Invitado" : nombre).font(Tema.serif(26)).foregroundStyle(Tema.superficie)
-                    if social.yo?.verificado == true { Verificado(tam: 17) }
-                }
+                Text(cuenta.usuario == nil ? "Invitado" : nombre).font(Tema.serif(26)).foregroundStyle(Tema.superficie)
                 let linea = [social.yo?.provincia ?? perfil.provincias.first, perfil.federacion.map { "Federado en \($0)" }].compactMap { $0 }
                 if !linea.isEmpty { Text(linea.joined(separator: " · ")).font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75)) }
                 HStack(spacing: 6) {
