@@ -250,13 +250,60 @@ struct PartidaView: View {
     @State private var confirmarBorrar = false
     @State private var ocupado = false
     @State private var denunciar = false
+    /// Si la partida ya se jugó, su tarjeta: entonces se enseña como publicación (tarjeta, me gusta y comentarios).
+    @State private var jugada: DatosTarjeta?
 
     private var soyAutor: Bool { partida.autor == social.miId }
+
+    /// Partida ya jugada: quién la jugó, la tarjeta de los 18 hoyos y, fuera, me gusta y comentarios.
+    @ViewBuilder private func publicacion(_ t: DatosTarjeta) -> some View {
+        let autor = social.jugadores[partida.autor]
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(spacing: 10) {
+                AvatarMini(jugador: autor, tam: 42)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(autor?.nombre ?? "Jugador").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
+                    Text([autor?.usuario.map { "@" + $0 }, partida.oculta == true ? "Solo para ti" : nil].compactMap { $0 }.joined(separator: " · "))
+                        .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.7))
+                }
+                Spacer()
+            }
+            VStack(alignment: .leading, spacing: 12) {
+                TarjetaJugada(datos: t, campo: partida.campo, fecha: partida.fecha)
+                LeyendaTarjeta()
+            }
+            .padding(16).tarjetaCrema(radio: 22)
+            if social.conectado && partida.oculta != true { BarraReacciones(partida: partida.id) }
+            if soyAutor {
+                Button {
+                    Task {
+                        let publicar = partida.oculta == true
+                        try? await social.cambiarVisibilidad(partida.id, publicar: publicar)
+                        partida.oculta = !publicar
+                        aviso = publicar ? "Publicada en el feed" : "Ahora solo la ves tú"
+                    }
+                } label: {
+                    Label(partida.oculta == true ? "Publicar en el feed" : "Quitar del feed (solo para mí)", systemImage: partida.oculta == true ? "paperplane.fill" : "eye.slash")
+                        .font(Tema.sans(15, .semibold)).foregroundStyle(partida.oculta == true ? Tema.tinta : Tema.crema)
+                        .frame(maxWidth: .infinity).padding(.vertical, 13)
+                        .background(partida.oculta == true ? Tema.arena : Color.white.opacity(0.1), in: Capsule())
+                }
+                .buttonStyle(.plain)
+            }
+            if dentro { SeccionJuego(partida: partida) }
+            if let aviso { Text(aviso).font(Tema.sans(14, .medium)).foregroundStyle(Tema.arena) }
+        }
+        .padding(16)
+        .task { await social.cargarJugadores([partida.autor]) }
+    }
     private var miEstado: String? { social.misSolicitudes[partida.id] }
     private var dentro: Bool { soyAutor || miEstado == "aceptada" }
 
     var body: some View {
         ScrollView {
+            if let t = jugada, case .bool(true)? = t.juego["terminada"] {
+                publicacion(t)
+            } else {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 0) {
                     ZStack(alignment: .topLeading) {
@@ -308,8 +355,13 @@ struct PartidaView: View {
                 if let aviso { Text(aviso).font(Tema.sans(14, .medium)).foregroundStyle(Tema.arena) }
             }
             .padding(16)
+            }
         }
         .fondoWeb()
+        .task(id: partida.id) {
+            if let d = try? await social.cuenta.api("rest/v1/rpc/social_tarjeta", metodo: "POST", cuerpo: ["pid": partida.id]),
+               let t = try? JSONDecoder().decode(DatosTarjeta.self, from: d) { jugada = t }
+        }
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if !soyAutor {

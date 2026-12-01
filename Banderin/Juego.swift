@@ -373,7 +373,7 @@ struct EstadoJuego {
     }
 }
 
-struct Golpe: Codable { var jugador: Int; var hoyo: Int; var golpes: Int }
+struct Golpe: Codable, Hashable { var jugador: Int; var hoyo: Int; var golpes: Int }
 
 /// Math.round de JavaScript (redondea .5 hacia arriba, también en negativos).
 func jsRound(_ x: Double) -> Int { Int((x + 0.5).rounded(.down)) }

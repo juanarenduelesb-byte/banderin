@@ -186,14 +186,14 @@ struct TarjetaFeed: View {
     @ViewBuilder private var cuerpo: some View {
         VStack(alignment: .leading, spacing: 8) {
             if item.jugada {
-                HStack(spacing: 6) {
+                if let d = item.marcador {
+                    TarjetaJugada(datos: d, campo: item.campo, fecha: item.fecha)
+                } else {
                     if let m = item.nombreModalidad { Antetitulo(texto: m) }
-                    Spacer()
-                    Label("\(item.campo) · \(Fecha.corta(item.fecha))", systemImage: "flag").font(Tema.sans(12)).foregroundStyle(Tema.apagado).lineLimit(1)
+                    Text(item.resultado ?? "Partida terminada").font(Tema.serif(24)).foregroundStyle(Tema.tinta)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Label("\(item.campo) · \(Fecha.corta(item.fecha))", systemImage: "flag").font(Tema.sans(14)).foregroundStyle(Tema.apagado)
                 }
-                Text(item.resultado ?? "Partida terminada").font(Tema.serif(24)).foregroundStyle(Tema.tinta)
-                    .fixedSize(horizontal: false, vertical: true)
-                if let m = item.marcador, !m.isEmpty { MarcadorFeed(marcas: m) }
             } else {
                 Text(item.torneo ?? item.campo).font(Tema.serif(24)).foregroundStyle(Tema.tinta).fixedSize(horizontal: false, vertical: true)
                 if item.torneo != nil { Label(item.campo, systemImage: "flag").font(Tema.sans(14)).foregroundStyle(Tema.apagado) }
@@ -213,7 +213,7 @@ struct TarjetaFeed: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 14).padding(.bottom, 4)
         .background(alignment: .topTrailing) {
-            if item.jugada { Banderin(color: Tema.arena.opacity(0.5)).scaleEffect(2.4).padding(26).accessibilityHidden(true) }
+            EmptyView()
         }
     }
 }
@@ -627,33 +627,5 @@ enum RedFecha {
         guard let d = fecha(s) else { return nil }
         if Date().timeIntervalSince(d) < 60 { return "ahora" }
         return relativa.localizedString(for: d, relativeTo: Date())
-    }
-}
-
-
-/// Marcador de una partida jugada en el feed: cada jugador con sus golpes (quién gana lo dice el resultado,
-/// porque depende de la modalidad: en Stableford gana quien más puntos hace, no quien menos golpes da).
-struct MarcadorFeed: View {
-    let marcas: [ItemFeed.Marca]
-    var body: some View {
-        let lista = marcas.filter { $0.h > 0 }
-        VStack(spacing: 0) {
-            ForEach(Array(lista.enumerated()), id: \.offset) { i, m in
-                HStack(spacing: 10) {
-                    Text(String(m.n.prefix(1)).uppercased()).font(Tema.sans(12, .bold)).foregroundStyle(Tema.crema)
-                        .frame(width: 24, height: 24).background(AvatarMini.color(m.n), in: Circle())
-                    Text(m.n).font(Tema.sans(15)).foregroundStyle(Tema.tinta).lineLimit(1)
-                    Spacer()
-                    Text(m.h >= 18 ? "18 hoyos" : "\(m.h) hoyos").font(Tema.sans(12)).foregroundStyle(Tema.apagado)
-                    Text("\(m.g)").font(.system(size: 20, design: .serif)).foregroundStyle(Tema.tinta).frame(minWidth: 34, alignment: .trailing)
-                }
-                .padding(.vertical, 7)
-                if i < lista.count - 1 { Rectangle().fill(Tema.linea).frame(height: 0.5) }
-            }
-        }
-        .padding(.horizontal, 12).padding(.vertical, 4)
-        .background(Tema.tinte.opacity(0.6), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-        .accessibilityElement(children: .combine)
-        .accessibilityLabel("Golpes: " + lista.map { "\($0.n), \($0.g)" }.joined(separator: "; "))
     }
 }

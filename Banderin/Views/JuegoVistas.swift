@@ -345,6 +345,9 @@ private struct TarjetaTabla: View {
 // MARK: - Final
 
 private struct FinalJuego: View {
+    @EnvironmentObject var nav: Navegacion
+    @EnvironmentObject var red: RedStore
+    @Environment(\.dismiss) private var cerrarJuego
     @EnvironmentObject var social: SocialStore
     @ObservedObject var store: JuegoStore
     @State private var imagen: Image?
@@ -423,18 +426,35 @@ private struct FinalJuego: View {
                     if e.terminada || store.partida.autor != social.miId || store.demo { Task { ocupado = true; await store.terminar(); ocupado = false } }
                     else { elegirPublicar = true }
                 }
-                .confirmationDialog("¿Qué hacemos con la partida?", isPresented: $elegirPublicar, titleVisibility: .visible) {
-                    Button("Publicar en el feed") { Task { ocupado = true; await store.terminar(publicar: true); ocupado = false } }
-                    Button("Solo para mí, en mi perfil") { Task { ocupado = true; await store.terminar(publicar: false); ocupado = false } }
-                    Button("Seguir jugando", role: .cancel) {}
-                } message: {
-                    Text("Si la publicas, tus seguidores verán la tarjeta con los resultados y podrán darle me gusta y comentar.")
+                .sheet(isPresented: $elegirPublicar) {
+                    ElegirPublicar { publicar in
+                        elegirPublicar = false
+                        Task {
+                            ocupado = true
+                            await store.terminar(publicar: publicar)
+                            ocupado = false
+                            salir(publicada: publicar)
+                        }
+                    }
+                    .presentationDetents([.height(400)])
+                    .presentationDragIndicator(.visible)
+                    .presentationBackground(Tema.crema)
                 }
                 Text("Al terminarla queda en «Partidas jugadas» de vuestros perfiles.").font(Tema.sans(13)).foregroundStyle(Tema.crema.opacity(0.7))
             }
             .task(id: "\(e.golpes)\(e.modalidad)") { generarImagen(e, c, x) }
             .onAppear { if let p = e.publico { enlace = URL(string: "https://banderin.es/social/#directo/\(p)") } }
         }
+    }
+
+    /// Al terminar no hay que volver atrás: si se publica, al Feed (sale arriba); si no, a tu Perfil.
+    private func salir(publicada: Bool) {
+        guard store.e?.terminada == true else { return }
+        UserDefaults.standard.set("Feed", forKey: "inicioVista")
+        nav.crear = false
+        cerrarJuego()
+        nav.pestana = publicada ? .inicio : .perfil
+        Task { await red.cargarFeed(.siguiendo) }
     }
 
     private func generarImagen(_ e: EstadoJuego, _ c: EstadoJuego.Marcador, _ x: EstadoJuego.Destacados) {
@@ -936,6 +956,45 @@ struct ProbarJuego: View {
                 }
             }
             .padding(18).frame(maxWidth: .infinity, alignment: .leading).tarjetaCrema()
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+
+/// Al terminar: publicar en el feed o guardarla solo para ti. Con el diseño de Banderín (crema y letra oscura).
+private struct ElegirPublicar: View {
+    let elegir: (Bool) -> Void
+    @Environment(\.dismiss) private var cerrar
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Antetitulo(texto: "Partida terminada")
+            Text("¿Qué hacemos con ella?").font(Tema.serif(28)).foregroundStyle(Tema.tinta)
+            opcion("paperplane.fill", "Publicar en el feed", "Tus seguidores verán la tarjeta con los 18 hoyos y el resultado, y podrán darle me gusta y comentar.", lleno: true) { elegir(true) }
+            opcion("lock.fill", "Solo para mí", "Se guarda en tu perfil, en «Partidas jugadas». La puedes publicar más tarde.", lleno: false) { elegir(false) }
+            Button("Seguir jugando") { cerrar() }
+                .font(Tema.sans(15, .semibold)).foregroundStyle(Tema.apagado)
+                .frame(maxWidth: .infinity).padding(.top, 2)
+        }
+        .padding(22)
+        .environment(\.colorScheme, .light)
+    }
+    private func opcion(_ icono: String, _ titulo: String, _ texto: String, lleno: Bool, _ accion: @escaping () -> Void) -> some View {
+        Button(action: accion) {
+            HStack(alignment: .top, spacing: 14) {
+                Image(systemName: icono).font(.system(size: 18, weight: .semibold))
+                    .foregroundStyle(lleno ? Tema.crema : Tema.acento)
+                    .frame(width: 40, height: 40).background(lleno ? Tema.crema.opacity(0.15) : Tema.tinte, in: Circle())
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(titulo).font(Tema.sans(17, .semibold)).foregroundStyle(lleno ? Tema.crema : Tema.tinta)
+                    Text(texto).font(Tema.sans(13)).foregroundStyle(lleno ? Tema.crema.opacity(0.85) : Tema.apagado)
+                        .fixedSize(horizontal: false, vertical: true).multilineTextAlignment(.leading)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(14)
+            .background(lleno ? Tema.acento : Color.white, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).strokeBorder(lleno ? .clear : Tema.linea))
         }
         .buttonStyle(.plain)
     }

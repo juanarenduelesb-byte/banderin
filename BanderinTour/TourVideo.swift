@@ -216,4 +216,30 @@ final class TourVideo: XCTestCase {
         foto("j5-jugando")
         print("MARCA fin")
     }
+
+    /// Publicación abierta desde el feed y ventana de terminar partida (con salida automática).
+    func testPublicacion() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(9)
+        toca(app.staticTexts["The Alto Club"].firstMatch, espera: 3); foto("p1-detalle")
+        app.swipeUp(); pausa(1); foto("p2-detalle-abajo")
+        toca(app.navigationBars.buttons.element(boundBy: 0), espera: 1.5)
+        pestana("Crear")
+        toca(app.buttons["Jugar ahora"], espera: 1)
+        let campo = app.textFields["Busca tu campo: nombre, pueblo o provincia"]
+        if campo.waitForExistence(timeout: 4) { campo.tap(); campo.typeText("Puerta de Hierro"); pausa(2) }
+        toca(app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'Campo de Abajo'")).firstMatch, espera: 1.5)
+        toca(app.buttons["Empezar a jugar"], espera: 5)
+        let empezar = app.buttons["Empezar a jugar"]
+        for _ in 0..<6 where !empezar.isHittable { app.swipeUp(); pausa(0.4) }
+        toca(empezar, espera: 3)
+        let mas = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Un golpe más'")).firstMatch
+        for _ in 0..<4 { if mas.exists { mas.tap(); pausa(0.3) } }
+        toca(app.buttons["Final"], espera: 2)
+        let terminar = app.buttons["Terminar partida"]
+        for _ in 0..<8 where !terminar.isHittable { app.swipeUp(); pausa(0.4) }
+        toca(terminar, espera: 2); foto("p3-ventana")
+        toca(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Solo para mí'")).firstMatch, espera: 4); foto("p4-despues")
+    }
 }
