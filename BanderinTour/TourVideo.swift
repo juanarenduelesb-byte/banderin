@@ -304,4 +304,19 @@ final class TourVideo: XCTestCase {
         app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.05)).tap(); pausa(1)
         pestana("Perfil"); pausa(3); foto("v3")
     }
+
+    func testEditarVuelta() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(9)
+        pestana("Perfil"); pausa(3); foto("x0")
+        let m = app.buttons["Opciones de la publicación"].firstMatch
+        if m.waitForExistence(timeout: 5) { m.tap(); pausa(1.2) }
+        toca(app.buttons["Editar la vuelta"].firstMatch, espera: 4); foto("x1")
+        let mas = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Un golpe más'")).firstMatch
+        if mas.exists { mas.tap(); pausa(1) }
+        foto("x2")
+        toca(app.buttons["Volver"].firstMatch, espera: 1.5); foto("x3")
+        toca(app.buttons["Salir sin guardar"].firstMatch, espera: 2); foto("x4")
+    }
 }

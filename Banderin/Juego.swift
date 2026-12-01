@@ -386,6 +386,10 @@ final class JuegoStore: ObservableObject {
     @Published var cargando = true
     @Published var aviso: String?
     @Published var error: String?
+    /// Corregir una vuelta ya jugada: los cambios no se envían hasta pulsar «Guardar».
+    var edicion = false
+    @Published private(set) var cambiosSinGuardar = false
+    private var originales: [[Int?]] = []
 
     let partida: Partida
     /// Partida de ejemplo para probar sin cuenta: no se guarda nada en Banderín (como #juego/demo en la web).
@@ -417,6 +421,7 @@ final class JuegoStore: ObservableObject {
             if let j {
                 let gd = try await social.cuenta.api("rest/v1/social_golpes?select=jugador,hoyo,golpes&partida=eq.\(partida.id)")
                 e = EstadoJuego(fila: j, golpes: (try? JSONDecoder().decode([Golpe].self, from: gd)) ?? [])
+                originales = e?.golpes ?? []; cambiosSinGuardar = false
             } else {
                 e = EstadoJuego(nuevoCon: await miembros())
             }
@@ -440,7 +445,7 @@ final class JuegoStore: ObservableObject {
     func seguir() async {
         while !Task.isCancelled {
             try? await Task.sleep(for: .seconds(5))
-            guard !Task.isCancelled, !demo, let actual = e, !actual.nuevo else { continue }
+            guard !Task.isCancelled, !demo, !edicion, let actual = e, !actual.nuevo else { continue }
             if let gd = try? await social.cuenta.api("rest/v1/social_golpes?select=jugador,hoyo,golpes&partida=eq.\(partida.id)"),
                let filas = try? JSONDecoder().decode([Golpe].self, from: gd), var nuevo = e {
                 var cambio = false
@@ -466,6 +471,7 @@ final class JuegoStore: ObservableObject {
         let v = min(15, max(1, v))
         e!.golpes[i][h] = v
         if demo { return }
+        if edicion { cambiosSinGuardar = e!.golpes != originales; return }
         let k = "\(i)-\(h)"
         pendientes[k]?.cancel()
         pendientes[k] = Task { [partida, social] in
@@ -475,11 +481,8 @@ final class JuegoStore: ObservableObject {
                 _ = try await social.cuenta.api("rest/v1/social_golpes", metodo: "POST",
                                                 cuerpo: ["partida": partida.id, "jugador": i, "hoyo": h + 1, "golpes": v],
                                                 prefer: "resolution=merge-duplicates,return=minimal")
-                // Vuelta ya terminada y corregida después: el resultado se recalcula y se guarda.
-                if let x = self.e, x.terminada {
-                    _ = await self.guardar(extra: ["resultado": String(x.resultadoTexto().prefix(140))])
-                    self.aviso = "Vuelta corregida"
-                }
+                // Vuelta terminada que se reabre desde el juego: el resultado se mantiene al día.
+                if let x = self.e, x.terminada { _ = await self.guardar(extra: ["resultado": String(x.resultadoTexto().prefix(140))]) }
             } catch { self.aviso = "No se ha guardado un golpe. Revisa la conexión." }
             self.pendientes[k] = nil
         }
@@ -509,6 +512,24 @@ final class JuegoStore: ObservableObject {
                 aviso = x.terminada ? "Guardada en vuestros perfiles" : "Partida reabierta"
             }
         } else { e?.terminada.toggle() }
+    }
+
+    /// Guarda de una vez los golpes corregidos y el resultado recalculado.
+    func guardarEdicion() async -> Bool {
+        guard let x = e else { return false }
+        var filas: [[String: Any]] = []
+        for i in x.golpes.indices { for h in 0..<18 {
+            let antes = i < originales.count ? originales[i][h] : nil
+            if let v = x.golpes[i][h], v != antes { filas.append(["partida": partida.id, "jugador": i, "hoyo": h + 1, "golpes": v]) }
+        } }
+        do {
+            if !filas.isEmpty {
+                _ = try await social.cuenta.api("rest/v1/social_golpes", metodo: "POST", cuerpo: filas, prefer: "resolution=merge-duplicates,return=minimal")
+            }
+            if x.terminada { guard await guardar(extra: ["resultado": String(x.resultadoTexto().prefix(140))]) else { return false } }
+            originales = x.golpes; cambiosSinGuardar = false
+            return true
+        } catch { aviso = "No se ha podido guardar. Revisa la conexión."; return false }
     }
 
     /// Enlace para seguir la partida sin cuenta (banderin.es/social/#directo/<código>).

@@ -12,8 +12,14 @@ struct JuegoView: View {
     @State private var pestana: Pestana = .juego
     @State private var hoyo = 0
 
-    init(partida: Partida, social: SocialStore, demo: Bool = false) {
-        _store = StateObject(wrappedValue: JuegoStore(partida: partida, social: social, demo: demo))
+    @Environment(\.dismiss) private var cerrar
+    @State private var guardando = false
+    @State private var descartar = false
+
+    init(partida: Partida, social: SocialStore, demo: Bool = false, edicion: Bool = false) {
+        let s = JuegoStore(partida: partida, social: social, demo: demo)
+        s.edicion = edicion
+        _store = StateObject(wrappedValue: s)
     }
 
     var body: some View {
@@ -62,6 +68,28 @@ struct JuegoView: View {
         }
         .task { await store.seguir() }
         .toolbar(.hidden, for: .tabBar)
+        .navigationBarBackButtonHidden(store.edicion)
+        .toolbar {
+            if store.edicion {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button { if store.cambiosSinGuardar { descartar = true } else { cerrar() } } label: { Image(systemName: "chevron.left").fontWeight(.semibold) }
+                        .tint(Tema.crema).accessibilityLabel("Volver")
+                }
+                ToolbarItem(placement: .principal) { Text("Editar vuelta").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema) }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        guardando = true
+                        Task { if await store.guardarEdicion() { cerrar() }; guardando = false }
+                    } label: { if guardando { ProgressView() } else { Text("Guardar").fontWeight(.semibold) } }
+                    .tint(Tema.arena).disabled(!store.cambiosSinGuardar || guardando)
+                }
+            }
+        }
+        .confirmationDialog("Tienes cambios sin guardar", isPresented: $descartar, titleVisibility: .visible) {
+            Button("Guardar y salir") { Task { if await store.guardarEdicion() { cerrar() } } }
+            Button("Salir sin guardar", role: .destructive) { cerrar() }
+            Button("Seguir editando", role: .cancel) {}
+        }
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
         .onDisappear { UIApplication.shared.isIdleTimerDisabled = false }
     }

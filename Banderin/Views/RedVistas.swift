@@ -675,7 +675,7 @@ struct CargarJuego: View {
     @State private var partida: Partida?
     var body: some View {
         Group {
-            if let partida { JuegoView(partida: partida, social: social) }
+            if let partida { JuegoView(partida: partida, social: social, edicion: true) }
             else { ProgressView().tint(Tema.crema).frame(maxWidth: .infinity, maxHeight: .infinity).fondoWeb() }
         }
         .task { partida = try? await social.partida(id) }
