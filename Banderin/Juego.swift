@@ -527,6 +527,8 @@ struct TarjetaCampo: Identifiable, Hashable {
 final class TarjetasStore: ObservableObject {
     static let compartido = TarjetasStore()
     @Published private(set) var campos: [TarjetaCampo] = []
+    /// Tarjeta elegida antes de empezar (en «Jugar ahora»), por id de partida: el juego la carga sola.
+    var elegida: [String: TarjetaCampo] = [:]
     private var cargada = false
 
     /// Mismo normalizador que nrm() en la web: sin tildes ni palabras de relleno.

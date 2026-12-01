@@ -189,4 +189,20 @@ final class TourVideo: XCTestCase {
         pestana("Perfil")
         toca(app.buttons["Editar perfil"], espera: 2); foto("3-perfil")
     }
+
+    /// Jugar ahora de principio a fin: buscar campo, elegir recorrido y empezar.
+    func testJugarAhora() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(8)
+        pestana("Crear")
+        toca(app.buttons["Jugar ahora"], espera: 1)
+        let campo = app.textFields["Busca tu campo: nombre, pueblo o provincia"]
+        if campo.waitForExistence(timeout: 4) { campo.tap(); campo.typeText("Puerta de Hierro"); pausa(2) }
+        foto("j1-buscar")
+        let r = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'Hierro'")).firstMatch
+        toca(r, espera: 1.5); foto("j2-elegido")
+        toca(app.buttons["Empezar a jugar"], espera: 5); foto("j3-juego")
+        print("MARCA fin")
+    }
 }

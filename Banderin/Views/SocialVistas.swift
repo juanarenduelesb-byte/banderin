@@ -912,6 +912,8 @@ struct CrearPartidaView: View {
     enum ModoCrear: Hashable { case buscar, jugar }
     @State private var modo: ModoCrear = .buscar
     @State private var jugando: Partida?
+    @State private var tarjeta: TarjetaCampo?
+    @ObservedObject private var tarjetasCampo = TarjetasStore.compartido
 
     private var clubes: [String] { Array(Set(datos.torneos.compactMap(\.club) + perfil.clubs + perfil.clubsSocio)).sorted() }
     private var sugerencias: [String] {
@@ -1024,12 +1026,40 @@ struct CrearPartidaView: View {
         
             } else {
                 Section {
-                    TextField("Campo o club", text: $n.campo)
-                    ForEach(sugerencias, id: \.self) { c in
-                        Button { n.campo = c; n.provincia = datos.torneos.first { $0.club == c }?.prov } label: { Label(c, systemImage: "flag") }
+                    if let t = tarjeta {
+                        HStack(spacing: 10) {
+                            Image(systemName: "flag.fill").foregroundStyle(Tema.acento)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(t.titulo).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                                Text(t.resumen).font(Tema.sans(12)).foregroundStyle(Tema.apagado)
+                            }
+                            Spacer()
+                            Button("Cambiar") { tarjeta = nil; n.campo = "" }.font(Tema.sans(14, .semibold))
+                        }
+                    } else {
+                        TextField("Busca tu campo: nombre, pueblo o provincia", text: $n.campo).autocorrectionDisabled()
+                        let q = n.campo.trimmingCharacters(in: .whitespaces)
+                        if q.count >= 2 {
+                            let r = tarjetasCampo.buscar(q, limite: 8)
+                            ForEach(r) { x in
+                                Button { tarjeta = x; n.campo = x.club ?? x.n; n.provincia = x.prov } label: {
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(x.titulo).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta)
+                                        Text(x.resumen).font(Tema.sans(12)).foregroundStyle(Tema.apagado)
+                                    }
+                                }
+                            }
+                            if r.isEmpty {
+                                Text(tarjetasCampo.campos.isEmpty ? "Cargando campos…" : "No tenemos la tarjeta de ese campo. Puedes jugar igual y poner el par de cada hoyo.")
+                                    .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
+                            }
+                        }
                     }
-                } header: { CabeceraForm("¿Dónde juegas?") }
+                } header: { CabeceraForm("¿Dónde juegas?") } footer: {
+                    PieForm(tarjeta == nil ? "Elige el campo y el recorrido: se carga su tarjeta con el par y el hándicap de cada hoyo." : "Con su tarjeta: par y hándicap de cada hoyo.")
+                }
                 .filaCrema()
+                .task { await tarjetasCampo.cargar(cuenta: social.cuenta) }
                 if let error { Section { Text(error).foregroundStyle(Tema.critico) }.filaCrema() }
                 Section {
                     BotonFormulario(titulo: "Empezar a jugar", ocupado: ocupado, activo: n.campo.trimmingCharacters(in: .whitespaces).count >= 2) { jugarAhora() }
@@ -1051,7 +1081,11 @@ struct CrearPartidaView: View {
         ocupado = true; error = nil
         Task {
             defer { ocupado = false }
-            do { jugando = try await social.jugarAhora(campo: n.campo, provincia: n.provincia) }
+            do {
+                let p = try await social.jugarAhora(campo: n.campo, provincia: n.provincia)
+                if let t = tarjeta { TarjetasStore.compartido.elegida[p.id] = t }
+                jugando = p
+            }
             catch { self.error = SocialStore.mensaje(error) }
         }
     }

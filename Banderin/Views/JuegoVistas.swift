@@ -515,7 +515,9 @@ private struct AjustesJuego: View {
     }
 
     private func autoTarjeta() {
-        guard let e = store.e, e.nuevo, e.campo == nil, !tarjetas.campos.isEmpty else { return }
+        guard let e = store.e, e.nuevo, e.campo == nil else { return }
+        if let t = tarjetas.elegida[store.partida.id] { store.e?.aplicar(t); store.aviso = "Tarjeta cargada: \(t.titulo)"; return }
+        guard !tarjetas.campos.isEmpty else { return }
         let c = tarjetas.automatica(para: store.partida.campo)
         if c.count == 1 { store.e?.aplicar(c[0]) } else if c.count > 1 { opciones = c }
     }
