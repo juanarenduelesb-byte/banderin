@@ -274,4 +274,15 @@ final class TourVideo: XCTestCase {
         app.swipeUp(); pausa(1.5)
         try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/o1.png"))
     }
+
+    func testMenuPublicacion() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        app.launch(); pausa(10)
+        let m = app.buttons["Opciones de la publicación"].firstMatch
+        if m.waitForExistence(timeout: 6) { m.tap(); pausa(1.5) }
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/m1.png"))
+        let ed = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Añadir un texto' OR label BEGINSWITH 'Editar el texto'")).firstMatch
+        if ed.waitForExistence(timeout: 3) { ed.tap(); pausa(2) }
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/m2.png"))
+    }
 }

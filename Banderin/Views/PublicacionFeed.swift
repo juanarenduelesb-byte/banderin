@@ -13,6 +13,7 @@ struct PublicacionFeed: View {
     @State private var latido = false
     @State private var confirmarBorrar = false
     @State private var ocupado = false
+    @State private var editando = false
 
     var body: some View {
         let autor = social.jugadores[item.autor]
@@ -20,16 +21,23 @@ struct PublicacionFeed: View {
         let i = e.jugadores.firstIndex { $0.u == item.autor } ?? 0
         VStack(alignment: .leading, spacing: 0) {
             cabecera(autor)
+            if let pie = item.nota, !pie.isEmpty {
+                Text(pie).font(Tema.sans(15)).foregroundStyle(Tema.tinta).fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 16).padding(.bottom, 10)
+            }
             NavigationLink { CargarPartida(id: item.partida) } label: { lamina(e, i) }
                 .buttonStyle(.plain)
                 .padding(.horizontal, 12)
             reacciones
-            if gestion && item.autor == social.miId { opciones }
         }
         .tarjetaCrema(radio: 24)
         .confirmationDialog("¿Eliminar esta vuelta?", isPresented: $confirmarBorrar, titleVisibility: .visible) {
             Button("Eliminar para siempre", role: .destructive) { Task { try? await red.borrar(item.partida) } }
         } message: { Text("Se borran la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.") }
+        .sheet(isPresented: $editando) {
+            EditarPie(texto: item.nota ?? "") { t in try await red.editarPie(item.partida, t) }
+                .presentationDetents([.medium])
+        }
         .sensoryFeedback(.impact(weight: .light), trigger: latido)
     }
 
@@ -58,6 +66,7 @@ struct PublicacionFeed: View {
             if item.autor != social.miId && red.estado(de: item.autor) == nil {
                 BotonSeguir(id: item.autor, compacto: true).frame(width: 92)
             }
+            if item.autor == social.miId { menu }
         }
         .padding(14)
     }
@@ -135,36 +144,22 @@ struct PublicacionFeed: View {
         .background(Color.black.opacity(0.12))
     }
 
-    // MARK: Opciones de tu partida (en tu perfil)
-
-    private var opciones: some View {
+    /// Tres puntos (solo en tus publicaciones): en el feed o solo en tu perfil, editar el pie y eliminar.
+    private var menu: some View {
         let enFeed = item.oculta != true
-        return HStack(spacing: 6) {
-            opcion("En el feed", "globe", activa: enFeed) { cambiar(true) }
-            opcion("Solo mi perfil", "lock", activa: !enFeed) { cambiar(false) }
-            Spacer(minLength: 4)
-            Button { confirmarBorrar = true } label: {
-                Label("Eliminar", systemImage: "trash").font(Tema.sans(13, .semibold)).foregroundStyle(Tema.critico)
-                    .padding(.horizontal, 10).padding(.vertical, 8)
+        return Menu {
+            Section("Quién la ve") {
+                Button { cambiar(true) } label: { Label("En el feed", systemImage: enFeed ? "checkmark" : "globe") }
+                Button { cambiar(false) } label: { Label("Solo mi perfil", systemImage: enFeed ? "lock" : "checkmark") }
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel("Eliminar vuelta")
+            Button { editando = true } label: { Label(item.nota?.isEmpty == false ? "Editar el texto" : "Añadir un texto", systemImage: "pencil") }
+            Button(role: .destructive) { confirmarBorrar = true } label: { Label("Eliminar vuelta", systemImage: "trash") }
+        } label: {
+            Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(Tema.tinta)
+                .frame(width: 36, height: 36).contentShape(Rectangle())
         }
-        .padding(.horizontal, 12).padding(.bottom, 12)
-        .overlay(alignment: .top) { Rectangle().fill(Tema.linea).frame(height: 0.5).padding(.horizontal, 12).offset(y: -6) }
         .disabled(ocupado)
-    }
-
-    private func opcion(_ t: String, _ icono: String, activa: Bool, _ accion: @escaping () -> Void) -> some View {
-        Button(action: accion) {
-            Label(t, systemImage: activa ? icono + ".fill" : icono).font(Tema.sans(13, .semibold))
-                .foregroundStyle(activa ? Tema.crema : Tema.tinta)
-                .padding(.horizontal, 10).padding(.vertical, 8)
-                .background(activa ? Tema.acento : Tema.tinte, in: Capsule())
-                .lineLimit(1).fixedSize()
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(activa ? .isSelected : [])
+        .accessibilityLabel("Opciones de la publicación")
     }
 
     private func cambiar(_ publicar: Bool) {
@@ -222,6 +217,55 @@ struct SimboloGolpe: View {
                 .padding(3)
         } else {
             Text("·").foregroundStyle(Tema.crema.opacity(0.4)).frame(width: 26, height: 32)
+        }
+    }
+}
+
+
+/// Escribir o cambiar el texto que acompaña a la tarjeta.
+struct EditarPie: View {
+    @Environment(\.dismiss) private var cerrar
+    @State var texto: String
+    let guardar: (String) async throws -> Void
+    @State private var ocupado = false
+    @State private var error: String?
+    @FocusState private var foco: Bool
+
+    var body: some View {
+        NavigationStack {
+            VStack(alignment: .leading, spacing: 10) {
+                TextField("Cuenta algo de la vuelta…", text: $texto, axis: .vertical)
+                    .lineLimit(3...8).font(Tema.sans(17)).foregroundStyle(Tema.tinta).focused($foco)
+                    .padding(14).background(Color.white, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(Tema.linea))
+                    .onChange(of: texto) { _, v in if v.count > 280 { texto = String(v.prefix(280)) } }
+                HStack {
+                    if let error { Text(error).font(Tema.sans(13)).foregroundStyle(Tema.critico) }
+                    Spacer()
+                    Text("\(texto.count)/280").font(Tema.sans(12)).foregroundStyle(Tema.apagado)
+                }
+                Spacer()
+            }
+            .padding(18)
+            .background(Tema.crema)
+            .environment(\.colorScheme, .light)
+            .toolbarColorScheme(.light, for: .navigationBar)
+            .navigationTitle("Texto")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { cerrar() }.tint(Tema.tinta) }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Guardar") {
+                        ocupado = true
+                        Task {
+                            do { try await guardar(texto); cerrar() } catch { self.error = SocialStore.mensaje(error) }
+                            ocupado = false
+                        }
+                    }
+                    .fontWeight(.semibold).tint(Tema.acento).disabled(ocupado)
+                }
+            }
+            .onAppear { foco = true }
         }
     }
 }

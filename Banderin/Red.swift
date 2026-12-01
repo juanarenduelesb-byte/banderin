@@ -245,6 +245,15 @@ final class RedStore: ObservableObject {
         if !publicar { for m in Modo.allCases { feed[m]?.removeAll { $0.partida == partida } } }
     }
 
+    /// Pie de la publicación (texto encima de la tarjeta). Solo lo puede cambiar quien la publicó.
+    func editarPie(_ partida: String, _ texto: String) async throws {
+        let t = String(texto.trimmingCharacters(in: .whitespacesAndNewlines).prefix(280))
+        _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(partida)", metodo: "PATCH", cuerpo: ["nota": t.isEmpty ? NSNull() as Any : t as Any], prefer: "return=minimal")
+        let v: String? = t.isEmpty ? nil : t
+        for m in Modo.allCases { if let i = feed[m]?.firstIndex(where: { $0.partida == partida }) { feed[m]?[i].nota = v } }
+        for k in perfil.keys { if let i = perfil[k]?.firstIndex(where: { $0.partida == partida }) { perfil[k]?[i].nota = v } }
+    }
+
     /// Borra la partida para siempre (con su tarjeta, golpes, me gusta y comentarios).
     func borrar(_ partida: String) async throws {
         _ = try await cuenta.api("rest/v1/social_partidas?id=eq.\(partida)", metodo: "DELETE")
