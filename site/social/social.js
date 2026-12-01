@@ -751,7 +751,7 @@ document.addEventListener('click', e => {
     <p class="sub" style="margin-bottom:6px">Quién la ve</p>
     <button class="btn ${oc ? 'soft' : 'primary'} block" data-o="feed">${oc ? '' : '✓ '}En el feed</button>
     <button class="btn ${oc ? 'primary' : 'soft'} block" data-o="yo" style="margin-top:8px">${oc ? '✓ ' : ''}Solo mi perfil</button>
-    <a class="btn ghost block" href="#juego/${esc(id)}" style="margin-top:14px" data-close>Editar la vuelta</a>
+    <a class="btn ghost block" href="#juego/${esc(id)}/editar" style="margin-top:14px" data-close>Editar la vuelta</a>
     <button class="btn ghost block" data-o="pie" style="margin-top:8px">${pie ? 'Editar el texto' : 'Añadir un texto'}</button>
     <button class="btn ghost block" data-o="del" style="margin-top:8px;color:var(--crit)">Eliminar vuelta</button>`, s => {
     s.querySelectorAll('[data-o]').forEach(x => x.onclick = async () => {

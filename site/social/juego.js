@@ -264,11 +264,35 @@ async function autoT() { // partida nueva: se carga la tarjeta si el nombre del 
   if (V.tab === 'ajustes') paint(true);
 }
 
+// Barra fija de «Editar vuelta»: Guardar (y salir) o volver avisando si hay cambios.
+function barraEdicion() {
+  let b = document.getElementById('bjEd');
+  if (!b) { b = document.createElement('div'); b.id = 'bjEd'; b.className = 'bjed glass'; document.body.appendChild(b);
+    window.addEventListener('hashchange', () => { if (!/#juego\/.+\/editar/.test(location.hash)) b.remove(); }, { once: true }); }
+  const n = V.cambios.size;
+  b.innerHTML = `<button type="button" class="btn ghost sm" id="bjEdX">Volver</button><b>Editar vuelta${n ? ' · ' + n + (n === 1 ? ' cambio' : ' cambios') : ''}</b><button type="button" class="btn primary sm" id="bjEdG" ${n ? '' : 'disabled'}>Guardar</button>`;
+  b.querySelector('#bjEdX').onclick = () => {
+    if (!V.cambios.size) { location.hash = '#partida/' + V.id; return; }
+    if (confirm('Tienes cambios sin guardar. ¿Salir sin guardar?')) { V.cambios.clear(); location.hash = '#partida/' + V.id; }
+  };
+  b.querySelector('#bjEdG').onclick = async () => {
+    const g = b.querySelector('#bjEdG'); g.disabled = true;
+    try {
+      const filas = [...V.cambios.values()];
+      if (filas.length) { const r = await C.SB.from('social_golpes').upsert(filas); if (r.error) throw r.error; }
+      if (G.terminada && !(await saveJuego({ resultado: resultadoTxt().slice(0, 140) }))) throw new Error('resultado');
+      V.cambios.clear(); C.toast('Vuelta guardada'); location.hash = '#partida/' + V.id;
+    } catch (e) { g.disabled = false; C.toast('No se ha podido guardar. Revisa la conexión.'); }
+  };
+}
+
 function firstOpen() { for (let h = 0; h < 18; h++) if (!done(h)) return h; return 17; }
 
 async function vista(el, id, ctx) {
   C = ctx || C; css(); clearInterval(V && V.timer);
-  V = { el, id, mode: id === 'demo' ? 'demo' : 'db', tab: 'juego', cur: 0, pend: new Map(), timer: 0, p: null };
+  // «#juego/<id>/editar»: corregir una vuelta ya jugada; nada se guarda hasta pulsar «Guardar».
+  const edicion = /\/editar$/.test(id); id = id.replace(/\/editar$/, '');
+  V = { el, id, mode: id === 'demo' ? 'demo' : 'db', tab: 'juego', cur: 0, pend: new Map(), timer: 0, p: null, edicion, cambios: new Map() };
   el.innerHTML = '<div class="bj">' + (C.backBtn ? C.backBtn() : '') + '<div class="list" aria-busy="true"><div class="skel"></div><div class="skel"></div></div></div>';
   if (V.mode === 'demo') { let s = null; try { s = JSON.parse(localStorage.getItem(lkey('demo'))); } catch (e) { } G = s && s.p ? s : demoGame(); V.cur = firstOpen(); return paint(); }
   try { V.p = await C.partida(id); } catch (e) { el.innerHTML = '<div class="empty"><b>No se ha podido cargar.</b></div>'; return; }
@@ -283,6 +307,7 @@ async function vista(el, id, ctx) {
   else G = j ? fromRow(j, golpes) : null;
   if (!G) { G = { f: '', juegan: 'Las cañas', par: PAR72.slice(), si: SI72.slice(), p: miembros(V.p), sc: [], terminada: false, nuevo: true }; G.sc = G.p.map(() => Array(18).fill(null)); G.f = (F.find(x => x.np.includes(G.p.length)) || F.find(x => x.id === 'stableford')).id; V.tab = 'ajustes'; }
   V.cur = firstOpen(); paint(); autoT();
+  if (V.edicion) { barraEdicion(); return; }
   if (V.mode === 'db') V.timer = setInterval(() => { if (!document.hidden) pull(); }, 5000);
 }
 function miembros(p) {
@@ -305,11 +330,12 @@ async function pull() {
 function setGolpe(i, h, v) {
   G.sc[i][h] = v; saveLocal();
   if (V.mode !== 'db') return;
-  const k = i + '-' + h; clearTimeout(V.pend.get(k));
+  const k = i + '-' + h;
+  if (V.edicion) { V.cambios.set(k, { partida: V.id, jugador: i, hoyo: h + 1, golpes: v }); barraEdicion(); return; }
+  clearTimeout(V.pend.get(k));
   V.pend.set(k, setTimeout(async () => {
     try { const r = await C.SB.from('social_golpes').upsert({ partida: V.id, jugador: i, hoyo: h + 1, golpes: v }); if (r.error) throw r.error;
-      // Vuelta ya terminada y corregida después: el resultado se recalcula y se guarda.
-      if (G.terminada) { await saveJuego({ resultado: resultadoTxt().slice(0, 140) }); C.toast('Vuelta corregida'); } }
+      if (G.terminada) await saveJuego({ resultado: resultadoTxt().slice(0, 140) }); }
     catch (e) { C.toast('No se ha guardado un golpe. Revisa la conexión.'); }
     V.pend.delete(k);
   }, 450));
