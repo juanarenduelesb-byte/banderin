@@ -239,6 +239,7 @@ struct FilaPartida: View {
 
 struct PartidaView: View {
     @EnvironmentObject var social: SocialStore
+    @EnvironmentObject var red: RedStore
     @EnvironmentObject var datos: DataStore
     @Environment(\.dismiss) private var cerrar
     @Environment(\.openURL) private var abrir
@@ -291,6 +292,14 @@ struct PartidaView: View {
                 .buttonStyle(.plain)
             }
             if dentro { SeccionJuego(partida: partida) }
+            if soyAutor {
+                Button(role: .destructive) { confirmarBorrar = true } label: {
+                    Label("Eliminar partida", systemImage: "trash").font(Tema.sans(15, .semibold)).foregroundStyle(Color(hex: 0xF2A49F))
+                        .frame(maxWidth: .infinity).padding(.vertical, 13)
+                        .overlay(Capsule().strokeBorder(Color(hex: 0xF2A49F).opacity(0.5)))
+                }
+                .buttonStyle(.plain)
+            }
             if let aviso { Text(aviso).font(Tema.sans(14, .medium)).foregroundStyle(Tema.arena) }
         }
         .padding(16)
@@ -389,9 +398,9 @@ struct PartidaView: View {
                 Button(m.1) { Task { try? await social.denunciar(jugador: partida.autor, partida: partida.id, motivo: m.0, texto: nil); aviso = "Gracias. Lo revisaremos en menos de 24 horas." } }
             }
         }
-        .confirmationDialog("Se borra la partida con sus solicitudes y su chat.", isPresented: $confirmarBorrar, titleVisibility: .visible) {
-            Button("Borrar partida", role: .destructive) {
-                Task { do { try await social.borrar(partida); cerrar() } catch { aviso = SocialStore.mensaje(error) } }
+        .confirmationDialog(jugada == nil ? "Se borra la partida con sus solicitudes y su chat." : "Se borra para siempre: la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.", isPresented: $confirmarBorrar, titleVisibility: .visible) {
+            Button(jugada == nil ? "Borrar partida" : "Eliminar para siempre", role: .destructive) {
+                Task { do { try await social.borrar(partida); red.quitar(partida.id); cerrar() } catch { aviso = SocialStore.mensaje(error) } }
             }
         }
     }
@@ -715,20 +724,11 @@ struct JugadorView: View {
                     }
                     .frame(maxWidth: .infinity).padding(.vertical, 30)
                 } else {
-                    if !proximas.isEmpty {
-                        Antetitulo(texto: "Próximas partidas")
-                        ListaPartidas(partidas: proximas).padding(.horizontal, -16)
-                    }
-                    if !pasadas.isEmpty {
-                        Antetitulo(texto: "Partidas jugadas")
-                        ListaPartidas(partidas: pasadas).padding(.horizontal, -16)
-                    }
+                    PartidasPerfil(usuario: j.user_id, vacio: AnyView(
+                        Text("Todavía no ha publicado partidas.").font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75))
+                            .frame(maxWidth: .infinity).padding(.vertical, 20)))
                     Antetitulo(texto: "Estadísticas").padding(.top, 6)
                     EstadisticasView(usuario: j.user_id)
-                    if cargado && partidas.isEmpty {
-                        Text("Todavía no ha publicado partidas.").font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75))
-                            .frame(maxWidth: .infinity).padding(.vertical, 20)
-                    }
                 }
                 if let aviso { Text(aviso).font(Tema.sans(14)).foregroundStyle(Tema.arena) }
             }

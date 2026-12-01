@@ -68,7 +68,7 @@ struct PerfilView: View {
             }
             .fondoWeb()
             .toolbar(.hidden, for: .navigationBar)
-            .refreshable { await cuenta.sincronizar(); await social.cargar(); await red.cargar() }
+            .refreshable { await cuenta.sincronizar(); await social.cargar(); await red.cargar(); if let me = social.miId { await red.cargarPerfil(me) } }
             .task { await red.cargar() }
             .navigationDestination(for: Jugador.self) { JugadorView(jugador: $0) }
             .navigationDestination(for: Torneo.self) { DetalleTorneoView(torneo: $0) }
@@ -182,14 +182,10 @@ struct PerfilView: View {
             Invitacion(icono: "person.2", titulo: "Juega con otros golfistas", texto: "Entra para apuntarte a partidas, publicar las tuyas y jugarlas con marcador.", boton: "Entrar") { acceso = .entrar }
                 .padding(.horizontal, -16)
         } else {
-            VStack(alignment: .leading, spacing: 10) {
-                if proximas.isEmpty {
-                    Invitacion(icono: "flag", titulo: "No tienes partidas próximas", texto: "Publica dónde y cuándo juegas, o apúntate a una abierta.", boton: "Ver partidas") { nav.pestana = .partidas }
-                        .padding(.horizontal, -16)
-                } else {
-                    ListaPartidas(partidas: Array(proximas.prefix(5))).padding(.horizontal, -16)
-                }
-                NavigationLink { PartidasJugadasView() } label: { filaEnlace("flag.2.crossed", "Partidas jugadas", "Las que habéis terminado con marcador") }.buttonStyle(.plain)
+            if let me = social.miId {
+                PartidasPerfil(usuario: me, vacio: AnyView(
+                    Invitacion(icono: "flag", titulo: "Aún no tienes partidas", texto: "Pulsa Crear para buscar gente o jugar ahora. Aquí saldrán tus partidas como en el feed.", boton: "Crear") { nav.crearPartida() }
+                        .padding(.horizontal, -16)))
             }
         }
     }

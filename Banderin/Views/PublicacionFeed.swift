@@ -43,6 +43,10 @@ struct PublicacionFeed: View {
             }
             .buttonStyle(.plain)
             Spacer(minLength: 0)
+            if item.oculta == true {
+                Label("Solo para ti", systemImage: "lock.fill").font(Tema.sans(11, .semibold)).foregroundStyle(Tema.apagado)
+                    .padding(.horizontal, 8).padding(.vertical, 4).background(Tema.tinte, in: Capsule())
+            }
             if item.autor != social.miId && red.estado(de: item.autor) == nil {
                 BotonSeguir(id: item.autor, compacto: true).frame(width: 92)
             }

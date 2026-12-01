@@ -253,4 +253,15 @@ final class TourVideo: XCTestCase {
         app.swipeUp(); pausa(1); foto("e2")
         app.swipeUp(); pausa(1); foto("e3")
     }
+
+    func testPerfilFeed() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(9)
+        pestana("Perfil"); pausa(3)
+        app.swipeUp(); pausa(1); foto("f1")
+        toca(app.staticTexts["La Reserva Club Sotogrande"].firstMatch, espera: 3)
+        for _ in 0..<3 { app.swipeUp(); pausa(0.5) }
+        foto("f2")
+    }
 }

@@ -25,6 +25,8 @@ struct ItemFeed: Decodable, Identifiable, Hashable {
     var me_gusta: Bool
     /// Jugadas: nombre, golpes y hoyos jugados de cada uno, en el orden del juego.
     var marcador: DatosTarjeta?
+    /// Solo en el perfil propio: la partida es «solo para ti».
+    var oculta: Bool?
 
     var id: String { partida }
     var jugada: Bool { tipo == "jugada" }
@@ -75,6 +77,8 @@ final class RedStore: ObservableObject {
     init(social: SocialStore) { self.social = social }
 
     @Published private(set) var feed: [Modo: [ItemFeed]] = [:]
+    /// Partidas de cada perfil, con el formato del feed (de la más reciente a la más antigua).
+    @Published private(set) var perfil: [String: [ItemFeed]] = [:]
     @Published private(set) var sugerencias: [Sugerencia] = []
     /// A quién sigo: id → «aceptado» o «pendiente».
     @Published private(set) var sigo: [String: String] = [:]
@@ -227,6 +231,19 @@ final class RedStore: ObservableObject {
         (try? await get("social_partidas?select=\(SocialStore.colPartida)&autor=eq.\(id)&order=fecha.desc&limit=60")) ?? []
     }
 
+    func cargarPerfil(_ id: String) async {
+        guard let d = try? await cuenta.api("rest/v1/rpc/social_perfil_feed", metodo: "POST", cuerpo: ["u": id, "cuantos": 60]),
+              let l = try? JSONDecoder().decode([ItemFeed].self, from: d) else { return }
+        perfil[id] = l
+        await social.cargarJugadores(Set(l.map(\.autor)))
+    }
+
+    /// Tras borrar una partida: fuera del feed y de los perfiles.
+    func quitar(_ partida: String) {
+        for m in Modo.allCases { feed[m]?.removeAll { $0.partida == partida } }
+        for k in perfil.keys { perfil[k]?.removeAll { $0.partida == partida } }
+    }
+
     // MARK: Estadísticas
 
     /// Vueltas terminadas de alguien; nil si sus estadísticas no son visibles para mí.
@@ -258,6 +275,12 @@ final class RedStore: ObservableObject {
             if let i = feed[m]?.firstIndex(where: { $0.partida == partida }) {
                 feed[m]?[i].me_gusta = ahora
                 feed[m]?[i].likes += ahora ? 1 : -1
+            }
+        }
+        for k in perfil.keys {
+            if let i = perfil[k]?.firstIndex(where: { $0.partida == partida }) {
+                perfil[k]?[i].me_gusta = ahora
+                perfil[k]?[i].likes += ahora ? 1 : -1
             }
         }
     }

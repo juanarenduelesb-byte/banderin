@@ -633,3 +633,30 @@ enum RedFecha {
         return relativa.localizedString(for: d, relativeTo: Date())
     }
 }
+
+
+/// Las partidas de una persona en su perfil, tal como salen en el feed (lo más reciente arriba).
+struct PartidasPerfil: View {
+    @EnvironmentObject var red: RedStore
+    let usuario: String
+    var vacio: AnyView? = nil
+    @State private var comentando: ItemFeed?
+    @State private var cargado = false
+
+    var body: some View {
+        let lista = red.perfil[usuario] ?? []
+        LazyVStack(spacing: 14) {
+            if !cargado && lista.isEmpty { ProgressView().tint(Tema.crema).padding(30) }
+            if cargado && lista.isEmpty, let vacio { vacio }
+            ForEach(lista) { item in
+                if item.jugada, let d = item.marcador {
+                    PublicacionFeed(item: item, datos: d) { comentando = item }
+                } else {
+                    TarjetaFeed(item: item) { comentando = item }
+                }
+            }
+        }
+        .task(id: usuario) { await red.cargarPerfil(usuario); cargado = true }
+        .sheet(item: $comentando) { ComentariosView(partida: $0.partida).presentationDetents([.medium, .large]) }
+    }
+}
