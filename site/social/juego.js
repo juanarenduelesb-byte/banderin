@@ -400,6 +400,8 @@ function tFinal(box) {
     if (G.terminada && publicar != null && V.p && V.p.mia) {
       try { await C.SB.from('social_partidas').update({ oculta: !publicar }).eq('id', V.id); } catch (e) { }
       C.toast(publicar ? 'Publicada: ya sale en el feed' : 'Guardada solo para ti, en tu perfil');
+      location.hash = publicar ? '#feed' : '#partida/' + V.id;   // sin tener que volver atrás
+      return;
     } else C.toast(G.terminada ? 'Guardada en vuestros perfiles' : 'Partida reabierta');
     paint();
   };

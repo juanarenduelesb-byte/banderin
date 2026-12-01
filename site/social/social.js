@@ -333,6 +333,8 @@ async function vPartida(id) {
   let p; try { p = await partida(id); } catch (e) { view.innerHTML = backBtn() + `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
   if (!p && DEMO && !NOSQL) { view.innerHTML = backBtn() + `<div class="empty glass panel"><b>Entra para ver esta partida.</b>Las partidas solo las ven los jugadores con cuenta de Banderín.<br><button class="btn primary" data-login>Entrar</button></div>`; return; }
   if (!p) { view.innerHTML = backBtn() + `<div class="empty glass panel"><b>Esta partida ya no existe.</b>Puede que la hayan borrado o que no tengas acceso.<br><a class="btn primary" href="#partidas">Ver partidas</a></div>`; return; }
+  if (RED) { let t = null; try { const r = await SB.rpc('social_tarjeta', { pid: id }); t = r.data; } catch (e) { }
+    if (t && t.juego && t.juego.terminada) return vPublicacion(p, t); }
   const a = p.autorP || {}, n = p.plazas, on = Math.min(p.ocupadas, n), full = on >= n;
   const acc = p.sol.filter(s => s.estado === 'aceptada'), pend = p.sol.filter(s => s.estado === 'pendiente');
   const contactBtns = (c) => c && (c.whatsapp || c.email) ? `<div class="contact">${c.whatsapp ? `<a class="btn primary sm" href="https://wa.me/${esc(waNum(c.whatsapp))}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>` : ''}${c.email ? `<a class="btn soft sm" href="mailto:${esc(c.email)}">${I.mail}Correo</a>` : ''}</div>` : '';
@@ -759,7 +761,7 @@ async function vFeed(arg) {
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
       <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
-      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? `${i.modalidad ? `<p class="eb">${esc(MODN[i.modalidad] || i.modalidad)}</p>` : ''}<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>${marcadorHtml(i.marcador)}`
+      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? (i.marcador && i.marcador.juego ? marcadorHtml(i.marcador, i.campo, i.fecha) : `<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>`)
         : `<h3 class="serif">${esc(i.torneo || i.campo)}</h3><p class="meta">${i.torneo ? esc(i.campo) + ' · ' : ''}${esc(when(i.fecha))}${i.hora ? ' · ' + esc(hhmm(i.hora)) : ''} · <b>${libres}</b>${i.precio != null ? ' · ' + esc(precioTxt(i)) : ''}</p>${i.nota ? `<p class="note">${esc(i.nota)}</p>` : ''}`}</a>
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
       <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
@@ -879,9 +881,54 @@ async function vPersonas() {
   load();
 }
 
-// Marcador de una partida jugada (golpes de cada jugador; quién gana lo dice el resultado, según la modalidad).
-const marcadorHtml = m => Array.isArray(m) && m.some(x => x.h > 0) ? `<div class="marc">${m.filter(x => x.h > 0).map(x =>
-  `<div><span class="bav" style="background:${colorOf(x.n)}">${esc(ini(x.n))}</span><b>${esc(x.n)}</b><small>${x.h >= 18 ? '18 hoyos' : x.h + ' hoyos'}</small><em>${x.g}</em></div>`).join('')}</div>` : '';
+// Tarjeta de una partida jugada: 18 hoyos como las de papel (birdie en círculo, bogey en cuadrado),
+// con los puntos Stableford y el Medal. Usa el mismo cálculo de golpes recibidos que el juego en directo.
+const MODS = { solo: ['Solo', 1, 0], stableford: ['Stableford', .95, 0], medal: ['Medal', .95, 0], match: ['Match play', 1, 1], nassau: ['Nassau', 1, 1], sindicato: ['Sindicato', 1, 1], skins: ['Skins', 1, 1], mejorbola: ['Mejor bola', .9, 1], fbstable: ['Stableford por parejas', .85, 0], mejorpeor: ['Mejor y peor', .9, 1], sumamejor: ['Suma y mejor', .9, 1], vegas: ['Las Vegas', .9, 1], sixes: ['Sixes', .9, 1] };
+const PAR72 = [4, 5, 3, 4, 4, 3, 5, 4, 4, 4, 3, 5, 4, 4, 3, 4, 5, 4], SI72 = [7, 3, 15, 1, 11, 17, 5, 9, 13, 8, 16, 4, 2, 12, 18, 6, 10, 14];
+const COLJ = ['#1F6B45', '#B8862B', '#2F5E8C', '#B3412E'];
+function tarjetaHtml(d, campo, fecha) {
+  if (!d || !d.juego) return '';
+  const J = d.juego, mod = MODS[J.modalidad] || MODS.stableford, c = J.campo || {};
+  const par = Array.isArray(c.par) && c.par.length === 18 ? c.par : PAR72, si = Array.isArray(c.si) && c.si.length === 18 ? c.si : SI72;
+  const P = (J.jugadores || []).slice(0, 4), n = P.length; if (!n) return '';
+  const G = P.map(() => Array(18).fill(null)); (d.golpes || []).forEach(x => { if (x.jugador < n && x.hoyo >= 1 && x.hoyo <= 18) G[x.jugador][x.hoyo - 1] = x.golpes; });
+  const ph = i => Math.round((+P[i].h || 0) * mod[1]), minPh = Math.min(...P.map((_, i) => ph(i)));
+  const recibe = i => mod[2] ? ph(i) - minPh : ph(i);
+  const rec = (T, h) => T <= 0 ? 0 : Math.floor(T / 18) + (si[h] <= T % 18 ? 1 : 0);
+  const net = (i, h) => G[i][h] == null ? null : G[i][h] - rec(recibe(i), h);
+  const pts = (i, h) => net(i, h) == null ? null : Math.max(0, 2 + par[h] - net(i, h));
+  const sum = (a) => a.reduce((s, x) => s + (x || 0), 0);
+  const conPts = J.modalidad === 'solo' || J.modalidad === 'stableford';
+  let cab = '';
+  if (J.modalidad === 'solo') {
+    const H = [...Array(18).keys()].filter(h => G[0][h] != null), pt = sum(H.map(h => pts(0, h))), br = sum(H.map(h => G[0][h])), np = sum(H.map(h => net(0, h) - par[h]));
+    cab = `<div class="tjnum"><div><b class="big">${pt}</b><span>puntos Stableford</span></div><div><b>${np > 0 ? '+' + np : np === 0 ? 'Par' : '−' + Math.abs(np)}</b><span>Medal neto</span></div><div><b>${br}</b><span>golpes</span></div></div>`;
+  } else cab = `<h3 class="serif tjres">${esc(String(d.resultado || '').replace(/^[^·]+· /, ''))}</h3>`;
+  const celda = (g, p) => { if (g == null) return '<td class="nd">·</td>'; const k = g - p; return `<td><span class="${k <= -2 ? 'eg' : k === -1 ? 'bi' : k === 1 ? 'bo' : k >= 2 ? 'db' : ''}">${g}</span></td>`; };
+  const hoja = (a) => { const H = [...Array(9).keys()].map(x => x + a);
+    return `<table class="tj"><tr class="th"><td>Hoyo</td>${H.map(h => `<td>${h + 1}</td>`).join('')}<td>${a ? 'Vta' : 'Ida'}</td></tr>
+    <tr class="tp"><td>Par</td>${H.map(h => `<td>${par[h]}</td>`).join('')}<td>${sum(H.map(h => par[h]))}</td></tr>
+    ${P.map((p, i) => `<tr class="tg"><td style="color:${n > 1 ? COLJ[i] : 'inherit'}">${esc(n > 1 ? String(p.n).slice(0, 7) : 'Golpes')}</td>${H.map(h => celda(G[i][h], par[h])).join('')}<td class="tt">${H.some(h => G[i][h] != null) ? sum(H.map(h => G[i][h])) : '–'}</td></tr>` +
+      (conPts && n === 1 ? `<tr class="tpt"><td>Puntos</td>${H.map(h => `<td>${pts(i, h) ?? ''}</td>`).join('')}<td>${sum(H.map(h => pts(i, h)))}</td></tr>` : '')).join('')}</table>`; };
+  return `<div class="tjw"><div class="tjh"><p class="eb">${esc(mod[0])}</p><small>${esc(fecha ? when(fecha) : '')}</small></div><b class="tjc">${esc(c.n || campo || '')}</b>${cab}${hoja(0)}${hoja(9)}
+    <p class="tjl"><span class="bi">3</span>Birdie <span class="bo">5</span>Bogey <span class="db">6</span>Doble o más</p></div>`;
+}
+const marcadorHtml = (m, campo, fecha) => m && m.juego ? tarjetaHtml(m, campo, fecha) : '';
+
+// Partida ya jugada: quién la jugó, la tarjeta de los 18 hoyos y, fuera, me gusta y comentarios.
+function vPublicacion(p, t) {
+  const a = p.autorP || {};
+  view.innerHTML = backBtn() + `<div class="row" style="border:0;margin-top:10px">${av(a, 'm')}<a class="grow" href="#jugador/${esc(p.autor)}"><b>${esc(a.nombre || '')}</b><span>${a.usuario ? '@' + esc(a.usuario) : ''}${p.oculta ? ' · Solo para ti' : ''}</span></a></div>
+    <div class="panel glass">${tarjetaHtml(t, p.campo, p.fecha)}</div>
+    ${p.oculta ? '' : '<div id="reac"></div>'}
+    ${p.mia ? `<button class="btn ${p.oculta ? 'gold' : 'ghost'} block" id="vis" style="margin-top:12px">${p.oculta ? 'Publicar en el feed' : 'Quitar del feed (solo para mí)'}</button>` : ''}
+    ${p.mia || (p.yo && p.yo.estado === 'aceptada') ? `<a class="btn soft block" href="#juego/${esc(p.id)}" style="margin-top:8px">Ver el juego en directo</a>` : ''}
+    <div class="more smore">${p.mia ? '<button data-del>Borrar partida</button>' : '<button data-report>Denunciar</button>'}</div>`;
+  if (!p.oculta) reacciones(view.querySelector('#reac'), p);
+  const v = view.querySelector('#vis'); if (v) v.onclick = async () => { try { await q(SB.from('social_partidas').update({ oculta: !p.oculta }).eq('id', p.id)); toast(p.oculta ? 'Publicada en el feed' : 'Ahora solo la ves tú'); vPartida(p.id); } catch (e) { toast(errMsg(e)); } };
+  const del = view.querySelector('[data-del]'); if (del) del.onclick = () => confirmSheet('¿Borrar la partida?', 'Se borran también la tarjeta, los me gusta y los comentarios. No se puede deshacer.', 'Borrar', async () => { try { await q(SB.from('social_partidas').delete().eq('id', p.id)); toast('Partida borrada'); location.hash = '#perfil'; } catch (e) { toast(errMsg(e)); } });
+  const rp = view.querySelector('[data-report]'); if (rp) rp.onclick = () => report(p.autor, p.id);
+}
 
 // «Jugar ahora»: partida de hoy, cerrada y solo para ti; abre el juego en directo. Al terminar eliges publicarla o no.
 function vJugar() {
