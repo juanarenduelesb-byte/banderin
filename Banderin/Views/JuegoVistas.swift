@@ -768,7 +768,7 @@ private struct FilaJugadorJuego: View {
                     Button {
                         store.e?.jugadores.remove(at: i); store.e?.golpes.remove(at: i); store.e?.ajustarModalidad()
                     } label: { Image(systemName: "xmark").font(.system(size: 13, weight: .bold)).foregroundStyle(Tema.apagado).frame(width: 30, height: 30).background(Tema.tinte, in: Circle()) }
-                    .buttonStyle(.plain).disabled(e.n <= 2).opacity(e.n <= 2 ? 0.3 : 1)
+                    .buttonStyle(.plain).disabled(e.n <= 1).opacity(e.n <= 1 ? 0.3 : 1)
                     .accessibilityLabel("Quitar a \(j.n)")
                 }
                 HStack(spacing: 8) {

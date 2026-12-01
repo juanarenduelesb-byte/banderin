@@ -203,6 +203,17 @@ final class TourVideo: XCTestCase {
         let r = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'Hierro'")).firstMatch
         toca(r, espera: 1.5); foto("j2-elegido")
         toca(app.buttons["Empezar a jugar"], espera: 5); foto("j3-juego")
+        // En el juego: ya sale Solo; empezar, apuntar golpes en dos hoyos y ver el marcador
+        let empezar = app.buttons["Empezar a jugar"]
+        for _ in 0..<6 where !empezar.isHittable { app.swipeUp(); pausa(0.4) }
+        foto("j4-modalidad")
+        toca(empezar, espera: 3)
+        let mas = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Un golpe más'")).firstMatch
+        for _ in 0..<4 { if mas.exists { mas.tap(); pausa(0.3) } }
+        toca(app.buttons["Siguiente hoyo"], espera: 1)
+        for _ in 0..<3 { if mas.exists { mas.tap(); pausa(0.3) } }
+        toca(app.buttons["Siguiente hoyo"], espera: 1.5)
+        foto("j5-jugando")
         print("MARCA fin")
     }
 }

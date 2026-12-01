@@ -18,6 +18,8 @@ struct Modalidad: Identifiable, Hashable {
     let texto: String
 
     static let todas: [Modalidad] = [
+        .init(id: "solo", nombre: "Solo", grupo: "Tú solo", jugadores: [1], parejas: false, hcp: 1, relativo: false,
+              texto: "Tu tarjeta de siempre: cuenta a la vez tus puntos Stableford y tu Medal (golpes netos y brutos)."),
         .init(id: "match", nombre: "Match play", grupo: "1 contra 1", jugadores: [2], parejas: false, hcp: 1, relativo: true,
               texto: "Hoyo a hoyo. El de más hándicap recibe la diferencia en los hoyos más difíciles."),
         .init(id: "nassau", nombre: "Nassau", grupo: "1 contra 1", jugadores: [2, 4], parejas: false, hcp: 1, relativo: true,
@@ -43,8 +45,8 @@ struct Modalidad: Identifiable, Hashable {
         .init(id: "sixes", nombre: "Sixes", grupo: "2 contra 2", jugadores: [4], parejas: false, hcp: 0.9, relativo: true,
               texto: "Mejor bola cambiando de pareja cada 6 hoyos: todos juegan con todos. Cada tramo ganado es un punto."),
     ]
-    static func de(_ id: String) -> Modalidad { todas.first { $0.id == id } ?? todas[3] }
-    static let grupos = ["1 contra 1", "Entre 3", "Cada uno por su cuenta", "2 contra 2"]
+    static func de(_ id: String) -> Modalidad { todas.first { $0.id == id } ?? todas.first { $0.id == "stableford" }! }
+    static let grupos = ["Tú solo", "1 contra 1", "Entre 3", "Cada uno por su cuenta", "2 contra 2"]
 }
 
 // MARK: - Estado de la partida
@@ -154,6 +156,18 @@ struct EstadoJuego {
         func peor(_ a: [Int], _ h: Int, _ fn: (Int, Int) -> Int?) -> Int { a.map { fn($0, h) ?? 99 }.max() ?? 99 }
 
         switch f.id {
+        case "solo":
+            // Un jugador: Stableford (puntos) y Medal (neto respecto al par y golpes brutos), hoyo a hoyo.
+            let jug = H.filter { g(0, $0) != nil }
+            let pts = jug.reduce(0) { $0 + (puntos(0, $1) ?? 0) }
+            let netoPar = jug.reduce(0) { acc, h in acc + ((neto(0, h) ?? par[h]) - par[h]) }
+            let bruto = jug.reduce(0) { $0 + (g(0, $1) ?? 0) }
+            let medal = netoPar > 0 ? "+\(netoPar)" : netoPar == 0 ? "Par" : "−\(abs(netoPar))"
+            filas = [Fila(nombre: jugadores[0].n, color: col[0], v: Double(pts), texto: "\(pts) pts",
+                          sub: "Medal \(medal) neto · \(bruto) golpes · juega con \(golpesRecibe(0))")]
+            linea = jug.isEmpty ? "Sin empezar" : "\(pts) \(pts == 1 ? "punto" : "puntos") · Medal \(medal) neto (\(bruto) golpes)" + (jug.count < 18 ? " en \(jug.count) hoyos" : "")
+            H.forEach { h in if hecho(h) { notas[h] = "Neto \(neto(0, h) ?? 0) · \(puntos(0, h) ?? 0) pts" } }
+
         case "stableford", "medal":
             let sf = f.id == "stableford"
             let v = jugadores.indices.map { i in Double(H.reduce(0) { s, h in s + (sf ? (puntos(i, h) ?? 0) : (neto(i, h).map { $0 - par[h] } ?? 0)) }) }
@@ -272,6 +286,7 @@ struct EstadoJuego {
     /// Texto que se guarda en social_juegos.resultado al terminar (igual que resultadoTxt()).
     func resultadoTexto() -> String {
         let c = calcular(), w = c.filas[0], empate = c.filas.count > 1 && c.filas[1].v == w.v
+        if fmt.id == "solo" { return "Solo · \(w.nombre) · \(c.linea)" }
         return "\(fmt.nombre) · " + (empate ? "Empate" : "\(w.nombre) \(Self.gana(w.nombre))") + " · \(c.linea)"
     }
 
@@ -290,7 +305,7 @@ struct EstadoJuego {
 
     /// Si la modalidad no admite este número de jugadores, se elige la primera que sí (como fixF()).
     mutating func ajustarModalidad() {
-        if !fmt.jugadores.contains(n) { modalidad = (Modalidad.todas.first { $0.jugadores.contains(n) } ?? Modalidad.todas[3]).id }
+        if !fmt.jugadores.contains(n) { modalidad = (Modalidad.todas.first { $0.jugadores.contains(n) } ?? Modalidad.de("stableford")).id }
         if fmt.parejas {
             let (A, B) = parejas
             if A.count != 2 || B.count != 2 { for i in jugadores.indices { jugadores[i].p = i % 2 } }
@@ -329,7 +344,7 @@ struct EstadoJuego {
     init(nuevoCon jugadores: [JugadorJuego]) {
         modalidad = ""; juegan = "Las cañas"; par = Self.par72; si = Self.si72; campo = nil
         self.jugadores = jugadores; golpes = jugadores.map { _ in Array(repeating: nil, count: 18) }; nuevo = true
-        modalidad = (Modalidad.todas.first { $0.jugadores.contains(jugadores.count) } ?? Modalidad.todas[3]).id
+        modalidad = (Modalidad.todas.first { $0.jugadores.contains(jugadores.count) } ?? Modalidad.de("stableford")).id
     }
 
     func fila(partida: String, extra: [String: Any] = [:]) -> [String: Any] {
