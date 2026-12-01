@@ -379,12 +379,30 @@ function tFinal(box) {
       <div class="bnote"><b>Birdies:</b> ${esc(x.bir)}${x.golpe ? '<br><b>Golpe del día:</b> ' + esc(x.golpe) : ''}<br><b>Menos golpes:</b> ${esc(x.menos)}</div></div></div>
     <div class="panel glass"><h2 style="margin:0 0 6px;font-size:17px">Compartir</h2><canvas id="bjCv" width="1080" height="1350" style="width:100%;border-radius:22px;display:block" aria-label="Imagen del resultado"></canvas>
       <div class="acts"><button type="button" class="btn primary" id="bjImg">Compartir imagen</button>${V.mode === 'db' ? '<button type="button" class="btn soft" id="bjLink">Enlace en directo</button>' : ''}</div>
-      ${V.mode === 'db' || V.mode === 'local' ? `<div class="acts"><button type="button" class="btn ${G.terminada ? 'ghost' : 'gold'}" id="bjEnd">${G.terminada ? 'Reabrir la partida' : 'Terminar y guardar en mi perfil'}</button></div>` : ''}
+      ${V.mode === 'db' || V.mode === 'local' ? `<div class="acts"><button type="button" class="btn ${G.terminada ? 'ghost' : 'gold'}" id="bjEnd">${G.terminada ? 'Reabrir la partida' : 'Terminar partida'}</button></div>` : ''}
       <p class="lede" style="margin:10px 2px 0">${V.mode === 'demo' ? 'En una partida real queda guardada en «Partidas jugadas» de tu perfil.' : 'Al terminarla queda en «Partidas jugadas» de vuestros perfiles.'}</p></div></div>`;
   dibujar(box.querySelector('#bjCv'), c, x);
   box.querySelector('#bjImg').onclick = () => compartirImagen(box.querySelector('#bjCv'));
   const L = box.querySelector('#bjLink'); if (L) L.onclick = enlace;
-  const E = box.querySelector('#bjEnd'); if (E) E.onclick = async () => { G.terminada = !G.terminada; if (await saveJuego({ resultado: G.terminada ? resultadoTxt().slice(0, 140) : null })) { C.toast(G.terminada ? 'Guardada en vuestros perfiles' : 'Partida reabierta'); paint(); } };
+  // Al terminar, quien organiza elige: publicarla en el feed (con la tarjeta y los resultados) o dejarla solo para él.
+  const terminar = async publicar => {
+    G.terminada = !G.terminada;
+    if (!(await saveJuego({ resultado: G.terminada ? resultadoTxt().slice(0, 140) : null }))) { G.terminada = !G.terminada; return; }
+    if (G.terminada && publicar != null && V.p && V.p.mia) {
+      try { await C.SB.from('social_partidas').update({ oculta: !publicar }).eq('id', V.id); } catch (e) { }
+      C.toast(publicar ? 'Publicada: ya sale en el feed' : 'Guardada solo para ti, en tu perfil');
+    } else C.toast(G.terminada ? 'Guardada en vuestros perfiles' : 'Partida reabierta');
+    paint();
+  };
+  const E = box.querySelector('#bjEnd'); if (E) E.onclick = () => {
+    if (G.terminada || !(V.p && V.p.mia) || !C.openSheet) return terminar(null);
+    C.openSheet(`<h2 id="sheetT">¿Qué hacemos con la partida?</h2><p class="sub">Si la publicas, tus seguidores verán la tarjeta con los resultados y podrán darle me gusta y comentar.</p>
+      <button class="btn primary block" id="bjPub">Publicar en el feed</button><button class="btn soft block" id="bjYo" style="margin-top:8px">Solo para mí, en mi perfil</button>
+      <button class="btn ghost block" data-close style="margin-top:8px">Seguir jugando</button>`, s => {
+      s.querySelector('#bjPub').onclick = () => { C.closeSheet(); terminar(true); };
+      s.querySelector('#bjYo').onclick = () => { C.closeSheet(); terminar(false); };
+    });
+  };
 }
 function dibujar(cv, c, x) {
   if (!cv || !cv.getContext) return; const k = cv.getContext('2d'), W = cv.width, H = cv.height, f = fmt();

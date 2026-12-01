@@ -166,7 +166,7 @@ async function firmar(rows) {
   try { const { data } = await SB.storage.from('avatares').createSignedUrls(paths, 7200); (data || []).forEach(d => { if (d && d.signedUrl) FOTO.set(d.path, d.signedUrl); }); } catch (e) { }
   return rows;
 }
-const MCOLS = 'id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio';
+const MCOLS = 'id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio,oculta';
 // Precio por jugador (green fee o inscripción). 0 = no cuesta nada; vacío en partidas antiguas.
 const precioTxt = p => p.precio == null ? '' : +p.precio === 0 ? 'Sin coste' : p.precio + ' € / jugador';
 async function q(p) { const { data, error } = await p; if (error) throw error; return data; }
@@ -288,7 +288,7 @@ function matchCard(p) {
   const st = p.mia ? `<span class="tag gold">Tuya${p.pendientes ? ' · ' + p.pendientes + ' solicitud' + (p.pendientes > 1 ? 'es' : '') : ''}</span>` :
     p.yo ? (p.yo.estado === 'aceptada' ? '<span class="tag">Estás dentro</span>' : p.yo.estado === 'pendiente' ? '<span class="tag mute">Solicitud enviada</span>' : '') : '';
   return `<a class="match glass" href="#partida/${esc(p.id)}">${dateBox(p.fecha, p.hora)}<div>
-    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:4px">${p.tipo === 'torneo' ? '<span class="tag gold">Busca pareja · Torneo</span>' : '<span class="tag">Partida</span>'}${p.solo_amigos ? `<span class="tag mute">${RED ? 'Solo mutuos' : 'Solo amigos'}</span>` : ''}${st}</div>
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:4px">${p.tipo === 'torneo' ? '<span class="tag gold">Busca pareja · Torneo</span>' : '<span class="tag">Partida</span>'}${p.oculta ? '<span class="tag mute">Solo para ti</span>' : p.solo_amigos ? `<span class="tag mute">${RED ? 'Solo mutuos' : 'Solo amigos'}</span>` : ''}${st}</div>
     <h3>${esc(p.tipo === 'torneo' && p.torneo ? p.torneo : p.campo)}</h3>
     <div class="meta"><span>${esc(p.tipo === 'torneo' ? p.campo : (p.provincia || ''))}</span><span>Hándicap: ${esc(hcpRange(p))}</span>${p.precio != null ? `<span>${esc(precioTxt(p))}</span>` : ''}</div>
     <div class="foot"><span class="who">${av(a)}<span>${esc(a.nombre || '')}</span><span class="hcp" style="font-weight:600;color:var(--muted)">${hcpTxt(a.hcp)}</span></span>${seats(n, on)}</div></div></a>`;
@@ -742,7 +742,8 @@ async function vFeed(arg) {
   setTab('feed'); if (arg === 'parati') FMODO = 'para_ti'; else if (arg === 'siguiendo') FMODO = 'siguiendo';
   const nombre = MYP ? MYP.nombre.split(' ')[0] : '';
   view.innerHTML = `<section class="shero"><p class="eb">Banderín Social</p><h1>${nombre ? 'Hola, ' + esc(nombre) + '.' : 'Tu red de golf.'}</h1>
-    <p>Lo que juega la gente que sigues, las partidas que buscan compañeros y quién se ha apuntado a qué.</p></section>
+    <p>Lo que juega la gente que sigues, las partidas que buscan compañeros y quién se ha apuntado a qué.</p>
+    <div class="acts"><a class="btn gold" href="#publicar">${I.plus}Buscar gente</a><a class="btn ghost" href="#jugar">⛳ Jugar ahora</a></div></section>
     <div class="sseg" role="tablist"><button role="tab" data-fm="siguiendo" aria-selected="${FMODO === 'siguiendo'}">Siguiendo</button><button role="tab" data-fm="para_ti" aria-selected="${FMODO === 'para_ti'}">Para ti</button></div>
     <div id="fsol"></div><div id="fl">${skel(3)}</div>`;
   view.querySelectorAll('[data-fm]').forEach(b => b.onclick = () => { FMODO = b.dataset.fm; vFeed(); });
@@ -758,7 +759,7 @@ async function vFeed(arg) {
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
       <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
-      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? `${i.modalidad ? `<p class="eb">${esc(MODN[i.modalidad] || i.modalidad)}</p>` : ''}<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>`
+      <a class="fbody" href="#partida/${esc(i.partida)}">${jug ? `${i.modalidad ? `<p class="eb">${esc(MODN[i.modalidad] || i.modalidad)}</p>` : ''}<h3 class="serif">${esc(i.resultado || 'Partida terminada')}</h3><p class="meta">${esc(i.campo)} · ${esc(when(i.fecha))}</p>${marcadorHtml(i.marcador)}`
         : `<h3 class="serif">${esc(i.torneo || i.campo)}</h3><p class="meta">${i.torneo ? esc(i.campo) + ' · ' : ''}${esc(when(i.fecha))}${i.hora ? ' · ' + esc(hhmm(i.hora)) : ''} · <b>${libres}</b>${i.precio != null ? ' · ' + esc(precioTxt(i)) : ''}</p>${i.nota ? `<p class="note">${esc(i.nota)}</p>` : ''}`}</a>
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
       <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
@@ -878,6 +879,35 @@ async function vPersonas() {
   load();
 }
 
+// Marcador de una partida jugada (golpes de cada jugador; quién gana lo dice el resultado, según la modalidad).
+const marcadorHtml = m => Array.isArray(m) && m.some(x => x.h > 0) ? `<div class="marc">${m.filter(x => x.h > 0).map(x =>
+  `<div><span class="bav" style="background:${colorOf(x.n)}">${esc(ini(x.n))}</span><b>${esc(x.n)}</b><small>${x.h >= 18 ? '18 hoyos' : x.h + ' hoyos'}</small><em>${x.g}</em></div>`).join('')}</div>` : '';
+
+// «Jugar ahora»: partida de hoy, cerrada y solo para ti; abre el juego en directo. Al terminar eliges publicarla o no.
+function vJugar() {
+  setTab('publicar');
+  if (!MYP) { view.innerHTML = `<div class="empty glass panel" style="margin-top:14px"><b>Primero, tu perfil de jugador.</b><br><a class="btn primary" href="#perfil/editar">Crear mi perfil</a></div>`; return; }
+  view.innerHTML = `<section class="shero"><p class="eb">Jugar ahora</p><h1>¿Dónde juegas?</h1><p>Empieza ya el marcador en directo con quien estés. Nadie la ve hasta que, al terminar, decidas publicarla.</p></section>
+  <form id="jf" class="panel glass" novalidate>
+    <div class="field"><span>Campo</span><input class="in" id="jc" required maxlength="80" placeholder="Escribe el club" autocomplete="off"><div class="sugg glass" id="js" hidden></div></div>
+    <p class="err" id="jerr" hidden></p><button class="btn primary block" type="submit">⛳ Empezar a jugar</button>
+    <p class="lede" style="margin:10px 0 0;font-size:13px">Después eliges la modalidad, los jugadores y sus hándicaps.</p></form>
+  <p class="lede" style="text-align:center;margin-top:12px"><a href="#publicar">¿Buscas gente para otro día? Publica una partida</a></p>`;
+  const f = view.querySelector('#jf'), c = f.querySelector('#jc'), sg = f.querySelector('#js');
+  c.oninput = () => { const L = findClubs(c.value); sg.hidden = !L.length; sg.innerHTML = clubSugg(L); };
+  sg.onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; c.value = b.dataset.c; sg.hidden = true; };
+  f.onsubmit = async e => {
+    e.preventDefault(); const campo = c.value.trim(), er = f.querySelector('#jerr'); er.hidden = true;
+    if (campo.length < 2) { er.hidden = false; er.textContent = 'Escribe el campo.'; return; }
+    const btn = f.querySelector('button'); btn.disabled = true;
+    const d = new Date(), hora = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    try {
+      const r = await q(SB.from('social_partidas').insert({ campo, provincia: CLUBS.get(campo) || MYP.provincia || null, fecha: TODAY, hora, tipo: 'partida', plazas: 1, precio: 0, cerrada: true, oculta: true, solo_amigos: false }).select('id'));
+      location.hash = '#juego/' + r[0].id;
+    } catch (e2) { er.hidden = false; er.textContent = errMsg(e2); btn.disabled = false; }
+  };
+}
+
 // ───────── Solo con cuenta ─────────
 function vGate() {
   setTab('');
@@ -896,7 +926,7 @@ function vPreparando() {
 
 // ───────── Navegación ─────────
 // Juego en directo (juego.js): lo que necesita de aquí
-const bjCtx = () => ({ SB, ME, toast, isMissing, errMsg, share, backBtn, partida, url: CU.url, key: CU.key });
+const bjCtx = () => ({ SB, ME, toast, isMissing, errMsg, share, backBtn, partida, openSheet, closeSheet, url: CU.url, key: CU.key });
 async function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || (RED ? 'feed' : 'partidas');
   const [v, ...rest] = h.split('/'); const arg = rest.join('/');
@@ -912,6 +942,7 @@ async function route() {
     else if (v === 'jugadores') await vJugadores(arg || null);
     else if (v === 'jugador') await vJugador(arg);
     else if (v === 'feed' && RED) await vFeed(arg);
+    else if (v === 'jugar') vJugar();
     else if ((v === 'seguidores' || v === 'siguiendo') && RED) await vLista(v, arg);
     else if (v === 'mias') await vMias();
     else if (v === 'perfil') await vPerfil(arg);
