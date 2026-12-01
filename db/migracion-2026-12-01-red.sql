@@ -236,19 +236,10 @@ $$;
 revoke execute on function public.social_sugerencias(int) from public, anon;
 grant execute on function public.social_sugerencias(int) to authenticated;
 
--- ───────── Avisos: nuevo seguidor o solicitud para seguirte (usa social_avisar si existe) ─────────
-create or replace function public.social_seguir_aviso() returns trigger language plpgsql security definer set search_path = public as $$
-begin
-  begin
-    perform social_priv.social_avisar(new.seguido, case when new.estado = 'pendiente' then 'seguir_solicitud' else 'seguidor' end, new.seguidor, null);
-  exception when others then null;  -- nunca rompe la acción del usuario
-  end;
-  return new;
-end $$;
+-- Sin correo por cada seguidor nuevo: las solicitudes se ven dentro de la app y en la web.
 drop trigger if exists social_seguir_aviso on public.social_seguir;
-create trigger social_seguir_aviso after insert on public.social_seguir for each row execute function public.social_seguir_aviso();
 
-revoke execute on function public.social_seguir_guard(), public.social_privado_cambio(), public.social_comentario_guard(), public.social_seguir_aviso() from public, anon, authenticated;
+revoke execute on function public.social_seguir_guard(), public.social_privado_cambio(), public.social_comentario_guard() from public, anon, authenticated;
 
 -- DESHACER (si hiciera falta):
 -- drop table public.social_comentarios, public.social_me_gusta, public.social_seguir cascade;
