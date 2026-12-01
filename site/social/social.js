@@ -742,6 +742,31 @@ document.addEventListener('click', e => {
     async () => { try { await dejarA(id); pinta(''); } catch (er) { toast(errMsg(er)); } });
 });
 
+// Tres puntos de tus publicaciones: en el feed o solo en tu perfil, editar el texto y eliminar.
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-pm]'); if (!b) return; e.preventDefault();
+  const id = b.dataset.pm, oc = b.dataset.oc === '1', art = b.closest('article'), pie = art && art.querySelector('.pie');
+  const recargar = () => route();
+  openSheet(`<h2 id="sheetT">Tu publicación</h2>
+    <p class="sub" style="margin-bottom:6px">Quién la ve</p>
+    <button class="btn ${oc ? 'soft' : 'primary'} block" data-o="feed">${oc ? '' : '✓ '}En el feed</button>
+    <button class="btn ${oc ? 'primary' : 'soft'} block" data-o="yo" style="margin-top:8px">${oc ? '✓ ' : ''}Solo mi perfil</button>
+    <button class="btn ghost block" data-o="pie" style="margin-top:14px">${pie ? 'Editar el texto' : 'Añadir un texto'}</button>
+    <button class="btn ghost block" data-o="del" style="margin-top:8px;color:var(--crit)">Eliminar vuelta</button>`, s => {
+    s.querySelectorAll('[data-o]').forEach(x => x.onclick = async () => {
+      const o = x.dataset.o;
+      if (o === 'feed' || o === 'yo') { try { await q(SB.from('social_partidas').update({ oculta: o === 'yo' }).eq('id', id)); closeSheet(); toast(o === 'yo' ? 'Ahora solo sale en tu perfil' : 'Publicada en el feed'); recargar(); } catch (er) { toast(errMsg(er)); } }
+      else if (o === 'del') { closeSheet(); confirmSheet('¿Eliminar esta vuelta?', 'Se borran la tarjeta, los golpes, los me gusta y los comentarios. No se puede deshacer.', 'Eliminar', async () => { try { await q(SB.from('social_partidas').delete().eq('id', id)); toast('Vuelta eliminada'); recargar(); } catch (er) { toast(errMsg(er)); } }); }
+      else if (o === 'pie') {
+        openSheet(`<h2 id="sheetT">Texto de la publicación</h2><textarea class="in" id="pt" maxlength="280" rows="4" placeholder="Cuenta algo de la vuelta…">${esc(pie ? pie.textContent : '')}</textarea>
+          <button class="btn primary block" id="pg" style="margin-top:10px">Guardar</button>`, s2 => { const t = s2.querySelector('#pt'); t.focus();
+          s2.querySelector('#pg').onclick = async () => { const v = t.value.trim().slice(0, 280);
+            try { await q(SB.from('social_partidas').update({ nota: v || null }).eq('id', id)); closeSheet(); toast('Guardado'); recargar(); } catch (er) { toast(errMsg(er)); } }; });
+      }
+    });
+  });
+});
+
 let FMODO = 'siguiendo';
 async function vFeed(arg) {
   setTab('feed'); if (arg === 'parati') FMODO = 'para_ti'; else if (arg === 'siguiendo') FMODO = 'siguiendo';
@@ -990,12 +1015,12 @@ async function seccionEstadisticas(el, uid, propia) {
 
 function pubHtml(i, prof, sigo, gestion) { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
     return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
-      ${i.oculta ? '<span class="tag mute">Solo para ti</span>' : ''}${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}</div>
-      <a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
+      ${i.oculta ? '<span class="tag mute">Solo para ti</span>' : ''}${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}${i.autor === ME.id ? `<button class="pmenu" data-pm="${esc(i.partida)}" data-oc="${i.oculta ? 1 : 0}" aria-label="Opciones de la publicación">•••</button>` : ''}</div>
+      ${i.nota ? `<p class="pie">${esc(i.nota)}</p>` : ''}<a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
       <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
       <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p>
-      ${gestion && i.autor === ME.id ? `<div class="pubop"><button class="${i.oculta ? '' : 'on'}" data-vis="${esc(i.partida)}" data-pub="1">En el feed</button><button class="${i.oculta ? 'on' : ''}" data-vis="${esc(i.partida)}" data-pub="0">Solo mi perfil</button><button class="del" data-delv="${esc(i.partida)}">Eliminar</button></div>` : ''}</article>`; }
+</article>`; }
 function itemHtml(i, prof, sigo, gestion) { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return pubHtml(i, prof, sigo, gestion); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
