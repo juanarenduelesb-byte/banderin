@@ -16,6 +16,8 @@ struct Jugador: Codable, Identifiable, Hashable {
     var bio: String?
     var visible: Bool?
     var foto: String?
+    /// Cuenta verificada (✓). Solo se pone desde la base de datos.
+    var verificado: Bool?
     var id: String { user_id }
     var iniciales: String {
         nombre.split(separator: " ").prefix(2).compactMap { $0.first.map(String.init) }.joined().uppercased()
@@ -101,7 +103,7 @@ struct EstadoSocial: Codable { var edad: Bool; var mayor: Bool; var perfil: Bool
 @MainActor
 final class SocialStore: ObservableObject {
     static let colPartida = "id,autor,campo,provincia,fecha,hora,tipo,torneo,torneo_url,plazas,hcp_min,hcp_max,nota,solo_amigos,cerrada,creado,precio,oculta"
-    static let colJugador = "user_id,nombre,usuario,hcp,provincia,campos,bio,visible,foto"
+    static let colJugador = "user_id,nombre,usuario,verificado,hcp,provincia,campos,bio,visible,foto"
 
     @Published private(set) var estado: EstadoSocial?
     @Published private(set) var yo: Jugador?

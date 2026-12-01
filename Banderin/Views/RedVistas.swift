@@ -134,7 +134,10 @@ struct TarjetaFeed: View {
                     HStack(spacing: 10) {
                         AvatarMini(jugador: autor, tam: 38)
                         VStack(alignment: .leading, spacing: 1) {
-                            Text(autor?.nombre ?? "Jugador").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta)
+                            HStack(spacing: 4) {
+                                Text(autor?.nombre ?? "Jugador").font(Tema.sans(15, .semibold)).foregroundStyle(Tema.tinta)
+                                if autor?.verificado == true { Verificado(tam: 13) }
+                            }
                             Text(subtitulo).font(Tema.sans(12)).foregroundStyle(Tema.apagado).lineLimit(1)
                         }
                     }

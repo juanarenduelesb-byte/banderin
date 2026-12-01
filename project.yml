@@ -42,6 +42,7 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription: "Para añadir a tu calendario los torneos que elijas. Banderín no lee tu calendario."
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Banderín usa tu ubicación solo mientras miras el mapa, para enseñarte los torneos y campos que tienes cerca. No se guarda ni se comparte."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Para guardar en tus fotos la imagen de tu vuelta. Banderín no ve tus fotos."
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor

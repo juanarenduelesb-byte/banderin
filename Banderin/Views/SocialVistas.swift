@@ -263,7 +263,10 @@ struct PartidaView: View {
             HStack(spacing: 10) {
                 AvatarMini(jugador: autor, tam: 42)
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(autor?.nombre ?? "Jugador").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
+                    HStack(spacing: 4) {
+                        Text(autor?.nombre ?? "Jugador").font(Tema.sans(16, .semibold)).foregroundStyle(Tema.crema)
+                        if autor?.verificado == true { Verificado(tam: 14) }
+                    }
                     Text([autor?.usuario.map { "@" + $0 }, partida.oculta == true ? "Solo para ti" : nil].compactMap { $0 }.joined(separator: " · "))
                         .font(Tema.sans(13)).foregroundStyle(Tema.superficie.opacity(0.7))
                 }
@@ -510,7 +513,10 @@ struct FilaJugador: View {
         HStack(spacing: 12) {
             AvatarMini(jugador: jugador, tam: 40)
             VStack(alignment: .leading, spacing: 2) {
-                Text([jugador?.nombre ?? "Golfista", sufijo].compactMap { $0 }.joined(separator: " ")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                HStack(spacing: 4) {
+                    Text([jugador?.nombre ?? "Golfista", sufijo].compactMap { $0 }.joined(separator: " ")).font(Tema.sans(16, .semibold)).foregroundStyle(Tema.tinta)
+                    if jugador?.verificado == true { Verificado(tam: 13) }
+                }
                 Text([jugador?.usuario.map { "@" + $0 }, jugador?.hcp.map { "Hcp \(PerfilStore.formatoHcp($0))" }, jugador?.provincia].compactMap { $0 }.joined(separator: " · "))
                     .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
             }
@@ -684,6 +690,7 @@ struct JugadorView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(spacing: 6) {
                         Text(j.nombre).font(Tema.serif(28)).foregroundStyle(Tema.superficie)
+                        if j.verificado == true { Verificado(tam: 18) }
                         if cifras?.privado == true { Image(systemName: "lock.fill").font(.system(size: 14)).foregroundStyle(Tema.oroClaro).accessibilityLabel("Cuenta privada") }
                     }
                     if let u = j.usuario { Text("@" + u).font(Tema.sans(15, .semibold)).foregroundStyle(Tema.oroClaro) }

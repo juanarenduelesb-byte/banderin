@@ -285,4 +285,12 @@ final class TourVideo: XCTestCase {
         if ed.waitForExistence(timeout: 3) { ed.tap(); pausa(2) }
         try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/m2.png"))
     }
+
+    func testCompartir() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        app.launch(); pausa(10)
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/c1.png"))
+        app.coordinate(withNormalizedOffset: CGVector(dx: 355.0 / 402, dy: 629.0 / 874)).tap(); pausa(5)
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/c2.png"))
+    }
 }

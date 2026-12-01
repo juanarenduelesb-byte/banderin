@@ -259,3 +259,15 @@ struct BotonFormulario: View {
         .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
     }
 }
+
+
+/// Insignia de cuenta verificada, junto al nombre.
+struct Verificado: View {
+    var tam: CGFloat = 15
+    var color: Color = Color(hex: 0x3B8FE0)
+    var body: some View {
+        Image(systemName: "checkmark.seal.fill").font(.system(size: tam, weight: .semibold))
+            .symbolRenderingMode(.palette).foregroundStyle(.white, color)
+            .accessibilityLabel("Cuenta verificada")
+    }
+}

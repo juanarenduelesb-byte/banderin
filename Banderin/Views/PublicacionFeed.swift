@@ -14,6 +14,7 @@ struct PublicacionFeed: View {
     @State private var confirmarBorrar = false
     @State private var ocupado = false
     @State private var editando = false
+    @State private var imagen: Image?
 
     var body: some View {
         let autor = social.jugadores[item.autor]
@@ -50,7 +51,10 @@ struct PublicacionFeed: View {
                     AvatarMini(jugador: autor, tam: 46)
                         .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(autor?.nombre ?? "Jugador").font(Tema.sans(17, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
+                        HStack(spacing: 4) {
+                            Text(autor?.nombre ?? "Jugador").font(Tema.sans(17, .semibold)).foregroundStyle(Tema.tinta).lineLimit(1)
+                            if autor?.verificado == true { Verificado(tam: 14) }
+                        }
                         Text(item.campo).font(Tema.sans(14, .semibold)).foregroundStyle(Tema.acento).lineLimit(1)
                         Text(Fecha.corta(item.fecha) + (RedFecha.hace(item.cuando).map { " · \($0)" } ?? ""))
                             .font(Tema.sans(12)).foregroundStyle(Tema.apagado)
@@ -144,6 +148,14 @@ struct PublicacionFeed: View {
         .background(Color.black.opacity(0.12))
     }
 
+    /// La lámina tal cual sale en el feed, como imagen para enviar (no como enlace).
+    @MainActor private func generarImagen() {
+        let e = datos.estado, i = e.jugadores.firstIndex { $0.u == item.autor } ?? 0
+        let r = ImageRenderer(content: lamina(e, i).frame(width: 390).padding(12).background(Tema.crema))
+        r.scale = 3
+        if let ui = r.uiImage { imagen = Image(uiImage: ui) }
+    }
+
     /// Tres puntos (solo en tus publicaciones): en el feed o solo en tu perfil, editar el pie y eliminar.
     private var menu: some View {
         let enFeed = item.oculta != true
@@ -190,8 +202,16 @@ struct PublicacionFeed: View {
                     }
                     .foregroundStyle(Tema.tinta)
                 }
+                Spacer()
+                if let imagen {
+                    ShareLink(item: imagen, preview: SharePreview("Mi vuelta en \(item.campo)", image: imagen)) {
+                        Image(systemName: "square.and.arrow.up").font(.system(size: 21, weight: .semibold)).foregroundStyle(Tema.tinta)
+                    }
+                    .accessibilityLabel("Compartir la tarjeta como imagen")
+                }
             }
             .buttonStyle(.plain)
+            .task(id: "\(item.partida)\(datos.golpes.count)") { generarImagen() }
             Text(item.likes == 0 ? "Sé el primero en darle me gusta" : item.likes == 1 ? "A 1 golfista le gusta esto" : "A \(item.likes) golfistas les gusta esto")
                 .font(Tema.sans(13)).foregroundStyle(Tema.apagado)
         }
