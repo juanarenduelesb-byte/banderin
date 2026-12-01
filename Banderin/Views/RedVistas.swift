@@ -42,7 +42,11 @@ struct FeedView: View {
                 }
                 LazyVStack(spacing: 14) {
                     ForEach(Array(items.enumerated()), id: \.element.id) { i, item in
-                        TarjetaFeed(item: item) { comentando = item }
+                        if item.jugada, let d = item.marcador {
+                            PublicacionFeed(item: item, datos: d) { comentando = item }
+                        } else {
+                            TarjetaFeed(item: item) { comentando = item }
+                        }
                         if i == 2 || (items.count < 3 && i == items.count - 1) { Sugerencias() }
                         if i == items.count - 1 && items.count >= 30 {
                             Color.clear.frame(height: 1).task { await red.cargarFeed(modo, mas: true) }

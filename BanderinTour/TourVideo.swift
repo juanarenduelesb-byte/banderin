@@ -242,4 +242,15 @@ final class TourVideo: XCTestCase {
         toca(terminar, espera: 2); foto("p3-ventana")
         toca(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Solo para mí'")).firstMatch, espera: 4); foto("p4-despues")
     }
+
+    func testEstadisticas() {
+        let dir = ProcessInfo.processInfo.environment["CAPTURAS"] ?? NSTemporaryDirectory()
+        func foto(_ n: String) { pausa(1.5); try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: dir + "/" + n + ".png")) }
+        app.launch(); pausa(9)
+        pestana("Perfil")
+        toca(app.buttons["Estadísticas"].firstMatch, espera: 3)
+        app.swipeUp(); pausa(1); foto("e1")
+        app.swipeUp(); pausa(1); foto("e2")
+        app.swipeUp(); pausa(1); foto("e3")
+    }
 }

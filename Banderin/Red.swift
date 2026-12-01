@@ -227,6 +227,24 @@ final class RedStore: ObservableObject {
         (try? await get("social_partidas?select=\(SocialStore.colPartida)&autor=eq.\(id)&order=fecha.desc&limit=60")) ?? []
     }
 
+    // MARK: Estadísticas
+
+    /// Vueltas terminadas de alguien; nil si sus estadísticas no son visibles para mí.
+    func estadisticas(de id: String) async -> [RondaEstadistica]? {
+        guard let d = try? await cuenta.api("rest/v1/rpc/social_estadisticas", metodo: "POST", cuerpo: ["u": id]) else { return nil }
+        return try? JSONDecoder().decode([RondaEstadistica].self, from: d)
+    }
+    func visibilidadEstadisticas() async -> String? {
+        guard let me else { return nil }
+        struct F: Decodable { var estadisticas: String? }
+        let f: [F]? = try? await get("social_perfiles?select=estadisticas&user_id=eq.\(me)")
+        return f?.first?.estadisticas
+    }
+    func cambiarEstadisticas(_ v: String) async {
+        guard let me else { return }
+        _ = try? await cuenta.api("rest/v1/social_perfiles?user_id=eq.\(me)", metodo: "PATCH", cuerpo: ["estadisticas": v], prefer: "return=minimal")
+    }
+
     // MARK: Me gusta y comentarios
 
     func alternarMeGusta(_ partida: String, ahora: Bool) async throws {

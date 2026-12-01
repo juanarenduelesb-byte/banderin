@@ -4,9 +4,9 @@ import SwiftUI
 /// favoritos, lo que sigues, lo que has jugado y, al final, los ajustes.
 struct PerfilView: View {
     enum Seccion: String, CaseIterable, Identifiable {
-        case partidas = "Partidas", favoritos = "Favoritos", clubes = "Clubes"
+        case partidas = "Partidas", favoritos = "Favoritos", clubes = "Clubes", estadisticas = "Estadísticas"
         var id: String { rawValue }
-        var icono: String { self == .partidas ? "person.2" : self == .favoritos ? "star" : "flag" }
+        var icono: String { switch self { case .partidas: "person.2"; case .favoritos: "star"; case .clubes: "flag"; case .estadisticas: "chart.bar" } }
     }
 
     @EnvironmentObject var datos: DataStore
@@ -55,6 +55,9 @@ struct PerfilView: View {
                         case .partidas: contenidoPartidas(proximas)
                         case .favoritos: contenidoFavoritos(favoritos)
                         case .clubes: contenidoSiguiendo
+                        case .estadisticas:
+                            if let me = social.miId { EstadisticasView(usuario: me, propia: true) }
+                            else { Invitacion(icono: "chart.bar", titulo: "Tus estadísticas", texto: "Entra para ver la media de tus vueltas, tus birdies y tu mejor golpe.", boton: "Entrar") { acceso = .entrar }.padding(.horizontal, -16) }
                         }
                     }
                     .padding(.horizontal, 16)

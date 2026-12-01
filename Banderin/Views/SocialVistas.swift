@@ -723,6 +723,8 @@ struct JugadorView: View {
                         Antetitulo(texto: "Partidas jugadas")
                         ListaPartidas(partidas: pasadas).padding(.horizontal, -16)
                     }
+                    Antetitulo(texto: "Estadísticas").padding(.top, 6)
+                    EstadisticasView(usuario: j.user_id)
                     if cargado && partidas.isEmpty {
                         Text("Todavía no ha publicado partidas.").font(Tema.sans(14)).foregroundStyle(Tema.superficie.opacity(0.75))
                             .frame(maxWidth: .infinity).padding(.vertical, 20)
