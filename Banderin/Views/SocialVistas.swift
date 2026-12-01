@@ -823,6 +823,13 @@ struct CrearPartidaView: View {
         .sheet(item: $acceso) { AccesoView(modo: $0) }
         .sheet(isPresented: $perfilJugador) { PerfilJugadorForm() }
         .onAppear {
+            #if DEBUG
+            if UserDefaults.standard.bool(forKey: "modoVideo"), torneo == nil, n.campo.isEmpty {
+                n.provincia = "Barcelona"; n.plazas = 3
+                n.nota = "Fourball el sábado por la mañana. Después, comida en el club."
+                n.fecha = Calendar.current.date(byAdding: .day, value: 4, to: Date()) ?? Date()
+            }
+            #endif
             if let t = torneo {
                 n.torneo = t; n.campo = t.club ?? ""; n.provincia = t.prov
                 n.fecha = Fecha.fecha(max(t.s, Fecha.hoy)) ?? Date()

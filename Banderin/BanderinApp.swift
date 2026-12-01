@@ -15,6 +15,9 @@ struct BanderinApp: App {
 
     init() {
         Tema.registrarFuentes()
+        #if DEBUG
+        Toques.activar()
+        #endif
         let c = CuentaStore()
         _cuenta = StateObject(wrappedValue: c)
         _social = StateObject(wrappedValue: SocialStore(cuenta: c))

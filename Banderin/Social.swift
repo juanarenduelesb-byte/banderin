@@ -234,7 +234,37 @@ final class SocialStore: ObservableObject {
         } catch {
             self.error = Self.mensaje(error)
         }
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "modoVideo") { ponerEjemploVideo() }
+        #endif
     }
+
+    #if DEBUG
+    /// Solo para grabar el vídeo promocional: partidas de ejemplo (las mismas que enseña la demo de la web).
+    /// No se escribe nada en Banderín; desaparecen al abrir la app sin «-modoVideo YES».
+    func ponerEjemploVideo() {
+        let hoy = Fecha.hoy
+        let (sab, _) = TorneosView.finDeSemana()
+        let U = [
+            Jugador(user_id: "d1", nombre: "Lucía Martín", hcp: 14.2, provincia: "Madrid", campos: ["Club de Campo Villa de Madrid"], bio: "Juego los sábados por la mañana. Me encantan los scrambles."),
+            Jugador(user_id: "d2", nombre: "Javier Ruiz", hcp: 22.5, provincia: "Madrid", campos: ["Golf Park"], bio: "Busco gente con paciencia y buen humor."),
+            Jugador(user_id: "d3", nombre: "Marta Pons", hcp: 8.1, provincia: "Barcelona", campos: ["Real Club de Golf El Prat"], bio: "Siempre con ganas de un fourball."),
+            Jugador(user_id: "d4", nombre: "Íñigo Sáez", hcp: 31.0, provincia: "Málaga", campos: ["Golf Torrequebrada"], bio: "¿Alguien para una partida entre semana?"),
+        ]
+        U.forEach { jugadores[$0.user_id] = $0 }
+        func p(_ id: String, _ autor: String, _ campo: String, _ prov: String, _ f: String, _ h: String?, _ plazas: Int, _ hmin: Double?, _ hmax: Double?, _ precio: Int, _ nota: String) -> Partida {
+            Partida(id: id, autor: autor, campo: campo, provincia: prov, fecha: f, hora: h, tipo: "partida", torneo: nil, torneo_url: nil, plazas: plazas,
+                    hcp_min: hmin, hcp_max: hmax, nota: nota, solo_amigos: false, cerrada: false, creado: nil, precio: precio)
+        }
+        abiertas = [
+            p("v1", "d1", "Club de Campo Villa de Madrid", "Madrid", sab, "09:30:00", 3, 10, 28, 85, "Partida tranquila de 18 hoyos y caña en el bar del club."),
+            p("v3", "d2", "Golf Park", "Madrid", Fecha.sumar(dias: 3, a: hoy), "17:00:00", 2, 18, 36, 25, "Nueve hoyos al salir del trabajo. Nivel principiante."),
+            p("v5", "d4", "Golf Torrequebrada", "Málaga", Fecha.sumar(dias: 5, a: hoy), "10:00:00", 2, nil, nil, 70, "Cualquier nivel. Yo pongo el buen rollo."),
+            p("v4", "d3", "Real Club de Golf El Prat", "Barcelona", Fecha.sumar(dias: 9, a: hoy), "08:40:00", 3, nil, 15, 110, "Fourball con apuesta amistosa."),
+        ]
+        aceptados = ["v1": 1, "v4": 1]
+    }
+    #endif
 
     func cargarJugadores(_ ids: Set<String>) async {
         let faltan = ids.subtracting(jugadores.keys)

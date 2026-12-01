@@ -1,0 +1,156 @@
+import XCTest
+
+/// Recorrido por toda la app para grabar el vídeo de redes. Se ejecuta con
+/// xcodebuild test -only-testing:BanderinTour/TourVideo/testTour mientras se graba la pantalla.
+final class TourVideo: XCTestCase {
+    let app = XCUIApplication()
+
+    private func pausa(_ s: Double) { Thread.sleep(forTimeInterval: s) }
+
+    /// Toca un punto de la pantalla (en puntos de un iPhone de 402 × 874).
+    private func toca(_ x: Double, _ y: Double, espera: Double = 1.2) {
+        app.coordinate(withNormalizedOffset: CGVector(dx: x / 402, dy: y / 874)).tap()
+        pausa(espera)
+    }
+
+    private func toca(_ e: XCUIElement, espera: Double = 1.2) {
+        if e.waitForExistence(timeout: 4) { e.tap() }
+        pausa(espera)
+    }
+
+    /// Deslizar con el dedo, despacio, como una persona.
+    private func desliza(desde: (Double, Double), hasta: (Double, Double), dur: Double = 0.35, espera: Double = 1.0) {
+        let a = app.coordinate(withNormalizedOffset: CGVector(dx: desde.0 / 402, dy: desde.1 / 874))
+        let b = app.coordinate(withNormalizedOffset: CGVector(dx: hasta.0 / 402, dy: hasta.1 / 874))
+        a.press(forDuration: 0.05, thenDragTo: b, withVelocity: .slow, thenHoldForDuration: dur)
+        pausa(espera)
+    }
+
+    private func pestana(_ nombre: String) { toca(app.tabBars.buttons[nombre], espera: 1.6) }
+
+    private func marca(_ nombre: String) {
+        // Marca de tiempo para el montaje (se lee del registro de la prueba).
+        print("MARCA \(nombre) \(Date().timeIntervalSince1970)")
+    }
+
+    func testTour() {
+        app.launchArguments += ["-modoVideo", "YES"]
+        app.launch()
+        pausa(9) // arranque y datos del día
+
+        // 1 · Inicio
+        marca("inicio")
+        pausa(1.5)
+        desliza(desde: (200, 680), hasta: (200, 330), espera: 1.2)
+        desliza(desde: (330, 460), hasta: (60, 460), espera: 1.0)
+        desliza(desde: (200, 700), hasta: (200, 260), espera: 1.6)
+
+        // 2 · Explorar: lista, día, filtros
+        marca("explorar")
+        pestana("Explorar")
+        pausa(1)
+        desliza(desde: (200, 650), hasta: (200, 380), espera: 1)
+        toca(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'SÁB'")).firstMatch, espera: 1.8)
+        desliza(desde: (200, 650), hasta: (200, 400), espera: 1)
+        toca(app.buttons["Filtros"], espera: 1.6)
+        toca(app.buttons["Abiertas"], espera: 1.2)
+        toca(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Ver '")).firstMatch, espera: 1.6)
+
+        // 3 · Ficha de un torneo
+        marca("ficha")
+        toca(200, 330, espera: 2.2)
+        desliza(desde: (200, 700), hasta: (200, 300), espera: 1.4)
+        toca(app.buttons["Guardar"], espera: 1.4)
+        desliza(desde: (200, 300), hasta: (200, 720), espera: 0.8)
+        toca(app.navigationBars.buttons.element(boundBy: 0), espera: 1.2)
+
+        // 4 · Mapa
+        marca("mapa")
+        toca(app.buttons["Mapa"], espera: 3)
+        toca(273, 191, espera: 2)
+        desliza(desde: (330, 620), hasta: (70, 620), espera: 1.6)
+
+        // 5 · Calendario
+        marca("calendario")
+        toca(app.buttons["Calendario"], espera: 2)
+        toca(331, 344, espera: 1.8)
+        desliza(desde: (200, 700), hasta: (200, 420), espera: 1.2)
+        toca(app.buttons["Lista"], espera: 0.6)
+
+        // 6 · Partidas de Social
+        marca("partidas")
+        pestana("Partidas")
+        pausa(0.8)
+        toca(200, 300, espera: 2.2)
+        desliza(desde: (200, 700), hasta: (200, 320), espera: 1.4)
+        toca(app.navigationBars.buttons.element(boundBy: 0), espera: 1.2)
+
+        // 7 · Crear una partida
+        marca("crear")
+        pestana("Crear")
+        let campo = app.textFields["Campo o club"]
+        if campo.waitForExistence(timeout: 4) {
+            campo.tap(); pausa(0.5)
+            campo.typeText("Real Club de Golf El Prat")
+            pausa(1)
+        }
+        desliza(desde: (200, 650), hasta: (200, 300), espera: 1.2)
+        let precio = app.textFields["Ej.: 65"]
+        if precio.waitForExistence(timeout: 2) { precio.tap(); pausa(0.4); precio.typeText("65"); pausa(1.2) }
+        desliza(desde: (200, 650), hasta: (200, 300), espera: 1.6)
+        // No se publica: se cierra sin guardar nada.
+        if app.buttons["Cancelar"].exists { toca(app.buttons["Cancelar"], espera: 1) }
+        else { app.swipeDown(velocity: .fast); pausa(1) }
+
+        // 8 · Juego en directo (partida de ejemplo)
+        marca("juego")
+        pestana("Partidas")
+        let probar = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Pruébalo'")).firstMatch
+        if !probar.exists { desliza(desde: (200, 700), hasta: (200, 350), espera: 0.8) }
+        toca(probar, espera: 2.2)
+        for (i, veces) in [("Juan", 1), ("Carlos", 0), ("Marta", 2), ("Luis", 1)] {
+            let mas = app.buttons["Un golpe más para \(i)"]
+            for _ in 0..<(veces + 1) { if mas.exists { mas.tap(); pausa(0.45) } }
+        }
+        pausa(0.8)
+        toca(app.buttons["Siguiente hoyo"], espera: 1.4)
+        for i in ["Juan", "Carlos", "Marta", "Luis"] {
+            let menos = app.buttons["Un golpe menos para \(i)"], mas = app.buttons["Un golpe más para \(i)"]
+            if i == "Carlos" { if menos.exists { menos.tap(); pausa(0.45) } } else if mas.exists { mas.tap(); pausa(0.45) }
+        }
+        desliza(desde: (200, 720), hasta: (200, 300), espera: 1.6)
+        desliza(desde: (200, 300), hasta: (200, 720), espera: 0.8)
+        toca(app.buttons["Tarjeta"], espera: 2)
+        toca(app.buttons["Final"], espera: 2)
+        desliza(desde: (200, 720), hasta: (200, 260), espera: 2.2)
+        desliza(desde: (200, 300), hasta: (200, 760), espera: 0.6)
+        toca(app.navigationBars.buttons.element(boundBy: 0), espera: 1)
+
+        // 9 · Perfil y ajustes
+        marca("perfil")
+        pestana("Perfil")
+        pausa(0.8)
+        toca(app.buttons["Favoritos"].firstMatch, espera: 1.6)
+        toca(app.buttons["Siguiendo"].firstMatch, espera: 1.4)
+        toca(app.buttons["Editar perfil"], espera: 2.2)
+        app.swipeDown(velocity: .fast); pausa(1.2)
+        toca(app.buttons["Ajustes"], espera: 2)
+        toca(app.navigationBars.buttons.element(boundBy: 0), espera: 1)
+        pestana("Inicio")
+        pausa(1.5)
+        marca("fin")
+    }
+
+    func testCalendario() {
+        app.launchArguments += ["-modoVideo", "YES"]
+        app.launch()
+        pausa(9)
+        pestana("Explorar")
+        toca(app.buttons["Calendario"], espera: 2.5)
+        print("MARCA cal \(Date().timeIntervalSince1970)")
+        toca(331, 344, espera: 2.2)
+        toca(331, 297, espera: 2.2)
+        desliza(desde: (200, 720), hasta: (200, 380), espera: 2)
+        print("MARCA calfin \(Date().timeIntervalSince1970)")
+    }
+}

@@ -13,6 +13,8 @@ targets:
     type: application
     platform: iOS
     sources: [Banderin]
+    scheme:
+      testTargets: [BanderinTour]
     info:
       path: Banderin/Info.plist
       properties:
@@ -38,3 +40,15 @@ targets:
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  BanderinTour:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [BanderinTour]
+    dependencies:
+      - target: Banderin
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.banderin.tour
+        GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: X27PY796DJ
+        TEST_TARGET_NAME: Banderin
