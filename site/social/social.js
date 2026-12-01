@@ -157,7 +157,7 @@ const DEMOD = (() => {
 const demoP = id => DEMOD.U.find(u => u.user_id === id);
 
 // ───────── Acceso a datos ─────────
-const PCOLS = 'user_id,nombre,usuario,hcp,provincia,campos,bio,visible,creado,foto';
+const PCOLS = 'user_id,nombre,usuario,verificado,hcp,provincia,campos,bio,visible,creado,foto';
 // Fotos de perfil: almacén privado, enlaces firmados que caducan en 2 h (se renuevan al recargar).
 const FOTO = new Map();
 async function firmar(rows) {
@@ -484,7 +484,7 @@ function demoForm() {
   <div class="field"><span>¿Cuántos buscas?</span><div class="choice"><label><input type="radio"><span>1 jugador</span></label><label><input type="radio"><span>2 jugadores</span></label><label><input type="radio" checked><span>3 jugadores</span></label></div></div></div>`;
 }
 
-const playerRow = (p, extra = '') => `<div class="row">${av(p, 'm')}<a class="grow" href="#jugador/${esc(p.user_id)}"><b>${esc(p.nombre)}</b><span>${p.usuario ? '@' + esc(p.usuario) + ' · ' : ''}Hándicap ${hcpTxt(p.hcp)}${p.provincia ? ' · ' + esc(p.provincia) : ''}${p.campos && p.campos[0] ? ' · ' + esc(p.campos[0]) : ''}</span></a>${extra}</div>`;
+const playerRow = (p, extra = '') => `<div class="row">${av(p, 'm')}<a class="grow" href="#jugador/${esc(p.user_id)}"><b>${esc(p.nombre)}${tick(p)}</b><span>${p.usuario ? '@' + esc(p.usuario) + ' · ' : ''}Hándicap ${hcpTxt(p.hcp)}${p.provincia ? ' · ' + esc(p.provincia) : ''}${p.campos && p.campos[0] ? ' · ' + esc(p.campos[0]) : ''}</span></a>${extra}</div>`;
 let JTAB = 'buscar', JF = { prov: '', nombre: '', h: '' };
 async function vJugadores(sub) {
   if (RED) return vPersonas(sub);
@@ -526,7 +526,7 @@ async function vJugadores(sub) {
 function profileBlock(p, c, opts = {}) {
   const contact = c && (c.whatsapp || c.email) ? `<div class="contact" style="justify-content:center;margin-top:12px">${c.whatsapp ? `<a class="btn primary sm" href="https://wa.me/${esc(waNum(c.whatsapp))}" target="_blank" rel="noopener">${I.wa}WhatsApp</a>` : ''}${c.email ? `<a class="btn soft sm" href="mailto:${esc(c.email)}">${I.mail}Correo</a>` : ''}</div>` :
     opts.self ? '' : `<p class="lock" style="justify-content:center;margin-top:12px">${I.lock}<span>Su contacto se ve cuando ${RED ? 'os seguís mutuamente' : 'sois amigos'} o jugáis una partida juntos.</span></p>`;
-  return `<div class="panel glass prof">${av(p, 'l')}<h1>${esc(p.nombre)}</h1>${p.usuario ? `<p class="handle">@${esc(p.usuario)}</p>` : ''}<p class="sub">${p.provincia ? esc(p.provincia) : 'Golfista'}${opts.self && !p.visible ? ' · Oculto en Jugadores' : ''}</p>
+  return `<div class="panel glass prof">${av(p, 'l')}<h1>${esc(p.nombre)}${tick(p)}</h1>${p.usuario ? `<p class="handle">@${esc(p.usuario)}</p>` : ''}<p class="sub">${p.provincia ? esc(p.provincia) : 'Golfista'}${opts.self && !p.visible ? ' · Oculto en Jugadores' : ''}</p>
     ${opts.red ? `<div class="stats"><div><b>${opts.red.partidas}</b><span>Partidas</span></div><a href="#seguidores/${esc(p.user_id)}"><b>${opts.red.seguidores}</b><span>Seguidores</span></a><a href="#siguiendo/${esc(p.user_id)}"><b>${opts.red.siguiendo}</b><span>Siguiendo</span></a></div>
       <p class="sub" style="margin-top:6px">Hándicap ${hcpTxt(p.hcp)}${opts.red.privado ? ' · ' + I.lock.replace('<svg', '<svg width="13" height="13" style="vertical-align:-2px"') + ' Cuenta privada' : ''}</p>` :
     `<div class="stats"><div><b>${hcpTxt(p.hcp)}</b><span>Hándicap</span></div><div><b>${(p.campos || []).length}</b><span>Campos</span></div><div><b>${opts.n != null ? opts.n : '—'}</b><span>Partidas</span></div></div>`}
@@ -962,6 +962,8 @@ function laminaHtml(i, autorId) {
     ${M.n > 1 && i.marcador.resultado ? `<p class="lmres">${esc(String(i.marcador.resultado).replace(/^[^·]+· /, ''))}</p>` : ''}</div>
     <div class="lms" aria-label="${bruto} golpes, ${pt} puntos">${bruto}<sup>${pt}</sup></div></div></div>${fila(0)}${fila(9)}</div>`;
 }
+const TICK = '<svg class="tick" viewBox="0 0 24 24" width="16" height="16" role="img" aria-label="Cuenta verificada"><path fill="#3B8FE0" d="M12 1.5l2.4 1.8 3-.2 1 2.8 2.6 1.6-.6 2.9 1.3 2.7-2.2 2 .1 3-2.9.8-1.5 2.6-2.9-.8L12 22.5l-2.3-1.9-2.9.8-1.5-2.6-2.9-.8.1-3-2.2-2 1.3-2.7-.6-2.9 2.6-1.6 1-2.8 3 .2z"/><path d="M7.5 12.3l3 3 6-6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const tick = p => p && p.verificado ? TICK : '';
 const BANDERA = '<svg viewBox="0 0 16 20" width="13" height="16" aria-hidden="true"><path d="M2 1v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 2h10l-3 3.5 3 3.5H3z" fill="currentColor"/></svg>';
 
 // Estadísticas de alguien a partir de sus vueltas terminadas.
@@ -1013,12 +1015,14 @@ async function seccionEstadisticas(el, uid, propia) {
   const s = el.querySelector('#stvis'); if (s) s.onchange = async () => { try { await q(SB.from('social_perfiles').update({ estadisticas: s.value }).eq('user_id', ME.id)); toast('Guardado'); } catch (e) { toast(errMsg(e)); } };
 }
 
-function pubHtml(i, prof, sigo, gestion) { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
-    return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
+function pubHtml(i, prof, sigo, gestion) {
+  PUBS.set(i.partida, i); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
+    return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}${tick(a)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
       ${i.oculta ? '<span class="tag mute">Solo para ti</span>' : ''}${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}${i.autor === ME.id ? `<button class="pmenu" data-pm="${esc(i.partida)}" data-oc="${i.oculta ? 1 : 0}" aria-label="Opciones de la publicación">•••</button>` : ''}</div>
       ${i.nota ? `<p class="pie">${esc(i.nota)}</p>` : ''}<a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
-      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
+      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small>
+      <button class="shr" data-shr="${esc(i.partida)}" aria-label="Compartir la tarjeta como imagen">${I.share}</button></div>
       <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p>
 </article>`; }
 function itemHtml(i, prof, sigo, gestion) { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return pubHtml(i, prof, sigo, gestion); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
@@ -1030,6 +1034,48 @@ function itemHtml(i, prof, sigo, gestion) { if (i.tipo === 'jugada' && i.marcado
       <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
       <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button>
       ${jug ? '' : `<a class="btn primary sm" style="margin-left:auto" href="#partida/${esc(i.partida)}">${i.libres > 0 ? 'Unirme' : 'Ver'}</a>`}</div></article>`; }
+
+const PUBS = new Map();
+function laminaCanvas(i) {
+  const M = modeloT(i.marcador); if (!M) return null;
+  const k = Math.max(0, M.P.findIndex(p => p.u === i.autor)), H = [...Array(18).keys()], jug = H.filter(h => M.G[k][h] != null);
+  const bruto = jug.reduce((s, h) => s + M.G[k][h], 0), pt = jug.reduce((s, h) => s + (M.pts(k, h) || 0), 0), parT = M.par.reduce((a, b) => a + b, 0);
+  const W = 1170, Ht = 1020, S = W / 390, cv = document.createElement('canvas'); cv.width = W; cv.height = Ht; const x = cv.getContext('2d');
+  const F = (w, z) => `${w} ${z * S}px -apple-system, "Instrument Sans", system-ui, sans-serif`;
+  x.fillStyle = '#FAF7EE'; x.fillRect(0, 0, W, Ht);
+  const r = 20 * S, X0 = 12 * S, Y0 = 12 * S, LW = W - 2 * X0, LH = Ht - 2 * Y0;
+  x.save(); x.beginPath(); x.roundRect(X0, Y0, LW, LH, r); x.clip();
+  const g = x.createLinearGradient(X0, Y0, X0 + LW, Y0 + 560); g.addColorStop(0, '#2B6E4A'); g.addColorStop(1, '#163D2B'); x.fillStyle = g; x.fillRect(X0, Y0, LW, LH);
+  x.fillStyle = '#FAF7EE'; x.textBaseline = 'alphabetic';
+  x.font = F(700, 15); x.textAlign = 'right'; x.fillText('banderín', X0 + LW - 16 * S, Y0 + 32 * S);
+  x.textAlign = 'left'; x.globalAlpha = .85; x.font = F(700, 11); x.fillText(when(i.fecha).toUpperCase(), X0 + 16 * S, Y0 + 120 * S); x.globalAlpha = 1;
+  x.font = F(700, 20); const nom = (M.c.n || i.campo); x.fillText(nom.length > 26 ? nom.slice(0, 25) + '…' : nom, X0 + 16 * S, Y0 + 146 * S);
+  x.globalAlpha = .85; x.font = F(600, 11); x.fillText(((jug.length === 18 ? 18 : jug.length) + ' HOYOS · PAR ' + parT + (M.P[k].b ? ' · BARRAS ' + String(M.P[k].b).toUpperCase() : '')), X0 + 16 * S, Y0 + 166 * S); x.globalAlpha = 1;
+  x.font = F(700, 10); const mt = M.mod[0].toUpperCase(), mw = x.measureText(mt).width + 16 * S;
+  x.fillStyle = 'rgba(255,255,255,.18)'; x.beginPath(); x.roundRect(X0 + 16 * S, Y0 + 176 * S, mw, 20 * S, 10 * S); x.fill(); x.fillStyle = '#FAF7EE'; x.fillText(mt, X0 + 24 * S, Y0 + 190 * S);
+  x.textAlign = 'right'; x.font = F(700, 15); x.fillStyle = '#C9A96B'; const pw = x.measureText(String(pt)).width; x.fillText(String(pt), X0 + LW - 16 * S, Y0 + 150 * S);
+  x.fillStyle = '#FAF7EE'; x.font = F(700, 50); x.fillText(String(bruto), X0 + LW - 20 * S - pw, Y0 + 192 * S);
+  const fila = (a, y) => { x.fillStyle = 'rgba(0,0,0,.12)'; x.fillRect(X0, y, LW, 56 * S); x.fillStyle = 'rgba(250,247,238,.18)'; x.fillRect(X0, y, LW, 1);
+    const cw = (LW - 56 * S) / 9; let tot = 0;
+    for (let n = 0; n < 9; n++) { const h = a + n, cx = X0 + 6 * S + cw * n + cw / 2, gg = M.G[k][h]; x.textAlign = 'center';
+      x.fillStyle = 'rgba(250,247,238,.7)'; x.font = F(600, 10); x.fillText(String(h + 1), cx, y + 16 * S);
+      if (gg == null) continue; tot += gg; const d = gg - M.par[h], cy = y + 36 * S; x.strokeStyle = '#FAF7EE'; x.lineWidth = 1.4 * S;
+      if (d <= -1) { x.beginPath(); x.arc(cx, cy, 12 * S, 0, 7); x.stroke(); if (d <= -2) { x.beginPath(); x.arc(cx, cy, 15 * S, 0, 7); x.stroke(); } }
+      else if (d >= 1) { x.beginPath(); x.roundRect(cx - 12 * S, cy - 12 * S, 24 * S, 24 * S, 4 * S); x.stroke(); if (d >= 2) { x.beginPath(); x.roundRect(cx - 15 * S, cy - 15 * S, 30 * S, 30 * S, 6 * S); x.stroke(); } }
+      x.fillStyle = '#FAF7EE'; x.font = F(600, 15); x.fillText(String(gg), cx, cy + 5 * S); }
+    x.fillStyle = 'rgba(250,247,238,.25)'; x.fillRect(X0 + LW - 50 * S, y + 11 * S, 1, 34 * S);
+    x.fillStyle = '#FAF7EE'; x.font = F(700, 22); x.textAlign = 'center'; x.fillText(tot ? String(tot) : '–', X0 + LW - 25 * S, y + 36 * S); };
+  fila(0, Y0 + 214 * S); fila(9, Y0 + 270 * S);
+  x.restore(); return cv;
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-shr]'); if (!b) return; e.preventDefault();
+  const i = PUBS.get(b.dataset.shr), cv = i && laminaCanvas(i); if (!cv) return;
+  const blob = await new Promise(r => cv.toBlob(r, 'image/png')), nombre = 'banderin-' + (i.fecha || 'vuelta') + '.png';
+  const f = new File([blob], nombre, { type: 'image/png' });
+  if (navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f], title: 'Mi vuelta en ' + i.campo }); } catch (er) { } return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombre; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast('Imagen descargada');
+});
 
 const marcadorHtml = (m, campo, fecha) => m && m.juego ? tarjetaHtml(m, campo, fecha) : '';
 
