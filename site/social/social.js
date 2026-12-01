@@ -591,7 +591,9 @@ async function vPerfil(sub) {
   if (RED) { const x = await cifras(ME.id); if (x) MYX = x; }
   view.innerHTML = `<div style="margin-top:14px">${profileBlock(MYP, MYC, { self: true, n, red: RED ? MYX : null, acts: `<a class="btn primary" href="#perfil/editar">Editar perfil</a><button class="btn ghost" data-sh>${I.share}Compartir</button>` })}</div>
     <div class="panel glass" style="margin-top:10px"><div class="lock">${I.lock}<span>${MYC && MYC.publico ? 'Tu contacto es visible para cualquier jugador con cuenta.' : 'Tu contacto solo lo ven tus amigos y quien juega una partida contigo.'} Tu fecha de nacimiento no la ve nadie.</span></div></div>
+    <div id="stats"></div>
     <div class="more smore"><button id="lo">Cerrar sesión</button><button id="unb">Desbloquear jugadores</button><button id="delp">Borrar mi perfil social</button></div>`;
+  seccionEstadisticas(view.querySelector('#stats'), ME.id, true);
   view.querySelector('[data-sh]').onclick = () => share('Juega conmigo en Banderín Social', location.origin + '/social/#jugador/' + ME.id);
   $('#lo').onclick = () => SB.auth.signOut();
   $('#unb').onclick = async () => {
@@ -757,7 +759,15 @@ async function vFeed(arg) {
   } catch (e) { $('#fl').innerHTML = `<div class="empty"><b>No se ha podido cargar.</b>${esc(errMsg(e))}</div>`; return; }
   const prof = await perfilesDe(items.map(i => i.autor));
   const sugHtml = sug.length ? `<div class="sec"><h2>Gente que quizá conozcas</h2><a href="#jugadores">Ver más</a></div><div class="rail">${sug.map(u => `<div class="tcard glass pcard">${av(u, 'l')}<a href="#jugador/${esc(u.user_id)}"><h4>${esc(u.nombre)}</h4>${u.usuario ? `<p class="handle">@${esc(u.usuario)}</p>` : ''}</a><p>${esc(u.motivo || u.provincia || '')}</p>${btnSeguir(u.user_id, null, false, true)}</div>`).join('')}</div>` : '';
-  const card = i => { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
+  let sigo = new Set(); try { (await q(SB.from('social_seguir').select('seguido').eq('seguidor', ME.id))).forEach(r => sigo.add(r.seguido)); } catch (e) { }
+  const publicacion = i => { const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor };
+    return `<article class="fcard glass panel pub"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span class="pubc">${esc(i.campo)}</span><span>${esc(when(i.fecha))} · ${esc(hace(i.cuando))}</span></a>
+      ${i.autor !== ME.id && !sigo.has(i.autor) ? btnSeguir(i.autor, null, false, true) : ''}</div>
+      <a class="fbody" href="#partida/${esc(i.partida)}">${laminaHtml(i, i.autor)}</a>
+      <div class="react"><button class="lk${i.me_gusta ? ' on' : ''}" data-lk="${esc(i.partida)}" aria-pressed="${!!i.me_gusta}" aria-label="Me gusta">${I.heart}<span>${i.likes}</span></button>
+      <button data-cm="${esc(i.partida)}" aria-label="Comentarios">${I.bubble}<span>${i.comentarios}</span></button><small style="color:var(--muted)">${i.comentarios === 1 ? '1 comentario' : i.comentarios + ' comentarios'}</small></div>
+      <p class="publ">${i.likes === 0 ? 'Sé el primero en darle me gusta' : i.likes === 1 ? 'A 1 golfista le gusta esto' : 'A ' + i.likes + ' golfistas les gusta esto'}</p></article>`; };
+  const card = i => { if (i.tipo === 'jugada' && i.marcador && i.marcador.juego) return publicacion(i); const a = prof.get(i.autor) || { nombre: 'Jugador', user_id: i.autor }, jug = i.tipo === 'jugada';
     const libres = i.libres === 0 ? 'Completa' : i.libres === 1 ? '1 plaza' : i.libres + ' plazas';
     return `<article class="fcard glass panel"><div class="row fhead">${av(a, 'm')}<a class="grow" href="#jugador/${esc(i.autor)}"><b>${esc(a.nombre)}</b><span>${[i.provincia, hace(i.cuando)].filter(Boolean).map(esc).join(' · ')}</span></a>
       <span class="tag ${jug ? 'gold' : ''}">${jug ? 'Jugada' : i.torneo ? 'Busca pareja · Torneo' : 'Busca gente'}</span></div>
@@ -838,7 +848,9 @@ async function vPersona(id) {
       (prox.length ? `<div class="sec"><h2>Próximas partidas</h2></div><div class="list">${prox.map(card).join('')}</div>` : '') +
       (pas.length ? `<div class="sec"><h2>Partidas jugadas</h2></div><div class="list">${pas.map(card).join('')}</div>` : '') +
       (!ps.length ? '<p class="lede" style="text-align:center;margin-top:14px">Todavía no ha publicado partidas.</p>' : '')}
+    <div id="stats"></div>
     <div class="more smore">${x && x.me_sigue ? '<button data-qs>Quitar de mis seguidores</button>' : ''}<button data-report>Denunciar</button><button data-block>Bloquear</button></div>`;
+  seccionEstadisticas(view.querySelector('#stats'), id, false);
   const on1 = (s, fn) => { const b = view.querySelector(s); if (b) b.onclick = fn; };
   on1('[data-qs]', () => confirmSheet('¿Quitar de tus seguidores?', 'No se le avisa. Podrá volver a seguirte.', 'Quitar', async () => { try { await q(SB.from('social_seguir').delete().eq('seguidor', id).eq('seguido', ME.id)); vPersona(id); } catch (e) { toast(errMsg(e)); } }));
   on1('[data-report]', () => report(id, null));
@@ -913,6 +925,71 @@ function tarjetaHtml(d, campo, fecha) {
   return `<div class="tjw"><div class="tjh"><p class="eb">${esc(mod[0])}</p><small>${esc(fecha ? when(fecha) : '')}</small></div><b class="tjc">${esc(c.n || campo || '')}</b>${cab}${hoja(0)}${hoja(9)}
     <p class="tjl"><span class="bi">3</span>Birdie <span class="bo">5</span>Bogey <span class="db">6</span>Doble o más</p></div>`;
 }
+// Modelo de una tarjeta guardada: par, golpes y puntos de cada jugador (mismo cálculo que el juego en directo).
+function modeloT(d) {
+  if (!d || !d.juego) return null;
+  const J = d.juego, mod = MODS[J.modalidad] || MODS.stableford, c = J.campo || {};
+  const par = Array.isArray(c.par) && c.par.length === 18 ? c.par : PAR72, si = Array.isArray(c.si) && c.si.length === 18 ? c.si : SI72;
+  const P = (J.jugadores || []).slice(0, 4), n = P.length; if (!n) return null;
+  const G = P.map(() => Array(18).fill(null)); (d.golpes || []).forEach(x => { if (x.jugador < n && x.hoyo >= 1 && x.hoyo <= 18) G[x.jugador][x.hoyo - 1] = x.golpes; });
+  const ph = i => Math.round((+P[i].h || 0) * mod[1]), minPh = Math.min(...P.map((_, i) => ph(i)));
+  const recibe = i => mod[2] ? ph(i) - minPh : ph(i);
+  const rec = (T, h) => T <= 0 ? 0 : Math.floor(T / 18) + (si[h] <= T % 18 ? 1 : 0);
+  const net = (i, h) => G[i][h] == null ? null : G[i][h] - rec(recibe(i), h);
+  const pts = (i, h) => net(i, h) == null ? null : Math.max(0, 2 + par[h] - net(i, h));
+  return { J, mod, c, par, P, n, G, net, pts };
+}
+const simb = (g, p) => { if (g == null) return '<i class="nd">·</i>'; const k = g - p; return `<i class="${k <= -2 ? 'eg' : k === -1 ? 'bi' : k === 1 ? 'bo' : k >= 2 ? 'db' : ''}">${g}</i>`; };
+// Lámina de la publicación en el feed: verde, con la marca banderín, el resultado y los 18 hoyos.
+function laminaHtml(i, autorId) {
+  const M = modeloT(i.marcador); if (!M) return '';
+  const k = Math.max(0, M.P.findIndex(p => p.u === autorId)), H = [...Array(18).keys()], jug = H.filter(h => M.G[k][h] != null);
+  const bruto = jug.reduce((s, h) => s + M.G[k][h], 0), pt = jug.reduce((s, h) => s + (M.pts(k, h) || 0), 0), parT = M.par.reduce((a, b) => a + b, 0);
+  const det = [(jug.length === 18 ? 18 : jug.length) + ' hoyos', 'par ' + parT, M.P[k].b ? 'barras ' + String(M.P[k].b).toLowerCase() : ''].filter(Boolean).join(' · ');
+  const fila = a => { const R = [...Array(9).keys()].map(x => x + a), t = R.reduce((s, h) => s + (M.G[k][h] || 0), 0);
+    return `<div class="lmf">${R.map(h => `<div><small>${h + 1}</small>${simb(M.G[k][h], M.par[h])}</div>`).join('')}<b>${t || '–'}</b></div>`; };
+  return `<div class="lam"><div class="lmh"><span class="lmw">${BANDERA}banderín</span><p class="lmd">${esc(when(i.fecha)).toUpperCase()}</p>
+    <div class="lmr"><div><h3>${esc(M.c.n || i.campo)}</h3><p>${esc(det).toUpperCase()}</p><span class="lmc">${esc(M.mod[0]).toUpperCase()}</span>
+    ${M.n > 1 && i.marcador.resultado ? `<p class="lmres">${esc(String(i.marcador.resultado).replace(/^[^·]+· /, ''))}</p>` : ''}</div>
+    <div class="lms" aria-label="${bruto} golpes, ${pt} puntos">${bruto}<sup>${pt}</sup></div></div></div>${fila(0)}${fila(9)}</div>`;
+}
+const BANDERA = '<svg viewBox="0 0 16 20" width="13" height="16" aria-hidden="true"><path d="M2 1v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 2h10l-3 3.5 3 3.5H3z" fill="currentColor"/></svg>';
+
+// Estadísticas de alguien a partir de sus vueltas terminadas.
+function estadisticasHtml(rondas, uid) {
+  let vueltas = 0, hoyos = 0, eg = 0, bi = 0, pa = 0, bo = 0, db = 0, mejorG = null; const comp = [], porPar = {}, campos = {};
+  rondas.forEach(r => { const M = modeloT(r.tarjeta); if (!M) return; const k = M.P.findIndex(p => p.u === uid); if (k < 0) return;
+    vueltas++; const nom = M.c.n || r.campo; campos[nom] = (campos[nom] || 0) + 1; let tot = 0, pt = 0, n = 0;
+    for (let h = 0; h < 18; h++) { const g = M.G[k][h]; if (g == null) continue; const d = g - M.par[h]; n++; tot += g; pt += M.pts(k, h) || 0;
+      if (d <= -2) eg++; else if (d === -1) bi++; else if (d === 0) pa++; else if (d === 1) bo++; else db++;
+      const x = porPar[M.par[h]] || [0, 0]; porPar[M.par[h]] = [x[0] + g, x[1] + 1];
+      if (!mejorG || d < mejorG.d) mejorG = { d, h: h + 1, campo: nom, g, p: M.par[h] }; }
+    hoyos += n; if (n === 18) comp.push({ campo: nom, fecha: r.fecha, g: tot, pt, id: r.partida }); });
+  if (!vueltas) return '';
+  const coma = x => String(x.toFixed(1)).replace('.', ','), pct = x => hoyos ? Math.round(x / hoyos * 100) : 0;
+  const media = comp.length ? coma(comp.reduce((s, v) => s + v.g, 0) / comp.length) : '–', mpt = comp.length ? coma(comp.reduce((s, v) => s + v.pt, 0) / comp.length) : '–';
+  const mejor = comp.length ? comp.reduce((a, b) => b.g < a.g ? b : a) : null;
+  const barra = (t, n, c) => `<div class="stb"><div><span>${t}</span><em>${n} · ${pct(n)} %</em></div><i><b style="width:${Math.max(n ? 3 : 0, pct(n))}%;background:${c}"></b></i></div>`;
+  return `<div class="stg"><div><b>${vueltas}</b><span>${vueltas === 1 ? 'vuelta' : 'vueltas'}</span></div><div><b>${media}</b><span>media de golpes</span></div><div><b>${mejor ? mejor.g : '–'}</b><span>mejor vuelta</span></div>
+    <div><b>${mpt}</b><span>puntos Stableford de media</span></div><div><b>${bi + eg}</b><span>birdies o mejor</span></div></div>
+  <div class="panel glass"><p class="eb">Tus hoyos · ${hoyos}</p>${barra('Eagle o mejor', eg, '#0F5A36')}${barra('Birdie', bi, 'var(--accent)')}${barra('Par', pa, '#6FA584')}${barra('Bogey', bo, '#E3CFA2')}${barra('Doble bogey o más', db, 'var(--crit)')}</div>
+  <div class="panel glass"><p class="eb">Media por hoyo</p><div class="stp">${[3, 4, 5].map(p => `<div><b>${porPar[p] ? coma(porPar[p][0] / porPar[p][1]) : '–'}</b><span>en los par ${p}</span></div>`).join('')}</div>
+    ${mejorG && mejorG.d < 0 ? `<p style="margin:10px 0 0">★ Mejor golpe: <b>${mejorG.d <= -3 ? 'albatros' : mejorG.d === -2 ? 'eagle' : 'birdie'}</b> en el hoyo ${mejorG.h} de ${esc(mejorG.campo)} (${mejorG.g} en un par ${mejorG.p})</p>` : ''}</div>
+  ${comp.length ? `<div class="panel glass"><p class="eb">Vueltas de 18 hoyos</p>${comp.slice(0, 12).map(v => `<a class="row" href="#partida/${esc(v.id)}" style="color:inherit;text-decoration:none"><div class="grow"><b>${esc(v.campo)}</b><span>${esc(when(v.fecha))}</span></div><span style="color:var(--accent);margin-right:10px">${v.pt} pts</span><b class="serif" style="font-size:24px">${v.g}</b></a>`).join('')}</div>` : ''}
+  <div class="panel glass"><p class="eb">Campos jugados · ${Object.keys(campos).length}</p>${Object.entries(campos).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<div class="row"><div class="grow"><b>${esc(c)}</b></div><span>${n === 1 ? '1 vuelta' : n + ' vueltas'}</span></div>`).join('')}</div>`;
+}
+async function seccionEstadisticas(el, uid, propia) {
+  if (!el || !RED) return;
+  let vis = 'seguidores';
+  if (propia) { try { const r = await q(SB.from('social_perfiles').select('estadisticas').eq('user_id', uid).limit(1)); vis = (r[0] || {}).estadisticas || vis; } catch (e) { } }
+  const { data, error } = await SB.rpc('social_estadisticas', { u: uid });
+  const sel = propia ? `<label class="stv">Quién las ve <select class="pill" id="stvis">${[['yo', 'Solo yo'], ['seguidores', 'Mis seguidores'], ['todos', 'Todo el mundo']].map(([k, t]) => `<option value="${k}"${vis === k ? ' selected' : ''}>${t}</option>`).join('')}</select></label>` : '';
+  const cuerpo = error ? '' : data == null ? `<div class="empty glass panel">${I.lock}<b>Sus estadísticas son privadas.</b>Esta persona solo las comparte con quien elige.</div>`
+    : (estadisticasHtml(data, uid) || `<div class="empty glass panel"><b>${propia ? 'Aún no hay estadísticas.' : 'Todavía no hay vueltas.'}</b>${propia ? 'Juega una partida con el juego en directo y termínala: aquí saldrán tu media, tus birdies y tu mejor vuelta.' : ''}</div>`);
+  el.innerHTML = `<div class="sec"><h2>Estadísticas</h2></div>${sel}${cuerpo}`;
+  const s = el.querySelector('#stvis'); if (s) s.onchange = async () => { try { await q(SB.from('social_perfiles').update({ estadisticas: s.value }).eq('user_id', ME.id)); toast('Guardado'); } catch (e) { toast(errMsg(e)); } };
+}
+
 const marcadorHtml = (m, campo, fecha) => m && m.juego ? tarjetaHtml(m, campo, fecha) : '';
 
 // Partida ya jugada: quién la jugó, la tarjeta de los 18 hoyos y, fuera, me gusta y comentarios.
