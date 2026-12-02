@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6903c6b25cdddb3db011@banderin.es
-DTSTAMP:20261202T090505Z
+DTSTAMP:20261202T113755Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Abierto de Parejas - Calzados Losal
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:12618fdd6c0bfa89920c@banderin.es
-DTSTAMP:20261202T090505Z
+DTSTAMP:20261202T113755Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
@@ -38,5 +38,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:6f382049e14764fcacd9@banderin.es
+DTSTAMP:20261202T113755Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:3p XI Liga de Dobles
+LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
+DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 4 d
+ e diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b10000b3c680102c974262c/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b10000b3c680102c974262c/summary
 END:VEVENT
 END:VCALENDAR
