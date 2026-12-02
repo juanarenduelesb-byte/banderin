@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0311c9214607b2e256e6@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Mohanie 01/12/2026
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  30 de noviembre\, cierra el 30 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75768\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75768
-END:VEVENT
-BEGIN:VEVENT
-UID:0d9725552dad218a6144@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Skandinavisk Match 01/12
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
- 24 de noviembre\, cierra el 28 de noviembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6adf575505d0e598f3a02fcf/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adf575505d0e598f3a02fcf/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:204ecd4575a3d13c891c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Competicion Semanal 05/12
@@ -56,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75666
 END:VEVENT
 BEGIN:VEVENT
 UID:2329316c1f9822692adc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Skandinavisk Match 08/12
@@ -71,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf578f05d0e598f3afc378/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Skandinavisk Match 15/12

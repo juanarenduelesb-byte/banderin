@@ -10,67 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3a79b22518cd5fb5fd9d@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:4ª Prueba Liga "Martes de P&P"
-LOCATION:Arenal Golf\, Benalmádena\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  12 de noviembre\, cierra el 12 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75328\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75328
-END:VEVENT
-BEGIN:VEVENT
-UID:ffda1e7e6111c75c1474@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:5ª Prueba Circuito Seniors Otoño
-LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
-DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
- xtcaddy.com/tour/75624\nConfirma fechas y condiciones en la web del organi
- zador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75624
-END:VEVENT
-BEGIN:VEVENT
-UID:b01e564922749fbba398@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Aigs December 1st
-LOCATION:Azata Golf\, Estepona\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  30 de noviembre\, cierra el 30 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75766\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75766
-END:VEVENT
-BEGIN:VEVENT
-UID:2b459cb50f1751299681@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Damas Drive In Am-Am Shotgun 18h 01.12.26
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  28 de noviembre\, cierra el 28 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75716\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75716
-END:VEVENT
-BEGIN:VEVENT
 UID:9ae482ccbe9f2d13343a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:European Tour Destinations
@@ -83,198 +24,8 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0e90cef9b865b58ba714b5/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:504afcd772f3554f5288@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:FINAL Ranking Damas 2026
-LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75097\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75097
-END:VEVENT
-BEGIN:VEVENT
-UID:e400ab137293fcf16778@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Final Liga Senior 2026
-LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
-DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
- xtcaddy.com/tour/75639\nConfirma fechas y condiciones en la web del organi
- zador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75639
-END:VEVENT
-BEGIN:VEVENT
-UID:3eb841bb9b848ca69c4f@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Jueves Cartujano - Jª 12 - 3T 26
-LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75747\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75747
-END:VEVENT
-BEGIN:VEVENT
-UID:44521a3a2d754d90191b@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Ladies Tuesday Competition (Members)
-LOCATION:The San Roque Club\, San Roque\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de enero\, cierra el 30 de noviembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/696e38a3557fa34aa500fd8e/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/696e38a3557fa34aa500fd8e/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:c26279dce738fdc4e0e4@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Liga Social Cab. Volvo Vypsa Heineken - Malaga Costa & Bebidas
-LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
-DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
-  24 de noviembre\, cierra el 29 de noviembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6aaec74bea1573c17acf36ad/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6aaec74bea1573c17acf36ad/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:600af5852c70bc6e6e52@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Liguilla de Damas Día 01/12/2026
-LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75593\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75593
-END:VEVENT
-BEGIN:VEVENT
-UID:6e56e51e6ddae7d7d1d3@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Men'S Tuesday Competition (Members)
-LOCATION:The San Roque Club\, San Roque\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de enero\, cierra el 30 de noviembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/696e38d8557fa34aa5035d05/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/696e38d8557fa34aa5035d05/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:95d0a4b4ba45121194d5@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Mensday0112scramble
-LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
-DESCRIPTION:Social de club - Stableford - Parejas\nFicha oficial: https://w
- ww.nextcaddy.com/tour/75742\nConfirma fechas y condiciones en la web del o
- rganizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75742
-END:VEVENT
-BEGIN:VEVENT
-UID:0311c9214607b2e256e6@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Mohanie 01/12/2026
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  30 de noviembre\, cierra el 30 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75768\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75768
-END:VEVENT
-BEGIN:VEVENT
-UID:2db8984a29751b572fad@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Navidad Dia de las Damas
-LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75669\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75669
-END:VEVENT
-BEGIN:VEVENT
-UID:e8d33f796db5fcdd468a@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Sherry International Golf Group (SIGG) - Tuesday 1st December 2026 
- (Grupo privado)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  27 de noviembre\, cierra el 30 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75692\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75692
-END:VEVENT
-BEGIN:VEVENT
-UID:0d9725552dad218a6144@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Skandinavisk Match 01/12
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
- 24 de noviembre\, cierra el 28 de noviembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6adf575505d0e598f3a02fcf/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adf575505d0e598f3a02fcf/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:606f90fb5b1aec8f479e@banderin.es
-DTSTAMP:20261201T152918Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Tuesday Ladies
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  28 de noviembre\, cierra el 28 de noviembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75715\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75715
-END:VEVENT
-BEGIN:VEVENT
 UID:47b9ab040bffdf9181b2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:6ª Prueba Liga Senior Mixta Iveco-Veimancha 25/11/2026
@@ -288,7 +39,7 @@ URL:https://www.nextcaddy.com/tour/75638
 END:VEVENT
 BEGIN:VEVENT
 UID:539ac21c95826c28c20e@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Christmas Pairs Scramble
@@ -303,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6afec04be64dbfd6f4e5c194/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:800eb3a54013d6d55a1b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Monthly Medal 02/12/2026
@@ -318,7 +69,7 @@ URL:https://www.nextcaddy.com/tour/75785
 END:VEVENT
 BEGIN:VEVENT
 UID:bfd9855e70272eaa6cc9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Nordicos Norte 02.12
@@ -332,8 +83,22 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75734
 END:VEVENT
 BEGIN:VEVENT
+UID:37e06dc53689310203cc@banderin.es
+DTSTAMP:20261202T004204Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Pull
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75792\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75792
+END:VEVENT
+BEGIN:VEVENT
 UID:f796861534267eac5154@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Swedish Wednesday Club 2.12.26 Sur
@@ -348,7 +113,7 @@ URL:https://www.nextcaddy.com/tour/75726
 END:VEVENT
 BEGIN:VEVENT
 UID:55a20ca45f741f4e887e@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Campeonato Andalucía de Profesionales Femenino
@@ -363,7 +128,7 @@ URL:https://www.nextcaddy.com/tour/75274
 END:VEVENT
 BEGIN:VEVENT
 UID:21c5b2bc48d85c34ecdf@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Golfistas de Sevilla\, Jornada 4 (Tarde 13:00)
@@ -378,7 +143,7 @@ URL:https://www.nextcaddy.com/tour/75687
 END:VEVENT
 BEGIN:VEVENT
 UID:1df730869b85be3c71c0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Golfistas de Sevilla\,jornada 4 (Mañana 9:30)
@@ -393,7 +158,7 @@ URL:https://www.nextcaddy.com/tour/75686
 END:VEVENT
 BEGIN:VEVENT
 UID:77e755d6da36998eed7b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Jueves Int Am-Am Sur
@@ -408,7 +173,7 @@ URL:https://www.nextcaddy.com/tour/75784
 END:VEVENT
 BEGIN:VEVENT
 UID:d4a85e2580f6023ef2e0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Ladies Thursday Competition (Members)
@@ -423,7 +188,7 @@ URL:https://www.golfdirecto.com/micro/game/696e390c557fa34aa5072937/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eb87112cb5174b77ecd6@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Liga Social Damas Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -438,7 +203,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaec7e6ea1573c17af7336d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a52e2ca23cebb13038f8@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Liguilla de Caballeros Jornada 4-- 3 Diciembre
@@ -452,7 +217,7 @@ URL:https://www.nextcaddy.com/tour/75774
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a5ac858b7d860715ad@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Men'S Thursday Competition (Members)
@@ -467,7 +232,7 @@ URL:https://www.golfdirecto.com/micro/game/696e394a557fa34aa5118f77/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5efc1d2c4589cbb37cc6@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Pool Senior Jueves 3 de Diciembre
@@ -481,7 +246,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0e6eedf9b865b58b49ab54/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:499d339d24169db7482f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Sherry International Golf Group (SIGG) - 3rd December 2026(Grupo pr
@@ -497,7 +262,7 @@ URL:https://www.nextcaddy.com/tour/75691
 END:VEVENT
 BEGIN:VEVENT
 UID:d9c393c943498e08f00a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Club del Desayuno Viernes
@@ -512,7 +277,7 @@ URL:https://www.nextcaddy.com/tour/75754
 END:VEVENT
 BEGIN:VEVENT
 UID:99697ad583908e1ffc16@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Marbella Final Summum Business 2026
@@ -527,7 +292,7 @@ URL:https://www.golfdirecto.com/micro/game/69a4cdd1a5c98bfc69e4f0b6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7c7ad065be0393c7719c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Regular Tournament (Annual League)
@@ -542,10 +307,10 @@ URL:https://www.golfdirecto.com/micro/game/6953b19d1a52f0e9fdd15016/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:18d89e3fafba0f075b05@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Torneo Santa Bárbara 2026
+SUMMARY:Torneo Santa Bárbara
 LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   1 de diciembre\, cierra el 1 de diciembre.\nPrecio: Gratis.\nFicha oficia
@@ -557,7 +322,7 @@ URL:https://www.nextcaddy.com/tour/75788
 END:VEVENT
 BEGIN:VEVENT
 UID:0bdfac5ca8d6f7314a69@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:8ª Prueba Ranking Social Amigos de Sphg
@@ -571,22 +336,22 @@ URL:https://www.nextcaddy.com/tour/75771
 END:VEVENT
 BEGIN:VEVENT
 UID:1bfdd38d1820ee87163c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Benefico Santa Barbara - Hermandad Amargura
 LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
 DESCRIPTION:Benéfico - Stableford - Individual\nInscripción: abre el 10 d
- e noviembre\, cierra el 2 de diciembre.\nPrecio: 75 €.\nFicha oficial: h
- ttps://www.nextcaddy.com/tour/75253\nConfirma fechas y condiciones en la w
- eb del organizador. Vía Banderín.
+ e noviembre\, cierra el 2 de diciembre.\nFicha oficial: https://www.nextca
+ ddy.com/tour/75253\nConfirma fechas y condiciones en la web del organizado
+ r. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75253
 END:VEVENT
 BEGIN:VEVENT
 UID:08bea4f4b59a73aaa823@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Campeonato Medal Almeria
@@ -601,7 +366,7 @@ URL:https://www.golfdirecto.com/micro/game/69748c3505a15f8d19b5272e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:204ecd4575a3d13c891c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Competicion Semanal 05/12
@@ -616,7 +381,7 @@ URL:https://www.nextcaddy.com/tour/75666
 END:VEVENT
 BEGIN:VEVENT
 UID:4bf0117708702983e985@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Copa Guadalhorce Final
@@ -631,7 +396,7 @@ URL:https://www.golfdirecto.com/micro/game/6ad60ada46735c80a07fb5da/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:96724433c220eb962e08@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final Circuito Benjamín
@@ -646,7 +411,7 @@ URL:https://www.nextcaddy.com/tour/61250
 END:VEVENT
 BEGIN:VEVENT
 UID:532f5c80826cbcb5d813@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final Circuito Juvenil
@@ -661,7 +426,7 @@ URL:https://www.nextcaddy.com/tour/61251
 END:VEVENT
 BEGIN:VEVENT
 UID:6cff6b2c0221ac68e875@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final Circuito Senior
@@ -675,7 +440,7 @@ URL:https://www.nextcaddy.com/tour/61254
 END:VEVENT
 BEGIN:VEVENT
 UID:d2eb7c82ceb7ffb1bbfe@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:III Torneo Sabores Almanzora 2026
@@ -690,7 +455,7 @@ URL:https://www.golfdirecto.com/micro/game/6a8ea6aa54be9938498981d7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b812ecc2856e6da52744@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Ladies Ranking December Sponsored By Abbeygate (Members)
@@ -705,7 +470,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3a91557fa34aa549e500/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a0d6d21dfda1036a7b2c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Men Ranking December Sponsored By Abbeygate (Members)
@@ -720,7 +485,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3aaf557fa34aa54f152c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:809d7a1a70264abc490f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo Benefico Anoreta Golf
@@ -735,7 +500,7 @@ URL:https://www.nextcaddy.com/tour/69149
 END:VEVENT
 BEGIN:VEVENT
 UID:93cef649a945b85f7b37@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo Fin de Escuela Golf Otoño 26-27
@@ -749,7 +514,7 @@ URL:https://www.nextcaddy.com/tour/75446
 END:VEVENT
 BEGIN:VEVENT
 UID:2611235b43fd0cfe237b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo Navidad Costa del Sol 2026
@@ -763,7 +528,7 @@ URL:https://www.nextcaddy.com/tour/75789
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c5d5a5a034f9888020@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo de Navidad 2026
@@ -777,7 +542,7 @@ URL:https://www.nextcaddy.com/tour/75731
 END:VEVENT
 BEGIN:VEVENT
 UID:58e89229caa085acd6a2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:XV Memorial Vicente Jimenez & XXV Aniversario Antequera Golf
@@ -792,7 +557,7 @@ URL:https://www.nextcaddy.com/tour/75530
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba1b59a101a9a6bc49f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Ykkos Golf Tournament
@@ -806,7 +571,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0d6ce1df5eec4afce26c8d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8486509498313b7074a4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:12ª Jornada Camaleón Golf 26/27
@@ -821,7 +586,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0382edb275bf0236a418c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:71d23565919554b786ec@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:1ª Prueba Circuito Academia
@@ -836,7 +601,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc19cd698e8624fb02a08c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ad661e243e72b565fc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:1ª Prueba Metas Amigos de Hato Verde
@@ -851,7 +616,7 @@ URL:https://www.golfdirecto.com/micro/game/6a980c839678d915e8fbbc15/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f6497865e784c903f4cd@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final Nacional Summum 2026
@@ -865,7 +630,7 @@ URL:https://www.golfdirecto.com/micro/game/69a4cbe2a5c98bfc69ab6465/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:36a3dcc05902114421e2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Final Pequecircuito
@@ -880,7 +645,7 @@ URL:https://www.nextcaddy.com/tour/61252
 END:VEVENT
 BEGIN:VEVENT
 UID:b3c1be96cee7ccfdbc7c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:The Constitution Cup
@@ -895,7 +660,7 @@ URL:https://www.golfdirecto.com/micro/game/6856b3bc914767061593f6e5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe4cea3616c263323dda@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Torneo Pro Shop
@@ -910,7 +675,7 @@ URL:https://www.nextcaddy.com/tour/75569
 END:VEVENT
 BEGIN:VEVENT
 UID:77576e17c0d3b0d1262c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela 18H 2026
@@ -925,7 +690,7 @@ URL:https://www.nextcaddy.com/tour/74220
 END:VEVENT
 BEGIN:VEVENT
 UID:e266678f1ca8468c98d9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela Benjamín 2026
@@ -940,7 +705,7 @@ URL:https://www.nextcaddy.com/tour/74217
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4a5bb7eef8a9162a74@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela Cat. Especial 2026
@@ -955,7 +720,7 @@ URL:https://www.nextcaddy.com/tour/74216
 END:VEVENT
 BEGIN:VEVENT
 UID:3f03509931a503eff642@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela P3 2026
@@ -970,7 +735,7 @@ URL:https://www.nextcaddy.com/tour/74218
 END:VEVENT
 BEGIN:VEVENT
 UID:6621de1d84a8a72acaf7@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:(56) Ladies Tuesday Competition (Members)
@@ -985,7 +750,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3b23557fa34aa561510e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4d1205916d755a3b406c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -1000,7 +765,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3b8b557fa34aa5716080/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a448d7d6a41839b12946@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Salida domingo
@@ -1015,7 +780,7 @@ URL:https://www.nextcaddy.com/tour/75622
 END:VEVENT
 BEGIN:VEVENT
 UID:2329316c1f9822692adc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Skandinavisk Match 08/12
@@ -1030,7 +795,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf578f05d0e598f3afc378/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d11d91f08a2810be5105@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Ladies Individual Stableford Qualifier
@@ -1045,7 +810,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0da58bf9b865b58b03a29a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0b29a1c2193398f2bb64@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Liga Social Cab. Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -1060,7 +825,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaec8b2ea1573c17a593dde/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6d7c7abc9724eb6ecf29@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Christmas Tournament Sherry International Golf Group (SIGG) - Thurs
@@ -1076,7 +841,7 @@ URL:https://www.nextcaddy.com/tour/75767
 END:VEVENT
 BEGIN:VEVENT
 UID:5efea014519b60449928@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:I Torneo de Golf de la FLOAN
@@ -1091,7 +856,7 @@ URL:https://www.nextcaddy.com/tour/75594
 END:VEVENT
 BEGIN:VEVENT
 UID:1d9bdad103cec26c4ad4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Ladies Thursday Competition (Members) (
@@ -1106,7 +871,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3bac557fa34aa577c1b0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4e25d408efcdbca7a1e9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Liga Social Damas Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -1121,7 +886,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaec96cea1573c17a97db13/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:84d603e552db88f0bb35@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Men'S Thursday Competition (Members)
@@ -1136,7 +901,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3965557fa34aa51565b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:db5a111180a28e98f462@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:The Golf Friends\, 10 Diciembre
@@ -1151,7 +916,7 @@ URL:https://www.nextcaddy.com/tour/75760
 END:VEVENT
 BEGIN:VEVENT
 UID:627ed8d54a3598c3d83c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Global Junior Golf
@@ -1165,7 +930,7 @@ URL:https://www.golfdirecto.com/micro/game/6aff4a1ffa1568a5cd2d0bf4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ce33fb6deaf6842c07b1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:League Final / Final de la Liga
@@ -1180,7 +945,7 @@ URL:https://www.golfdirecto.com/micro/game/6953cbbf1a52f0e9fdbfb336/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0d491011a76a9b17a000@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Torneo de Navidad Sherry Golf Jerez (Salidas Viernes)1ª\,2ª y 3ª
@@ -1196,7 +961,7 @@ URL:https://www.nextcaddy.com/tour/75367
 END:VEVENT
 BEGIN:VEVENT
 UID:5013360f272bd922873d@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:2ª Prueba Circuito Academia
@@ -1211,7 +976,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc1af34cfcc17e462a2657/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)
@@ -1225,7 +990,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5372f4bc366ff43e4ac9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Aecc Cadiz
@@ -1239,7 +1004,7 @@ URL:https://www.nextcaddy.com/tour/75643
 END:VEVENT
 BEGIN:VEVENT
 UID:c25cb5f6893df9338377@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Cadiz Golf - Torneo de Navidad
@@ -1254,7 +1019,7 @@ URL:https://www.nextcaddy.com/tour/75746
 END:VEVENT
 BEGIN:VEVENT
 UID:9a581f42d8194f4f9429@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Campeonato Andalucía Femenino Categoría Mid Amateur
@@ -1269,7 +1034,7 @@ URL:https://www.nextcaddy.com/tour/61249
 END:VEVENT
 BEGIN:VEVENT
 UID:dc4bf81c20d542367352@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Campeonato Andalucía Interclubs Masculino
@@ -1283,7 +1048,7 @@ URL:https://www.nextcaddy.com/tour/61253
 END:VEVENT
 BEGIN:VEVENT
 UID:20dd10fe6b0dca304416@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Captains Vs Vice Captains
@@ -1298,7 +1063,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099ba92e2e559e3336cba3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6a7a9cf2beefc115d564@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Inscripción Campeonato de Andalucia Interclub Masculino
@@ -1313,7 +1078,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0da3dbf9b865b58bce2c7b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a087b1e0dea8fd27ebd7@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Interclub Antequera-Añoreta Golf
@@ -1328,7 +1093,7 @@ URL:https://www.nextcaddy.com/tour/75787
 END:VEVENT
 BEGIN:VEVENT
 UID:1e5ec1946612e193ac93@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LIGAS MAJ - 18 Hoyos - Diciembre
@@ -1343,7 +1108,7 @@ URL:https://www.nextcaddy.com/tour/75362
 END:VEVENT
 BEGIN:VEVENT
 UID:289958263459f3992a68@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LIGAS MAJ - 9 Hoyos - Noviembre
@@ -1358,7 +1123,7 @@ URL:https://www.nextcaddy.com/tour/75363
 END:VEVENT
 BEGIN:VEVENT
 UID:c4df146764ba69ad3e56@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Liga Inf. 9h Benjamines IX Prueba
@@ -1373,7 +1138,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a6797848ac1da484abd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6525879e0596ffffe335@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Liga Infantil Social 18h 2026 IX Prueba
@@ -1388,7 +1153,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a072e2e559e331ef67c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ea8ad65727a6ed686ff4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Proshop Christmas Tournament
@@ -1403,7 +1168,7 @@ URL:https://www.golfdirecto.com/micro/game/6afb6f6a5445bc1029f8a626/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:45328a135e2fc1044202@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Colegio Abogados Málaga
@@ -1418,7 +1183,7 @@ URL:https://www.nextcaddy.com/tour/75205
 END:VEVENT
 BEGIN:VEVENT
 UID:ebceea8db87a25be78d2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad 2026
@@ -1433,7 +1198,7 @@ URL:https://www.nextcaddy.com/tour/75465
 END:VEVENT
 BEGIN:VEVENT
 UID:46c9fa81a23a5fb3ecd3@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad IDEAterrazas
@@ -1448,7 +1213,7 @@ URL:https://www.golfdirecto.com/micro/game/6af1924b48b95e9e1a76ee4a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6e61df1ef48afd9474b1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad Sherry Golf Jerez (Salidas Sábado)1ª\,2ª y 3ª
@@ -1464,7 +1229,7 @@ URL:https://www.nextcaddy.com/tour/74970
 END:VEVENT
 BEGIN:VEVENT
 UID:372f8c98ffdd3b3f3718@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad Sherry Golf Jerez Categoría Campo Pitch & Putt
@@ -1479,7 +1244,7 @@ URL:https://www.nextcaddy.com/tour/75504
 END:VEVENT
 BEGIN:VEVENT
 UID:40e1199420af2cdc26dc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad de Señoras
@@ -1493,7 +1258,7 @@ URL:https://www.nextcaddy.com/tour/75625
 END:VEVENT
 BEGIN:VEVENT
 UID:de1e28076a0771e49f71@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Open de Huelva
@@ -1508,7 +1273,7 @@ URL:https://www.nextcaddy.com/tour/75652
 END:VEVENT
 BEGIN:VEVENT
 UID:23eaa0a0bbf7680b6aff@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Bronce (26\,1 - 36)
@@ -1523,7 +1288,7 @@ URL:https://www.nextcaddy.com/tour/75759
 END:VEVENT
 BEGIN:VEVENT
 UID:7df0bfe2f02f72d21a3f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Oro (0 - 14)
@@ -1538,7 +1303,7 @@ URL:https://www.nextcaddy.com/tour/75757
 END:VEVENT
 BEGIN:VEVENT
 UID:6ef828dabce9d380428c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Plata (14\,1 - 26)
@@ -1553,7 +1318,7 @@ URL:https://www.nextcaddy.com/tour/75758
 END:VEVENT
 BEGIN:VEVENT
 UID:830445cf7b3d44ce461c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Dunas-Bellavista)
@@ -1567,7 +1332,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:858acfb3a118c03832df@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición.(Islantilla-Portil)
@@ -1581,7 +1346,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d108b51fcb92475cfd42@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Jóvenes Golfistas de Navidad: Torneo Juvenil Papá Noel
@@ -1596,7 +1361,7 @@ URL:https://www.nextcaddy.com/tour/75292
 END:VEVENT
 BEGIN:VEVENT
 UID:e383ba78cff1ec726b9b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ladies Medal Sponsored By Vinomarket (Members)
@@ -1611,7 +1376,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3c09557fa34aa584e5cd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:381aa5db76df96e4f77b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Liga Damas Diciembre
@@ -1626,7 +1391,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0be9878c7ce25ee6550671/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:52fac6b1d942afd02da2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Men´s Medal Sponsored By Vinomarket (Members)
@@ -1641,7 +1406,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3c2a557fa34aa58e5572/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:47ad4dbd541f6a738641@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Pequeños Golfistas de Navidad: Torneo Infantil Papá Noel (P&P)
@@ -1656,7 +1421,7 @@ URL:https://www.nextcaddy.com/tour/75293
 END:VEVENT
 BEGIN:VEVENT
 UID:20d43a2e771e7c4dfa7b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Pg Junior Golf Circuit - Dec.
@@ -1670,7 +1435,7 @@ URL:https://www.nextcaddy.com/tour/68965
 END:VEVENT
 BEGIN:VEVENT
 UID:33a1c877be5efbd80ebc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Golf Almerimar
@@ -1685,7 +1450,7 @@ URL:https://www.golfdirecto.com/micro/game/6b080ab515c29579975daf94/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d88af93ab6fd817a604c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Navidad 2026
@@ -1700,7 +1465,7 @@ URL:https://www.nextcaddy.com/tour/75694
 END:VEVENT
 BEGIN:VEVENT
 UID:034d074143e4efe8d213@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo de Navidad
@@ -1715,7 +1480,7 @@ URL:https://www.nextcaddy.com/tour/75595
 END:VEVENT
 BEGIN:VEVENT
 UID:64f572900caaafc9ff80@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo de Navidad de Seniors
@@ -1729,7 +1494,7 @@ URL:https://www.nextcaddy.com/tour/75626
 END:VEVENT
 BEGIN:VEVENT
 UID:e25c81701e6a098d82f2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Winter Amateur Series (3 rounds)
@@ -1744,7 +1509,7 @@ URL:https://www.nextcaddy.com/tour/71876
 END:VEVENT
 BEGIN:VEVENT
 UID:2dbe807336734b2ee243@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Liga Social Cab. Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -1759,7 +1524,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaeca84ea1573c17aebc386/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf57402e3aa252dfb8a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Members & Staff Day
@@ -1774,7 +1539,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3c78557fa34aa5a0274b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Skandinavisk Match 15/12
@@ -1788,7 +1553,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7bbc6a135926e4dd3f37@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Campeonato Andalucía de Profesionales Masculino
@@ -1804,7 +1569,7 @@ URL:https://www.nextcaddy.com/tour/66035
 END:VEVENT
 BEGIN:VEVENT
 UID:ec1225f8751a0fc3e456@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Liga Senior Diciembre 26
@@ -1819,7 +1584,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0aecb98c7ce25ee6b17406/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e430054cede06c01d39c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Torneo Staff vs. Members
@@ -1834,7 +1599,7 @@ URL:https://www.golfdirecto.com/micro/game/6964e53c42551aa3719ec91f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0d2f5db8798f2a0d9f0b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Ladies Thursday Competition (Members)
@@ -1849,7 +1614,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3bdf557fa34aa5804c80/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9397617da60dfc837d8b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Liga Social Damas Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -1864,7 +1629,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaecb58ea1573c17a4709d8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2d0ec6e6ce017106e798@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Men'S Thursday Competition (Members)
@@ -1879,7 +1644,7 @@ URL:https://www.golfdirecto.com/micro/game/696e397b557fa34aa51b0a67/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a99ce6489e82f028d77c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Torneo Navidad Senior 2026
@@ -1894,7 +1659,7 @@ URL:https://www.nextcaddy.com/tour/75693
 END:VEVENT
 BEGIN:VEVENT
 UID:51cad761b7eda80c700d@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Campeonato Internacional de Andalucía Dobles Senior
@@ -1909,7 +1674,7 @@ URL:https://www.nextcaddy.com/tour/61171
 END:VEVENT
 BEGIN:VEVENT
 UID:9eba01fc512b853a2270@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Texas Scramble
@@ -1924,7 +1689,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3caf557fa34aa5a5e33c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4368d8971028dbdec05c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Texas Scramble
@@ -1939,7 +1704,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099a8b2e2e559e331e02f3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3b1e5976d9b2c806dd12@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:December Stableford
@@ -1954,7 +1719,7 @@ URL:https://www.golfdirecto.com/micro/game/6856b3e59147670615abdb73/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fc730fb69f4fa6bf5930@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Día del Club
@@ -1968,7 +1733,7 @@ URL:https://www.nextcaddy.com/tour/75778
 END:VEVENT
 BEGIN:VEVENT
 UID:11f0c52973a4fa2d9424@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV TORNEO ACADEMIA INFANTIL 2026-2027 - 2ª y 3ª Categoría
@@ -1983,7 +1748,7 @@ URL:https://www.nextcaddy.com/tour/75718
 END:VEVENT
 BEGIN:VEVENT
 UID:50a32e137b93c8f663c0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo Academia Infantil 2026-2027 - 1ª Categoría
@@ -1998,7 +1763,7 @@ URL:https://www.nextcaddy.com/tour/75717
 END:VEVENT
 BEGIN:VEVENT
 UID:e435f3cb4c44614e4c7e@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo Academia Infantil 2026-2027 - 4ª Categoría
@@ -2013,7 +1778,7 @@ URL:https://www.nextcaddy.com/tour/75719
 END:VEVENT
 BEGIN:VEVENT
 UID:68c9c291453ef4dc6bd7@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:PRO-AM de Navidad
@@ -2027,7 +1792,7 @@ URL:https://www.nextcaddy.com/tour/75627
 END:VEVENT
 BEGIN:VEVENT
 UID:5b987c78bca51c0b4e8f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pies Blancos
@@ -2042,7 +1807,7 @@ URL:https://www.nextcaddy.com/tour/75688
 END:VEVENT
 BEGIN:VEVENT
 UID:97b6bddf7fdedd0273e0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Cudeca 2026
@@ -2057,7 +1822,7 @@ URL:https://www.nextcaddy.com/tour/75582
 END:VEVENT
 BEGIN:VEVENT
 UID:f501efe9f7a8f74b8a47@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad | Christmas Tournament
@@ -2072,7 +1837,7 @@ URL:https://www.golfdirecto.com/micro/game/6964d8e042551aa371d973c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:08b67ec4eb1fa6ff84bf@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Trofeo de Navidad "Banco de Alimentos de Granada"
@@ -2087,7 +1852,7 @@ URL:https://www.golfdirecto.com/micro/game/6b040e27d2ed4f3d1c07e966/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:48f8148a40dcc8d921c4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:3º Torneo Infantil (18 Hoyos)
@@ -2101,7 +1866,7 @@ URL:https://www.nextcaddy.com/tour/75628
 END:VEVENT
 BEGIN:VEVENT
 UID:b40b99de0988b2405801@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:3º Torneo Infantil (5 Hoyos)
@@ -2115,7 +1880,7 @@ URL:https://www.nextcaddy.com/tour/75631
 END:VEVENT
 BEGIN:VEVENT
 UID:ffde0fa9b8159c3683e4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:3º Torneo Infantil (9 Hoyos P&P)
@@ -2129,7 +1894,7 @@ URL:https://www.nextcaddy.com/tour/75630
 END:VEVENT
 BEGIN:VEVENT
 UID:913b481ed570361d0325@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:3º Torneo Infantil (9 Hoyos)
@@ -2143,7 +1908,7 @@ URL:https://www.nextcaddy.com/tour/75629
 END:VEVENT
 BEGIN:VEVENT
 UID:6e48d308de7f95eb1e91@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Copa Presidente 2026
@@ -2158,7 +1923,7 @@ URL:https://www.golfdirecto.com/micro/game/6b01804131175f0c99ebd4d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3ea3d98b9baba77d29d0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Gran Final Nova Vision Opticos
@@ -2173,7 +1938,7 @@ URL:https://www.golfdirecto.com/micro/game/6b080b4915c29579976a3742/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5cf4329c042d20c36231@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Torneo ZOF - Domingo 20 Diciembre 2026 (Grupo privado)
@@ -2187,8 +1952,38 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75175
 END:VEVENT
 BEGIN:VEVENT
+UID:d0b60107d66e4615dce1@banderin.es
+DTSTAMP:20261202T004204Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Liga Infantil 9 Hoyos Rojas
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 7 de d
+ iciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b0ee6e8c64eb432a95a6224/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ee6e8c64eb432a95a6224/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:6e5811a300002da5a2aa@banderin.es
+DTSTAMP:20261202T004204Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Liga Infantil Pequecircuito Campo Practicas (Copia)
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 7 de d
+ iciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b0ee720c64eb432a960e280/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ee720c64eb432a960e280/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:8b8587a295426ebf82c9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Navideño Escuela Juvenil
@@ -2202,7 +1997,7 @@ URL:https://www.golfdirecto.com/micro/game/6affa7365e04914dfabc9aec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:be873d3d2cedd79e870e@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo de Navidad 2026
@@ -2217,7 +2012,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ac71c007c19588d63b122/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5dcd9abf106ab50db192@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Campeonato Andalucía Match Play
@@ -2231,7 +2026,7 @@ URL:https://www.nextcaddy.com/tour/61256
 END:VEVENT
 BEGIN:VEVENT
 UID:664f42a11f82c5042794@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -2246,7 +2041,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3b6a557fa34aa56caad1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4697013834410aca54d4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2261,7 +2056,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3d04557fa34aa5adb2fe/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:884aa9dd4c8fdac5cab3@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Ladies & Men Christmas Eve Competition
@@ -2276,7 +2071,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3d4f557fa34aa5b8f1e6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eab07eb8bf112bef1ddf@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas Individual Stableford
@@ -2291,7 +2086,7 @@ URL:https://www.golfdirecto.com/micro/game/6856b4359147670615bcda12/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:511943f3b0a10bbf6b8a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harry Rose Trophy - 9 Holes
@@ -2306,7 +2101,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099982156256dec59d0a7b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:954d8ff6309a6d3208fb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:2ª Prueba Metas Amigos de Hato Verde
@@ -2321,7 +2116,7 @@ URL:https://www.golfdirecto.com/micro/game/6a980f789678d915e8f0d9d4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:097d77d14ed707a61c5b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Fin de año Club de Golf Marbella
@@ -2335,7 +2130,7 @@ URL:https://www.golfdirecto.com/micro/game/6af56fefcb197af66bf87ff7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eb8827c0ec2c7090e9f4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador Málaga Golf - 3ª Categoría
@@ -2350,7 +2145,7 @@ URL:https://www.nextcaddy.com/tour/72627
 END:VEVENT
 BEGIN:VEVENT
 UID:f1fbe1518b25918ff316@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador de Malaga Golf - 1ª y 2ª Categoría
@@ -2365,7 +2160,7 @@ URL:https://www.nextcaddy.com/tour/72626
 END:VEVENT
 BEGIN:VEVENT
 UID:dcdbd8af5104ae996a74@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mixed Red\, White\, Blue Texas Scramble
@@ -2380,7 +2175,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3da9557fa34aa5cdc3a8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:83821345680db06e3eeb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:V Torneo Padres e Hijos TEM2026 GROSS DENTISTAS Costa del Sol Chapa
@@ -2396,7 +2191,7 @@ URL:https://www.nextcaddy.com/tour/71808
 END:VEVENT
 BEGIN:VEVENT
 UID:50edfbbbdd3d8b5a5538@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos 2026
@@ -2411,7 +2206,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4b6e18842dde2cf38@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos Par 3
@@ -2426,7 +2221,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefad5e64dbfd6f4e0563b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:baa718a19edfc4e25e5d@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Empleados & Abonados
@@ -2441,7 +2236,7 @@ URL:https://www.nextcaddy.com/tour/69151
 END:VEVENT
 BEGIN:VEVENT
 UID:2c5bb97e7a504b06e916@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -2456,7 +2251,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3dc8557fa34aa5d4ef9b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:755434b4d514eb716ee8@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2471,7 +2266,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3dfc557fa34aa5dae7d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4158a7a3bb28b7720194@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Final Infantil Social 18h 2026 IX Prueba
@@ -2486,7 +2281,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a9e2e2e559e33305265/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ebbe3d63de85410493ff@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Liga Inf. 9h Benjamines IX Prueba (Copia)
@@ -2501,7 +2296,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097ac6156256dec5b274d0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)
@@ -2516,7 +2311,7 @@ URL:https://www.nextcaddy.com/tour/75275
 END:VEVENT
 BEGIN:VEVENT
 UID:7881a3b05362e62e643f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:La Cala Resort - End of Year Tournament
@@ -2531,7 +2326,7 @@ URL:https://www.golfdirecto.com/micro/game/6a8817db96dc2a94e1eec253/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bf44e192dd397df41f17@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year'S Eve Competition
@@ -2546,7 +2341,7 @@ URL:https://www.golfdirecto.com/micro/game/696e3e38557fa34aa5e53aef/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3d5bb46c0f80b113c6bc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year'S Eve Mixed Pairs Stableford
@@ -2561,7 +2356,7 @@ URL:https://www.golfdirecto.com/micro/game/6856b4cb9147670615e63a94/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026
@@ -2576,7 +2371,7 @@ URL:https://www.nextcaddy.com/tour/68574
 END:VEVENT
 BEGIN:VEVENT
 UID:2b47f004e9956756d287@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo Última Oportunidad
@@ -2590,7 +2385,7 @@ URL:https://www.golfdirecto.com/micro/game/69748d1805a15f8d19c067c4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d26cba8e2c443d33071b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Torneo de Año Nuevo | New Year's Tournament
@@ -2605,7 +2400,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae48b3a524439f9a107fbd8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ef35d06416284f5433@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Torneo Reyes Magos
@@ -2619,7 +2414,7 @@ URL:https://www.golfdirecto.com/micro/game/6affadf25e04914dfad5b971/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7f8b29845f6da4de95@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:New Year Stableford
@@ -2634,7 +2429,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae638724e69f3adf9365a8e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b5f1970949437edc1389@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Three Kings Tournament
@@ -2649,7 +2444,7 @@ URL:https://www.golfdirecto.com/micro/game/69a8571bbba30eff7cfbf5bc/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:1a4571eafb9446e9ba23@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -2664,7 +2459,7 @@ URL:https://www.golfdirecto.com/micro/game/69a8579cbba30eff7c15370f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8c4eb134fc0ca4ed29@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2679,7 +2474,7 @@ URL:https://www.golfdirecto.com/micro/game/69a85850bba30eff7c2b1aaa/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d6a67e7953b106e09037@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Epiphany Stableford / Día de Reyes
@@ -2694,7 +2489,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae638e38f4f6415e0ba2627/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4f450961a00abc4fb7f1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Ladies Thursday Competition (Members)
@@ -2709,7 +2504,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3ac244304e83a563d2296/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e85c84d9f724105858b7@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Men'S Thursday Competition (Members)
@@ -2724,7 +2519,7 @@ URL:https://www.golfdirecto.com/micro/game/69a864edbba30eff7ceee83c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:996df3eaf2b94320cd97@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:3ª Prueba Circuito Academia
@@ -2739,7 +2534,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc7809669bd90e3951f9b2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:48af65c245f6ce7fd3ff@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:3ª Prueba Metas Amigos de Hato Verde
@@ -2754,7 +2549,7 @@ URL:https://www.golfdirecto.com/micro/game/6a980fa19678d915e8f50806/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:87686722a8a386104d5c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ladies Ranking January Sponsored By Abbeygate (Members)
@@ -2769,7 +2564,7 @@ URL:https://www.golfdirecto.com/micro/game/69a84c2d3d89fa2b64a83842/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:75a33d5c9ee347fcfd4b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Men Ranking January Sponsored By Abbeygate (Members)
@@ -2784,7 +2579,7 @@ URL:https://www.golfdirecto.com/micro/game/69a84bb93d89fa2b648fc7a1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0a301edca7e1c1ec167f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -2799,7 +2594,7 @@ URL:https://www.golfdirecto.com/micro/game/69a8613ebba30eff7c6eb964/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:98caad49c2965abb1e3f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2814,7 +2609,7 @@ URL:https://www.golfdirecto.com/micro/game/69a860d8bba30eff7c636664/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a0571239e6b25287ef49@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Ladies Thursday Competition (Members)
@@ -2829,7 +2624,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3ac564304e83a564be004/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:338e49cab7627fed53bb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Men'S Thursday Competition (Members)
@@ -2844,7 +2639,7 @@ URL:https://www.golfdirecto.com/micro/game/69a86511bba30eff7cf407d7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d46c284059a2a4fafcd3@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Captain And Past Captains Challenge
@@ -2859,7 +2654,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae6396a4e69f3adf95822ac/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:21cb9e5748bc5bc795be@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -2874,7 +2669,7 @@ URL:https://www.golfdirecto.com/micro/game/69a862f3bba30eff7ca861ab/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:18a659c3915c41a60128@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2889,7 +2684,7 @@ URL:https://www.golfdirecto.com/micro/game/69a861dbbba30eff7c8def01/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e00f4a26736115802637@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Ladies Thursday Competition (Members)
@@ -2904,7 +2699,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3ac884304e83a56571f6d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cc717815f0b56669dbb3@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Men'S Thursday Competition (Members)
@@ -2919,7 +2714,7 @@ URL:https://www.golfdirecto.com/micro/game/69a86530bba30eff7cf6375f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ee5b60c9b4c5b183e573@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:(56) Ladies Tuesday Competition (Members)
@@ -2934,7 +2729,7 @@ URL:https://www.golfdirecto.com/micro/game/69a863f3bba30eff7cce37fd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:1f32198241c41f658b0f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -2949,7 +2744,7 @@ URL:https://www.golfdirecto.com/micro/game/69a86343bba30eff7cb0dbf2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b96659d6116ebbb01e0f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Ladies Thursday Competition (Members)
@@ -2964,7 +2759,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3ad004304e83a567cdeb4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c67168f7cd3144acda20@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Men'S Thursday Competition (Members)
@@ -2979,7 +2774,7 @@ URL:https://www.golfdirecto.com/micro/game/69a86557bba30eff7cf95ee9/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ecf94b789631fa5a4b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Away - Santa Maria - Ladies Western League
@@ -2994,7 +2789,7 @@ URL:https://www.golfdirecto.com/micro/game/6ab6f97a8cfbb19c03fca11e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9d84d9b770c2b937648c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ladies Medal Sponsored By Vinomarket (Members)
@@ -3009,7 +2804,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b0bd4304e83a56766b22/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:76e19c588476e43d4470@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Men´s Medal Sponsored By Vinomarket (Members)
@@ -3024,7 +2819,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b09b4304e83a566c1a31/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fa5ca8b80b8413363b2d@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:The Club Handicap Salver
@@ -3039,7 +2834,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae639f34e69f3adf969b287/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cdef426c5210979b581f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:T3 La Cala Junior Golf League 26-27
@@ -3054,7 +2849,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf7657b0e08ac015af1696/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c5549122d8959003aa@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -3069,7 +2864,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b94c8b9e3b6bed696ae5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ec30877c75d1fa7cf9f0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -3084,7 +2879,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3bd788b9e3b6bed3605fa/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:52bf823fda20810312a4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Ladies Thursday Competition (Members)
@@ -3099,7 +2894,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b6ca8b9e3b6bed6049da/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:58a5951c47bc1ad4aa60@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Men'S Thursday Competition (Members)
@@ -3114,7 +2909,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b7e98b9e3b6bedd92aa4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb257520063749b392c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Ladies Ranking February Sponsored By Abbeygate (Members)
@@ -3129,7 +2924,7 @@ URL:https://www.golfdirecto.com/micro/game/69a8555bbba30eff7cbc161b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0110f30124304d358192@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Men Ranking February Sponsored By Abbeygate (Members)
@@ -3144,7 +2939,7 @@ URL:https://www.golfdirecto.com/micro/game/69a85532bba30eff7cb70756/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:49496f70f7bf800f8381@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -3159,7 +2954,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b9748b9e3b6bed7bc7b6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:65edc38c96cfdd369a01@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -3174,7 +2969,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c3228b9e3b6bedb0e84c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9c0e1480e2d58adacd33@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Ladies Thursday Competition (Members)
@@ -3189,7 +2984,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b70b8b9e3b6bed82f136/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0d873607c75f28703f08@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Men'S Thursday Competition (Members)
@@ -3204,7 +2999,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b8118b9e3b6bedef0d0a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9fe4f99a25fa98d4975a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Valetine'S Day
@@ -3219,7 +3014,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae63a8a8f4f6415e0ec3703/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f2d5fc1dcc2e5085cf76@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:4ª Prueba Circuito Academia
@@ -3234,7 +3029,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc7849669bd90e395da7f7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f887680d09179cc2eec5@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:4ª Prueba Metas Amigos de Hato Verde
@@ -3249,7 +3044,7 @@ URL:https://www.golfdirecto.com/micro/game/6a9810d09678d915e85dee85/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:dd67b1da065cb196fa16@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:St Valentine´s Day Competition
@@ -3264,7 +3059,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c70e4304e83a56a5766b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:169b53187e25cc668ee6@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:(56) Ladies Tuesday Competition (Members)
@@ -3279,7 +3074,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3bc848b9e3b6bedbe97ec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eb0c7b17c403e33343f5@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -3294,7 +3089,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c3428b9e3b6bedbf4b0e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2bcd8813d7971f65cd34@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Ladies Thursday Competition (Members) (Copia)
@@ -3309,7 +3104,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b7958b9e3b6bedb58238/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8bdc7b0ca3e7d420a3e2@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Men'S Thursday Competition (Members)
@@ -3324,7 +3119,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b82f8b9e3b6bedf867cf/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e5ece758b57c18954c90@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Carnival Scramble
@@ -3339,7 +3134,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae63b158f4f6415e0049e96/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:72bd70a256cb1ff5484b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ladies Medal Sponsored By Vinomarket (Members)
@@ -3354,7 +3149,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c5724304e83a5650ffd4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9e2d1ecf7917bfac9d6f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Men´s Medal Sponsored By Vinomarket (Members)
@@ -3369,7 +3164,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c59c4304e83a566396bc/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:12bb432b77609c68140c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Quadrangular At RCG las Brisas
@@ -3383,7 +3178,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c9404304e83a5641f46e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:065ded78153bf9906208@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:T4 La Cala Junior Golf League 26-27
@@ -3398,7 +3193,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf76e3b0e08ac015d6817e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7a76448f47be27a78766@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Ladies Tuesday Competition (Members)
@@ -3413,7 +3208,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3bcc18b9e3b6bedda4404/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ca12ed2ef7a43bf45ec9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Men'S Tuesday Competition (Members)
@@ -3428,7 +3223,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c3664304e83a56b728d0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6fc7bd5b6b937cb6fce3@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Ladies Thursday Competition (Members)
@@ -3443,7 +3238,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b7bc8b9e3b6bedc723ab/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:df9ab639384b4440cb23@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Men'S Thursday Competition (Members)
@@ -3458,7 +3253,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3b8518b9e3b6bed06ac34/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6883d06e9426e62efabd@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Seve Trophy 18 Holes
@@ -3473,7 +3268,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c42d8b9e3b6bed3ca998/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b504f90bee9788fbc5bb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Seve Trophy 9 Holes
@@ -3488,7 +3283,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c3df8b9e3b6bed1a8880/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:40861fec96ab130577a1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:5ª Prueba Circuito Academia
@@ -3503,7 +3298,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc78a7669bd90e396b0353/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:469d0f2386f238b7655b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:5ª Prueba Metas Amigos de Hato Verde
@@ -3518,7 +3313,7 @@ URL:https://www.golfdirecto.com/micro/game/6a98114b9678d915e882194e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8b5398b2fdfa0683faab@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Andalucia Day
@@ -3533,7 +3328,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae63b3f4e69f3adf990df25/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0b4a2d911388fbb268e9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Andalucia Day Flag Competition (Members)
@@ -3548,7 +3343,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa3c4c08b9e3b6bed77fbbd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:dba198754703b19faace@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Fourball Medal
@@ -3563,7 +3358,7 @@ URL:https://www.golfdirecto.com/micro/game/6b044834d2ed4f3d1c09e5f8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b287eb93d4c790f36340@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Desert Springs Waltz
@@ -3578,7 +3373,7 @@ URL:https://www.golfdirecto.com/micro/game/6b056459bbee5ec91a0bf8bc/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b31958d2a158f8c3ff3a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Alamo Golf Society
@@ -3593,7 +3388,7 @@ URL:https://www.golfdirecto.com/micro/game/6ad6075d6a3a1de0ecaa19d7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d059a80d381c5747647f@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:St. Patrick'S Day Bowl
@@ -3608,7 +3403,7 @@ URL:https://www.golfdirecto.com/micro/game/6b05ae85cfb57efc147095c9/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:426c93edd42887456e87@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Dc Memorial Trophy
@@ -3622,7 +3417,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa433c706a21397eced9773/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ce90c935e7f39affbf@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Captains Farewell (Members)
@@ -3636,7 +3431,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa4308e06a21397ec7ab4d2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d21c18ad9371bd6b1e9a@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Captains Drive In
@@ -3650,7 +3445,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa4314006a21397ec90e0c5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c4a1f9584ccfa8fed2f4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:The Easter Cup
@@ -3665,7 +3460,7 @@ URL:https://www.golfdirecto.com/micro/game/6b06b70c2638d23287fd39ba/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:49bfb5071e71e63e246b@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Easter Monday Texas Captains Pick
@@ -3679,7 +3474,7 @@ URL:https://www.golfdirecto.com/micro/game/6aa4321d06a21397ecae30b8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d6a8f56a89427fe796fc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:The Club Championship
@@ -3694,7 +3489,7 @@ URL:https://www.golfdirecto.com/micro/game/6b06bc502638d23287a7967f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:1247fe5eda87ff339adb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:The Club Championship Stableford
@@ -3709,7 +3504,7 @@ URL:https://www.golfdirecto.com/micro/game/6b06ef249b4f2a62b8510aaf/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f37633bd8be3d6935c20@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Captain´s Drive In/Dave´s Day
@@ -3724,7 +3519,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0819f533682f5705817e44/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:92a453ee6d502612f85c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:III The San Roque Club Masters 2027( Abierto / Open)
@@ -3738,7 +3533,7 @@ URL:https://www.golfdirecto.com/micro/game/69da0d13c25629fe68858bde/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:05c1546ec120ff6d87bc@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:Indiana Masters
@@ -3753,7 +3548,7 @@ URL:https://www.golfdirecto.com/micro/game/6b081b3ba705699f01a34be5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:901ae791b9a66022aad0@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:6ª Prueba Circuito Academia
@@ -3768,7 +3563,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc78db669bd90e397667b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d77afd7242e49da24bf4@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:6ª Prueba Metas Amigos de Hato Verde
@@ -3783,7 +3578,7 @@ URL:https://www.golfdirecto.com/micro/game/6a98117b9678d915e8925d5b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:12b9eb5d1807b9aeaabb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:April Stableford
@@ -3798,7 +3593,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0821dfa705699f017149e8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0118c2fc0058139be9@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Member - Guest Tournament
@@ -3813,7 +3608,7 @@ URL:https://www.golfdirecto.com/micro/game/6b08241c33682f5705c11d76/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:870af969e579d44d904c@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:May Stableford
@@ -3828,7 +3623,7 @@ URL:https://www.golfdirecto.com/micro/game/6b083e8615c29579979c4102/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c5e07ff28456b1d0ad07@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:7ª Prueba Circuito Academia
@@ -3843,7 +3638,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc79a5669bd90e399d8f4c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:029d9c7bab7fb4b7b5d1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:7ª Prueba Metas Amigos de Hato Verde
@@ -3858,7 +3653,7 @@ URL:https://www.golfdirecto.com/micro/game/6af0cce918fc8072fbc1942c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:80951c04651c4ff1bfbb@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:May Medal
@@ -3873,7 +3668,7 @@ URL:https://www.golfdirecto.com/micro/game/6b083f8115c2957997c4e057/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc693afdf707ba8557e@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Gran Final Prueba Circuito Academia
@@ -3888,7 +3683,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc79d8669bd90e39a42c86/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:81f8dabbfa2ffc93b042@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:June Medal
@@ -3903,7 +3698,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0840b015c2957997f5deba/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ad365ba3a23fa53c27d1@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Prueba Final Metas Amigos de Hato Verde
@@ -3918,7 +3713,7 @@ URL:https://www.golfdirecto.com/micro/game/6a9811be9678d915e8a88c62/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:017c5bedf10d56a63275@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Director'S Trophy

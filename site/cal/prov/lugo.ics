@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6903c6b25cdddb3db011@banderin.es
-DTSTAMP:20261201T152918Z
+DTSTAMP:20261202T004204Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Abierto de Parejas - Calzados Losal
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 30
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:12618fdd6c0bfa89920c@banderin.es
+DTSTAMP:20261202T004204Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
+LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de diciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
 END:VEVENT
 END:VCALENDAR

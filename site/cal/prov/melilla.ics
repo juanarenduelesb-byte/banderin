@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Melilla
+X-WR-CALDESC:Torneos de golf: Melilla. Se actualiza cada mañana. https://b
+ anderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:193dbd1ea4a98d27b2d2@banderin.es
+DTSTAMP:20261202T004204Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Última Jornada de Liga
+LOCATION:Club Campo de Golf Ciudad de Melilla\, Melilla
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b0f06c61ac2172b978c1d98/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0f06c61ac2172b978c1d98/summary
+END:VEVENT
+END:VCALENDAR
