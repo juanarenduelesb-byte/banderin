@@ -276,6 +276,11 @@ $('pcuBorrar').onclick = () => {
   if (!cuOn()) return;
   const q = new URLSearchParams(location.search);
   const back = q.has('code') || q.has('error_description') || /access_token|error_description/.test(location.hash) || sessionStorage.getItem('banderin.cu_vuelta');
+  if (q.get('cuenta') === 'olvido') { // viene de un enlace de recuperar contraseña que ya no vale
+    history.replaceState(null, '', location.pathname + '#perfil');
+    setTimeout(() => cuOpen('olvido'), 0);
+    return;
+  }
   if (!back && !cuHasSession()) return;
   cuLoad().then(async () => {
     // Enlaces pedidos desde la app de iOS: llegan con los tokens en el hash (#access_token=…&type=recovery),

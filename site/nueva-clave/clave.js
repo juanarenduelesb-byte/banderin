@@ -7,8 +7,8 @@
   if (!tok) {
     var e = h.get('error_code') || '';
     $('kotxt').textContent = /expired/.test(e) || h.get('error')
-      ? 'El enlace ha caducado o ya se ha usado. Pide otro desde la app: Perfil → Entrar → «He olvidado la contraseña».'
-      : 'Este enlace no es válido. Pide otro desde la app: Perfil → Entrar → «He olvidado la contraseña».';
+      ? 'Este enlace ya no vale: ha caducado, ya se usó o pediste otro después (cada vez que pides uno nuevo, el anterior deja de funcionar). Pide uno nuevo y abre el correo más reciente.'
+      : 'Este enlace no es válido. Pide uno nuevo y abre el correo más reciente.';
     return ver('ko');
   }
   ver('f');
@@ -29,7 +29,7 @@
         var m = (r.j.error_code || r.j.code || r.j.msg || r.j.message || '') + '';
         err.textContent = /same_password|different/.test(m) ? 'La nueva contraseña tiene que ser distinta de la anterior.'
           : /weak/.test(m) ? 'Esa contraseña es demasiado fácil de adivinar. Prueba con otra más larga.'
-          : /expired|jwt|session/i.test(m) ? 'El enlace ha caducado. Pide otro desde la app.'
+          : /expired|jwt|session/i.test(m) ? 'El enlace ha caducado. Pide uno nuevo desde la app o desde banderin.es.'
           : 'No ha funcionado. Inténtalo de nuevo en unos minutos.';
         err.hidden = false; btn.disabled = false; btn.textContent = 'Guardar contraseña';
       })
