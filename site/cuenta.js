@@ -278,11 +278,18 @@ $('pcuBorrar').onclick = () => {
   const back = q.has('code') || q.has('error_description') || /access_token|error_description/.test(location.hash) || sessionStorage.getItem('banderin.cu_vuelta');
   if (!back && !cuHasSession()) return;
   cuLoad().then(async () => {
+    // Enlaces pedidos desde la app de iOS: llegan con los tokens en el hash (#access_token=…&type=recovery),
+    // que el cliente PKCE de la web no recoge solo.
+    const h = new URLSearchParams(location.hash.replace(/^#/, ''));
+    if (h.get('access_token') && h.get('refresh_token')) {
+      await SB.auth.setSession({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token') }).catch(() => {});
+    }
     const { data } = await SB.auth.getSession();
     USER = data && data.session ? data.session.user : null;
-    const how = q.get('cuenta');
-    if (q.has('code') || q.has('error_description') || how) {
-      const err = q.get('error_description');
+    let how = q.get('cuenta');
+    if (!how && h.get('type') === 'recovery') how = 'nueva';
+    if (q.has('code') || q.has('error_description') || h.has('error_description') || how) {
+      const err = q.get('error_description') || h.get('error_description');
       history.replaceState(null, '', location.pathname + '#perfil');
       sessionStorage.removeItem('banderin.cu_vuelta');
       if (err) cuDone(L('No se ha podido entrar'), err);
