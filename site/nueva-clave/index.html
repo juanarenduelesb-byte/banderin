@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Nueva contraseña · Banderín</title>
+<link rel="icon" href="/icons/apple-touch-icon.png">
+<style>
+:root{--bg:#f4f1e8;--card:#fff;--ink:#14261c;--mut:#5d6b62;--ac:#1f5c3a;--line:#d9d4c5;--bad:#a32b1f}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1712;--card:#18231c;--ink:#eef2ec;--mut:#9fb0a5;--ac:#6fc08f;--line:#2c3a31;--bad:#ff8a7a}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,system-ui,sans-serif;padding:16px}
+.c{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.logo{font-weight:800;font-size:20px;color:var(--ac);text-decoration:none}
+h1{font-size:24px;margin:14px 0 6px}p{color:var(--mut);margin:0 0 18px}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px}
+.in{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.in input{flex:1;border:0;background:transparent;color:var(--ink);font-size:17px;padding:13px 14px;min-width:0}
+.ojo{border:0;background:none;color:var(--ac);font-weight:600;padding:0 14px;cursor:pointer}
+button.go,a.go{display:block;width:100%;margin-top:20px;border:0;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px;padding:14px;text-align:center;text-decoration:none;cursor:pointer}
+button.go:disabled{opacity:.6}.err{color:var(--bad);font-weight:600;margin:12px 0 0}
+</style>
+</head>
+<body>
+<main class="c">
+  <a class="logo" href="/">Banderín</a>
+  <form id="f" hidden novalidate>
+    <h1>Elige tu nueva contraseña</h1>
+    <p>Mínimo 10 caracteres. Mejor una frase que una palabra.</p>
+    <label for="p1">Nueva contraseña</label>
+    <div class="in"><input id="p1" type="password" autocomplete="new-password" autofocus><button type="button" class="ojo" data-for="p1">Ver</button></div>
+    <label for="p2">Repite la contraseña</label>
+    <div class="in"><input id="p2" type="password" autocomplete="new-password"><button type="button" class="ojo" data-for="p2">Ver</button></div>
+    <p class="err" id="err" role="alert" hidden></p>
+    <button class="go" id="go" type="submit">Guardar contraseña</button>
+  </form>
+  <div id="ok" hidden>
+    <h1>Contraseña cambiada</h1>
+    <p>Ya puedes entrar en la app de Banderín con tu correo y tu nueva contraseña.</p>
+    <a class="go" href="/">Ir a Banderín</a>
+  </div>
+  <div id="ko" hidden>
+    <h1>Enlace no válido</h1>
+    <p id="kotxt"></p>
+    <a class="go" href="/">Ir a Banderín</a>
+  </div>
+</main>
+<script src="/cuenta-config.js"></script>
+<script src="/nueva-clave/clave.js"></script>
+</body>
+</html>
