@@ -85,11 +85,11 @@ nav .bar{display:flex;align-items:center;gap:12px;border-radius:999px;padding:6p
 .icon-btn svg{width:18px;height:18px}
 
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;margin:20px 0 14px}
-.appcta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;text-decoration:none;color:var(--ink);background:var(--glass2);border:1px solid var(--line);border-radius:18px;padding:10px 12px 10px 16px;margin:0 0 16px;transition:transform .25s cubic-bezier(.3,1.3,.5,1)}
-.appcta:hover{transform:translateY(-1px)}.appcta .t{display:grid;gap:2px;min-width:0}.appcta .t b{font-size:15px;letter-spacing:-.01em}.appcta .t b i{font-style:normal;color:var(--accent)}.appcta .t span{font-size:13px;color:var(--muted)}
-.appcta .abadge{position:relative;display:block;flex:none;height:44px;width:132px}.appcta .abadge::after{content:"";position:absolute;inset:0;background:var(--b) center/contain no-repeat}
-.appcta .abf{display:grid;place-items:center;height:100%;border-radius:9px;background:#000;color:#fff;font-size:12px;font-weight:600;padding:0 10px;text-align:center;line-height:1.15}
-@media (max-width:520px){.appcta{padding:10px 12px}}
+.appcta{position:absolute;right:28px;bottom:28px;z-index:3;display:grid;justify-items:center;gap:10px;text-decoration:none;color:var(--ink);background:rgba(250,247,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:22px;padding:16px 20px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);transition:transform .25s cubic-bezier(.3,1.3,.5,1)}
+.appcta:hover{transform:translateY(-2px)}.appcta .t b{font-size:15px;letter-spacing:-.01em;color:#16261d}.appcta .t b i{font-style:normal;color:#1f6b45}
+.appcta .abadge{display:flex;align-items:center;gap:10px;height:60px;padding:0 20px 0 16px;border-radius:13px;background:#000;color:#fff;border:1px solid #a6a6a6}
+.appcta .abadge svg{width:28px;height:34px;flex:none}.appcta .abt{display:grid;font:600 26px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em}.appcta .abt small{font-size:12px;font-weight:500;letter-spacing:0;margin-bottom:2px}
+@media (max-width:900px){.appcta{position:static;margin:0 16px 18px;justify-self:stretch}}
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
 h1{font-size:clamp(24px,3vw,34px);line-height:1.08;letter-spacing:-.035em;font-weight:700;margin:0}
 .kpis{display:flex;gap:6px}
@@ -987,7 +987,6 @@ body:not([data-view=lista]):not([data-view=calendario]):not([data-view=resultado
 <section id="v-inicio">
   <div class="hero glass">
     <div class="hcopy">
-      <a class="appcta" aria-label="Descargar en la App Store" href="https://apps.apple.com/es/app/bander%C3%ADn/id6841592290" target="_blank" rel="noopener"><span class="t"><b><i>Nuevo:</i> Banderín ya está en la App Store</b><span>Torneos, tarjeta de juego en directo y red social de golf. Gratis para iPhone.</span></span><span class="abadge" style="--b:url(https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/es-es?size=250x83)"><span class="abf">Descargar en la App Store</span></span></a>
       <h1 class="eyebrow" id="hEyebrow">Torneos de golf en España</h1>
       <p class="htitle">¿Dónde juegas este <em>fin de semana</em>?</p>
       <p class="hlede" id="hLede"></p>
@@ -1016,6 +1015,7 @@ body:not([data-view=lista]):not([data-view=calendario]):not([data-view=resultado
         <circle class="hball" r="7"><animateMotion dur="5.5s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.15;0.8;1" calcMode="spline" keySplines="0 0 1 1;0.15 0.6 0.35 1;0 0 1 1"><mpath href="#puttLine"/></animateMotion><animate attributeName="opacity" dur="5.5s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.78;0.84;1"/></circle>
       </svg>
     </div>
+    <a class="appcta" aria-label="Descargar Banderín en la App Store" href="https://apps.apple.com/es/app/bander%C3%ADn/id6841592290" target="_blank" rel="noopener"><span class="t"><b><i>Nuevo:</i> Banderín ya está en la App Store</b></span><span class="abadge"><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="abt"><small>Descárgalo en el</small>App Store</span></span></a>
   </div>
 
   <div class="hsec">
