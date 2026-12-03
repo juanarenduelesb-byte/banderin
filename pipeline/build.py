@@ -274,17 +274,18 @@ for x in GD.values():
 CV = json.load(open('/home/claude/raw/fed/cv.json'))
 for x in CV:
     if 'FUERA DE LA C.V' in (x.get('campo') or '').upper(): continue
-    name = x['torneo']
+    name = x.get('torneo')
+    if not name or not x.get('fecha'): continue
     town, prov = fix_town(x.get('poblacion')), canon_prov(x.get('provincia'))
     ll = geocode(town, prov) if town and prov else None
     cat, sex, form, campo = infer(name, 'Federación')
-    t = {'n': nice(name), 's': x['fecha'], 'e': x['fechafin'] or x['fecha'], 'club': x['campo'], 'city': town, 'prov': prov, 'ccaa': 'Comunitat Valenciana',
+    t = {'n': nice(name), 's': x['fecha'], 'e': x.get('fechafin') or x['fecha'], 'club': x.get('campo') or '', 'city': town, 'prov': prov, 'ccaa': 'Comunitat Valenciana',
          'cat': cat, 'sex': {'1': 'Masculino', '2': 'Femenino'}.get(x.get('sexo'), sex), 'mod': 'Sin indicar', 'form': form, 'campo': campo, 'org': 'Federación',
          'price': float(x['pvp']) if x.get('pvp') not in (None, '', '0') else None, 'url': f'https://golfcv.com/torneo_seek/ver-torneo/?torneoid={x["torneoid"]}', 'direct': True,
          'src': 'Federación de Golf de la Comunitat Valenciana', 'via': 'Federación de Golf de la Comunitat Valenciana', 'll': ll,
          'plazas': (int(str(x.get('nummaximo') or '0')) or None) if str(x.get('nummaximo') or '0').isdigit() else None}
-    if x.get('finicio', '0000')[:4] != '0000': t['op'], t['cl'] = x['finicio'], x['ffin']
-    if x.get('pvpespecial') and x['pvpespecial'] != x['pvp'] and x['pvpespecial'] not in ('0', ''): t['priceNote'] = f'{x["pvpespecial"]} € tarifa especial'
+    if (x.get('finicio') or '0000')[:4] != '0000' and x.get('ffin'): t['op'], t['cl'] = x['finicio'], x['ffin']
+    if x.get('pvpespecial') and x['pvpespecial'] != x.get('pvp') and x['pvpespecial'] not in ('0', ''): t['priceNote'] = f'{x["pvpespecial"]} € tarifa especial'
     add(t)
 
 # Manuales verificados (organizadores sin plataforma común)
