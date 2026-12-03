@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Jávea
+X-WR-CALDESC:Torneos de golf: Club de Golf Jávea. Se actualiza cada mañan
+ a. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e0c703a42770e4df752d@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:V Liguilla Interclubs Femenina 4
+LOCATION:Club de Golf Jávea\, Jávea\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2853\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2853
+END:VEVENT
+END:VCALENDAR

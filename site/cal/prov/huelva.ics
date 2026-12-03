@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2804945246fb960401c3@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Mixtolobos
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75810
 END:VEVENT
 BEGIN:VEVENT
 UID:18d89e3fafba0f075b05@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Torneo Santa Bárbara
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/75788
 END:VEVENT
 BEGIN:VEVENT
 UID:6cff6b2c0221ac68e875@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final Circuito Senior
@@ -55,7 +55,7 @@ URL:https://www.nextcaddy.com/tour/61254
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c5d5a5a034f9888020@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo de Navidad 2026
@@ -69,7 +69,7 @@ URL:https://www.nextcaddy.com/tour/75731
 END:VEVENT
 BEGIN:VEVENT
 UID:8486509498313b7074a4@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:12ª Jornada Camaleón Golf 26/27
@@ -84,21 +84,22 @@ URL:https://www.golfdirecto.com/micro/game/6b0382edb275bf0236a418c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)
 LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
-DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
+  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:de1e28076a0771e49f71@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Open de Huelva
@@ -113,35 +114,37 @@ URL:https://www.nextcaddy.com/tour/75652
 END:VEVENT
 BEGIN:VEVENT
 UID:830445cf7b3d44ce461c@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Dunas-Bellavista)
 LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
-DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
+  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6afe33f59c9e80fccf03246d/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:858acfb3a118c03832df@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición.(Islantilla-Portil)
 LOCATION:Islantilla Golf Resort\, S.l\, Lepe\, Huelva
-DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
+  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6afe33589c9e80fccffbf069/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb

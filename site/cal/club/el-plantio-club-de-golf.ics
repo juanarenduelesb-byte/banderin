@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - El Plantío Club de Golf
+X-WR-CALDESC:Torneos de golf: El Plantío Club de Golf. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:53781820ed958ddab5d7@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Copa Levante - Memorial Fco. Gil 1/6
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2815\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2815
+END:VEVENT
+BEGIN:VEVENT
+UID:ae0f7c7c457f5fd7dd5e@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:V Liguilla Interclubs Femenina 1
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2824\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2824
+END:VEVENT
+BEGIN:VEVENT
+UID:7d0b673b2259d4943f60@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Circuito Xiquets 4
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2859\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2859
+END:VEVENT
+BEGIN:VEVENT
+UID:7394d8d466cffcccaef5@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Puntuable de Pitch Putt CV 2/5
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2867\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2867
+END:VEVENT
+BEGIN:VEVENT
+UID:cb01e399d596789810f7@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Liguilla Senior Masculina Zona Alc 3div
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2890\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2890
+END:VEVENT
+BEGIN:VEVENT
+UID:bf9d47f5123e65b51114@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:Cto Dobles Indistinto de la CV
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Absoluto - Parejas\nFicha oficial: https://golfcv.com/torneo_se
+ ek/ver-torneo/?torneoid=2891\nConfirma fechas y condiciones en la web del 
+ organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2891
+END:VEVENT
+BEGIN:VEVENT
+UID:e826defa1ed66e690395@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Liguilla Senior Masculina Zona Alc 1div 9/9 2div 7/7
+LOCATION:El Plantío Club de Golf\, Alicante\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2896\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2896
+END:VEVENT
+END:VCALENDAR

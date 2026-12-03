@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf Manises
+X-WR-CALDESC:Torneos de golf: Real Club de Golf Manises. Se actualiza cada 
+ mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e8d7c82bba3b8c9031e5@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Circuito Xiquets 1
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2805\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2805
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b5f6726fd2e0c4d993@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Circuito 9 Hoyos Executive (3/5)
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2819\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2819
+END:VEVENT
+BEGIN:VEVENT
+UID:e528ed11a6a9583c02ef@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Circuito de 5 Cat (3/5)
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2820\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2820
+END:VEVENT
+BEGIN:VEVENT
+UID:8c1736ecea6fb4015be8@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Puntuable Juvenil Zona 3 Pvace Ai
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Juvenil - Individual\nFicha oficial: https://golfcv.com/torneo_
+ seek/ver-torneo/?torneoid=2829\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2829
+END:VEVENT
+BEGIN:VEVENT
+UID:cc5d098444adc593a320@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:V Liguilla Interclubs Femenina 8
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2888\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2888
+END:VEVENT
+BEGIN:VEVENT
+UID:fc1f829b9eda3cdaef4f@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Liguilla Senior Masculina Zona Vlc/Cs 1div 7/9
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2892\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2892
+END:VEVENT
+BEGIN:VEVENT
+UID:640bf910d082e52c0996@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Liguilla Senior Masculina Zona Vlc/Cs 2div 7/9
+LOCATION:Real Club de Golf Manises\, Manises\, Valencia
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2893\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2893
+END:VEVENT
+END:VCALENDAR

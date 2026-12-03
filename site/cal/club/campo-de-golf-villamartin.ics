@@ -3,55 +3,24 @@ VERSION:2.0
 PRODID:-//Banderin//Torneos de golf//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Banderín - Campo de Golf Villamartin
-X-WR-CALDESC:Torneos de golf: Campo de Golf Villamartin. Se actualiza cada 
- mañana. https://banderin.es
+X-WR-CALNAME:Banderín - Campo de Golf Villamartí­n
+X-WR-CALDESC:Torneos de golf: Campo de Golf Villamartí­n. Se actualiza ca
+ da mañana. https://banderin.es
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5d6c502fb92f5dfed835@banderin.es
-DTSTAMP:20261203T055549Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Thursday Competition
-LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b099f1d97848ac1daca82a3/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+UID:86a4727af71728c2b1b3@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Copa Levante - Memorial Fco. Gil 4/6
+LOCATION:Campo de Golf Villamartí­n\, Orihuela\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2865\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b099f1d97848ac1daca82a3/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:ae3474740c7e6fa965e7@banderin.es
-DTSTAMP:20261203T055549Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Christmas Scramble
-LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 19 d
- e octubre\, cierra el 30 de noviembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6ad5ed5546735c80a09ed3fb/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ad5ed5546735c80a09ed3fb/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:4ab58a859125971cd0c6@banderin.es
-DTSTAMP:20261203T055549Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:PRO-AM - 125 Aniversario CAMARA ORIHUELA - XIII Memorial Benéfico 
- ANTONIO PEDRERA SOLER
-LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
-DESCRIPTION:Profesional - Scramble - Parejas\nInscripción: abre el 24 de s
- eptiembre\, cierra el 10 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6ab515345978d28e5a1fa60a/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ab515345978d28e5a1fa60a/summary
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2865
 END:VEVENT
 END:VCALENDAR

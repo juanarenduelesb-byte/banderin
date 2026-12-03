@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf Vista Hermosa
+X-WR-CALDESC:Torneos de golf: Real Club de Golf Vista Hermosa. Se actualiza
+  cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9c92ad595f18674ec621@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:8ª Prueba Circuito RCGVH (Final) 5-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Circuito comercial - Stableford - Individual\nPrecio: 30 €.\n
+ Ficha oficial: https://www.nextcaddy.com/tour/75836\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75836
+END:VEVENT
+END:VCALENDAR

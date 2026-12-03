@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:45b1158081e9fb15c1d0@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:VIII Torneo Padres e Hijos
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6974b1c2920bf1ea8daa2a55/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a28cb372a71e606e2afc@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:PRO-AM Felices Fiestas 2026
@@ -37,5 +37,35 @@ DESCRIPTION:Profesional - Scramble - Parejas\nInscripción: abre el 1 de di
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6974dad4920bf1ea8d71ac10/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b576109cb757941118@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Torneo Juvenil Rcgm 18 Hoyos
+LOCATION:Real Club de Golf de Manises\, Manises\, Valencia
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 27 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b1162db3780680c26bf5044/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1162db3780680c26bf5044/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b5b995d9a38d47a236c5@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Torneo Juvenil Rcgm 9 Hoyos
+LOCATION:Real Club de Golf de Manises\, Manises\, Valencia
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 27 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b1163093780680c26c53876/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1163093780680c26c53876/summary
 END:VEVENT
 END:VCALENDAR

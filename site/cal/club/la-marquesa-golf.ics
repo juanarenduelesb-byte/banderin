@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - La Marquesa Golf 
+X-WR-CALDESC:Torneos de golf: La Marquesa Golf . Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0335b1f2a35ac38b0f39@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Campeonato Clubes sin Campo CV
+LOCATION:La Marquesa Golf \, Rojales\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2905\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2905
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Bonalba Golf Resort
+X-WR-CALDESC:Torneos de golf: Bonalba Golf Resort. Se actualiza cada mañan
+ a. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6746012787de28910c38@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Liguilla Senior Masculina Zona Alc 3div 2/5
+LOCATION:Bonalba Golf Resort\, Mutxamel\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2826\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2826
+END:VEVENT
+BEGIN:VEVENT
+UID:9c7f27a982d6d2fc3293@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Liguilla Senior Masculina Zona Alc 1div 3/9 2div 3/7
+LOCATION:Bonalba Golf Resort\, Mutxamel\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2827\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2827
+END:VEVENT
+BEGIN:VEVENT
+UID:1d61cf5f3aed673efea0@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Copa Levante - Memorial Fco. Gil 2/6
+LOCATION:Bonalba Golf Resort\, Mutxamel\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2828\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2828
+END:VEVENT
+BEGIN:VEVENT
+UID:1c85d74d0c73f1ce1f51@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:V Liguilla Interclubs Femenina 3
+LOCATION:Bonalba Golf Resort\, Mutxamel\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2835\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2835
+END:VEVENT
+BEGIN:VEVENT
+UID:c7bdcf31d40ec3f60449@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Match Play Sub14 Clas. Match Play C. Ffaa Infantil
+LOCATION:Bonalba Golf Resort\, Mutxamel\, Alicante
+DESCRIPTION:Juvenil - Equipos\nFicha oficial: https://golfcv.com/torneo_see
+ k/ver-torneo/?torneoid=2881\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2881
+END:VEVENT
+END:VCALENDAR

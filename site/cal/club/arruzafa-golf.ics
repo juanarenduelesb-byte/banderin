@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Arruzafa Golf
+X-WR-CALDESC:Torneos de golf: Arruzafa Golf. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:efec709c972fb64cb03f@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Arruzafa golf- STABILIT EUROPA
+LOCATION:Arruzafa Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b0ff6d4d917c8110a4c0fdd/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ff6d4d917c8110a4c0fdd/summary
+END:VEVENT
+END:VCALENDAR

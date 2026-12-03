@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Las Ramblas Campo de Golf
+X-WR-CALDESC:Torneos de golf: Las Ramblas Campo de Golf. Se actualiza cada 
+ mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0cee067cc9250194adb6@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Liguilla Senior Masculina Zona Alc 1div 7/9 3div 4/5
+LOCATION:Las Ramblas Campo de Golf\, Orihuela\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2872\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2872
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c6a9a609d7323772ea@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Copa Levante - Memorial Fco. Gil 5/6
+LOCATION:Las Ramblas Campo de Golf\, Orihuela\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2874\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2874
+END:VEVENT
+END:VCALENDAR

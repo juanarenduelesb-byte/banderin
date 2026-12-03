@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Azata Golf
+X-WR-CALDESC:Torneos de golf: Azata Golf. Se actualiza cada mañana. https:
+ //banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:63da0138ae4c3f106762@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Amj5188464
+LOCATION:Azata Golf\, Estepona\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  3 de diciembre\, cierra el 3 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75838\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75838
+END:VEVENT
+END:VCALENDAR

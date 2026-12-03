@@ -10,22 +10,98 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:cf9ff97bc40bf09a2dee@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:18 Hoyos Niños Torneo Ega Diciembre
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b1126123780680c2610cb59/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1126123780680c2610cb59/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ad745b7de7d80edb6be3@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Adultos 6 Hoyos Escuela Diciembre
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b11271e3780680c2627a672/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b11271e3780680c2627a672/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:e02530ab31768e67d8a4@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Adultos 9 Hoyos Diciembre
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  3 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b112678f6b17f26b2653474/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b112678f6b17f26b2653474/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a51364a69ccc3c016ff2@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Niños 6/3/1 Hoyos Ega Diciembre
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b11275e3780680c262b9812/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b11275e3780680c262b9812/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:0576444cf48de7682a48@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Niños 9 Hoyos Diciembre
+LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b1126b9f6b17f26b26ac7c3/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1126b9f6b17f26b26ac7c3/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:8019cb5e6f17547577e8@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261220
 SUMMARY:Campeonato Absoluto Juvenil - Golf Altorreal
 LOCATION:Club de Golf Altorreal\, Molina de Segura\, Murcia
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6aabd386ac3438945f4d5ec3/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6aabd386ac3438945f4d5ec3/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6aabd386ac3438945f4d5ec3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9388ce49ca9d5acb3ee8@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo Navidad 13gc

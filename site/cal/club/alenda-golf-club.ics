@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aa3dbf181848dc5e45d9@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Rencontre AGFCB 07 – Alenda Golf – Mardi 2 mars – 73 € / 93
@@ -24,5 +24,61 @@ DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 29
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0c5a22e06ca66a327f4efd/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe36ceba2b7dfea0db5@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Liguilla Senior Masculina Zona Alc 1div 5/9 3div 3/5
+LOCATION:Alenda Golf Club\, Monforte del Cid\, Alicante
+DESCRIPTION:Senior - Individual\nFicha oficial: https://golfcv.com/torneo_s
+ eek/ver-torneo/?torneoid=2851\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2851
+END:VEVENT
+BEGIN:VEVENT
+UID:7913a31b767b4d5ddcae@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:XIII Copa Match Play CV (WAGR) Jugadores No LV
+LOCATION:Alenda Golf Club\, Monforte del Cid\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2869\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2869
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe19664cab283de0ce0@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+SUMMARY:XIII Copa Match Play de la CV (WAGR)
+LOCATION:Alenda Golf Club\, Monforte del Cid\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2870\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2870
+END:VEVENT
+BEGIN:VEVENT
+UID:c896f85bbb7df7cf2fda@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:5 Prueba Circuito de Profesionales
+LOCATION:Alenda Golf Club\, Monforte del Cid\, Alicante
+DESCRIPTION:Profesional - Individual\nFicha oficial: https://golfcv.com/tor
+ neo_seek/ver-torneo/?torneoid=2877\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2877
 END:VEVENT
 END:VCALENDAR

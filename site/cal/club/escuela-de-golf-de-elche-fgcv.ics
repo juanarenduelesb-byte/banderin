@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Escuela de Golf de Elche FGCV
+X-WR-CALDESC:Torneos de golf: Escuela de Golf de Elche FGCV. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:19de6903a7ec1fabf0f9@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Puntuable Pitch And Putt de la CV 2/5
+LOCATION:Escuela de Golf de Elche FGCV\, Elche\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2794\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2794
+END:VEVENT
+BEGIN:VEVENT
+UID:79e94010b09286359f27@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:13 Aniversario Escuela de Golf Elche
+LOCATION:Escuela de Golf de Elche FGCV\, Elche\, Alicante
+DESCRIPTION:Juvenil - Individual\nFicha oficial: https://golfcv.com/torneo_
+ seek/ver-torneo/?torneoid=2837\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2837
+END:VEVENT
+BEGIN:VEVENT
+UID:eb276436ec54bdce91da@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:Campeonato Absoluto y Sub-16 de PP de la CV
+LOCATION:Escuela de Golf de Elche FGCV\, Elche\, Alicante
+DESCRIPTION:Juvenil - Individual\nFicha oficial: https://golfcv.com/torneo_
+ seek/ver-torneo/?torneoid=2854\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2854
+END:VEVENT
+BEGIN:VEVENT
+UID:48ed29bc0eee57afba03@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:VI Cto. Match Play Pitch & Putt CV
+LOCATION:Escuela de Golf de Elche FGCV\, Elche\, Alicante
+DESCRIPTION:Clubes y equipos - Equipos\nFicha oficial: https://golfcv.com/t
+ orneo_seek/ver-torneo/?torneoid=2871\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2871
+END:VEVENT
+BEGIN:VEVENT
+UID:d0fe750f5bd01aa371c4@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Final Circuito Xiquets FGCV
+LOCATION:Escuela de Golf de Elche FGCV\, Elche\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2897\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2897
+END:VEVENT
+END:VCALENDAR

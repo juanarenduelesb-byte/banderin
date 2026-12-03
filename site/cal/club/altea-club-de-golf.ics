@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7c4cd75355b76bf4d51c@banderin.es
-DTSTAMP:20261203T055549Z
+DTSTAMP:20261203T164538Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Caixaltea
@@ -22,5 +22,47 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0fbfc1d917c8110a100d64/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f3934fd3f7d3bd03e590@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Circuito de 5 Cat (5/5)
+LOCATION:Altea Club de Golf\, Altea la Vella\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2862\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2862
+END:VEVENT
+BEGIN:VEVENT
+UID:e540b7f409465565481c@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Circuito de Hoyos Executive (5/5)
+LOCATION:Altea Club de Golf\, Altea la Vella\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2863\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2863
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb1f80f2e2c44fa049c@banderin.es
+DTSTAMP:20261203T164538Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Circuito Xiquets 6
+LOCATION:Altea Club de Golf\, Altea la Vella\, Alicante
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
+ _seek/ver-torneo/?torneoid=2880\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2880
 END:VEVENT
 END:VCALENDAR
