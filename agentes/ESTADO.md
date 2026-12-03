@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-03 09:32 UTC
+Actualizado: 2026-12-03 09:52 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Actualizado: 2026-12-03 09:32 UTC
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-03 09:32 | 🟡 aviso | Reel «El tiempo del golf · Puente» (motor tiempo, 30,8 s): 88 torneos del sábado 5 al martes 8 (Andalucía 33, C. Valenciana 13, Cataluña 10, |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | 2026-12-01 10:11 | 🟡 aviso | Páginas «Torneos de golf este fin de semana» para España, 18 comunidades y provincias (47; 26 indexables hoy) en seo.py. Revisión: 0 errores |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | — | sin ejecutar |  |
-| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A1 para proponer · A3 para construir lo aprobado | — | sin ejecutar |  |
+| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A1 para proponer · A3 para construir lo aprobado | 2026-12-03 09:52 | 🟢 ok | Sin issues aprobados ni propuestas abiertas; nueva propuesta P-001: «Encajan conmigo» con tarjeta de dos preguntas (sexo y año) cuando no ha |
 | [Desarrollo web](equipo/dev.md) | Cuando hay una propuesta aprobada o un arreglo | A3 | — | sin ejecutar |  |
 | [Calidad y revisión](equipo/calj.md) | En cada entrega de la oficina | A1 | — | sin ejecutar |  |
 | [Legal y privacidad](equipo/leg.md) | Cuando algo toca datos o terceros | A1 | — | sin ejecutar |  |
