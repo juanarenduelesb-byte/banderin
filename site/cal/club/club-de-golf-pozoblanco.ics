@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Pozoblanco
+X-WR-CALDESC:Torneos de golf: Club de Golf Pozoblanco. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a7ac8eb81f6867d1b315@banderin.es
+DTSTAMP:20261203T203705Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Final Escuela Adultos AJGOLFPRO
+LOCATION:Club de Golf Pozoblanco\, Pozoblanco\, Córdoba
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha oficial: htt
+ ps://www.nextcaddy.com/tour/75861\nConfirma fechas y condiciones en la web
+  del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75861
+END:VEVENT
+END:VCALENDAR

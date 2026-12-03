@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1cafdb4a97036bb0d866@banderin.es
-DTSTAMP:20261203T164538Z
+UID:d5fa1e37919a53ef2586@banderin.es
+DTSTAMP:20261203T203705Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Golf Day Bank J.safra Sarasin
 LOCATION:Almenara Hotel - Golf\, Sotogrande\, Cádiz
 DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75856\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/75858\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75856
+URL:https://www.nextcaddy.com/tour/75858
 END:VEVENT
 END:VCALENDAR
