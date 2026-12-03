@@ -282,7 +282,7 @@ for x in CV:
          'cat': cat, 'sex': {'1': 'Masculino', '2': 'Femenino'}.get(x.get('sexo'), sex), 'mod': 'Sin indicar', 'form': form, 'campo': campo, 'org': 'Federación',
          'price': float(x['pvp']) if x.get('pvp') not in (None, '', '0') else None, 'url': f'https://golfcv.com/torneo_seek/ver-torneo/?torneoid={x["torneoid"]}', 'direct': True,
          'src': 'Federación de Golf de la Comunitat Valenciana', 'via': 'Federación de Golf de la Comunitat Valenciana', 'll': ll,
-         'plazas': int(x['nummaximo']) if (x.get('nummaximo') or '0').isdigit() and int(x['nummaximo']) else None}
+         'plazas': (int(str(x.get('nummaximo') or '0')) or None) if str(x.get('nummaximo') or '0').isdigit() else None}
     if x.get('finicio', '0000')[:4] != '0000': t['op'], t['cl'] = x['finicio'], x['ffin']
     if x.get('pvpespecial') and x['pvpespecial'] != x['pvp'] and x['pvpespecial'] not in ('0', ''): t['priceNote'] = f'{x["pvpespecial"]} € tarifa especial'
     add(t)
