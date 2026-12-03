@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:8b8587a295426ebf82c9@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Navideño Escuela Juvenil
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6affa7365e04914dfabc9aec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ef35d06416284f5433@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Torneo Reyes Magos
@@ -39,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6affadf25e04914dfad5b971/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6d36896fbac9cfc29ad0@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:I Prueba Liga de Novatos Invierno
@@ -50,5 +50,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0ffe1a3c680102c93f665b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:20b98b6ce9e3d71c4430@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:II Prueba Liga de Novatos
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1013cd3c680102c9075465/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1013cd3c680102c9075465/summary
 END:VEVENT
 END:VCALENDAR

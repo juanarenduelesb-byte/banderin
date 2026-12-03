@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Soria
+X-WR-CALDESC:Torneos de golf: Soria. Se actualiza cada mañana. https://ban
+ derin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f9c6f79bf3310bbe3797@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Prueba Clasificatoria Gran Premio (La Cerrada de Rioseco)
+LOCATION:Club Deportivo de Golf Cerrada de Rioseco de Soria\, Rioseco de So
+ ria\, Soria
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75811\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75811
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:5d6c502fb92f5dfed835@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Thursday Competition
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099f1d97848ac1daca82a3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ae3474740c7e6fa965e7@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Christmas Scramble
@@ -37,5 +37,21 @@ DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 19 d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6ad5ed5546735c80a09ed3fb/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:4ab58a859125971cd0c6@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PRO-AM - 125 Aniversario CAMARA ORIHUELA - XIII Memorial Benéfico 
+ ANTONIO PEDRERA SOLER
+LOCATION:Campo de Golf Villamartin\, Orihuela-costa\, Alicante
+DESCRIPTION:Profesional - Scramble - Parejas\nInscripción: abre el 24 de s
+ eptiembre\, cierra el 10 de diciembre.\nFicha oficial: https://www.golfdir
+ ecto.com/micro/game/6ab515345978d28e5a1fa60a/summary\nConfirma fechas y co
+ ndiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6ab515345978d28e5a1fa60a/summary
 END:VEVENT
 END:VCALENDAR

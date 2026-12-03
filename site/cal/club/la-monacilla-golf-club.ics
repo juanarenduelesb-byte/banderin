@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:37e06dc53689310203cc@banderin.es
-DTSTAMP:20261202T113755Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Pull
+UID:2ace0234908c9bc4236e@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pdmb
 LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75792\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/75814\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75792
+URL:https://www.nextcaddy.com/tour/75814
 END:VEVENT
 END:VCALENDAR

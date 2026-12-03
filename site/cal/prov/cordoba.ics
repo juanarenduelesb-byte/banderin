@@ -10,22 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:47b9ab040bffdf9181b2@banderin.es
-DTSTAMP:20261202T113755Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:6ª Prueba Liga Senior Mixta Iveco-Veimancha 25/11/2026
+UID:6261962a9d54ba1208e1@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:7ª Prueba Liga Senior Mixta Iveco-Veimancha 09/12/2026
 LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
 DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
- xtcaddy.com/tour/75638\nConfirma fechas y condiciones en la web del organi
+ xtcaddy.com/tour/75806\nConfirma fechas y condiciones en la web del organi
  zador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75638
+URL:https://www.nextcaddy.com/tour/75806
+END:VEVENT
+BEGIN:VEVENT
+UID:8d05d5fec1e02d65f503@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:3ª Prueba Liga Principiantes Ideal 13/12/2026
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75804\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75804
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5bf409010300612c82@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Torneo Femenino Oficial de Navidad Aproa-Cjangan 15/12/2026
@@ -39,7 +53,7 @@ URL:https://www.nextcaddy.com/tour/75799
 END:VEVENT
 BEGIN:VEVENT
 UID:8b8587a295426ebf82c9@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Navideño Escuela Juvenil
@@ -53,7 +67,7 @@ URL:https://www.golfdirecto.com/micro/game/6affa7365e04914dfabc9aec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ef35d06416284f5433@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Torneo Reyes Magos
@@ -67,7 +81,7 @@ URL:https://www.golfdirecto.com/micro/game/6affadf25e04914dfad5b971/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6d36896fbac9cfc29ad0@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:I Prueba Liga de Novatos Invierno
@@ -78,5 +92,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0ffe1a3c680102c93f665b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:20b98b6ce9e3d71c4430@banderin.es
+DTSTAMP:20261203T055549Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:II Prueba Liga de Novatos
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1013cd3c680102c9075465/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1013cd3c680102c9075465/summary
 END:VEVENT
 END:VCALENDAR

@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d638aced7f5a6ce7e039@banderin.es
-DTSTAMP:20261202T113755Z
+UID:6f3b5c5d23137321b970@banderin.es
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Torneo JTI (03/12/2026) GSM
+SUMMARY:Torneo Jti (03/12/2026) Gsm (Copia)
 LOCATION:Son Muntaner Golf\, Palma de Mallorca\, Illes Balears
 DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b0ff9653c680102c9aaeec5/summary\nConfirma fec
+ .golfdirecto.com/micro/game/6b100fc5d917c8110aba49df/summary\nConfirma fec
  has y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0ff9653c680102c9aaeec5/summary
+URL:https://www.golfdirecto.com/micro/game/6b100fc5d917c8110aba49df/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:471ac10c58149d76eca9@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Liga Social 2026 Final "El Caire Espai Cuina"
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6abfbdbfea19e81b2a47618e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:740b95197e3fa5c8bb56@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Presidente 2026 (Sólo Abonados Arabella Golf Mallorca)
@@ -55,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6aec99589dfa541630f07c96/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57fed7e5c9f8ebbd5023@banderin.es
-DTSTAMP:20261202T113755Z
+DTSTAMP:20261203T055549Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Navidad 2026 - Golf Son Muntaner
