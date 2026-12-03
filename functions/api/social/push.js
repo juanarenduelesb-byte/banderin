@@ -6,7 +6,7 @@ import { enviarPush } from '../../../lib/apns.js';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const TIPOS = new Set(['mensaje', 'solicitud', 'aceptada', 'seguidor', 'me_gusta', 'comentario', 'cerca', 'seguidos']);
-const ABRIR = new Set(['partida', 'perfil']);
+const ABRIR = new Set(['partida', 'perfil', 'directo']);
 const limpio = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
 
 async function igual(a, b) {
@@ -29,7 +29,7 @@ export async function onRequestPost({ request, env }) {
   for (let i = 0; i < disp.length; i += 10) {
     const r = await enviarPush(env, disp.slice(i, i + 10), {
       titulo: limpio(d.titulo, 80), texto: limpio(d.texto, 180),
-      tipo: d.abrir, id: String(d.id), hilo: d.tipo === 'mensaje' ? 'chat-' + d.id : 'social',
+      tipo: d.abrir, id: String(d.id), hilo: d.abrir === 'directo' ? 'dm-' + d.id : d.tipo === 'mensaje' ? 'chat-' + d.id : 'social',
     });
     enviados += r.enviados; invalidos += r.invalidos.length;
   }

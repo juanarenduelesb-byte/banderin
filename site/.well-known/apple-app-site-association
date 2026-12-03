@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X27PY796DJ.es.banderin.app"],
+        "components": [
+          { "/": "/t/*", "comment": "Enlace corto de un torneo" },
+          { "/": "/social/", "#": "partida/*", "comment": "Una partida" },
+          { "/": "/social/", "#": "perfil/*", "comment": "Un jugador" },
+          { "/": "/social/", "#": "feed", "comment": "El feed" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": ["X27PY796DJ.es.banderin.app"] }
+}
