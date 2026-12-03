@@ -14,3 +14,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-11-28 · D-018: lo que se programe en Metricool, como mucho una pieza al día y con 12 h de margen · decisiones
 - 2026-12-01 · Drive desde la sesión: cada llamada admite ~3,1 MB y la referencia sha256 solo vale con archivos en el scratchpad; un reel de 25 s pesa 8–10 MB y no cabe. Sube portada y texto a Drive y entrega el MP4 con SendUserFile · reel «Que no se te escape»
 - 2026-12-01 · Para reels de datos sin fotos basta el motor genérico (engine.html) copiado a un motor nuevo con una escena propia: 0 imágenes de Picsart, render en ~1,5 min · reel «Que no se te escape»
+- 2026-12-03 · Para que el reel quepa en Drive (<3,1 MB) recomprime una copia a ~620 kbit/s (30 s ≈ 2,5 MB, se ve bien) y manda el MP4 completo con SendUserFile · reel «El tiempo · Puente»
+- 2026-12-03 · tiempo.html ya no lleva textos fijos: subtítulo, rótulos, alerta (h, h2, q, stamp, bg), CTA y línea de fuentes (src) van en la configuración; cópialos de puente.py · reel «El tiempo · Puente»

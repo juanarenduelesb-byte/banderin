@@ -47,11 +47,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#071A33;font-fam
 <svg class="L" id="rain" viewBox="0 0 1080 1920"></svg>
 <div id="bug"><img src="/icons/icon-192.png" alt=""><b>banderín tv</b><span>● EN DIRECTO</span></div><div id="clk">21:30</div>
 <div class="L" id="title"><div class="band" id="tb">EL TIEMPO<br>DEL GOLF</div><div class="sub" id="ts">Fin de semana · 28 y 29 nov</div></div>
-<div id="big"><b id="bn">0</b><p>TORNEOS ESTE FIN DE SEMANA</p></div>
+<div id="big"><b id="bn">0</b><p id="bp">TORNEOS ESTE FIN DE SEMANA</p></div>
 <div id="bub"><b id="un">0</b><div class="t" id="ut">torneos<small id="ul"></small></div></div>
-<div class="L" id="alert"><div class="h">⚠ AVISO NARANJA</div><div class="h2">POR<br>EXCUSAS</div><div class="q" id="aq">«Es que no sabía que había torneo»</div><div class="st" id="as">YA NO CUELA</div></div>
-<div class="L" id="cta"><div class="a">Previsión completa en</div><div class="u" id="cu">banderin.es</div><div class="s" id="cs">Compártelo con el que nunca se entera de nada 👇</div></div>
-<div id="tick"><div class="lb">FIN DE SEMANA</div><div class="tr"><div id="tk"></div></div></div>
+<div class="L" id="alert"><div class="h" id="ah">⚠ AVISO NARANJA</div><div class="h2" id="ah2">POR<br>EXCUSAS</div><div class="q" id="aq">«Es que no sabía que había torneo»</div><div class="st" id="as">YA NO CUELA</div></div>
+<div class="L" id="cta"><div class="a" id="ca">Previsión completa en</div><div class="u" id="cu">banderin.es</div><div class="s" id="cs">Compártelo con el que nunca se entera de nada 👇</div></div>
+<div id="tick"><div class="lb" id="tl">FIN DE SEMANA</div><div class="tr"><div id="tk"></div></div></div>
 <div id="cap"></div><div id="flash"></div>
 <script>document.write('<script src="/_r/'+new URLSearchParams(location.search).get("r")+'.js?'+Date.now()+'"><\/script>')</script>
 <script>
@@ -67,6 +67,11 @@ $('map').innerHTML=`<defs><pattern id="g" width="36" height="36" patternUnits="u
 <ellipse cx="${(90+(4.1+9.6)/13*900).toFixed(0)}" cy="${(480+(44-39.95)/8.3*760+Y).toFixed(0)}" rx="20" ry="10" fill="#3C8A55" stroke="#E9F5EC" stroke-width="4"/>`;
 $('icons').innerHTML=RG.map((r,k)=>`<div class="ic" id="i${k}" style="left:${r.at[0]}px;top:${r.at[1]+Y}px"><div class="e">${r.icon}</div></div>`).join('');
 let rn='';for(let i=0;i<90;i++)rn+=`<line id="r${i}" x1="0" y1="0" x2="-14" y2="44" stroke="#9CC8F2" stroke-width="6" stroke-linecap="round"/>`;$('rain').innerHTML=rn;
+// textos opcionales en la configuración (si no vienen, quedan los de siempre)
+{const A0=sc('alert')||{},TT0=sc('total')||{},C0=sc('cta')||{};const set=(id,v)=>{if(v!=null)$(id).innerHTML=v};
+ set('ts',T0.sub);set('tl',T0.tickLabel);set('bp',TT0.label);set('ah',A0.h);set('ah2',A0.h2);set('aq',A0.q);set('as',A0.stamp);set('ca',C0.a);set('cs',C0.s);
+ if(A0.bg){$('alert').style.background=A0.bg;$('ah').style.color=A0.bg}
+ if(T0.src){const f=document.createElement('div');f.id='src';f.textContent=T0.src;f.style.cssText='position:absolute;left:0;right:0;top:1722px;text-align:center;font-size:26px;text-shadow:0 2px 6px rgba(0,0,0,.6);font-weight:500;color:rgba(255,255,255,.7);z-index:60';document.body.appendChild(f)}}
 $('tk').textContent=T0.ticker.join('   ●   ')+'   ●   '+T0.ticker.join('   ●   ');
 const W=R.words||[];const KEY=new Set((R.keys||[]).map(s=>s.toLowerCase()));
 function caption(t){const g=(R.capgroups||[]).find(g=>t>=g[0]&&t<g[1]+0.12);const cap=$('cap');if(!g||S.some(s=>s.nocap&&t>=s.t0&&t<s.t1)){cap.style.opacity=0;return}cap.style.opacity=1;const ws=W.slice(g[2],g[3]);
