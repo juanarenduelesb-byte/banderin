@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Son Vida Club de Golf
+X-WR-CALDESC:Torneos de golf: Son Vida Club de Golf. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:987efbadce37b9171d78@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Junior Academy Categoria 18 Hoyos
+LOCATION:Son Vida Club de Golf\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 1 de d
+ iciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6afc0e174cfcc17e462469b8/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6afc0e174cfcc17e462469b8/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:271ad3e1a93266843f18@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Junior Academy Categoria 9 Hoyos
+LOCATION:Son Vida Club de Golf\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 1 de d
+ iciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6afc0e8d4cfcc17e4647d8f4/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6afc0e8d4cfcc17e4647d8f4/summary
+END:VEVENT
+END:VCALENDAR

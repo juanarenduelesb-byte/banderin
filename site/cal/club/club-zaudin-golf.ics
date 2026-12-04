@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b16bd0745608e00d0a86@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:I Torneo Only Men & Win Nay
@@ -22,5 +22,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75809
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e47e8b108a92ae3961@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:VIII Torneo Aljamar
+LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75889\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75889
 END:VEVENT
 END:VCALENDAR

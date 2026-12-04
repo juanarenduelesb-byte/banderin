@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Deportivo Golf Maioris
+X-WR-CALDESC:Torneos de golf: Club Deportivo Golf Maioris. Se actualiza cad
+ a mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:15751facc270f632be60@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Kütts Men's Golf Auswärtsspiel Maioris
+LOCATION:Club Deportivo Golf Maioris\, Palma de Mallorca\, Baleares
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de diciembre\, cierra el 17 de junio.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b0eb3dcf9b865b58b4941f1/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0eb3dcf9b865b58b4941f1/summary
+END:VEVENT
+END:VCALENDAR

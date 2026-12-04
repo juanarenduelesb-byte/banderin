@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:c31be3a62d2d1243977f@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The New Corporate Balearhouse 2026 - 2027
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf1895b0e08ac015b5be45/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cc6dddd6583e03aef67a@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:The New Corporate Balearhouse 2026-2027
@@ -38,8 +38,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adf75f7b0e08ac015a0f245/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:8f3482ae8a1ca9ec9969@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Kütts Men's Golf Auswärtsspiel T-Golf
+LOCATION:T Golf Palma Puntiro\, Illes Balears
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de noviembre\, cierra el 21 de enero.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b0d8a6fdf5eec4afccc6376/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0d8a6fdf5eec4afccc6376/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:485927fe1c9d18d06ebb@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The New Corporate Balearhouse 2026-2027

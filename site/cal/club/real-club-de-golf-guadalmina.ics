@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d9c393c943498e08f00a@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Club del Desayuno Viernes
@@ -25,53 +25,8 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75754
 END:VEVENT
 BEGIN:VEVENT
-UID:b7818a9d07e479c720a5@banderin.es
-DTSTAMP:20261204T154116Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Swedish Wednesday Club Nort
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  4 de diciembre\, cierra el 4 de diciembre.\nPrecio: Gratis.\nFicha oficia
- l: https://www.nextcaddy.com/tour/75866\nConfirma fechas y condiciones en 
- la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75866
-END:VEVENT
-BEGIN:VEVENT
-UID:8cc0067a73d10e2907b6@banderin.es
-DTSTAMP:20261204T154116Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Swedish Wednesday Club Norte
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  4 de diciembre\, cierra el 4 de diciembre.\nPrecio: Gratis.\nFicha oficia
- l: https://www.nextcaddy.com/tour/75865\nConfirma fechas y condiciones en 
- la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75865
-END:VEVENT
-BEGIN:VEVENT
-UID:2eec72ddf365171a8051@banderin.es
-DTSTAMP:20261204T154116Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Swedish Wednesday Club Norteh
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  4 de diciembre\, cierra el 4 de diciembre.\nPrecio: Gratis.\nFicha oficia
- l: https://www.nextcaddy.com/tour/75864\nConfirma fechas y condiciones en 
- la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75864
-END:VEVENT
-BEGIN:VEVENT
 UID:39aa4cdde2b591ee3cb9@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Play & Win Sur Ind Stbl 05.12.26
@@ -86,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/75854
 END:VEVENT
 BEGIN:VEVENT
 UID:241acab1744101da2c7b@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Swedish Wednesday Club North
@@ -101,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/75868
 END:VEVENT
 BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

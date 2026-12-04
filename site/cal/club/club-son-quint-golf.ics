@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:722093ac052f90456831@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:2ª Prueba Circuito Otoño - 9 Hoyos - Palma Pitch & Putt 2026
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6af98e3e440203a820b6ee70/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c33e814e246311f7d788@banderin.es
-DTSTAMP:20261204T154116Z
+DTSTAMP:20261204T213048Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:3ª Prueba Circuito Otoño - 9 Hoyos - Palma Pitch & Putt 2026
@@ -38,5 +38,20 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6af98ec890f777ff010e7390/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3d98b9cb0ea1f702498b@banderin.es
+DTSTAMP:20261204T213048Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Junior Academy Categoria P&P
+LOCATION:Club Son Quint Golf\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 1 de d
+ iciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6afc0f104cfcc17e46684dd3/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6afc0f104cfcc17e46684dd3/summary
 END:VEVENT
 END:VCALENDAR
