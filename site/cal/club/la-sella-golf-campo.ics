@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3dfe3c070b5cfe2ab604@banderin.es
-DTSTAMP:20261203T203705Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Torneo Denia GS Diciembre 2026
-LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b0ff033d917c8110ae18ef8/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0ff033d917c8110ae18ef8/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261203T203705Z
+DTSTAMP:20261204T063954Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The 12 Final

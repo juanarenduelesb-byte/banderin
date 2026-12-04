@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:c8f7169f615fbef901bf@banderin.es
+DTSTAMP:20261204T063954Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Escapada Aejgolf - el Paraiso
+LOCATION:El Paraíso Golf Club\, Estepona\, Málaga
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b11e86b7e862ac9f1c22a85/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b11e86b7e862ac9f1c22a85/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:097d77d14ed707a61c5b@banderin.es
-DTSTAMP:20261203T203705Z
+DTSTAMP:20261204T063954Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Fin de año Club de Golf Marbella

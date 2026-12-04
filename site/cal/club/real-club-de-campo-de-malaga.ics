@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d362767eec8179c0ad8e@banderin.es
-DTSTAMP:20261203T203705Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Liga Señoras
-LOCATION:Real Club de Campo de Malaga\, Malaga\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75795\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75795
-END:VEVENT
-BEGIN:VEVENT
 UID:39eda99c845b924d4b34@banderin.es
-DTSTAMP:20261203T203705Z
+DTSTAMP:20261204T063954Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Trofeo Parejas de Navidad

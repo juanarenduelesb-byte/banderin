@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:58e89229caa085acd6a2@banderin.es
-DTSTAMP:20261203T203705Z
+DTSTAMP:20261204T063954Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:XV Memorial Vicente Jimenez & XXV Aniversario Antequera Golf
 LOCATION:Antequera Golf\, Antequera\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  22 de noviembre\, cierra el 4 de diciembre.\nPrecio: 40 €.\nFicha ofici
+  22 de noviembre\, cierra el 3 de diciembre.\nPrecio: 40 €.\nFicha ofici
  al: https://www.nextcaddy.com/tour/75530\nConfirma fechas y condiciones en
   la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75530
 END:VEVENT
 BEGIN:VEVENT
 UID:97b6bddf7fdedd0273e0@banderin.es
-DTSTAMP:20261203T203705Z
+DTSTAMP:20261204T063954Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Cudeca 2026
