@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - E. G. Montepríncipe
+X-WR-CALDESC:Torneos de golf: E. G. Montepríncipe. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:559d4e94de5a2bc2fe44@banderin.es
+DTSTAMP:20261204T154116Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:VI Liga Femenina - Cuarta Prueba
+LOCATION:E. G. Montepríncipe\, Boadilla del Monte\, Madrid
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  4 de diciembre\, cierra el 19 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b129b794e152d038c08da8d/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b129b794e152d038c08da8d/summary
+END:VEVENT
+END:VCALENDAR

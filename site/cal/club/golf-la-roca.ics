@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf la Roca
+X-WR-CALDESC:Torneos de golf: Golf la Roca. Se actualiza cada mañana. http
+ s://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7e47feafbd54c760311f@banderin.es
+DTSTAMP:20261204T154116Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Jornada Regular
+LOCATION:Golf la Roca
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  18 de febrero\, cierra el 10 de marzo.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b12d0d30becdadb321e6a06/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b12d0d30becdadb321e6a06/summary
+END:VEVENT
+END:VCALENDAR

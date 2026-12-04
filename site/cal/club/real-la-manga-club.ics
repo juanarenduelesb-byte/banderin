@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:24513ef6314ec7b1e42b@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Ind Stableford 04.12.2026
@@ -24,8 +24,36 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b110fd4f6b17f26b2b46a42/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:946753fa9dc6adf4f1fa@banderin.es
+DTSTAMP:20261204T154116Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Caballeros - 22º Open La Manga Club
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b112be73780680c26a6b856/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b112be73780680c26a6b856/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:22146d82d303911f0625@banderin.es
+DTSTAMP:20261204T154116Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Damas - 22º Open La Manga Club
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b112c4c3780680c26b1e8d3/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b112c4c3780680c26b1e8d3/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:776525ffa2a7ef8b0f19@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:I Match Cuadrangular - Fgcv/Rfag/Fgclm/Fgrm
@@ -39,7 +67,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae88192020a09e5bde8f4c2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bb4337ef3ba869288008@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Mensual Navidad Club Carthago
@@ -54,7 +82,7 @@ URL:https://www.golfdirecto.com/micro/game/6afccaf6698e8624fb8f7873/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4202acc822e0752211f0@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Acompañantes
@@ -68,7 +96,7 @@ URL:https://www.golfdirecto.com/micro/game/6b040a58d2ed4f3d1c6c2238/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4a0ed3af113afd47538c@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:RGA December Team Competition

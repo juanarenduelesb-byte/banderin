@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e70f909513559642c1af@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Prueba (Final) Liga Challenge Alhama Signature
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac0c44c710147c35d47bd6b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:757535c3f504a35d2ad4@banderin.es
-DTSTAMP:20261204T063954Z
+DTSTAMP:20261204T154116Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Alamo Golf Society OoM Rd 1
@@ -38,5 +38,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6ad606f66a3a1de0ec9f2460/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f08ac85b83e4e8d09dff@banderin.es
+DTSTAMP:20261204T154116Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Liga Masculina
+LOCATION:Alhama Signature\, Alhama de Murcia\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b12b7cef2473c9e25b189d1/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b12b7cef2473c9e25b189d1/summary
 END:VEVENT
 END:VCALENDAR
