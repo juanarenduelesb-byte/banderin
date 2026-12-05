@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cd83eb4c4c1adfd35c11@banderin.es
-DTSTAMP:20261205T150114Z
+DTSTAMP:20261205T211257Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Xmas Hamper 06-12-26
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75872
+END:VEVENT
+BEGIN:VEVENT
+UID:fa468fef150c7a8d2e53@banderin.es
+DTSTAMP:20261205T211257Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Monday Club
+LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  5 de diciembre\, cierra el 5 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75906\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75906
 END:VEVENT
 END:VCALENDAR
