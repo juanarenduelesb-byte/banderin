@@ -1,7 +1,6 @@
 window.PASADOS=[
 {"n":"Club del Desayuno Viernes","s":"2026-12-04","e":"2026-12-04","club":"Real Club de Golf Guadalmina","prov":"Málaga","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75754","src":"NextCaddy"},
 {"n":"Torneo Santa Bárbara","s":"2026-12-04","e":"2026-12-04","club":"Club de Golf Bellavista","prov":"Huelva","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75788","src":"NextCaddy","res":true},
-{"n":"Mixtolobos","s":"2026-12-04","e":"2026-12-04","club":"Club de Golf Bellavista","prov":"Huelva","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75810","src":"NextCaddy"},
 {"n":"Dirty Dozen 04/12/2026","s":"2026-12-04","e":"2026-12-04","club":"Lauro Golf","prov":"Málaga","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75832","src":"NextCaddy"},
 {"n":"Tirantes verdes - 12ª Jornada XXI Liga","s":"2026-12-04","e":"2026-12-04","club":"Escuela Pública la Cartuja","prov":"Sevilla","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75835","src":"NextCaddy"},
 {"n":"Golf Day Bank J.safra Sarasin","s":"2026-12-04","e":"2026-12-04","club":"Almenara Hotel - Golf","prov":"Cádiz","ccaa":"Andalucía","cat":"Social de club","url":"https://www.nextcaddy.com/tour/75858","src":"NextCaddy"},

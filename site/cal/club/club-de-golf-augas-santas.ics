@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Augas Santas
+X-WR-CALDESC:Torneos de golf: Club de Golf Augas Santas. Se actualiza cada 
+ mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:84d185a44f106a749dbd@banderin.es
+DTSTAMP:20261205T150114Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gadis 2026
+LOCATION:Club de Golf Augas Santas\, Panton (san Martiño)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b13cb6e2994f86c39ca2a80/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b13cb6e2994f86c39ca2a80/summary
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6cff6b2c0221ac68e875@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Final Circuito Senior
@@ -24,8 +24,38 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/61254
 END:VEVENT
 BEGIN:VEVENT
+UID:30041163026302e2bcfd@banderin.es
+DTSTAMP:20261205T150114Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Liguilla Mujeres
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  5 de diciembre\, cierra el 5 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75902\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75902
+END:VEVENT
+BEGIN:VEVENT
+UID:2804945246fb960401c3@banderin.es
+DTSTAMP:20261205T150114Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mixtolobos
+LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de diciembre\, cierra el 2 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75810\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75810
+END:VEVENT
+BEGIN:VEVENT
 UID:b6c5d5a5a034f9888020@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Torneo de Navidad 2026
@@ -39,7 +69,7 @@ URL:https://www.nextcaddy.com/tour/75731
 END:VEVENT
 BEGIN:VEVENT
 UID:8486509498313b7074a4@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:12ª Jornada Camaleón Golf 26/27
@@ -54,7 +84,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0382edb275bf0236a418c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)
@@ -69,7 +99,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:de1e28076a0771e49f71@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Open de Huelva
@@ -84,7 +114,7 @@ URL:https://www.nextcaddy.com/tour/75652
 END:VEVENT
 BEGIN:VEVENT
 UID:830445cf7b3d44ce461c@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Dunas-Bellavista)
@@ -99,7 +129,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:858acfb3a118c03832df@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición.(Islantilla-Portil)
@@ -114,7 +144,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261205T022204Z
+DTSTAMP:20261205T150114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb
