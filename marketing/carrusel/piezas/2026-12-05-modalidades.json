@@ -1,0 +1,63 @@
+{
+"formato": "carrusel",
+"laminas": [
+{
+"tipo": "portada",
+"antetitulo": "Para guardar",
+"titulo": "¿Stableford o Fourball?",
+"cursiva": "Te lo explicamos.",
+"texto": "Las modalidades de los 575 torneos amateur que quedan en diciembre, en 30 segundos."
+},
+{
+"tipo": "cifra",
+"antetitulo": "Stableford",
+"cifra": "375",
+"titulo": "torneos en diciembre",
+"texto": "Puntos por hoyo con tu hándicap: 2 por el par, 3 por el birdie, 0 si lo recoges. Gana quien más suma. Dos de cada tres torneos."
+},
+{
+"tipo": "normal",
+"antetitulo": "Medal Play · 61 torneos",
+"titulo": "Aquí cuenta cada golpe",
+"texto": "Sumas todos los golpes de la vuelta y gana quien menos tenga. No hay hoyo que puedas borrar.",
+"cita": "El triple bogey también viaja a la tarjeta."
+},
+{
+"tipo": "normal",
+"antetitulo": "Fourball · 46 torneos",
+"titulo": "Tu bola, su bola, la mejor",
+"texto": "En pareja. Cada uno juega su bola y en cada hoyo cuenta el mejor resultado de los dos.",
+"cita": "Si tú fallas, que acierte tu pareja."
+},
+{
+"tipo": "normal",
+"antetitulo": "Scramble · 41 torneos",
+"titulo": "Todos a la mejor bola",
+"texto": "Salen todos, se elige el mejor golpe y todos juegan desde ahí. Ideal si empiezas: nadie carga solo con un mal golpe.",
+"cita": "El formato de las risas en el bar."
+},
+{
+"tipo": "lista",
+"antetitulo": "Para los de táctica",
+"titulo": "Menos vistos, más divertidos",
+"items": [
+"Greensome · 10: salís los dos, elegís una bola y alternáis",
+"Foursome · 4: una sola bola, golpes alternos",
+"Match Play · 2: hoyo a hoyo contra tu rival"
+]
+},
+{
+"tipo": "cifra",
+"antetitulo": "En pareja",
+"cifra": "112",
+"titulo": "torneos de parejas en diciembre",
+"texto": "¿Con quién irías? Etiquétalo. Datos a 5/12/2026. Fuentes: federaciones, clubes y golfdirecto.com."
+},
+{
+"tipo": "cta",
+"antetitulo": "Tu modalidad",
+"titulo": "Filtra por modalidad en",
+"texto": "Provincia, fecha y modalidad: todos los torneos en un sitio. Guarda el post para tu próximo torneo."
+}
+]
+}

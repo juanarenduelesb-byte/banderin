@@ -16,3 +16,4 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-01 · Para reels de datos sin fotos basta el motor genérico (engine.html) copiado a un motor nuevo con una escena propia: 0 imágenes de Picsart, render en ~1,5 min · reel «Que no se te escape»
 - 2026-12-03 · Para que el reel quepa en Drive (<3,1 MB) recomprime una copia a ~620 kbit/s (30 s ≈ 2,5 MB, se ve bien) y manda el MP4 completo con SendUserFile · reel «El tiempo · Puente»
 - 2026-12-03 · tiempo.html ya no lleva textos fijos: subtítulo, rótulos, alerta (h, h2, q, stamp, bg), CTA y línea de fuentes (src) van en la configuración; cópialos de puente.py · reel «El tiempo · Puente»
+- 2026-12-05 · Carrusel dentro de los 10 días de otro: cambia el tipo (datos → diccionario/explicativo) y apóyalo en recuentos de data.js por campo (mod, form, cat); las láminas JPG (~120 kB) suben a Drive sin problema · carrusel «Stableford o Fourball»
