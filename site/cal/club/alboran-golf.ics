@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:96724433c220eb962e08@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final Circuito Benjamín
-LOCATION:Alborán Golf\, Retamar\, Almería
-DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 11 de 
- noviembre\, cierra el 30 de noviembre.\nFicha oficial: https://www.nextcad
- dy.com/tour/61250\nConfirma fechas y condiciones en la web del organizador
- . Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/61250
-END:VEVENT
-BEGIN:VEVENT
-UID:532f5c80826cbcb5d813@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Final Circuito Juvenil
-LOCATION:Alborán Golf\, Retamar\, Almería
-DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 11 de 
- noviembre\, cierra el 30 de noviembre.\nFicha oficial: https://www.nextcad
- dy.com/tour/61251\nConfirma fechas y condiciones en la web del organizador
- . Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/61251
-END:VEVENT
-BEGIN:VEVENT
 UID:fe4cea3616c263323dda@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Torneo Pro Shop

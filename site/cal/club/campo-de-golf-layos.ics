@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a1e9e5d81ed4c2fe2918@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Torneo Golf Entre Amigos
-LOCATION:Campo de Golf Layos\, Layos\, Toledo
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1148290fd4b0cfdb982fe7/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1148290fd4b0cfdb982fe7/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:9284aabdcba7c9bc8b4a@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Torneo Navidad Tajogolf 2026
@@ -40,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6af1e9c62f0e9df18bc4659e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe55e20db964a21a9903@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Golf Getafe Series_5ª Prueba_i Torneo Jesus Carrasco
@@ -55,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0f40a6c64eb432a9f628b5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c986895e5ab12f3660@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Torneo no valido
@@ -69,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6a994dec9430f16c660869b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8617c930e1ef4b2a9117@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Lcsc Fin de Semana Match Play Jornada 4

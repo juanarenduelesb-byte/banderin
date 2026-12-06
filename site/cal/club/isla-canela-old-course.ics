@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:30041163026302e2bcfd@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Liguilla Mujeres
-LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  5 de diciembre\, cierra el 5 de diciembre.\nPrecio: Gratis.\nFicha oficia
- l: https://www.nextcaddy.com/tour/75902\nConfirma fechas y condiciones en 
- la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75902
-END:VEVENT
-BEGIN:VEVENT
 UID:8486509498313b7074a4@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:12ª Jornada Camaleón Golf 26/27
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0382edb275bf0236a418c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)

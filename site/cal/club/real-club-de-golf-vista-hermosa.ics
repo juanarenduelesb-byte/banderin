@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9c92ad595f18674ec621@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:8ª Prueba Circuito RCGVH (Final) 5-12-26
-LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
- z
-DESCRIPTION:Circuito comercial - Stableford - Individual\nPrecio: 30 €.\n
- Ficha oficial: https://www.nextcaddy.com/tour/75836\nConfirma fechas y con
- diciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75836
-END:VEVENT
-BEGIN:VEVENT
 UID:b82e8377d2dc3870ce01@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:4ª P. Torneo Damas Dmb (Navidad) 09-12-26

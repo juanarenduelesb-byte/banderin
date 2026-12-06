@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9a621753a020b7454861@banderin.es
-DTSTAMP:20261205T211257Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:3ª Prueba Liga de Parejas Campomar 20/27
-LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 23 d
- e octubre\, cierra el 4 de diciembre.\nFicha oficial: https://www.golfdire
- cto.com/micro/game/6adb7310042bd6a99e20dda1/summary\nConfirma fechas y con
- diciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adb7310042bd6a99e20dda1/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:f6052dc48f3f80c0ae54@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:4ª Prueba Liga de Parejas Campomar 20/27
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6aff155f53aeeeb7e5c6fd0b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe078ba853674c4f4b96@banderin.es
-DTSTAMP:20261205T211257Z
+DTSTAMP:20261206T013304Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cestas de Navidad 2026
