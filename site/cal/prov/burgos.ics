@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:0f8b7fdee195764077c2@banderin.es
+DTSTAMP:20261206T150038Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Social de Diciembre
+LOCATION:Club de Golf Villarias\, Villarias\, Burgos
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  6 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b152f95ee7bb1c8dff6f7ea/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b152f95ee7bb1c8dff6f7ea/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:cb9afb708ebdd4095ce6@banderin.es
-DTSTAMP:20261206T013304Z
+DTSTAMP:20261206T150038Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Jornada 3 - Liga Grow Golf Club

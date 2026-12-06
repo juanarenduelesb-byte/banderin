@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:6bc185c23c210ad18878@banderin.es
+DTSTAMP:20261206T150038Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo de Principiantes
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75921\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75921
+END:VEVENT
+BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261206T013304Z
+DTSTAMP:20261206T150038Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb

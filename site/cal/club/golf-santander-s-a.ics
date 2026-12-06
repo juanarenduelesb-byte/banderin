@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:7138f765c3c51371c836@banderin.es
+DTSTAMP:20261206T150038Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Roll & Golf Diciembre
+LOCATION:Golf Santander S.a.\, Boadilla del Monte\, Madrid
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b150d3e3ab6aea692f3159f/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b150d3e3ab6aea692f3159f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:f76e23a14c681abc1503@banderin.es
-DTSTAMP:20261206T013304Z
+DTSTAMP:20261206T150038Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Circuito Grow Sports (Final 2026)
