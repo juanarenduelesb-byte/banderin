@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0ffa9d9ffb41cb43c21b@banderin.es
-DTSTAMP:20261206T150038Z
+UID:755cd78e75dcd037a4e6@banderin.es
+DTSTAMP:20261206T211504Z
 DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:IV Copa Valmuza
 LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
 DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b142820b48b24b1bd84bb7b/summary\nConfirm
+ //www.golfdirecto.com/micro/game/6b15910f2b24c44b01459d8b/summary\nConfirm
  a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b142820b48b24b1bd84bb7b/summary
+URL:https://www.golfdirecto.com/micro/game/6b15910f2b24c44b01459d8b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:53d7335971682983371c@banderin.es
-DTSTAMP:20261206T150038Z
+DTSTAMP:20261206T211504Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Campeonato de Navidad Padres e Hijos de Castilla y León (9 Hoyos
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/68072
 END:VEVENT
 BEGIN:VEVENT
 UID:eae6f75e29a3f4e3f4f1@banderin.es
-DTSTAMP:20261206T150038Z
+DTSTAMP:20261206T211504Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VII Campeonato de Navidad Padres e Hijos de Castilla y León (18 Ho

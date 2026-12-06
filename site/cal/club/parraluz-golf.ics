@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Parraluz Golf
+X-WR-CALDESC:Torneos de golf: Parraluz Golf. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3dd48ee136ec903c538a@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:II Circuito Mayores
+LOCATION:Parraluz Golf\, Moraleja\, Cáceres
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary
+END:VEVENT
+END:VCALENDAR

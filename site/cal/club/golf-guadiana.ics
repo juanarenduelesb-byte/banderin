@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Guadiana
+X-WR-CALDESC:Torneos de golf: Golf Guadiana. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:729c51f1f0ef6bbd0860@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:V Prueba Circuito Senior
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c9082b24c44b016476d3/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c9082b24c44b016476d3/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:9f5fbc14e5ed2742ebb6@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:IV Circuito de Mayores
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c1c30ae1bf78dd4be1db/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c1c30ae1bf78dd4be1db/summary
+END:VEVENT
+END:VCALENDAR

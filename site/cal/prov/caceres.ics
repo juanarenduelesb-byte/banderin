@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Cáceres
+X-WR-CALDESC:Torneos de golf: Cáceres. Se actualiza cada mañana. https://
+ banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:855668252eda59e72a21@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:I Circuito de Mayores
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c0c12b24c44b0174a200/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c0c12b24c44b0174a200/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5bc062080550ff981491@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:II Prueba Circuito Senior
+LOCATION:Golf Isla Valdecañas\, El Gordo\, Cáceres
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c84e0ae1bf78dd06e261/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c84e0ae1bf78dd06e261/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:62e081137e299f74b005@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:I Prueba Circuito P&P
+LOCATION:Campo Municipal Galisteo Golf\, Galisteo\, Cáceres
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:018739f9fb8f639e62a4@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:II Prueba Circuito Senior
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c88f0ae1bf78dd0b7f3b/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c88f0ae1bf78dd0b7f3b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3dd48ee136ec903c538a@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:II Circuito Mayores
+LOCATION:Parraluz Golf\, Moraleja\, Cáceres
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5fb066e5fd78ebcc258d@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:III Prueba Circuito de P&P
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:45b7232b89b2f4f1fbb9@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:III Circuito de Mayores
+LOCATION:Campo Municipal Galisteo Golf\, Galisteo\, Cáceres
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:852d051e197ce2b28e15@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:IV Torneo Dia Internacional de la Mujer Golfista
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b15c5bd0ae1bf78ddbcb917/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c5bd0ae1bf78ddbcb917/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2c1bd0afe9b442f2da@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:VI Prueba Circuito Senior
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ae50895b4fdc130d5f2e@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Copa Extremadura Mid Amateur 2027
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b15cc732b24c44b01c28108/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15cc732b24c44b01c28108/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb404acaa34f4753eb8@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Copa Extremadura Mid Amateur 2027
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b15cbde2b24c44b01b9233f/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15cbde2b24c44b01b9233f/summary
+END:VEVENT
+END:VCALENDAR

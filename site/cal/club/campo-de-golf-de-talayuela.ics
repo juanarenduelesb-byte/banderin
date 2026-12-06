@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo de Golf de Talayuela
+X-WR-CALDESC:Torneos de golf: Campo de Golf de Talayuela. Se actualiza cada
+  mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5fb066e5fd78ebcc258d@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:III Prueba Circuito de P&P
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5b2c1bd0afe9b442f2da@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:VI Prueba Circuito Senior
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary
+END:VEVENT
+END:VCALENDAR

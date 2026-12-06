@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Don Tello Club de Golf
+X-WR-CALDESC:Torneos de golf: Don Tello Club de Golf. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0275ba72e3b6722dfda8@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:IV Prueba Circuito Senior
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c8d12b24c44b015e26db/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c8d12b24c44b015e26db/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3921305d2d4aa4538dea@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Campeonato de Profesionales y Pro Am
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Profesional - Scramble - Parejas\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15cb5e2b24c44b01aac237/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15cb5e2b24c44b01aac237/summary
+END:VEVENT
+END:VCALENDAR

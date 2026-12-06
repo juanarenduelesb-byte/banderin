@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo Municipal Galisteo Golf
+X-WR-CALDESC:Torneos de golf: Campo Municipal Galisteo Golf. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:62e081137e299f74b005@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:I Prueba Circuito P&P
+LOCATION:Campo Municipal Galisteo Golf\, Galisteo\, Cáceres
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:45b7232b89b2f4f1fbb9@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:III Circuito de Mayores
+LOCATION:Campo Municipal Galisteo Golf\, Galisteo\, Cáceres
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Quinto Coto Golf
+X-WR-CALDESC:Torneos de golf: Quinto Coto Golf. Se actualiza cada mañana. 
+ https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a74dbcd85ec7ebfa00a3@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:I Prueba Circuito Senior
+LOCATION:Quinto Coto Golf
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b15c7e30ae1bf78ddfc4f9f/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15c7e30ae1bf78ddfc4f9f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:296cd219abf03b8a61f8@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:II Prueba Circuito de P&P
+LOCATION:Quinto Coto Golf
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b15ca110ae1bf78dd41d1ab/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15ca110ae1bf78dd41d1ab/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b1a7e3997d8d0910a617@banderin.es
+DTSTAMP:20261206T211504Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Campeonato Absoluto Extremadura de P&P
+LOCATION:Quinto Coto Golf
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b15cab40ae1bf78dd54ac7e/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b15cab40ae1bf78dd54ac7e/summary
+END:VEVENT
+END:VCALENDAR
