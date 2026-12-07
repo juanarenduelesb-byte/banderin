@@ -49,8 +49,15 @@ try:
     m = re.search(r"PERMISOS\s*=\s*\{[^}]*'(\d{4}-\d{2}-\d{2})'", open(os.path.join(ROOT, 'pipeline', 'red.py')).read())
     if m:
         dias = (datetime.date.fromisoformat(m.group(1)) - hoy.date()).days
-        r('ok' if dias > 5 else ('aviso' if dias >= 0 else 'aviso'), 'Permiso escrito de Golf Directo en red.py',
-          f'caduca {m.group(1)} ({dias} días)' + ('; desde entonces manda su robots.txt: compruébalo' if dias <= 5 else ''))
+        if dias < 0:
+            # Caducado: red.py ya solo descarga lo que permite su robots.txt. Si Golf Directo sigue vivo (sin congelar),
+            # su robots.txt nos deja; si se congela, avisa.
+            vivo = bool(globals().get('gd')) and not globals().get('cg')
+            r('ok' if vivo else 'aviso', 'Permiso escrito de Golf Directo en red.py',
+              f'caducó {m.group(1)}; manda su robots.txt y ' + ('se sigue leyendo' if vivo else 'Golf Directo no se está leyendo: revisa su robots.txt'))
+        else:
+            r('ok' if dias > 5 else 'aviso', 'Permiso escrito de Golf Directo en red.py',
+              f'caduca {m.group(1)} ({dias} días)' + ('; desde entonces manda su robots.txt: compruébalo' if dias <= 5 else ''))
 except Exception as e: r('aviso', 'Permiso de Golf Directo', repr(e)[:120])
 if not RAPIDO:
     # 3. Última actualización publicada
