@@ -8,3 +8,4 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-11-26 · Gmail agrupa correos con el mismo asunto: abre la conversación entera antes de decir que algo no ha llegado · caso del 26/11
 - 2026-11-30 · Un hilo de Golf Directo ya cubierto por decisiones en cerebro/decisiones.md (D-009, D-010) cuenta como tratado: no se vuelve a avisar · ejecución del 30/11
 - 2026-11-30 · Spam sin acción: «indexregister.live» y similares (alta en buscadores), timos de herencias/donaciones millonarias y avisos de privacidad de Google · ejecuciones del 30/11 y 3/12
+- 2026-12-07 · Códigos de verificación de plataformas (TikTok Creative Center, etc.) llegan a avisos@: no son de usuarios, sin acción; solo se mencionan si no caducaron · ejecución del 7/12
