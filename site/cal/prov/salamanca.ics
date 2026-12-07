@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:755cd78e75dcd037a4e6@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261208
 SUMMARY:IV Copa Valmuza
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15910f2b24c44b01459d8b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:53d7335971682983371c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Campeonato de Navidad Padres e Hijos de Castilla y León (9 Hoyos
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/68072
 END:VEVENT
 BEGIN:VEVENT
 UID:eae6f75e29a3f4e3f4f1@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VII Campeonato de Navidad Padres e Hijos de Castilla y León (18 Ho
@@ -54,5 +54,20 @@ DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 23 de
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/68071
+END:VEVENT
+BEGIN:VEVENT
+UID:77fcc35a173cf8deb3b9@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:VI Torneo Navidad 2026
+LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 9 de
+  diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b16a423d23931aef4002149/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16a423d23931aef4002149/summary
 END:VEVENT
 END:VCALENDAR

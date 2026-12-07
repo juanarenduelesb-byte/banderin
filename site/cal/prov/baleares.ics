@@ -10,8 +10,50 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:337afba1799134668a6e@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:I Prueba Circuito Pentagonal Senior - Jardins Tramuntana
+LOCATION:Club Deportivo Golf Maioris\, Palma de Mallorca\, Baleares
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b16a8bad23931aef4e89f9f/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16a8bad23931aef4e89f9f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:bcee58a6296da15e9e23@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:III Prueba Circuito de Profesionales
+LOCATION:Real Golf Bendinat\, Bendinat\, Baleares
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b16e4c2499990097cdc7204/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16e4c2499990097cdc7204/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ec787c4485fddb4013fe@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:II Prueba Circuito Femenino - Juaneda
+LOCATION:Real Golf Bendinat\, Bendinat\, Baleares
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b169de43ebe6bf8e2908c3d/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169de43ebe6bf8e2908c3d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:15751facc270f632be60@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Kütts Men's Golf Auswärtsspiel Maioris

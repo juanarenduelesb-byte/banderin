@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6903c6b25cdddb3db011@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Abierto de Parejas - Calzados Losal
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:12618fdd6c0bfa89920c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6f382049e14764fcacd9@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:3p XI Liga de Dobles
@@ -56,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6b10000b3c680102c974262c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bccf4fc187dd37d21b1b@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Abierto de Parejas - Calzados Losal (Copia)
@@ -71,7 +71,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1136b3f6b17f26b2798973/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:84d185a44f106a749dbd@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gadis 2026
@@ -82,5 +82,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b13cb6e2994f86c39ca2a80/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3396b83ca49f1a722566@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:XXIX Torneo de Navidad
+LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  11 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b169e55499990097cf1a8a5/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169e55499990097cf1a8a5/summary
 END:VEVENT
 END:VCALENDAR

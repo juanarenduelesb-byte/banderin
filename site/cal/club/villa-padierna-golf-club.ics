@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f6497865e784c903f4cd@banderin.es
-DTSTAMP:20261207T014616Z
+UID:664f98bcc180761188c6@banderin.es
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261208
 SUMMARY:Final Nacional Summum 2026
 LOCATION:Villa Padierna Golf Club\, Benahavis\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/69a4cbe2a5c98bfc69ab6465/summary\nConfirm
+ //www.golfdirecto.com/micro/game/69a4cc30a5c98bfc69b14ffa/summary\nConfirm
  a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/69a4cbe2a5c98bfc69ab6465/summary
+URL:https://www.golfdirecto.com/micro/game/69a4cc30a5c98bfc69b14ffa/summary
 END:VEVENT
 END:VCALENDAR

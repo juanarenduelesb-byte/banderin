@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Golf Bendinat
+X-WR-CALDESC:Torneos de golf: Real Golf Bendinat. Se actualiza cada mañana
+ . https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bcee58a6296da15e9e23@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:III Prueba Circuito de Profesionales
+LOCATION:Real Golf Bendinat\, Bendinat\, Baleares
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b16e4c2499990097cdc7204/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16e4c2499990097cdc7204/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ec787c4485fddb4013fe@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:II Prueba Circuito Femenino - Juaneda
+LOCATION:Real Golf Bendinat\, Bendinat\, Baleares
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b169de43ebe6bf8e2908c3d/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169de43ebe6bf8e2908c3d/summary
+END:VEVENT
+END:VCALENDAR

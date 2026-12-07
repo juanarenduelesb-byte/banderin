@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:b52e32b9ae5027a451ef@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:12ª Jornada Camaleón Golf 26/27 (COPIA)
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b167176416dec3de3f0b6a9/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b167176416dec3de3f0b6a9/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f0dc627bb79b80bb69b9@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mtdg Individual
+LOCATION:Golf el Rompido\, Cartaya\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b114bee3780680c263d931d/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b114bee3780680c263d931d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)
@@ -26,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:de1e28076a0771e49f71@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:V Open de Huelva
@@ -40,8 +68,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75652
 END:VEVENT
 BEGIN:VEVENT
+UID:d73959292e8f98fa47e9@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:13ª Jornada Camaleón Golf
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:830445cf7b3d44ce461c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Dunas-Bellavista)
@@ -56,7 +99,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:858acfb3a118c03832df@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5ª Jornada Lpgh XXVI Edición.(Islantilla-Portil)
@@ -71,7 +114,7 @@ URL:https://www.golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc185c23c210ad18878@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo de Principiantes
@@ -84,8 +127,22 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75921
 END:VEVENT
 BEGIN:VEVENT
+UID:3c110eeed5afe2e3eb98@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Infantil 4 Hoyos
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/75959\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75959
+END:VEVENT
+BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb
@@ -96,5 +153,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75814
+END:VEVENT
+BEGIN:VEVENT
+UID:5691ed19a82a790cb964@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:14ª Jornada Camaleçon Golf 26/27 (4 PALOS)
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary
 END:VEVENT
 END:VCALENDAR

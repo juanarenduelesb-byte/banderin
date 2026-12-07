@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:77576e17c0d3b0d1262c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela 18H 2026
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/74220
 END:VEVENT
 BEGIN:VEVENT
 UID:e266678f1ca8468c98d9@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela Benjamín 2026
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/74217
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4a5bb7eef8a9162a74@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela Cat. Especial 2026
@@ -56,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/74216
 END:VEVENT
 BEGIN:VEVENT
 UID:3f03509931a503eff642@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:9ª Prueba Ranking Escuela P3 2026
@@ -71,7 +71,7 @@ URL:https://www.nextcaddy.com/tour/74218
 END:VEVENT
 BEGIN:VEVENT
 UID:d88af93ab6fd817a604c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Navidad 2026
@@ -86,7 +86,7 @@ URL:https://www.nextcaddy.com/tour/75694
 END:VEVENT
 BEGIN:VEVENT
 UID:a99ce6489e82f028d77c@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Torneo Navidad Senior 2026
@@ -98,5 +98,50 @@ DESCRIPTION:Senior - Stableford - Individual\nInscripción: abre el 2 de di
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75693
+END:VEVENT
+BEGIN:VEVENT
+UID:948e53d3e4c4763481ba@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pro Am Inf HCP 0-16
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75942\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75942
+END:VEVENT
+BEGIN:VEVENT
+UID:e47bb0631bad949d8e5b@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pro Am Inf HCP 16.1 a 30
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  19 de noviembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/75943\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75943
+END:VEVENT
+BEGIN:VEVENT
+UID:f0a536ed8d48b8d4cb87@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pro Am Inf HCP 30.1 a 54
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  19 de noviembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/75945\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75945
 END:VEVENT
 END:VCALENDAR

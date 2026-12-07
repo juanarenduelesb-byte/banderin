@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6f382049e14764fcacd9@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:3p XI Liga de Dobles
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 4 d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b10000b3c680102c974262c/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3396b83ca49f1a722566@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:XXIX Torneo de Navidad
+LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  11 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b169e55499990097cf1a8a5/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169e55499990097cf1a8a5/summary
 END:VEVENT
 END:VCALENDAR

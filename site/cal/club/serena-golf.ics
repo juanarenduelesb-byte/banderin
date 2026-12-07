@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a18276260cc4b23894cf@banderin.es
-DTSTAMP:20261207T014616Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Sjgs Poy 8
+UID:9ed785c0c17a1b047db0@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:SJGS WEDNESDAY 9th DECEMBER (Non-Counting)
 LOCATION:Serena Golf\, Los Alcazares\, Murcia
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b13d122a199f50cafa595ad/summary\nConfirm
+ //www.golfdirecto.com/micro/game/6b16c6a6d23931aef4fdec38/summary\nConfirm
  a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b13d122a199f50cafa595ad/summary
+URL:https://www.golfdirecto.com/micro/game/6b16c6a6d23931aef4fdec38/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3b3129ef93f8e4013e@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Torneo Escuela 18/12/26
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0c0ae18c7ce25ee63db42e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:41634147b1fd664d52f0@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Mensual Juvenil - Serena Golf

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d1b24f6acbfe0b168fcb@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Liga Otoño 2026 - Jornada 8
@@ -22,5 +22,33 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a918bf89ef968cc46eb1b6b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ddd00d154b733313de9e@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:IV Prueba Circuito Junior 18 Hoyos
+LOCATION:Golf Ibiza\, Eivissa\, Illes Balears
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b16da5f3ebe6bf8e2615210/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16da5f3ebe6bf8e2615210/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ade834def01f1463d9cb@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:IV Prueba Circuito Junior 9 Hoyos
+LOCATION:Golf Ibiza\, Eivissa\, Illes Balears
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b16db74499990097ca74db8/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16db74499990097ca74db8/summary
 END:VEVENT
 END:VCALENDAR

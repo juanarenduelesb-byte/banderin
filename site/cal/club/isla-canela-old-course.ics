@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:b52e32b9ae5027a451ef@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:12ª Jornada Camaleón Golf 26/27 (COPIA)
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b167176416dec3de3f0b6a9/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b167176416dec3de3f0b6a9/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:593ab87bb9d9be277715@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:5ª Jornada Lpgh XXVI Edición. (Old Course-Links)
@@ -23,5 +37,35 @@ DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afe32ab9c9e80fccff2e00e/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:d73959292e8f98fa47e9@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:13ª Jornada Camaleón Golf
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5691ed19a82a790cb964@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:14ª Jornada Camaleçon Golf 26/27 (4 PALOS)
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary
 END:VEVENT
 END:VCALENDAR

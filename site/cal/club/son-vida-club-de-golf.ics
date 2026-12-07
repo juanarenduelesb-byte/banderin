@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:987efbadce37b9171d78@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Junior Academy Categoria 18 Hoyos
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc0e174cfcc17e462469b8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:271ad3e1a93266843f18@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Junior Academy Categoria 9 Hoyos
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc0e8d4cfcc17e4647d8f4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a575d289b39695d3f9a1@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Competidores Junior Academy
@@ -53,5 +53,33 @@ DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 7 de d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afc0fcf4cfcc17e468d2faa/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:2e841f99da0b484264a9@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:I Prueba Circuito Femenino - Juaneda
+LOCATION:Son Vida Club de Golf\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b169c97499990097c976dc2/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b169c97499990097c976dc2/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ea121df12dae872e07@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:II Prueba Circuito Pentagonal Senior - Jardins Tramuntana
+LOCATION:Son Vida Club de Golf\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b16ac673ebe6bf8e289b575/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b16ac673ebe6bf8e289b575/summary
 END:VEVENT
 END:VCALENDAR

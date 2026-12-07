@@ -11,12 +11,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:86fcc8a77c8ffe239161@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Legs 07/12/2026
 LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
   6 de diciembre\, cierra el 6 de diciembre.\nPrecio: Gratis.\nFicha oficia
  l: https://www.nextcaddy.com/tour/75911\nConfirma fechas y condiciones en 
  la web del organizador. Vía Banderín.
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75911
 END:VEVENT
 BEGIN:VEVENT
 UID:2329316c1f9822692adc@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Skandinavisk Match 08/12
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf578f05d0e598f3afc378/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7b923f9c312674dd201b@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:IX Torneo Memorial Tte. Carlos Penco
@@ -56,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/75798
 END:VEVENT
 BEGIN:VEVENT
 UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261207T014616Z
+DTSTAMP:20261207T175340Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Skandinavisk Match 15/12
@@ -67,5 +67,20 @@ DESCRIPTION:Clubes y equipos - Stableford - Equipos\nFicha oficial: https:/
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:268dc703ee44d4bfc2f7@banderin.es
+DTSTAMP:20261207T175340Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Competicion Semanal 19/12
+LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  7 de diciembre\, cierra el 7 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75936\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75936
 END:VEVENT
 END:VCALENDAR
