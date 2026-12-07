@@ -9,3 +9,4 @@ estado: abierta
 - **Probado:** nada aún; añadir coordenadas exige una fuente verificable (no inventar datos, regla 4).
 - **Siguiente paso:** añadir esos clubes a `pipeline/datos/club_ubicacion.json` con pueblo y coordenadas de fuente citable (web del club o geocodificador open-meteo que ya usa build.py). Lo hago en la próxima ejecución si consigo la fuente.
 - **Necesita de Juan:** nada.
+- **07/12:** 164 de 1.195 (13,7 %): bajo el umbral del 15 % porque ha subido el total, no por arreglo. Sigue abierta hasta añadir los clubes de más peso a `club_ubicacion.json` con fuente citable.
