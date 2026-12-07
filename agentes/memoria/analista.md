@@ -8,3 +8,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-11-30 · Pruebas de Juan = las 3 con perfil idéntico y mismos seguimientos (ids b26f…, bdf8…, 2b99…); quedan 4 activos reales · conteo del 30/11
 - 2026-11-30 · Si «torneos» baja mucho, mira el reparto por mes de `s` antes de sospechar de la fuente: a fin de mes caen los ya jugados · W49
 - 2026-11-30 · El cron de Métricas (06:05 UTC) puede no haber corrido a las 07:16: calcula tú los datos con las mismas consultas y di la hora · W49
+- 2026-12-07 · Las altas pendientes se borran a los 7 días (`pipeline/avisos.py`): si las pendientes de la semana anterior desaparecen, son altas perdidas, no confirmadas · W50
+- 2026-12-07 · Pruebas de Juan: compara `perfil` con el de b26f; un perfil distinto (p. ej. adf2) es real · W50

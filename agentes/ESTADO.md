@@ -2,12 +2,12 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-07 06:49 UTC
+Actualizado: 2026-12-07 07:20 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
 | [Director de Banderín](equipo/ceo.md) | Cuando le escribes en la oficina | A1 | — | sin ejecutar |  |
-| [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | 2026-11-30 07:19 | 🟡 aviso | W49: 7 activos (+0; 4 reales). 3 altas sin confirmar (+2). Torneos 981 (−170, son los de noviembre ya jugados). Sin Metricool, visitas ni Su |
+| [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | 2026-12-07 07:20 | 🟡 aviso | W50: 14 activos (+7; 11 reales, eran 4). 7 altas confirmadas, 3 perdidas por caducar y 3 pendientes. Torneos 1.195 (+214, Valenciana 7→127); |
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-12-07 06:49 | 🟢 ok | Todo en verde. Issue #10 cerrado: el 🔴 del 3/12 fue puntual y el permiso de Golf Directo caducado ya no hace falta (su robots.txt deja leer: |
