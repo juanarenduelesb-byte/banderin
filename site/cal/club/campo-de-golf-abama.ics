@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9b8436fe7fd7e4cc450d@banderin.es
-DTSTAMP:20261206T211504Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Ryder Madrid & Marbella 2° Jornada
-LOCATION:Campo de Golf Abama\, Guia de Isora\, Santa Cruz de Tenerife
-DESCRIPTION:Social de club - Foursome - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b1264f06efeb8842416b37a/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1264f06efeb8842416b37a/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6dff66c3607b185e5280@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Ryder Madrid & Marbella 3° Jornada

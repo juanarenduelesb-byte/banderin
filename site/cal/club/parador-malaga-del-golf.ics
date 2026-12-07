@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4092d9dffbf51467995a@banderin.es
-DTSTAMP:20261206T211504Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:asociacion cultural y deportiva de golf la cala de mijas
-LOCATION:Parador Málaga del Golf\, Malaga\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75862\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75862
-END:VEVENT
-BEGIN:VEVENT
 UID:eb8827c0ec2c7090e9f4@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador Málaga Golf - 3ª Categoría
@@ -40,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/72627
 END:VEVENT
 BEGIN:VEVENT
 UID:f1fbe1518b25918ff316@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador de Malaga Golf - 1ª y 2ª Categoría

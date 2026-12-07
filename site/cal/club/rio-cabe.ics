@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:04467e685dc360d37310@banderin.es
-DTSTAMP:20261206T211504Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:MATCH PORTUGAL- ESPAÑA individuales
-LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
-DESCRIPTION:Clubes y equipos - Match Play - Equipos\nFicha oficial: https:/
- /www.golfdirecto.com/micro/game/6b144e0ab48b24b1bd96c449/summary\nConfirma
-  fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b144e0ab48b24b1bd96c449/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6903c6b25cdddb3db011@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Abierto de Parejas - Calzados Losal
@@ -40,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0dc76ff9b865b58ba172a3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:12618fdd6c0bfa89920c@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
@@ -55,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bccf4fc187dd37d21b1b@banderin.es
-DTSTAMP:20261206T211504Z
+DTSTAMP:20261207T014616Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Abierto de Parejas - Calzados Losal (Copia)
