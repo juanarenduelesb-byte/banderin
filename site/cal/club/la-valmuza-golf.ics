@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:755cd78e75dcd037a4e6@banderin.es
-DTSTAMP:20261207T175340Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261208
-SUMMARY:IV Copa Valmuza
-LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
-DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b15910f2b24c44b01459d8b/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b15910f2b24c44b01459d8b/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:77fcc35a173cf8deb3b9@banderin.es
-DTSTAMP:20261207T175340Z
+DTSTAMP:20261208T025539Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:VI Torneo Navidad 2026

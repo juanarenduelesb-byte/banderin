@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6dff66c3607b185e5280@banderin.es
-DTSTAMP:20261207T175340Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Ryder Madrid & Marbella 3° Jornada
-LOCATION:Campo de Golf Abama\, Guia de Isora\, Santa Cruz de Tenerife
-DESCRIPTION:Social de club - Match Play - Equipos\nFicha oficial: https://w
- ww.golfdirecto.com/micro/game/6b12654e6efeb8842421989f/summary\nConfirma f
- echas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b12654e6efeb8842421989f/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:d88a25d38f44dde331f8@banderin.es
-DTSTAMP:20261207T175340Z
+DTSTAMP:20261208T025539Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Members 2026
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6afeae6bfa1568a5cd5e0222/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bb9ec9efcc21f2679bca@banderin.es
-DTSTAMP:20261207T175340Z
+DTSTAMP:20261208T025539Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:XXXII Torneo Aniversario Golf Los Palos
@@ -53,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6af48f259292980794dfde99/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:04e82d37f1b4aa7bdf91@banderin.es
-DTSTAMP:20261207T175340Z
+DTSTAMP:20261208T025539Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo de Navidad
