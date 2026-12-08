@@ -33,6 +33,7 @@ ffmpeg -i <salida>.mp4 -c:v copy -af alimiter=limit=0.89 -c:a aac -b:a 192k fina
 | `sabias` | «¿Sabías que…?» con fotos y pegatinas | `sabias.py` |
 | `meteoro` | Animación: crema solar y meteorito → la web por dentro | `meteoro.py` |
 | `reloj` | Cuenta atrás (reloj HH:MM:SS) + escenas del motor genérico; `src` pone la fuente al pie | `escape.py` |
+| `embudo` | Embudo de filtros: píldoras que se suman y la cifra que baja (escena `filter`) + escenas del motor genérico | `cuantos.py` |
 | `doc`, `wrap` | Expediente y «Wrapped» | `doc.py`, `wrap.py` |
 
 Reglas de un buen reel: gancho en el primer segundo, un solo mensaje, datos reales de `site/data.js`,

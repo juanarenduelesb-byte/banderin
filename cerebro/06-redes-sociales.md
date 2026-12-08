@@ -18,6 +18,7 @@
 | Meteorito animado | Absurdo → la web por dentro | `meteoro.py` |
 | Cuenta atrás «Que no se te escape» (motor `reloj`) | Cierres de inscripción + avisos | `escape.py` (1/12, datos caducan al día) |
 | Carrusel «Tipos de golfista en un torneo» | Etiquetar | `carr/` |
+| Embudo de filtros «¿Cuántos puedes jugar tú?» (motor `embudo`) | Encaja contigo: del total del finde a los tuyos, comentar cuántos salen | `cuantos.py` (8/12, datos caducan el domingo) |
 | Carrusel «¿Stableford o Fourball?» (diccionario) | Modalidades de juego, etiquetar pareja | `marketing/carrusel/piezas/2026-12-05-modalidades.json` |
 
 **Lo que hemos aprendido (HIPÓTESIS hasta tener métricas)**
