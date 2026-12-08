@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e03e225ca1ce7467a006@banderin.es
+DTSTAMP:20261208T173012Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Fourball semis Faisanera
+LOCATION:C.D. la Faisanera Golf Segovia\, Palazuelos de Eresma\, Segovia
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b180d6874bd831e3cc13116/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b180d6874bd831e3cc13116/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:2730da2b714ccf602cff@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Mulligan 26/27 - Faisanera

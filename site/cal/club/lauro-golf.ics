@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2329316c1f9822692adc@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Skandinavisk Match 08/12
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf578f05d0e598f3afc378/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7b923f9c312674dd201b@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:IX Torneo Memorial Tte. Carlos Penco
@@ -41,21 +41,22 @@ URL:https://www.nextcaddy.com/tour/75798
 END:VEVENT
 BEGIN:VEVENT
 UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Skandinavisk Match 15/12
 LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Clubes y equipos - Stableford - Equipos\nFicha oficial: https:/
- /www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary\nConfirma
-  fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
+ 8 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:268dc703ee44d4bfc2f7@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Competicion Semanal 19/12

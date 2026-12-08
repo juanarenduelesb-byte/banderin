@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d1e47e8b108a92ae3961@banderin.es
-DTSTAMP:20261208T065040Z
+DTSTAMP:20261208T173012Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:VIII Torneo Aljamar
+SUMMARY:VIII Torneo Privado Aljamar
 LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
  //www.nextcaddy.com/tour/75889\nConfirma fechas y condiciones en la web de
