@@ -453,11 +453,11 @@ function renderHome(){
   if(h){we=we.filter(t=>km(t)!=null&&(!rad||km(t)<=rad)).sort((a,b)=>km(a)-km(b))}
   else we.sort((a,b)=>(a.sk==='open'?0:1)-(b.sk==='open'?0:1)||(a.org==='Federación'?0:1)-(b.org==='Federación'?0:1)||a.s.localeCompare(b.s));
   const city=h?cityName():null;
-  $('weTitle').textContent=h?(we.length?L(rad?'{n} este finde a menos de {r} km de {c}.':'{n} este finde cerca de {c}.',{n:cnt(we.length),r:rad,c:city}):L('Nada este finde cerca de {c}. Amplía la distancia.',{c:city})):L('Este fin de semana se juegan {n} torneos.',{n:weAll.length});
+  $('weTitle').textContent=h?(we.length?L(rad?'{n} este finde a menos de {r} km de {c}':'{n} este finde cerca de {c}',{n:cnt(we.length),r:rad,c:city}):L('Nada este finde cerca de {c}. Amplía la distancia.',{c:city})):L('Este fin de semana se juegan {n} torneos',{n:weAll.length});
   $('weCards').innerHTML=we.slice(0,12).map(hcard).join('')+(we.length>12||!h?'<button class="hcard more" data-go="we"><b class="num">'+(h?we.length:weAll.length)+'</b>'+L('Ver todos los de este finde')+'</button>':'')||'';
   // Cierra pronto
   const cs=closing.slice().sort((a,b)=>a.cl.localeCompare(b.cl)||a.s.localeCompare(b.s));
-  $('closeTitle').textContent=cs.length?L('{n} inscripciones cierran en 7 días.',{n:cs.length}):L('Ninguna inscripción cierra esta semana.');
+  $('closeTitle').textContent=cs.length?L('{n} inscripciones cierran en 7 días',{n:cs.length}):L('Ninguna inscripción cierra esta semana');
   $('closing').innerHTML=cs.slice(0,6).map(t=>{const d=dleft(t.cl);return '<button class="crow" data-i="'+t.i+'"><span class="cd'+(d===0?' today':'')+'"><span>'+(d===0?'<b>'+L('Hoy')+'</b>':'<b class="num">'+d+'</b><span>'+L(d===1?'día':'días')+'</span>')+'</span></span><span><b>'+esc(t.n)+'</b><span class="s">'+esc(fWk(t.s)+' - '+[t.club,t.city].filter(Boolean).join(' - '))+'</span></span><span class="p num">'+eur(t.price)+'</span></button>'}).join('')||'<p class="empty">'+L('Vuelve en unos días: la lista se actualiza cada mañana.')+'</p>';
   // Explora por tipo
   const TL=[['senior','Senior','Mayores de 50 años',t=>t.cat==='Senior',()=>{$('fcat').value='Senior'}],
@@ -478,7 +478,7 @@ function renderHome(){
   // 14 días
   const days=[...Array(14)].map((_,i)=>add(TODAY,i));const cnts=days.map(d=>U.filter(t=>inRange(t,d,d)).length);const mx=Math.max(1,...cnts);
   const tot=cnts.reduce((a,b)=>a+b,0);const bi=cnts.indexOf(Math.max(...cnts));
-  $('stripTitle').textContent=LANG==='en'?fDay(days[bi]).replace(/^\w/,c=>c.toUpperCase())+' is the busiest day: '+cnts[bi]+' tournaments.':'El '+fDay(days[bi]).replace(/^\w/,c=>c.toLowerCase())+' es el día con más torneos: '+cnts[bi]+'.';
+  $('stripTitle').textContent=LANG==='en'?fDay(days[bi]).replace(/^\w/,c=>c.toUpperCase())+' is the busiest day: '+cnts[bi]+' tournaments':'El '+fDay(days[bi]).replace(/^\w/,c=>c.toLowerCase())+' es el día con más torneos: '+cnts[bi];
   $('strip').innerHTML=days.map((d,i)=>{const x=D(d);const w=x.getDay();return '<button class="sd'+(w===0||w===6?' we':'')+(d===TODAY?' today':'')+'" data-d="'+d+'" aria-label="'+fDay(d)+': '+cnt(cnts[i])+'"><span class="n">'+cnts[i]+'</span><span class="bar" style="height:'+Math.max(6,Math.round(cnts[i]/mx*120))+'px"></span><span class="w">'+x.toLocaleDateString(LOC,{weekday:'short'}).replace('.','')+'</span><span class="d">'+x.getDate()+'</span></button>'}).join('');
   // Banda de fuentes
   const ok=SRC.filter(s=>s.volcada).length;
@@ -507,7 +507,7 @@ function renderSide(S,pc){
     const items=g.items.slice().sort((a,b)=>a.s.localeCompare(b.s));
     el.innerHTML='<button class="btn ghost back" data-back>← '+L('Toda España')+'</button><h3>'+esc(g.club)+'</h3><p class="sub">'+esc([g.city,g.prov].filter(x=>x&&x!=='Por confirmar').join(' - '))+' - '+cnt(items.length)+' '+rl+'</p>'+mlist(items)+'<button class="btn primary" data-golist="g">'+L('Ver en la lista')+'</button>';return}
   const R=Object.entries(pc).filter(x=>x[0]&&x[0]!=='Por confirmar').sort((a,b)=>b[1]-a[1]).slice(0,10);const mx=R.length?R[0][1]:1;
-  el.innerHTML='<h3>'+cnt(S.length)+' '+rl+'.</h3><p class="sub">'+L('Toca un punto para ver los torneos de ese campo, o una provincia para ver todos los suyos.')+'</p><div class="rank">'+R.map(([p,n])=>'<button data-prov="'+esc(p)+'"><span>'+esc(p)+'</span><span class="bar"><i style="width:'+Math.round(n/mx*100)+'%"></i></span><b class="num">'+n+'</b></button>').join('')+'</div>';
+  el.innerHTML='<h3>'+cnt(S.length)+' '+rl+'</h3><p class="sub">'+L('Toca un punto para ver los torneos de ese campo, o una provincia para ver todos los suyos.')+'</p><div class="rank">'+R.map(([p,n])=>'<button data-prov="'+esc(p)+'"><span>'+esc(p)+'</span><span class="bar"><i style="width:'+Math.round(n/mx*100)+'%"></i></span><b class="num">'+n+'</b></button>').join('')+'</div>';
 }
 // Eventos de portada
 $('hcity').innerHTML=$('city').innerHTML.replace(L('¿Desde dónde sales?'),L('Tu ciudad'));$('hcity').value=$('city').value;if($('radius').value)$('hrad').value=$('radius').value;

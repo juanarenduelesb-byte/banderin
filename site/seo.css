@@ -108,3 +108,6 @@ h2{font:400 clamp(26px,3.4vw,34px)/1.1 "Libre Caslon Display",Georgia,serif;marg
 
 /* Mismo fondo que la portada: curvas de nivel finas sobre el verde */
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/topo.svg) center/cover no-repeat}
+
+/* Pulido: etiquetas en tipo de frase */
+.eyebrow,.subnav h2,.facts dt{text-transform:none;letter-spacing:.01em}

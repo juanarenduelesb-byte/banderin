@@ -520,7 +520,7 @@ async function vJugadores(sub) {
   box.querySelectorAll('[data-fok],[data-fno]').forEach(b => b.onclick = async () => {
     if (needReal()) return; const id = b.dataset.fok || b.dataset.fno;
     try { if (b.dataset.fok) await q(SB.from('social_amistades').update({ estado: 'aceptada' }).eq('de', id).eq('para', ME.id)); else await q(SB.from('social_amistades').delete().eq('de', id).eq('para', ME.id));
-      toast(b.dataset.fok ? '¡Ahora sois amigos!' : 'Solicitud rechazada'); vJugadores(); badges(); } catch (e) { toast(errMsg(e)); } });
+      toast(b.dataset.fok ? 'Ahora sois amigos' : 'Solicitud rechazada'); vJugadores(); badges(); } catch (e) { toast(errMsg(e)); } });
 }
 
 function profileBlock(p, c, opts = {}) {
@@ -548,7 +548,7 @@ async function vJugador(id) {
     <div class="more smore"><button data-report>Denunciar</button><button data-block>Bloquear</button></div>`;
   const on1 = (s, fn) => { const b = view.querySelector(s); if (b) b.onclick = fn; };
   on1('[data-fadd]', async () => { if (needReal()) return; if (!MYP) return askProfile(); try { await q(SB.from('social_amistades').insert({ de: ME.id, para: id })); toast('Solicitud enviada'); vJugador(id); } catch (e) { toast(errMsg(e)); } });
-  on1('[data-facc]', async () => { try { await q(SB.from('social_amistades').update({ estado: 'aceptada' }).eq('de', id).eq('para', ME.id)); toast('¡Ahora sois amigos!'); vJugador(id); badges(); } catch (e) { toast(errMsg(e)); } });
+  on1('[data-facc]', async () => { try { await q(SB.from('social_amistades').update({ estado: 'aceptada' }).eq('de', id).eq('para', ME.id)); toast('Ahora sois amigos'); vJugador(id); badges(); } catch (e) { toast(errMsg(e)); } });
   on1('[data-unf]', () => confirmSheet('¿Quitar de amigos?', 'Dejaréis de ver el contacto del otro (salvo que juguéis una partida juntos).', 'Quitar', async () => {
     try { await q(SB.from('social_amistades').delete().or(`and(de.eq.${ME.id},para.eq.${id}),and(de.eq.${id},para.eq.${ME.id})`)); vJugador(id); } catch (e) { toast(errMsg(e)); } }));
   on1('[data-report]', () => report(id, null));
@@ -717,7 +717,7 @@ async function vEditar() {
       const nd = { v: 1, sigo: { v: 1, clubs: [], prov: [] }, saved: [], played: [], ...(datos || {}), perfil, ts: Date.now() };
       await q(SB.from('perfiles').upsert({ user_id: ME.id, datos: nd, actualizado: new Date().toISOString() }));
       try { localStorage.setItem('banderin.perfil', JSON.stringify(perfil)); } catch (e3) { }
-      await refresh(); toast(nuevo ? (pre ? '¡Ya estás en Social!' : '¡Perfil creado!') : 'Guardado'); location.hash = nuevo ? '#partidas' : '#perfil';
+      await refresh(); toast(nuevo ? (pre ? 'Ya estás en Social' : 'Perfil creado') : 'Guardado'); location.hash = nuevo ? '#partidas' : '#perfil';
     } catch (e2) { er.hidden = false; er.textContent = errMsg(e2); btn.disabled = false; }
   };
 }

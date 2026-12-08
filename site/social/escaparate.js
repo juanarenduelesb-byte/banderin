@@ -3,7 +3,7 @@
 (() => {
 'use strict';
 const EN = window.LANG === 'en';
-const TR = { 'Banderín Social · Nuevo': 'Banderín Social · New', '¿Con quién juegas?': 'Who are you playing with?',
+const TR = { 'Banderín Social': 'Banderín Social', '¿Con quién juegas?': 'Who are you playing with?',
   'Encuentra gente para jugar, busca pareja para un torneo o publica tu partida y deja que te encuentren.': 'Find people to play with, look for a partner for a tournament, or post your round and let them find you.',
   'Crear cuenta gratis': 'Create a free account', 'Ver Social': 'See Social', 'Ver partidas': 'See rounds', 'Publicar partida': 'Post a round',
   'Partidas abiertas': 'Open rounds', 'Torneos por parejas: ¿te falta pareja?': 'Pairs tournaments: need a partner?', 'Partida': 'Round', 'Busca pareja': 'Partner wanted',
@@ -11,7 +11,7 @@ const TR = { 'Banderín Social · Nuevo': 'Banderín Social · New', '¿Con qui�
   'Publica o elige una partida.': 'Post or pick a round.', ' Campo, día, plazas y el hándicap que buscas.': ' Course, day, places and the handicap you want.', 'Pide unirte.': 'Ask to join.', ' Quien organiza ve tu nombre y tu hándicap, y decide.': ' The organiser sees your name and handicap, and decides.',
   'Hablad y a jugar.': 'Chat and play.', ' Se abre el chat de la partida y veis el contacto del otro.': ' The round chat opens and you see each other\'s contact.', 'Ejemplo': 'Example', 'sáb': 'sat', '18 hoyos con buen ambiente': '18 friendly holes', 'Tu club · Hándicap 10 – 28': 'Your club · Handicap 10 – 28',
   '2 plazas libres': '2 places free', '¿Quedamos a las 9 en la casa club?': 'Meet at 9 at the clubhouse?', 'Perfecto, llevo buggy': 'Perfect, I\'ll bring a buggy', 'Pedir unirme': 'Ask to join',
-  'Nuevo · Juego en directo': 'New · Live scoring', 'Jugad la partida con marcador.': 'Play your round with a live scoreboard.',
+  'Juego en directo': 'Live scoring', 'Jugad la partida con marcador': 'Play your round with a live scoreboard',
   'Dentro de cada partida elegís cómo competir. Cada uno apunta sus golpes desde el móvil y Banderín cuenta los puntos con el hándicap, hoyo a hoyo, a la vista de todos.': 'Inside each round you pick how to compete. Everyone enters their strokes on their phone and Banderín scores it with handicaps, hole by hole, for all to see.',
   'Elegid la modalidad.': 'Pick the format.', ' Uno contra uno, entre tres, todos contra todos o por parejas.': ' One on one, three-way, everyone for themselves or in pairs.',
   'Apuntad los golpes.': 'Enter the strokes.', ' Con + y −. El marcador, los golpes de ventaja y quién gana cada hoyo salen solos.': ' With + and −. The score, handicap strokes and who wins each hole are worked out for you.',
@@ -128,7 +128,7 @@ function live() {
       <div class="hh"><b>${L('Hoyo 11')}</b><span>${L('Par 3 · hándicap 16')}</span></div>
       ${pl.map(p => `<div class="hr"><span class="d" style="background:${p[1]}">${p[0]}</span><span class="n">${p[2]}<small>${p[3]}</small></span><span class="g ${p[5]}">${p[4]}</span></div>`).join('')}
       <div class="ft"><span>${L('Birdie de Juan en el 11')}</span><b>banderín</b></div></div>
-    <div><p class="eb">${L('Nuevo · Juego en directo')}</p><h2>${L('Jugad la partida con marcador.')}</h2>
+    <div><p class="eb">${L('Juego en directo')}</p><h2>${L('Jugad la partida con marcador')}</h2>
       <p class="t">${L('Dentro de cada partida elegís cómo competir. Cada uno apunta sus golpes desde el móvil y Banderín cuenta los puntos con el hándicap, hoyo a hoyo, a la vista de todos.')}</p>
       <ol class="bs-steps">${step(1, 'Elegid la modalidad.', ' Uno contra uno, entre tres, todos contra todos o por parejas.')}${step(2, 'Apuntad los golpes.', ' Con + y −. El marcador, los golpes de ventaja y quién gana cada hoyo salen solos.')}${step(3, 'Compartid el resultado.', ' Imagen para Instagram o WhatsApp, enlace para seguirlo en directo y queda en vuestro perfil.')}</ol>
       <div class="bs-mods">${['Match play', 'Sindicato', 'Skins', 'Stableford', 'Medal', 'Nassau', 'Mejor bola', 'Mejor y peor', 'Suma y mejor', 'Las Vegas', 'Sixes', 'Stableford por parejas'].map(m => `<span>${L(m)}</span>`).join('')}</div>
@@ -140,7 +140,7 @@ if (home) {
   css(); const In = logged();
   const step = (n, t, d) => `<li><i>${n}</i><span><b>${L(t)}</b>${L(d)}</span></li>`;
   home.innerHTML = `<div class="bs-hero"><div class="bs-cols"><div>
-    <p class="eb">${L('Banderín Social · Nuevo')}</p><h2>${L('¿Con quién juegas?')}</h2><p class="t">${L('Encuentra gente para jugar, busca pareja para un torneo o publica tu partida y deja que te encuentren.')}</p>
+    <p class="eb">${L('Banderín Social')}</p><h2>${L('¿Con quién juegas?')}</h2><p class="t">${L('Encuentra gente para jugar, busca pareja para un torneo o publica tu partida y deja que te encuentren.')}</p>
     <ol class="bs-steps">${step(1, 'Publica o elige una partida.', ' Campo, día, plazas y el hándicap que buscas.')}${step(2, 'Pide unirte.', ' Quien organiza ve tu nombre y tu hándicap, y decide.')}${step(3, 'Hablad y a jugar.', ' Se abre el chat de la partida y veis el contacto del otro.')}</ol>
     <div class="bs-acts">${In ? `<a class="bs-btn g" href="/social/">${L('Ver partidas')}</a><a class="bs-btn" href="/social/#publicar">${L('Publicar partida')}</a>` : `<a class="bs-btn g" href="#perfil">${L('Crear cuenta gratis')}</a><a class="bs-btn" href="/social/">${L('Ver Social')}</a>`}</div></div>
     <div class="bs-demo" aria-hidden="true"><span class="bs-ej">${L('Ejemplo')}</span>
