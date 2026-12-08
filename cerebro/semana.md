@@ -1,15 +1,15 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 156 torneos en juego; en los próximos 14 días, 435; en total en la web, 1282. Comunidad con más torneos este finde: Andalucía (55).**
+**Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 162 torneos en juego; en los próximos 14 días, 439; en total en la web, 1280. Comunidad con más torneos este finde: Andalucía (58).**
 
-Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12-07). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el martes 8 dic de 2026 con los datos de la web (actualizados el 2026-12-08). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
 ## Fin de semana del sábado 12 dic y domingo 13 dic
 
-- 156 torneos en juego. En los próximos 14 días: 435. En total en la web: 1282.
-- Por comunidad: Andalucía 55, Región de Murcia 19, Cataluña 15, Comunidad de Madrid 14, Galicia 12, Castilla y León 11, Comunitat Valenciana 11, Illes Balears 8, Canarias 4, Aragón 3, La Rioja 1, Castilla-La Mancha 1, Melilla 1, País Vasco 1.
-- Provincias con más torneos: Murcia 19, Málaga 18, Cádiz 14, Madrid 12, Sevilla 9, Illes Balears 8, Huelva 6, Alicante 6.
-- Por tipo: Social de club 99, Juvenil 35, Circuito comercial 7, Absoluto 5, Clubes y equipos 4, Senior 2.
+- 162 torneos en juego. En los próximos 14 días: 439. En total en la web: 1280.
+- Por comunidad: Andalucía 58, Región de Murcia 19, Cataluña 15, Comunidad de Madrid 14, Castilla y León 12, Galicia 12, Comunitat Valenciana 11, Illes Balears 9, Canarias 4, Aragón 3, La Rioja 1, Principado de Asturias 1, Castilla-La Mancha 1, Melilla 1, País Vasco 1.
+- Provincias con más torneos: Murcia 19, Málaga 18, Cádiz 14, Madrid 12, Sevilla 9, Illes Balears 9, Huelva 6, Alicante 6.
+- Por tipo: Social de club 105, Juvenil 35, Circuito comercial 7, Absoluto 5, Clubes y equipos 4, Senior 2.
 
 ## Torneos del fin de semana por comunidad
 
@@ -23,10 +23,10 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 - sábado 12 dic: Campeonato Andalucía Interclubs Masculino (la Hacienda Links Golf Resort, Cádiz) · Clubes y equipos · Medal Play
 - sábado 12 dic: Captains Vs Vice Captains (Miraflores Golf, Málaga) · Social de club · Stableford
 - sábado 12 dic: Final Escuela Adultos AJGOLFPRO (Club de Golf Pozoblanco, Córdoba) · Juvenil · Stableford
+- sábado 12 dic: Final Regularidad 1ª y 2ª (Alborán Golf, Almería) · Social de club · Medal Play
+- sábado 12 dic: Final Regularidad 3ª (Alborán Golf, Almería) · Social de club · Stableford
 - sábado 12 dic: IX Torneo Memorial Tte. Carlos Penco (Lauro Golf, Málaga) · Social de club · Stableford
-- sábado 12 dic: Inscripción Campeonato de Andalucia Interclub Masculino (Real Guadalhorce Club de Golf, Málaga) · Clubes y equipos · Fourball
-- sábado 12 dic: Interclub Antequera-Añoreta Golf (Club Deportivo Añoreta Golf, Málaga) · Clubes y equipos · Stableford
-- … y 43 más.
+- … y 46 más.
 
 ### Región de Murcia
 - viernes 11 dic: Cuadrangular Senior (Por confirmar, Murcia) · Senior · Sin indicar
@@ -73,6 +73,20 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 - domingo 13 dic: Torneo Loteria Navidad 13/12/2026 (Green Paddock S.a., Madrid) · Social de club · Stableford
 - … y 2 más.
 
+### Castilla y León
+- sábado 12 dic: 2ª jornada fase final TEAM CUP2026 (Aldeamayor Club de Golf, Valladolid) · Social de club · Match Play
+- sábado 12 dic: 2ª jornada fase final TEAM CUP2026 _dobles (Aldeamayor Club de Golf, Valladolid) · Social de club · Foursome
+- sábado 12 dic: Prueba Clasificatoria Gran Premio (La Cerrada de Rioseco) (Club Deportivo de Golf Cerrada de Rioseco de Soria, Soria) · Social de club · Stableford
+- sábado 12 dic: Torneo Social de Diciembre (Club de Golf Villarias, Burgos) · Social de club · Stableford
+- sábado 12 dic: Torneo Solidario 2026 (Club de Golf el Bierzo, León) · Benéfico · Scramble
+- sábado 12 dic: V Campeonato de Navidad Padres e Hijos de Castilla y León (9 Hoyos) (Club la Valmuza Golf Salamanca, Salamanca) · Juvenil · Stableford
+- sábado 12 dic: VII Campeonato de Navidad Padres e Hijos de Castilla y León (18 Hoyos) (Club la Valmuza Golf Salamanca, Salamanca) · Juvenil · Stableford
+- domingo 13 dic: Fourball semis Faisanera (C.D. la Faisanera Golf Segovia, Segovia) · Social de club · Fourball
+- domingo 13 dic: Infantil Diciembre Cclg (Club de Campo la Galera, Valladolid) · Juvenil · Stableford
+- domingo 13 dic: Infantil Diciembre Cclg (Club de Campo la Galera, Valladolid) · Juvenil · Stableford
+- domingo 13 dic: Torneo Empleados 2026 (Club de Campo la Galera, Valladolid) · Social de club · Stableford
+- domingo 13 dic: XIV Torneo Solidario de Golf (Club de Golf Entrepinos, Valladolid) · Benéfico · Greensome
+
 ### Galicia
 - sábado 12 dic: 4ª Prueba Liga de Parejas Campomar 20/27 (Club Campomar, A Coruña) · Social de club · Stableford
 - sábado 12 dic: Copa Presidente 2026 (Real Aero Club de Santiago, A Coruña) · Social de club · Stableford
@@ -86,19 +100,6 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 - domingo 13 dic: Cestas de Navidad (Real Aero Club de Vigo, Pontevedra) · Social de club · Stableford
 - domingo 13 dic: Gadis 2026 (Club de Golf Augas Santas, Lugo) · Social de club · Stableford
 - domingo 13 dic: Torneo de Navidad - Xacobeo (Club Compostela Pitch & Putt, A Coruña) · Social de club · Fourball
-
-### Castilla y León
-- sábado 12 dic: 2ª jornada fase final TEAM CUP2026 (Aldeamayor Club de Golf, Valladolid) · Social de club · Match Play
-- sábado 12 dic: 2ª jornada fase final TEAM CUP2026 _dobles (Aldeamayor Club de Golf, Valladolid) · Social de club · Foursome
-- sábado 12 dic: Prueba Clasificatoria Gran Premio (La Cerrada de Rioseco) (Club Deportivo de Golf Cerrada de Rioseco de Soria, Soria) · Social de club · Stableford
-- sábado 12 dic: Torneo Social de Diciembre (Club de Golf Villarias, Burgos) · Social de club · Stableford
-- sábado 12 dic: Torneo Solidario 2026 (Club de Golf el Bierzo, León) · Benéfico · Scramble
-- sábado 12 dic: V Campeonato de Navidad Padres e Hijos de Castilla y León (9 Hoyos) (Club la Valmuza Golf Salamanca, Salamanca) · Juvenil · Stableford
-- sábado 12 dic: VII Campeonato de Navidad Padres e Hijos de Castilla y León (18 Hoyos) (Club la Valmuza Golf Salamanca, Salamanca) · Juvenil · Stableford
-- domingo 13 dic: Infantil Diciembre Cclg (Club de Campo la Galera, Valladolid) · Juvenil · Stableford
-- domingo 13 dic: Infantil Diciembre Cclg (Club de Campo la Galera, Valladolid) · Juvenil · Stableford
-- domingo 13 dic: Torneo Empleados 2026 (Club de Campo la Galera, Valladolid) · Social de club · Stableford
-- domingo 13 dic: XIV Torneo Solidario de Golf (Club de Golf Entrepinos, Valladolid) · Benéfico · Greensome
 
 ### Comunitat Valenciana
 - sábado 12 dic: Final VII Circuito La Finca Resort (La Finca Golf) · Circuito comercial · Stableford
@@ -122,6 +123,7 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 - sábado 12 dic: Torneo Junior Academy Categoria P&P (Club Son Quint Golf, Illes Balears) · Juvenil · Medal Play
 - sábado 12 dic: Torneo Presidente 2026 (Sólo Abonados Arabella Golf Mallorca) (Son Muntaner Golf, Illes Balears) · Social de club · Medal Play
 - sábado 12 dic: Trofeo Navideño (Club de Golf Son Parc, Illes Balears) · Social de club · Stableford
+- domingo 13 dic: Sunday Funday (Club de Golf Capdepera, Illes Balears) · Social de club · Stableford
 
 ### Canarias
 - sábado 12 dic: Members 2026 (Buenavista Golf, Santa Cruz de Tenerife) · Social de club · Stableford
@@ -137,6 +139,9 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 ### La Rioja
 - sábado 12 dic: Copa Piquillo & Crianza - Jornada 3 (Rioja Alta Golf Club, La Rioja) · Social de club · Stableford
 
+### Principado de Asturias
+- sábado 12 dic: VI Liguilla Apartamentos la Necora J 3 (Club de Golf Luarca, Asturias) · Social de club · Stableford
+
 ### Castilla-La Mancha
 - sábado 12 dic: Final RANKING (Golf Talavera, Toledo) · Social de club · Stableford
 
@@ -148,6 +153,9 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 
 ## Cambios recientes
 
+- Retirado: The Golf Friends, 10 Diciembre (Club Hato Verde)
+- Retirado: Torneig Torremirona Real Estate (Torremirona Golf Club)
+- Retirado: Golf Staff Trophy (Club de Golf Font del Llop)
 - Retirado: Sjgs Poy 8 (Serena Golf)
 - Retirado: Luns Golf (Gaudí Golf Club)
 - Retirado: Manresa Golf (Emporda Golf Club)
@@ -155,9 +163,6 @@ Generado el lunes 7 dic de 2026 con los datos de la web (actualizados el 2026-12
 - Retirado: IV Copa Valmuza (La Valmuza Golf)
 - Retirado: Caballeros -Campo Sur - 22º Open La Manga Club (Real la Manga Club)
 - Retirado: XIII Torneo Puente de Diciembre. Golfspain (Meliá Villaitana Golf)
-- Retirado: The Best of Dalton & Desperados (Baviera Golf)
-- Retirado: Kütts Men's Golf SCRAMBLE (Club de Golf Son Servera)
-- Retirado: No Plomex Tour 2026 (Copia) (Copia) (Club de Golf la Dehesa)
 
 ## Métricas de la última semana
 
