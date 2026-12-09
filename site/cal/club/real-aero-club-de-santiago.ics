@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:94c8e31c712268a75281@banderin.es
-DTSTAMP:20261208T173012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Torneo de Golf Padres-Hijos 2026
-LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 2 de
-  diciembre\, cierra el 7 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b0feeefd917c8110a9ff9ed/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0feeefd917c8110a9ff9ed/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:2ba44c8e8b1d5abdefeb@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Copa Presidente 2026
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b11a53d7e862ac9f1f37cc7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c395c2e59ee46b181f56@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Pro Am Scramble de Navidad

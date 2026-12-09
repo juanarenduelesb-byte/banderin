@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:27706819887ffe743249@banderin.es
-DTSTAMP:20261208T173012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Torneo Grupo Bélgica-España Diciembre 2026
-LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b16b6ce499990097c112f3b/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b16b6ce499990097c112f3b/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The 12 Final

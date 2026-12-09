@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Ciudad Deportiva Juan Antonio Samaranch
+X-WR-CALDESC:Torneos de golf: Ciudad Deportiva Juan Antonio Samaranch. Se a
+ ctualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4f4aa639457046143673@banderin.es
+DTSTAMP:20261209T043637Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:II Ryder Cup Tres Cantos-Colmenar
+LOCATION:Ciudad Deportiva Juan Antonio Samaranch\, Colmenar Viejo\, Madrid
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 8 de
+  diciembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b187aec95b94bd8e949168f/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b187aec95b94bd8e949168f/summary
+END:VEVENT
+END:VCALENDAR

@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e029a9b22839c680e225@banderin.es
-DTSTAMP:20261208T173012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Rencontre AGFCB 30 - Lo Romero - Mardi 08 décembre 2026 - 4BB - 28
-  places disponibles ! - 80€ buggy inclus + PAF 5€
-LOCATION:Campo de Golf Lo Romero\, Pilar de la Horadada\, Alicante
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 7 de
-  septiembre\, cierra el 6 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6a9ef766e4e6c9f60ea463c1/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6a9ef766e4e6c9f60ea463c1/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6e467b2dd9d79f7455ff@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rencontre AGFCB 01 – Lo Romero – Lundi 11 janvier – 85 € av
@@ -43,7 +27,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0c53fc8c7ce25ee6d02e51/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6a0832ecae61c0c5f1dc@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:First Costa Blanca Golf Event

@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f99c048696ee0c0b3715@banderin.es
-DTSTAMP:20261208T173012Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:11ª Jornada Race To Barbanza (2ª Vuelta)
-LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  30 de noviembre\, cierra el 8 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b0d33edf9b865b58b85382d/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0d33edf9b865b58b85382d/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:ca8454fe4b1f9e22c56f@banderin.es
-DTSTAMP:20261208T173012Z
+DTSTAMP:20261209T043637Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Circuito Barbanza Arousa. Final A Pobra Do Caramiñal
