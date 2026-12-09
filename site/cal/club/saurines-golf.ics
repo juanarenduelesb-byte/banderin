@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:27cff68f7c5b2858099f@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Alamo Golf Society
@@ -25,8 +25,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6ace4c3f3889028eef61621a/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:d667df052b0aae080987@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Alamo Golf Society
+LOCATION:Saurines Golf\, Roldan\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 13 de febrero.\nFicha oficial: https://www.gol
+ fdirecto.com/micro/game/6b18f6bbc47b01ff6f830842/summary\nConfirma fechas 
+ y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b18f6bbc47b01ff6f830842/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:3a2acb5f6cdfc246f4c0@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Strokers GS 2027 Round 3

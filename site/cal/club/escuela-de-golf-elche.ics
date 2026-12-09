@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:71826f67ed4786403a36@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Comida Acompañantes - Torneo de Navidad 2026
+LOCATION:Escuela de Golf Elche\, Elx/elche\, Alicante
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 10 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1979a6e81151c337527063/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1979a6e81151c337527063/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:8535edeb5011af4a9198@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:XII Torneo de Navidad Ege

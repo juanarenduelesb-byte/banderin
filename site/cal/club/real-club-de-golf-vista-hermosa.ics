@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b82e8377d2dc3870ce01@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:4ª P. Torneo Damas Dmb (Navidad) 09-12-26
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nPrecio: 10 €.\nFich
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75897
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b85ccbd3e1833d9252@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Torneo Master Senior 10-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Senior - Stableford - Individual\nPrecio: 6 €.\nFicha oficial
+ : https://www.nextcaddy.com/tour/75998\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75998
 END:VEVENT
 END:VCALENDAR

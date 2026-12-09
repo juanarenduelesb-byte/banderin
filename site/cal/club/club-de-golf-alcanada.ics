@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4086d40c63093cca748e@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Gem Winter Slam
@@ -23,5 +23,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afc2f59b82c45b939c31900/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b513385e05e03c7508c9@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:IV Prueba Circuito Hexagonal - Qromia
+LOCATION:Club de Golf Alcanada\, Alcudia\, Illes Balears
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1930661275ae8b05d5b265/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1930661275ae8b05d5b265/summary
 END:VEVENT
 END:VCALENDAR

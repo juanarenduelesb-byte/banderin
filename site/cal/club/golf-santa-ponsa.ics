@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Santa Ponsa
+X-WR-CALDESC:Torneos de golf: Golf Santa Ponsa. Se actualiza cada mañana. 
+ https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9ed9c9da21041e7826bd@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Campeonato de Baleares Mid Amateur
+LOCATION:Golf Santa Ponsa\, Santa Ponça\, Illes Balears
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b1935f4e81151c337c359b6/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1935f4e81151c337c359b6/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:62b61851567bd72c99f5@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Trofeo FBG por Equipos
+LOCATION:Golf Santa Ponsa\, Santa Ponça\, Illes Balears
+DESCRIPTION:Clubes y equipos - Greensome - Parejas\nFicha oficial: https://
+ www.golfdirecto.com/micro/game/6b1976c99af606a7baa4f65e/summary\nConfirma 
+ fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1976c99af606a7baa4f65e/summary
+END:VEVENT
+END:VCALENDAR

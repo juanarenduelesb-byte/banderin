@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf la Peraleja
+X-WR-CALDESC:Torneos de golf: Club de Golf la Peraleja. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b0ae89c4e86cf73b7b0f@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Torneo Fin de Año
+LOCATION:Club de Golf la Peraleja\, Sucina\, Murcia
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
+  diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6261962a9d54ba1208e1@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:7ª Prueba Liga Senior Mixta Iveco-Veimancha 09/12/2026
@@ -25,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75806
 END:VEVENT
 BEGIN:VEVENT
 UID:efec709c972fb64cb03f@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Arruzafa golf- STABILIT EUROPA
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ff6d4d917c8110a4c0fdd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ac8eb81f6867d1b315@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final Escuela Adultos AJGOLFPRO
@@ -55,7 +55,7 @@ URL:https://www.nextcaddy.com/tour/75861
 END:VEVENT
 BEGIN:VEVENT
 UID:8d05d5fec1e02d65f503@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:3ª Prueba Liga Principiantes Ideal 13/12/2026
@@ -69,7 +69,7 @@ URL:https://www.nextcaddy.com/tour/75804
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5bf409010300612c82@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Torneo Femenino Oficial de Navidad Aproa-Cjangan 15/12/2026
@@ -83,7 +83,7 @@ URL:https://www.nextcaddy.com/tour/75799
 END:VEVENT
 BEGIN:VEVENT
 UID:b16f8f618518d22ff9cb@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Parejas Copa Canadá
@@ -98,7 +98,7 @@ URL:https://www.golfdirecto.com/micro/game/6af6247a8d4229260fd7c5e2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ef35d06416284f5433@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Torneo Reyes Magos
@@ -111,36 +111,52 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6affadf25e04914dfad5b971/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:6d36896fbac9cfc29ad0@banderin.es
-DTSTAMP:20261209T043637Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:I Prueba Liga de Novatos Invierno
-LOCATION:La Loma Golf\, Cordoba\, Córdoba
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b0ffe1a3c680102c93f665b/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0ffe1a3c680102c93f665b/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:331394c7b255efe8a099@banderin.es
-DTSTAMP:20261209T043637Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 SUMMARY:I Prueba Liga Principiantes Clínica Isquión Fisioterapia
 LOCATION:La Loma Golf\, Cordoba\, Córdoba
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b18580495b94bd8e9966df8/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  8 de diciembre\, cierra el 16 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b18580495b94bd8e9966df8/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b18580495b94bd8e9966df8/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:6d36896fbac9cfc29ad0@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:I Prueba Liga de Novatos Invierno
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de diciembre\, cierra el 9 de enero.\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b0ffe1a3c680102c93f665b/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ffe1a3c680102c93f665b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:20ef0ed0b5af9b506329@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:II Prueba Liga de Principiantes Clinica Isquion
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1912fa1275ae8b058f3ed5/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1912fa1275ae8b058f3ed5/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:20b98b6ce9e3d71c4430@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:II Prueba Liga de Novatos
@@ -153,8 +169,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1013cd3c680102c9075465/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:eaa41448de0779ba375b@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:III Prueba Liga Principiantes - Clinica Isquion
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b191331c47b01ff6f29ccf7/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b191331c47b01ff6f29ccf7/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:5731bedfc091df8e7e13@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:III Prueba Liga de Novatos
@@ -167,8 +197,36 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b125fa44e152d038c1210df/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:e9f8cd92b1ac6aac34b1@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:IV Prueba Liga de Principiantes - Clinica Isquion Fisioterapia
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b19146ec47b01ff6f4fe1e4/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b19146ec47b01ff6f4fe1e4/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a388f4b1ce24a2e1c3d0@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Torneo San Valentin
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b192c6d1275ae8b053f8def/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b192c6d1275ae8b053f8def/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:79596edb49e552515348@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:IV Prueba Liga de Novatos
@@ -182,7 +240,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1260d56efeb88424d7aecc/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fad00559042fc0c5ddb2@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:V Prueba Liga de Novatos
@@ -195,8 +253,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1261726efeb88424dfa29d/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:d122d9cf5ce187555ac9@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:V Prueba Liga de Principiantes - Clinica Isquion Fisioterapia
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1914f9c47b01ff6f61010e/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1914f9c47b01ff6f61010e/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:82a17a2edd891c1f2595@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Final Liga de Novatos
@@ -207,5 +279,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1262026efeb88424e49e25/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:93c54d262012e7960058@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Final Liga de Principiantes - Clinica Isquion Fisioterapia
+LOCATION:La Loma Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b19152b1275ae8b05cd23d9/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b19152b1275ae8b05cd23d9/summary
 END:VEVENT
 END:VCALENDAR

@@ -11,22 +11,22 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:f6052dc48f3f80c0ae54@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:4ª Prueba Liga de Parejas Campomar 20/27
 LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
 DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 19
-  de noviembre\, cierra el 4 de diciembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/6aff155f53aeeeb7e5c6fd0b/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
+  de noviembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.gol
+ fdirecto.com/micro/game/6aff155f53aeeeb7e5c6fd0b/summary\nConfirma fechas 
+ y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6aff155f53aeeeb7e5c6fd0b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe078ba853674c4f4b96@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cestas de Navidad 2026

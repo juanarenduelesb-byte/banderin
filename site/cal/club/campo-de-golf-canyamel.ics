@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo de Golf Canyamel
+X-WR-CALDESC:Torneos de golf: Campo de Golf Canyamel. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e04abb9c84ef038f0c40@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:II Prueba Circuito Hexagonal - Qromia
+LOCATION:Campo de Golf Canyamel\, Canyamel\, Baleares
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1929dfc47b01ff6f7ddcf8/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1929dfc47b01ff6f7ddcf8/summary
+END:VEVENT
+END:VCALENDAR

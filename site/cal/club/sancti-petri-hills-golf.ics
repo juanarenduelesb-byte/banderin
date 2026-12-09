@@ -11,15 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ebceea8db87a25be78d2@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Torneo de Navidad 2026
+SUMMARY:Torneo Navidad Suspendido!!!!!!!!!!!
 LOCATION:Sancti Petri Hills Golf\, Chiclana de la Frontera\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de noviembre\, cierra el 11 de diciembre.\nPrecio: 40 €.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75465\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
+  19 de noviembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.
+ nextcaddy.com/tour/75465\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75465

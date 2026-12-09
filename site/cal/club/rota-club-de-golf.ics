@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Rota Club de Golf
+X-WR-CALDESC:Torneos de golf: Rota Club de Golf. Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5efea014519b60449928@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:I Torneo de Golf de la FLOAN
+LOCATION:Rota Club de Golf\, Rota Naval\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  24 de noviembre\, cierra el 3 de diciembre.\nPrecio: Gratis.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75594\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75594
+END:VEVENT
+BEGIN:VEVENT
+UID:8b147b586a24b9176578@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:IV Partida de Liguilla Temporada 2026-27 Especial Navidad
+LOCATION:Rota Club de Golf\, Rota Naval\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 16 de diciembre.\nPrecio: Gratis.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75723\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75723
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:bb1a11790641ff6b7da6@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Ladies Day Qualifier Stableford
@@ -25,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75979
 END:VEVENT
 BEGIN:VEVENT
 UID:d11d91f08a2810be5105@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Ladies Individual Stableford Qualifier
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0da58bf9b865b58b03a29a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:20dd10fe6b0dca304416@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Captains Vs Vice Captains
@@ -54,8 +54,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b099ba92e2e559e3336cba3/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:5bd2ce76def9b36b7175@banderin.es
+DTSTAMP:20261209T194510Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
+LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
+DESCRIPTION:Social de club - Match Play - Parejas\nInscripción: abre el 9 
+ de diciembre\, cierra el 15 de diciembre.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b1962a99af606a7ba883f4e/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1962a99af606a7ba883f4e/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:4368d8971028dbdec05c@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Pairs Texas Scramble
@@ -70,7 +85,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099a8b2e2e559e331e02f3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:511943f3b0a10bbf6b8a@banderin.es
-DTSTAMP:20261209T043637Z
+DTSTAMP:20261209T194510Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harry Rose Trophy - 9 Holes
