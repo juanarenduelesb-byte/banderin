@@ -25,6 +25,9 @@ ffmpeg -i <salida>.mp4 -c:v copy -af alimiter=limit=0.89 -c:a aac -b:a 192k fina
 ## Motores disponibles (PAGE=…)
 | Motor | Estilo | Ejemplo de configuración |
 |---|---|---|
+| `top5` | Cuenta atrás con el móvil real: número grande, zoom de cámara, entrada en 3D, barra de progreso | `top5.py` |
+| `aa` | «Antes y ahora»: navegador que abre pestañas sin parar, contador, luego la búsqueda real | `aa.py` |
+| `tips` | Reels de consejo sin vender: líneas que entran una a una, tarjeta de puntuación, cierre sin pie | `t1.py`, `t2.py`, `t3.py` |
 | `split` | Expectativa / realidad, pantalla partida | `fit.py` |
 | `mision` | Videojuego de mundo abierto (HUD, minimapa, «AL AGUA») | `mision.py` |
 | `match` | App de ligar con torneos (deslizar, «¡Es un match!») | `match.py` |
@@ -38,3 +41,13 @@ ffmpeg -i <salida>.mp4 -c:v copy -af alimiter=limit=0.89 -c:a aac -b:a 192k fina
 
 Reglas de un buen reel: gancho en el primer segundo, un solo mensaje, datos reales de `site/data.js`,
 final que pida etiquetar o comentar, 25–35 s. Más en `agentes/habilidades/reel.md`.
+
+## Reels sin voz
+`NOVO = True` y `DUR = <segundos>` en la configuración: los tiempos de las escenas se ponen a mano y la música
+lleva el ritmo (palmas, hi-hats y bajo). Sirve cuando no hay créditos de voz o para reels de texto.
+
+## Método para reels que traen gente (/reel)
+1. No hagas reels de la app: haz reels del problema que resuelve.
+2. Una pregunta real de golfistas = un reel (`IDEAS.md`, correos, preguntas frecuentes de las páginas de torneos).
+3. Regala la respuesta: una cosa útil por reel, sin vender; el cierre es «Guárdalo para…» con banderin.es, sin más.
+4. Cada dato se comprueba en una fuente oficial (RFEG, Reglas de Golf) antes de ponerlo en pantalla.

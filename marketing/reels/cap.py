@@ -1,6 +1,7 @@
 import sys,subprocess,os
 from playwright.sync_api import sync_playwright
 INIT="localStorage.setItem('banderin.consent',JSON.stringify({v:1,pref:true,ts:Date.now()}));localStorage.setItem('banderin.avpop',JSON.stringify(Date.now()));localStorage.setItem('banderin.sincuenta','1');localStorage.setItem('banderin.tema',JSON.stringify('light'))"
+if os.environ.get('PERF'): INIT+=";localStorage.setItem('banderin.perfil',JSON.stringify({v:1,hcp:18.4,nac:1978,sexo:'M',fed:null,clubs:[],ts:Date.now()}))"
 rid=sys.argv[1];mode=sys.argv[2]
 with sync_playwright() as p:
     b=p.chromium.launch(); c=b.new_context(viewport={'width':1080,'height':1920},color_scheme='light',geolocation={'latitude':40.4168,'longitude':-3.7038},permissions=['geolocation']); c.add_init_script(INIT)

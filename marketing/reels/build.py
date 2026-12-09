@@ -60,6 +60,7 @@ else:
             if abs(g - bx[p]) < 0.7: bx[p] = g; used.add(g)
     bx[-1] = S
     if len(speech) == nph: bx = list(cum)  # una frase por tramo de voz: reparto exacto
+    if getattr(C, 'SEGMAP', None): bx = [cum[i] for i in C.SEGMAP] + [S]
     words = []; segs = []
     for p in range(nph):
         tp = [t for t in toks if t[2] == p]; x0, x1 = bx[p], bx[p + 1]; tot = sum(t[1] for t in tp); acc = 0
@@ -80,6 +81,7 @@ else:
     scenes = C.SCENES(ph, DUR)
     cfg = {'id': rid, 'dur': DUR, 'words': words, 'capgroups': groups, 'keys': C.KEYS, 'scenes': scenes}
     if getattr(C, 'REVEAL', None) is not None: cfg['reveal'] = C.REVEAL
+    if getattr(C, 'PROGRESS', None) is not None: cfg['progress'] = C.PROGRESS
     open(f'{D}/{rid}.js', 'w').write('window.REEL=' + json.dumps(cfg, ensure_ascii=False) + ';')
     print('duración', DUR, 'escenas', [(s['type'], s['t0'], s['t1']) for s in scenes])
     if len(sys.argv) > 2 and sys.argv[2] == 'cfg': sys.exit()
