@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:34ed346ed23987e4cf4f@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Infantil 9 Hoyos Cortos C5 (Copia)
+LOCATION:Real Club la Moraleja\, Alcobendas\, Madrid
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1ac215ea654e51d2c7319e/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1ac215ea654e51d2c7319e/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:96c0114a3618d3acfd17@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final Ranking Juvenil “D. Luis Zornoza”

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e1033cc52675f2393d71@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Navidad Air Golf Club & GolfdeGolfos
@@ -24,8 +24,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0ee9591ac2172b9714cd11/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:028a5d574d13dfd7f9e4@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneo de Reyes de los Tres Palos
+LOCATION:Air Golf Club\, Vegas de Matute\, Segovia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1af34aea654e51d2366de8/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1af34aea654e51d2366de8/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e4a91b47cdf2d25ca8fd@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Jornada 4 - Liga Grow Golf Club
@@ -39,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0a9f9b007c19588d000fcf/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c8b6b0204137f92a3fbe@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Lcsc Entre Semana Match Play Jornada 4

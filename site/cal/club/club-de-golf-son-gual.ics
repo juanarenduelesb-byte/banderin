@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6981784f1a5e0e162ab7@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The New Corporate Balearhouse 2026 - 2027
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf7222b0e08ac015b830e4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d6729bdd6139fac94e74@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:The New Corporate Balearhouse 2026-2027
@@ -38,8 +38,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adf7adcb0e08ac015a39b8b/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:5c951553ef7b85225e38@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:IV Prueba Circuito de Profesionales
+LOCATION:Club de Golf Son Gual\, Palma de Mallorca\, Illes Balears
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b1a6ff85e9b15052d53e41f/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a6ff85e9b15052d53e41f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:c85b69f26666ece2d5b6@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:III Prueba Circuito Femenino - Juaneda

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d1e47e8b108a92ae3961@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VIII Torneo Privado Aljamar
@@ -22,5 +22,47 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75889
+END:VEVENT
+BEGIN:VEVENT
+UID:838d798dce73fb25936f@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo Escuela 13 Diciembre 2026 9 Hoyos
+LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/76050\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76050
+END:VEVENT
+BEGIN:VEVENT
+UID:42e8036d3e0a5e46e448@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo Escuela 13 de Dicembre 5 Hoyos
+LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/76051\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76051
+END:VEVENT
+BEGIN:VEVENT
+UID:643a10fa00db2ad0bcab@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo Escuela 13 de Diciembre 2026 18 Hoyos
+LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/76049\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76049
 END:VEVENT
 END:VCALENDAR

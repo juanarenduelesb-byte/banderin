@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d8bf0d4c13516a3b3ef9@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Jueves Int. Texas Scramble X 2 Norte 10.12
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/75972
 END:VEVENT
 BEGIN:VEVENT
 UID:c9628f35cdaaa00c568d@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:II Invitacional Barceló Hoteles Marbella
@@ -39,8 +39,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b13eba5012ba6a4eff94609/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:43c51c9d9a267cebff9d@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Texas Scramble Mensual
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 10 d
+ e diciembre\, cierra el 10 de diciembre.\nPrecio: Gratis.\nFicha oficial: 
+ https://www.nextcaddy.com/tour/76042\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76042
+END:VEVENT
+BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Club Peralada
+X-WR-CALDESC:Torneos de golf: Golf Club Peralada. Se actualiza cada mañana
+ . https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e847f646be6970cbc76d@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneig Nadalenc 2026
+LOCATION:Golf Club Peralada\, Peralada\, Girona
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1a717bea654e51d254887e/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a717bea654e51d254887e/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:4a35f710dd8d9b6432ef@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Pro Am Tadesan
+LOCATION:Golf Club Peralada\, Peralada\, Girona
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1aa3005e9b15052df1455e/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1aa3005e9b15052df1455e/summary
+END:VEVENT
+END:VCALENDAR

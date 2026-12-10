@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:fefb57024bad05bf17ec@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Parejas Padres e Hijos 2026 (18 Hoyos)
+LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Juvenil - Scramble - Parejas\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b1a8e14ea654e51d23699dc/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a8e14ea654e51d23699dc/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:4a781c2342326052c70e@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Parejas Padres e Hijos 2026 (9 Hoyos)
+LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Juvenil - Scramble - Parejas\nFicha oficial: https://www.golfdi
+ recto.com/micro/game/6b1a93625e9b15052d58ba15/summary\nConfirma fechas y c
+ ondiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a93625e9b15052d58ba15/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:77fcc35a173cf8deb3b9@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:VI Torneo Navidad 2026

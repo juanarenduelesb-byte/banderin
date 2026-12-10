@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4086d40c63093cca748e@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Gem Winter Slam
@@ -25,8 +25,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afc2f59b82c45b939c31900/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:095f06757bcceaf84912@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Campeonato de Baleares Individual de Profesionales
+LOCATION:Club de Golf Alcanada\, Alcudia\, Illes Balears
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b1a75435e9b15052d1b6ec7/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a75435e9b15052d1b6ec7/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:b513385e05e03c7508c9@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:IV Prueba Circuito Hexagonal - Qromia

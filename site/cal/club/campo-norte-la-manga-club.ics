@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo Norte – La Manga Club
+X-WR-CALDESC:Torneos de golf: Campo Norte – La Manga Club. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f073e25d96ea71815ab3@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Final Liga Femenina y Dia Internacional Mujer Golfista – Real Gol
+ f la Manga Club
+LOCATION:Campo Norte – La Manga Club\, Murcia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/final-liga-femenina-y-dia-internacional-mujer-golfista-real-golf-la-
+ manga-club/\nConfirma fechas y condiciones en la web del organizador. Vía
+  Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/final-liga-femenina-y-dia-internacional-
+ mujer-golfista-real-golf-la-manga-club/
+END:VEVENT
+END:VCALENDAR

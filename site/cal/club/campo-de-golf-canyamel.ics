@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e04abb9c84ef038f0c40@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:II Prueba Circuito Hexagonal - Qromia
@@ -22,5 +22,19 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1929dfc47b01ff6f7ddcf8/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3731c488b51430b0e1a6@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:V Prueba Circuito de Profesionales
+LOCATION:Campo de Golf Canyamel\, Canyamel\, Baleares
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b1a79945e9b15052dc36ab9/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a79945e9b15052dc36ab9/summary
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e5cb72d4b4c15e863d33@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:VIII Ryder Cup Murcia Vs Resto del Mundo SÁBADO
+LOCATION:Campo de Golf Lo Romero\, Pilar de la Horadada\, Alicante
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b1a9857d7486cc5f1d9c312/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a9857d7486cc5f1d9c312/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:be47e4f5bd2ffabae612@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:VIII Ryder Cup Murcia Vs Resto del Mundo
+LOCATION:Campo de Golf Lo Romero\, Pilar de la Horadada\, Alicante
+DESCRIPTION:Social de club - Match Play - Equipos\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b1a876d5e9b15052d33a40a/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a876d5e9b15052d33a40a/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:6e467b2dd9d79f7455ff@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rencontre AGFCB 01 – Lo Romero – Lundi 11 janvier – 85 € av
@@ -27,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0c53fc8c7ce25ee6d02e51/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6a0832ecae61c0c5f1dc@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:First Costa Blanca Golf Event

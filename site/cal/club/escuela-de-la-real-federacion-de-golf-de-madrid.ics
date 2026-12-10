@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:eacdf34e12d9ed0d2f9c@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final Circuito 3ª Categoría Pitch & Putt
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/67829
 END:VEVENT
 BEGIN:VEVENT
 UID:1864731da96f27c2bc62@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Yo el Pitch y Tú el Putt
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/68351
 END:VEVENT
 BEGIN:VEVENT
 UID:4d907dbe3365c052346b@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Torneo de Navidad de P&P "Escuela RFGM"
@@ -56,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/68353
 END:VEVENT
 BEGIN:VEVENT
 UID:b9f78401eaf652151c64@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IX Torneo RKN 2026 - 6ª Categoría - Turno Mañana 10:00 - Turno T
@@ -72,39 +72,39 @@ URL:https://www.nextcaddy.com/tour/75419
 END:VEVENT
 BEGIN:VEVENT
 UID:15cb6cbe4cace326d625@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo de Navidad Escuela Juvenil de Competición y Perfeccionamien
- to Benjamín y Alevín
+ to Dobles Fourball Indistinto
 LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 24 de 
- noviembre\, cierra el 24 de noviembre.\nPrecio: Gratis.\nFicha oficial: ht
- tps://www.nextcaddy.com/tour/75572\nConfirma fechas y condiciones en la we
- b del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Stableford - Parejas\nInscripción: abre el 10 de dic
+ iembre\, cierra el 18 de diciembre.\nPrecio: Gratis.\nFicha oficial: https
+ ://www.nextcaddy.com/tour/75572\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75572
 END:VEVENT
 BEGIN:VEVENT
-UID:b1e658b1e169287cdc57@banderin.es
-DTSTAMP:20261210T085208Z
+UID:bbac43dfa66c9ff8387e@banderin.es
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo de Navidad Escuela Juvenil de Competición y Perfeccionamien
- to Inf / Cadete / Sub 18
+ to Dobles Fourball Indistinto ( SIN PAREJA )
 LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 24 de 
- noviembre\, cierra el 24 de noviembre.\nPrecio: Gratis.\nFicha oficial: ht
- tps://www.nextcaddy.com/tour/75573\nConfirma fechas y condiciones en la we
- b del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Stableford - Parejas\nInscripción: abre el 10 de dic
+ iembre\, cierra el 17 de diciembre.\nPrecio: Gratis.\nFicha oficial: https
+ ://www.nextcaddy.com/tour/76040\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75573
+URL:https://www.nextcaddy.com/tour/76040
 END:VEVENT
 BEGIN:VEVENT
 UID:085da4c34f9afbc3c45f@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneo de Navidad Senior Stableford - Turno de Mañana 10:30 - Turn
@@ -120,7 +120,7 @@ URL:https://www.nextcaddy.com/tour/75581
 END:VEVENT
 BEGIN:VEVENT
 UID:5a8d26d0c1a0bd6e211a@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Torneo de Navidad Privado LJG - 23 de Diciembre - 10:00
@@ -132,5 +132,21 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75803
+END:VEVENT
+BEGIN:VEVENT
+UID:9d2e5a8a2ede763e9029@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Torneo de Navidad dobles GREENSOME - Turno de Mañana 10:30 - Turno
+  de Tarde 13:30
+LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
+DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 12
+  de diciembre\, cierra el 24 de diciembre.\nPrecio: 20 €.\nFicha oficial
+ : https://www.nextcaddy.com/tour/76045\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76045
 END:VEVENT
 END:VCALENDAR

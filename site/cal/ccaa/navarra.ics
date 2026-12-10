@@ -11,15 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9e0891ac40fa886eae16@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad Scramble Equipos 4
 LOCATION:Club de Golf Ulzama\, Gerendiain\, Navarra
 DESCRIPTION:Clubes y equipos - Medal Play - Parejas\nInscripción: abre el 
- 8 de diciembre\, cierra el 8 de diciembre.\nPrecio: Gratis.\nFicha oficial
- : https://www.nextcaddy.com/tour/75971\nConfirma fechas y condiciones en l
- a web del organizador. Vía Banderín.
+ 8 de diciembre\, cierra el 18 de diciembre.\nPrecio: Gratis.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/75971\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75971

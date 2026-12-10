@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:da0b9e393ec09431c440@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:PRO-AM 25 Aniversario
+LOCATION:Club de Golf Santa Marina\, Revilla\, la (san Vicente de la Barque
+ ra)\, Cantabria
+DESCRIPTION:Profesional - Scramble - Parejas\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b1aa724ea654e51d238e5f1/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1aa724ea654e51d238e5f1/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:5942034fdc7468c8787a@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Copa Navidad-Torneo Empleados
@@ -27,7 +42,7 @@ URL:https://www.golfdirecto.com/micro/game/6aeae4363539d98a46a653bf/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:65fcb1cedc857959ad90@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo de Navidad-Abaceria de la Sal (Social)
@@ -43,7 +58,7 @@ URL:https://www.golfdirecto.com/micro/game/6a8c28c06aceba7d06d56fac/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:98e6f3872b48d1c71a17@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo de Reyes-Confiteria Blanco

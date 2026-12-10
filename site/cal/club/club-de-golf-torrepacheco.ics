@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:05b620035b89f18fd9cd@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Torneo
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1936841275ae8b0595a7b0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:89a63df9adc2b5c2465b@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Navidad Memorial Armando Castro Suarez
@@ -37,5 +37,47 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6aeb93cf50fe8a6f26cd3ca1/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:420eb4b3b2fe580fe5ed@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Circuito P&P - Club de Golf Torrepacheco
+LOCATION:Club de Golf Torrepacheco\, Torre Pacheco\, Murcia
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1a71125e9b15052d814b92/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a71125e9b15052d814b92/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ff88441e6d2302a357bf@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:VI Liga Femenina - Sexta Prueba
+LOCATION:Club de Golf Torrepacheco\, Torre Pacheco\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1a72d05e9b15052dc6fea3/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a72d05e9b15052dc6fea3/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:355d282a6f888cefa700@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Circuito P&P - Club de Golf Torrepacheco
+LOCATION:Club de Golf Torrepacheco\, Torre Pacheco\, Murcia
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1a73885e9b15052ddfe50d/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a73885e9b15052ddfe50d/summary
 END:VEVENT
 END:VCALENDAR

@@ -10,22 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:294fd66b9fef823b9e56@banderin.es
-DTSTAMP:20261210T085208Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneig De Nadal Pals
+UID:f17bf7a04d1afc8c1592@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:torneo prueba
 LOCATION:Golf de Pals\, Pals\, Girona
-DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
- .com/es/campeonatos/torneig-de-nadal-pals-2026-12-12\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1a9c84ea654e51d21c7ccd/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/torneig-de-nadal-pals-2026-12-12
+URL:https://www.golfdirecto.com/micro/game/6b1a9c84ea654e51d21c7ccd/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:716554b439addf676f73@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneig de Nadal
+LOCATION:Golf de Pals\, Pals\, Girona
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b191d92c47b01ff6f7c5229/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b191d92c47b01ff6f7c5229/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:011d3fcd17cac7a8467a@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final Catalunya Promesa
@@ -39,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/693bf841be210588773d5b41/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:264827dccbf0fee3c82f@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Circuit Nacional 5a Categoria 2027 (Pals)

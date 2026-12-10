@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:39eda99c845b924d4b34@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Trofeo Parejas de Navidad
@@ -22,5 +22,19 @@ DESCRIPTION:Social de club - Stableford - Parejas\nFicha oficial: https://w
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75827
+END:VEVENT
+BEGIN:VEVENT
+UID:023ed4bcf9d26e70daee@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:XXIII Trofeo Asesoria Muñoz-Zurita
+LOCATION:Real Club de Campo de Malaga\, Malaga\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76031\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76031
 END:VEVENT
 END:VCALENDAR

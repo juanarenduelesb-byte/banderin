@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Course Villaviciosa
+X-WR-CALDESC:Torneos de golf: Golf Course Villaviciosa. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2111f6969a7990e9643b@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Torneo de la Ilusion Parejas Greensome Chapman
+LOCATION:Golf Course Villaviciosa\, Asturias
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1a69cb5e9b15052d9f6baa/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a69cb5e9b15052d9f6baa/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:70250a821efe4a124072@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo de la Ilusion Parejas Greensome Chapman
+LOCATION:Golf Course Villaviciosa\, Asturias
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1a69e05e9b15052da11d48/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a69e05e9b15052da11d48/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a0f38e83c1b5239c5749@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo de la Ilusion Parejas Greensome Chapman
+LOCATION:Golf Course Villaviciosa\, Asturias
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1a69f0ea654e51d259ce54/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a69f0ea654e51d259ce54/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:01b727b963ef5b2c2be6@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Torneo de la Ilusion Parejas Greensome Chapman
+LOCATION:Golf Course Villaviciosa\, Asturias
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b1a6a005e9b15052da51ede/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a6a005e9b15052da51ede/summary
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Torre Pacheco
+X-WR-CALDESC:Torneos de golf: Club de Golf Torre Pacheco. Se actualiza cada
+  mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0a22e07ffb6d9e039a09@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
+LOCATION:Club de Golf Torre Pacheco\, A Coruña
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/circuito-pitch-putt-club-de-golf-torrepacheco/\nConfirma fechas y co
+ ndiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
+ checo/
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f6072c93a047abd902@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:VI Liga Femenina – Club de Golf Torrepacheco
+LOCATION:Club de Golf Torre Pacheco\, A Coruña
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/vi-liga-femenina-club-de-golf-torrepacheco-2/\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/vi-liga-femenina-club-de-golf-torrepache
+ co-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:104a91703c5186a24f02@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
+LOCATION:Club de Golf Torre Pacheco\, A Coruña
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/circuito-pitch-putt-club-de-golf-torrepacheco-2/\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
+ checo-2/
+END:VEVENT
+END:VCALENDAR

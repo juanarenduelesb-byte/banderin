@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b48c3377bb6423f9d718@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alamo Golf Society
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/69691a6f7205a3564dd36948/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3c88efcaa3c570f19a5f@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Legión Sagrada 2026
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b06980a2e603a2faf21fd66/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d5c62700aa6d7c2d6b25@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Rencontre AGFCB 08 – New Sierra Golf – Mardi 16 mars – 60 €
@@ -53,5 +53,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0c5afce06ca66a32a637ce/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:304f7dcbc16581e1f26d@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Circuito 5ª Categoría - New Sierra Golf
+LOCATION:New Sierra Golf\, Balsicas\, Murcia
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1a75e95e9b15052d2febcc/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a75e95e9b15052d2febcc/summary
 END:VEVENT
 END:VCALENDAR

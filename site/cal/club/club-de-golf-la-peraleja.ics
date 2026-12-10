@@ -11,17 +11,31 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b0ae89c4e86cf73b7b0f@banderin.es
-DTSTAMP:20261210T085208Z
+DTSTAMP:20261210T214201Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:Torneo Fin de Año
+SUMMARY:Peraleja Golf Year- End Tournament
 LOCATION:Club de Golf la Peraleja\, Sucina\, Murcia
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
-  diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Circuito comercial - Fourball - Parejas\nInscripción: abre el 
+ 3 de diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b904eaca1357eefc2760@banderin.es
+DTSTAMP:20261210T214201Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Mensual Juvenil - Peraleja Golf
+LOCATION:Club de Golf la Peraleja\, Sucina\, Murcia
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1a71a6ea654e51d25d2ee6/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a71a6ea654e51d25d2ee6/summary
 END:VEVENT
 END:VCALENDAR
