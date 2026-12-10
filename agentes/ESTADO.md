@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-08 10:47 UTC
+Actualizado: 2026-12-10 06:48 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Actualizado: 2026-12-08 10:47 UTC
 | [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | 2026-12-07 07:20 | 🟡 aviso | W50: 14 activos (+7; 11 reales, eran 4). 7 altas confirmadas, 3 perdidas por caducar y 3 pendientes. Torneos 1.195 (+214, Valenciana 7→127); |
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
-| [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-12-07 06:49 | 🟢 ok | Todo en verde. Issue #10 cerrado: el 🔴 del 3/12 fue puntual y el permiso de Golf Directo caducado ya no hace falta (su robots.txt deja leer: |
+| [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-07 08:14 | 🟢 ok | Sin correos de usuarios. 2 hilos nuevos en 5 días (4/12): spam de indexregister.live y código de verificación de TikTok Creative Center (cad |
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-08 09:29 | 🟡 aviso | Reel «¿Cuántos puedes jugar tú?» (embudo de filtros, motor nuevo embudo, 28,5 s): este finde 12-13/12 hay 157 torneos en España → Andalucía  |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | 2026-12-01 10:11 | 🟡 aviso | Páginas «Torneos de golf este fin de semana» para España, 18 comunidades y provincias (47; 26 indexables hoy) en seo.py. Revisión: 0 errores |
