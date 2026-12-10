@@ -32,6 +32,8 @@ export function redactar(d, origin) {
     case 'solicitud': return { asunto: quien + ' quiere unirse a tu partida', titulo: 'Tienes una solicitud', texto: quien + ' quiere unirse a tu partida' + donde + '. Entra para ver su perfil y aceptar o rechazar.', boton: 'Ver la solicitud', url: partida };
     case 'aceptada': return { asunto: 'Ya tienes partida' + (campo ? ' en ' + campo : ''), titulo: 'Estás dentro', texto: quien + ' te ha aceptado en su partida' + donde + '. Ya podéis hablar en el chat de la partida para cerrar la hora.', boton: 'Abrir la partida', url: partida };
     case 'amistad': return { asunto: quien + ' quiere ser tu amigo en Banderín', titulo: 'Solicitud de amistad', texto: quien + ' te ha enviado una solicitud de amistad en Banderín Social. Los amigos ven vuestras partidas privadas y vuestro contacto.', boton: 'Ver la solicitud', url: origin + '/social/#jugadores' };
+    case 'comentario': return { asunto: quien + ' ha comentado tu vuelta', titulo: 'Nuevo comentario', texto: quien + ' ha comentado tu vuelta' + (campo ? ' en ' + campo : '') + '.', boton: 'Ver el comentario', url: partida };
+    case 'mencion': return { asunto: quien + ' te ha mencionado', titulo: 'Te han mencionado', texto: quien + ' te ha mencionado en una vuelta' + (campo ? ' en ' + campo : '') + '.', boton: 'Ver la vuelta', url: partida };
     case 'amigo': return { asunto: quien + ' ha aceptado tu amistad', titulo: 'Ya sois amigos', texto: quien + ' ha aceptado tu solicitud de amistad en Banderín Social.', boton: 'Abrir Banderín Social', url: origin + '/social/#jugadores' };
   }
   return null;
