@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Alhaurín Golf Hotel & Resort
+X-WR-CALDESC:Torneos de golf: Alhaurín Golf Hotel & Resort. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f72ed191272134756925@banderin.es
+DTSTAMP:20261210T085208Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Navidad
+LOCATION:Alhaurín Golf Hotel & Resort\, Alhaurín el Grande\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  20 de noviembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.
+ nextcaddy.com/tour/76027\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76027
+END:VEVENT
+END:VCALENDAR

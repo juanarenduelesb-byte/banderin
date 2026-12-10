@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4f4aa639457046143673@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:II Ryder Cup Tres Cantos-Colmenar
@@ -23,5 +23,19 @@ DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 8 de
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b187aec95b94bd8e949168f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a12667c73d9d784d6994@banderin.es
+DTSTAMP:20261210T085208Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Vivo Golf Tour - Jornada 1
+LOCATION:Ciudad Deportiva Juan Antonio Samaranch\, Colmenar Viejo\, Madrid
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b1a5e2e5e9b15052d98080b/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1a5e2e5e9b15052d98080b/summary
 END:VEVENT
 END:VCALENDAR

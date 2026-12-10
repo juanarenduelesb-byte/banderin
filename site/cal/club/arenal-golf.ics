@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:d4bac38ba995f262efed@banderin.es
+DTSTAMP:20261210T085208Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo Fin de Año Figueroa Golf
+LOCATION:Arenal Golf\, Benalmádena\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76028\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76028
+END:VEVENT
+BEGIN:VEVENT
 UID:034d074143e4efe8d213@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo de Navidad

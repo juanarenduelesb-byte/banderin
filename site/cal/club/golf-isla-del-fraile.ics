@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Isla del Fraile
+X-WR-CALDESC:Torneos de golf: Golf Isla del Fraile. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:580c201ee523a8c342e8@banderin.es
+DTSTAMP:20261210T085208Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Circuito Pitch & Putt
+LOCATION:Golf Isla del Fraile\, Murcia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/circuito-pitch-putt-golf-isla-del-fraile/\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-golf-isla-del-fraile
+ /
+END:VEVENT
+END:VCALENDAR

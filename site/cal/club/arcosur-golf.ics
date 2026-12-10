@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:26da3abd96c90ea9b5af@banderin.es
-DTSTAMP:20261210T040121Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneo de Navidad
-LOCATION:Arcosur Golf\, Zaragoza\, Zaragoza
-DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 24 
- de noviembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/6b05bb4ecfb57efc14cddb78/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b05bb4ecfb57efc14cddb78/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:010d8241c9c89e348a07@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Cursillistas
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b05ba47cfb57efc149eeefe/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9f33bc7068d35264842e@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Liga 4ª y 5ª Categoría 2026 _ J10
@@ -56,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b198405e81151c33777cde2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a78d122d8cdaba212c9e@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:Campeonato de Aragón de Pitch & Putt 2027

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Eg Monteprincipe
+X-WR-CALDESC:Torneos de golf: Eg Monteprincipe. Se actualiza cada mañana. 
+ https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d0e2470c442cf02328c6@banderin.es
+DTSTAMP:20261210T085208Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:VI Liga Femenina – E.g. Monteprincipe
+LOCATION:Eg Monteprincipe\, Murcia
+DESCRIPTION:Absoluto - Individual\nFicha oficial: https://fgolfmurcia.com/e
+ vento/vi-liga-femenina-e-g-monteprincipe-2/\nConfirma fechas y condiciones
+  en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://fgolfmurcia.com/evento/vi-liga-femenina-e-g-monteprincipe-2/
+END:VEVENT
+END:VCALENDAR

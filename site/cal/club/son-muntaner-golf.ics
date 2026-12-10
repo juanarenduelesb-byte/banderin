@@ -11,21 +11,22 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:740b95197e3fa5c8bb56@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Presidente 2026 (Sólo Abonados Arabella Golf Mallorca)
 LOCATION:Son Muntaner Golf\, Palma de Mallorca\, Illes Balears
-DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6aec99589dfa541630f07c96/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  5 de noviembre\, cierra el 10 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6aec99589dfa541630f07c96/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6aec99589dfa541630f07c96/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57fed7e5c9f8ebbd5023@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Navidad 2026 - Golf Son Muntaner
@@ -39,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6af2d69c5d98b588719e40f0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0e1c1bb1af9daded0c02@banderin.es
-DTSTAMP:20261210T040121Z
+DTSTAMP:20261210T085208Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Final Circuito Pentagonal Senior - Jardins Tramuntana
