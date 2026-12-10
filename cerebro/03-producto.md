@@ -14,4 +14,4 @@
 
 **Lo que no hay** (y está prohibido por el acuerdo con Golf Directo): resultados, jugadores, precios de Golf Directo.
 
-**Ideas guardadas** → `agentes/propuestas/` (las crea el agente estratega). Abierta: P-001 «Encajan conmigo» con dos preguntas (issue #9, 03/12/2026).
+**Ideas guardadas** → `agentes/propuestas/` (las crea el agente estratega). Abiertas: P-001 «Encajan conmigo» con dos preguntas (issue #9, 03/12/2026) y P-002 «¿Te falta pareja?» en la ficha de torneos por parejas (issue #12, 10/12/2026).

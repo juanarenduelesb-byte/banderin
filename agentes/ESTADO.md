@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-10 09:27 UTC
+Actualizado: 2026-12-10 09:53 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Actualizado: 2026-12-10 09:27 UTC
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-10 09:27 | 🟡 aviso | Reel «El tiempo del golf · finde 12-13» (motor tiempo, SIN VOZ, 24,5 s): 170 torneos sábado 12 o domingo 13 (excluidos 1 suspendido y 1 comi |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | 2026-12-01 10:11 | 🟡 aviso | Páginas «Torneos de golf este fin de semana» para España, 18 comunidades y provincias (47; 26 indexables hoy) en seo.py. Revisión: 0 errores |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
-| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A1 para proponer · A3 para construir lo aprobado | 2026-12-03 09:52 | 🟢 ok | Sin issues aprobados ni propuestas abiertas; nueva propuesta P-001: «Encajan conmigo» con tarjeta de dos preguntas (sexo y año) cuando no ha |
+| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A1 para proponer · A3 para construir lo aprobado | 2026-12-10 09:53 | 🟢 ok | Sin issues aprobados; nueva propuesta P-002: botón «¿Te falta pareja?» en la ficha de los 175 torneos por parejas, enlazado a Banderín Socia |
 | [Desarrollo web](equipo/dev.md) | Cuando hay una propuesta aprobada o un arreglo | A3 | — | sin ejecutar |  |
 | [Calidad y revisión](equipo/calj.md) | En cada entrega de la oficina | A1 | — | sin ejecutar |  |
 | [Legal y privacidad](equipo/leg.md) | Cuando algo toca datos o terceros | A1 | — | sin ejecutar |  |

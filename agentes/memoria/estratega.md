@@ -7,3 +7,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-11-27 · Juan quiere ideas de otros deportes adaptadas al golf, planteadas para aprobar; solo se construye con su ok · D-015
 - 2026-12-03 · Las condiciones de los torneos están en `sex`, `cat` (Juvenil/Senior) y `cond` (priv, fed, edadMax); `cond.hcp` no viene en ningún torneo: no propongas nada que dependa del hándicap máximo publicado · P-001
 - 2026-12-03 · Para contar datos de la web: `node` con `new Function("window",fs.readFileSync("site/data.js"))(w)` y usar `w.TORNEOS` · P-001
+- 2026-12-10 · El uso de Social se cuenta en Supabase (proyecto `banderin`, id jdyawzbvxucamibbqdzg) con `execute_sql`: `social_partidas` (tipo partida/torneo) y `social_perfiles`; solo recuentos, nunca datos personales · P-002
+- 2026-12-10 · Antes de proponer algo, busca si ya existe en otra parte de la web (Social ya tenía «busca pareja»): a menudo el problema no es la función sino dónde está · P-002
