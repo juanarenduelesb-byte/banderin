@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Atalaya Golf & Country Club Internacional\, S.a.
+X-WR-CALDESC:Torneos de golf: Atalaya Golf & Country Club Internacional\, S
+ .a.. Se actualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:33e331030a0d8d1d2a78@banderin.es
+DTSTAMP:20261210T040121Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Club d Golf Marbella
+LOCATION:Atalaya Golf & Country Club Internacional\, S.a.\, Barriada Cortes
+  (estepona)\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b19b5249af606a7ba6454d0/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b19b5249af606a7ba6454d0/summary
+END:VEVENT
+END:VCALENDAR

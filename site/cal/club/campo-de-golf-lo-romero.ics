@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e499d235cbcd9698f7bb@banderin.es
-DTSTAMP:20261209T194510Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:TSG Campoverde
-LOCATION:Campo de Golf Lo Romero\, Pilar de la Horadada\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1966d89af606a7ba3c1dd8/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1966d89af606a7ba3c1dd8/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6e467b2dd9d79f7455ff@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rencontre AGFCB 01 – Lo Romero – Lundi 11 janvier – 85 € av
@@ -41,7 +27,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0c53fc8c7ce25ee6d02e51/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6a0832ecae61c0c5f1dc@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:First Costa Blanca Golf Event

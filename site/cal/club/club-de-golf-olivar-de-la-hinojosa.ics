@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b704906c0a39c0eee713@banderin.es
-DTSTAMP:20261209T194510Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Copa 2 Escuelas
-LOCATION:Club de Golf Olivar de la Hinojosa\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 29 de 
- noviembre\, cierra el 7 de diciembre.\nFicha oficial: https://www.golfdire
- cto.com/micro/game/6afec446fb9c521b04134a09/summary\nConfirma fechas y con
- diciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afec446fb9c521b04134a09/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6e8ea5e86f5820b68229@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Torneo AESGOLF Navidad Dobles Indistintos M1
@@ -40,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/69401724892dbc936353b8dd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:91b0f62c0e5daf12f9f2@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final de Ranking Benjamín

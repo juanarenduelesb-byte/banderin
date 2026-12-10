@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:74eb68bae3cb501a1f6c@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Golferos de Navidad 2026
@@ -25,21 +25,21 @@ URL:https://www.golfdirecto.com/micro/game/6b1951bac47b01ff6f04a080/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2c297896f3135806bdea@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Bocachanclas 2026 - Asamblea
 LOCATION:Club de Golf la Dehesa\, Villanueva de la Cañada\, Madrid
-DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1937469af606a7ba5809fe/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b1937469af606a7ba5809fe/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1937469af606a7ba5809fe/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9d4ebbfc8b5edb4afaee@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Final Circuito Access Series "La Dehesa"
@@ -54,7 +54,7 @@ URL:https://www.nextcaddy.com/tour/70866
 END:VEVENT
 BEGIN:VEVENT
 UID:3852c61212b5b31b0f58@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo de Navidad 2026
@@ -68,7 +68,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1326aaaf48b2e0e41afe22/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b5b45cfddf544d36d966@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Prueba Inscripción Plomex Tour 2027
@@ -83,7 +83,7 @@ URL:https://www.golfdirecto.com/micro/game/6afb606523d5370df007522c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:41641e987594e8f374ae@banderin.es
-DTSTAMP:20261209T194510Z
+DTSTAMP:20261210T040121Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:No Plomex Tour 2026 (Copia)
