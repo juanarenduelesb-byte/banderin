@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0562f3c4c0d5fee98c5d@banderin.es
-DTSTAMP:20261210T214201Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Ranking 9 Hoyos
-LOCATION:Club de Golf Zamora Valderrey\, Zamora\, Zamora
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  3 de diciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6b1129f03780680c2674dff7/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1129f03780680c2674dff7/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:fbef7097ac36143e8535@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Open Pulardos 2026

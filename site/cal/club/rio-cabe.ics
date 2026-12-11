@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:12618fdd6c0bfa89920c@banderin.es
-DTSTAMP:20261210T214201Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
-LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  1 de diciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:bccf4fc187dd37d21b1b@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Abierto de Parejas - Carnicería Real

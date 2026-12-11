@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:12618fdd6c0bfa89920c@banderin.es
-DTSTAMP:20261210T214201Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:IV Prueba Desafío Ribeira Sacra 2026 - Val da Lenda
-LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  1 de diciembre\, cierra el 9 de diciembre.\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0f113dc64eb432a9c0c62d/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:6f382049e14764fcacd9@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:3p XI Liga de Dobles
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b10000b3c680102c974262c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bccf4fc187dd37d21b1b@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Abierto de Parejas - Carnicería Real
@@ -56,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1136b3f6b17f26b2798973/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:84d185a44f106a749dbd@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gadis 2026
@@ -70,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6b13cb6e2994f86c39ca2a80/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3396b83ca49f1a722566@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:XXIX Torneo de Navidad

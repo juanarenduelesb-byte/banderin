@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f593d35094b8120345de@banderin.es
-DTSTAMP:20261210T214201Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Gem Winter Slam 2026/2027
-LOCATION:Club Esportiu Pula Golf\, Son Servera\, Illes Balears
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  27 de octubre\, cierra el 9 de diciembre.\nFicha oficial: https://www.gol
- fdirecto.com/micro/game/6ae06f2fe85d85ec8fe2d70d/summary\nConfirma fechas 
- y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ae06f2fe85d85ec8fe2d70d/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:bca1477ca7fd092f6208@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Gem Winter Slam 2026/2027
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae09d07e85d85ec8ffd0fdc/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea1804082de8705fea7@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:IV Prueba Circuito Pentagonal Senior - Jardins Tramuntana
@@ -55,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b16d06f3ebe6bf8e27844be/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c6bb08ea4c16a54eee51@banderin.es
-DTSTAMP:20261210T214201Z
+DTSTAMP:20261211T062911Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:III Prueba Circuito Hexagonal - Qromia
