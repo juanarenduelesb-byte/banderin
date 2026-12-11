@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:c25cb5f6893df9338377@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Cadiz Golf - Torneo de Navidad
+SUMMARY:Inscripción Torneo Cadiz Golf - Torneo de Navidad
 LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  30 de noviembre\, cierra el 10 de diciembre.\nPrecio: 50 €.\nFicha ofic
+  30 de noviembre\, cierra el 11 de diciembre.\nPrecio: 50 €.\nFicha ofic
  ial: https://www.nextcaddy.com/tour/75746\nConfirma fechas y condiciones e
  n la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
@@ -25,8 +25,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75746
 END:VEVENT
 BEGIN:VEVENT
+UID:985106a14542cd304c56@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Torneo Navidad Cadiz Golf
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  11 de diciembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76064\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76064
+END:VEVENT
+BEGIN:VEVENT
 UID:23eaa0a0bbf7680b6aff@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Bronce (26\,1 - 36)
@@ -41,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/75759
 END:VEVENT
 BEGIN:VEVENT
 UID:7df0bfe2f02f72d21a3f@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Oro (0 - 14)
@@ -56,7 +71,7 @@ URL:https://www.nextcaddy.com/tour/75757
 END:VEVENT
 BEGIN:VEVENT
 UID:6ef828dabce9d380428c@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:5 J. Circuito Vng 2026. Categoria Plata (14\,1 - 26)
@@ -71,7 +86,7 @@ URL:https://www.nextcaddy.com/tour/75758
 END:VEVENT
 BEGIN:VEVENT
 UID:53d4f8591f41297d280c@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad Villanueva Golf

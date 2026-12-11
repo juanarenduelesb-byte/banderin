@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Serres de Pals Golf & Sport Club
+X-WR-CALDESC:Torneos de golf: Serres de Pals Golf & Sport Club. Se actualiz
+ a cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:75e5bd142d403b8206bd@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Ranking Catalunya Promeses
+LOCATION:Serres de Pals Golf & Sport Club\, Pals\, Girona
+DESCRIPTION:Social de club - Match Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1c0dd0ea654e51d25211c1/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1c0dd0ea654e51d25211c1/summary
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:69fc73d9ac636c058555@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneig de Nadal
@@ -25,8 +25,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/69a9a145bba30eff7cd47620/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:c8fd365fc094e7ea50fd@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneig de Reis
+LOCATION:Club de Golf D'Aro\, Castell-Platja d'Aro\, Girona
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  14 de diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b1c0e4760e3269c3288fe2f/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1c0e4760e3269c3288fe2f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:4b763ea56c3aaab9cbda@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Cat ProTour 2027

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf Vista Hermosa
+X-WR-CALDESC:Torneos de golf: Real Club de Golf Vista Hermosa. Se actualiza
+  cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:886c852c280b035f66d2@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:3ª P. Circuito Infantil B.K. 18 HOYOS 12-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Juvenil - Stableford - Individual\nPrecio: 10 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76062\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76062
+END:VEVENT
+BEGIN:VEVENT
+UID:421fcb1729bfca3c9610@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:3ª P. Circuito Infantil B.K. 5P3 HOYOS 12-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Juvenil - Medal Play - Individual\nPrecio: 10 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76059\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76059
+END:VEVENT
+BEGIN:VEVENT
+UID:6010d2211aa1166ad5e5@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:3ª P. Circuito Infantil B.K. 9 HOYOS 12-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Juvenil - Stableford - Individual\nPrecio: 10 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76061\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76061
+END:VEVENT
+BEGIN:VEVENT
+UID:a138911bebd071d2cec0@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:3ª P. Circuito Infantil B.K. 9P3 HOYOS 12-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Juvenil - Stableford - Individual\nPrecio: 10 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76060\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76060
+END:VEVENT
+END:VCALENDAR

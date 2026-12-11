@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:193dbd1ea4a98d27b2d2@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Última Jornada de Liga
+SUMMARY:Club Amigos del Golf ÚLTIMA JORNADA DE LIGA
 LOCATION:Club Campo de Golf Ciudad de Melilla\, Melilla
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   1 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g

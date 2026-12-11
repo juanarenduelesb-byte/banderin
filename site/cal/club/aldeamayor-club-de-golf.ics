@@ -10,36 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:58bab70a4518e51e2dc8@banderin.es
-DTSTAMP:20261211T062911Z
+UID:a956253f85aa746b6ff6@banderin.es
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:2ª jornada fase final TEAM CUP2026
+SUMMARY:Peña Eagles_cumpleaños Feliz!!
 LOCATION:Aldeamayor Club de Golf\, Aldeamayor de San Martin\, Valladolid
-DESCRIPTION:Social de club - Match Play - Equipos\nFicha oficial: https://w
- ww.golfdirecto.com/micro/game/6ab3abeb67086a8c6d8f021b/summary\nConfirma f
- echas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1bb0375e9b15052d5d6c71/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ab3abeb67086a8c6d8f021b/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:5ff20bbe367bd2fc51ad@banderin.es
-DTSTAMP:20261211T062911Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:2ª jornada fase final TEAM CUP2026 _dobles
-LOCATION:Aldeamayor Club de Golf\, Aldeamayor de San Martin\, Valladolid
-DESCRIPTION:Social de club - Foursome - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6afee65653aeeeb7e5cfb103/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afee65653aeeeb7e5cfb103/summary
+URL:https://www.golfdirecto.com/micro/game/6b1bb0375e9b15052d5d6c71/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ef9d9ee99962b8418a68@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrian 2026_viernes tarde
@@ -54,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b13c1fbaf48b2e0e49629ed/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2338a5d30cd412b72484@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrian 2026_sábado
@@ -68,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6b13c228af48b2e0e4a0de95/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:96321f1a3d81d38409a3@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrián 2026
@@ -83,7 +69,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0063439ff2c182e53ab4c2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a4f5f6d9bc7f293410@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrián 2026_sábado

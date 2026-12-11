@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:ff99f7a44de412db46d1@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Trofeo Navidad Escuela
+LOCATION:Club de Golf la Rasa de Berbes\, Ribadesella\, Asturias
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1c246860e3269c32df07de/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1c246860e3269c32df07de/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e229d545b73da37265c1@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Trofeo Navidad 2026-Parejas

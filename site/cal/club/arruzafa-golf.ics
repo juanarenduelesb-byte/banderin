@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:efec709c972fb64cb03f@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Arruzafa golf- STABILIT EUROPA
@@ -25,18 +25,18 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0ff6d4d917c8110a4c0fdd/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:3f1292e9c05204042e8d@banderin.es
-DTSTAMP:20261211T062911Z
+UID:28d5b00899d49d7b83ca@banderin.es
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Torneo Inciación
+SUMMARY:Torneo Inicacion
 LOCATION:Arruzafa Golf\, Cordoba\, Córdoba
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  10 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b1a7e34ea654e51d24a175e/summary\nConfirma fech
+  11 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b1c2dc55e9b15052d1cf1b3/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1a7e34ea654e51d24a175e/summary
+URL:https://www.golfdirecto.com/micro/game/6b1c2dc55e9b15052d1cf1b3/summary
 END:VEVENT
 END:VCALENDAR

@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6a7a9cf2beefc115d564@banderin.es
-DTSTAMP:20261211T062911Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Inscripción Campeonato de Andalucia Interclub Masculino
-LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
-DESCRIPTION:Clubes y equipos - Fourball - Parejas\nInscripción: abre el 30
-  de noviembre\, cierra el 4 de diciembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/6b0da3dbf9b865b58bce2c7b/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0da3dbf9b865b58bce2c7b/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:c4df146764ba69ad3e56@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Liga Inf. 9h Benjamines IX Prueba
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a6797848ac1da484abd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6525879e0596ffffe335@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Liga Infantil Social 18h 2026 IX Prueba
@@ -55,8 +40,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b097a072e2e559e331ef67c/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:6a7a9cf2beefc115d564@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Match Paly Interclub Absoluto
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Clubes y equipos - Fourball - Parejas\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b0da3dbf9b865b58bce2c7b/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0da3dbf9b865b58bce2c7b/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:2dbe807336734b2ee243@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Liga Social Cab. Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -71,7 +70,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaeca84ea1573c17aebc386/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9397617da60dfc837d8b@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Liga Social Damas Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -86,7 +85,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaecb58ea1573c17a4709d8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6e48d308de7f95eb1e91@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Copa Presidente 2026
@@ -101,7 +100,7 @@ URL:https://www.golfdirecto.com/micro/game/6b01804131175f0c99ebd4d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ebbe3d63de85410493ff@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Fina Liga Inf. 9h Benjamines
@@ -116,7 +115,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097ac6156256dec5b274d0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4158a7a3bb28b7720194@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Final Infantil Social 18h 2026 IX Prueba
@@ -131,7 +130,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a9e2e2e559e33305265/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:50edfbbbdd3d8b5a5538@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos 2026
@@ -146,7 +145,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4b6e18842dde2cf38@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos Par 3

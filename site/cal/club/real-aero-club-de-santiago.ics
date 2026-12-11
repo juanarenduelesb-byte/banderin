@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2ba44c8e8b1d5abdefeb@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Copa Presidente 2026
 LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  6 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
+  6 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b11a53d7e862ac9f1f37cc7/summary\nConfirma fecha
  s y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b11a53d7e862ac9f1f37cc7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:56b0e10c9cc80f9e5fd5@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo "Cesta de Navidad" a Tafona do Peregrino
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ae8135e9b15052d66a82f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c395c2e59ee46b181f56@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Pro Am Scramble de Navidad

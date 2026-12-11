@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aeff9fdfa3d0eaa39436@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:4ª Prueba Puntuable II Gt Tour
 LOCATION:Club de Golf Aranjuez\, Aranjuez\, Madrid
 DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 17 de
-  noviembre\, cierra el 10 de diciembre.\nFicha oficial: https://www.golfdi
+  noviembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.golfdi
  recto.com/micro/game/6afc11114cfcc17e46bfae6f/summary\nConfirma fechas y c
  ondiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc11114cfcc17e46bfae6f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e4031610790f2f068df6@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:VIII Torneo Liga Senior 2026/27
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ff300d917c8110a746de1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a968d7fbc628b9ab2011@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Social Parejas Navidad Scramble
@@ -56,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6aedb1f702e839445a68f3a6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:df39394b3726a7088858@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:VIII Torneo Parejas Senior 2026/27 NAVIDAD
@@ -71,13 +71,13 @@ URL:https://www.golfdirecto.com/micro/game/6aeb2394e86c4f3aae838a37/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7b73a83a44ff2c6a0763@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Torneo Especial Nochebuena 9 Hoyos
 LOCATION:Club de Golf Aranjuez\, Aranjuez\, Madrid
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  12 de diciembre\, cierra el 23 de diciembre.\nFicha oficial: https://www.
+  15 de diciembre\, cierra el 23 de diciembre.\nFicha oficial: https://www.
  golfdirecto.com/micro/game/6b1192660fd4b0cfdbbd1cec/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
@@ -86,7 +86,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1192660fd4b0cfdbbd1cec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8733816f09a736e5705c@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Social Individual Navideño
@@ -101,7 +101,7 @@ URL:https://www.golfdirecto.com/micro/game/6b19481de81151c3376d5c72/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a29bc5282dfa6e59fcfc@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:IX Torneo Liga Senior 2026/27 Especial Navideño
@@ -116,7 +116,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1948d8c47b01ff6fcd1d4f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:61131ba24ac1ac1d1740@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:Jornada 2 - Liga Grow Golf Club

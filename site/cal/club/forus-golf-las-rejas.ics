@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Forus Golf las Rejas
+X-WR-CALDESC:Torneos de golf: Forus Golf las Rejas. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:61a10e5ab93f156f3bad@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Circuito Forus Torneo Benéfico Navidad
+LOCATION:Forus Golf las Rejas\, Madrid
+DESCRIPTION:Benéfico - Fourball - Parejas\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b1bc332ea654e51d2e3739f/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1bc332ea654e51d2e3739f/summary
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:92657a4847af27bb10bf@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Trimestral Pitch And Putt Otoño 2026-2027
@@ -22,5 +22,61 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75860
+END:VEVENT
+BEGIN:VEVENT
+UID:8ff79b0a255c51f92a20@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:7ª Jornada Domingo Liga Interna Golf Otoño 2026-2027
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76086\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76086
+END:VEVENT
+BEGIN:VEVENT
+UID:5234422335947dc3ff26@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:7ª Jornada Lunes Liga Interna Golf Otoño 2026-2027
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76087\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76087
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4565ea93c1e20da94f@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Killer´s Diciembre 2026
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76090\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76090
+END:VEVENT
+BEGIN:VEVENT
+UID:b2458f8fb2a50d8d7b12@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Torneo Navidad 2026 Leo Chaves y Amigos
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76089\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76089
 END:VEVENT
 END:VCALENDAR

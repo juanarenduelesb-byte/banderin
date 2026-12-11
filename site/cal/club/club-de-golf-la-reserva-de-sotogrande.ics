@@ -10,23 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ce33fb6deaf6842c07b1@banderin.es
-DTSTAMP:20261211T062911Z
+UID:10ac189e775287f6a4db@banderin.es
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:League Final / Final de la Liga
 LOCATION:Club de Golf la Reserva de Sotogrande\, Sotogrande\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  10 de noviembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6953cbbf1a52f0e9fdbfb336/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1bf9315e9b15052d40c7e8/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6953cbbf1a52f0e9fdbfb336/summary
+URL:https://www.golfdirecto.com/micro/game/6b1bf9315e9b15052d40c7e8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e430054cede06c01d39c@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Torneo Staff vs. Members
@@ -41,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6964e53c42551aa3719ec91f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f501efe9f7a8f74b8a47@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad | Christmas Tournament
@@ -56,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6964d8e042551aa371d973c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d26cba8e2c443d33071b@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Torneo de Año Nuevo | New Year's Tournament

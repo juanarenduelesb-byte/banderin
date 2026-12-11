@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aa1e6d901d9eea27998f@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Amigosmirafloes
@@ -25,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/76052
 END:VEVENT
 BEGIN:VEVENT
 UID:20dd10fe6b0dca304416@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Captains Vs Vice Captains
@@ -39,23 +39,37 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b099ba92e2e559e3336cba3/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:5bd2ce76def9b36b7175@banderin.es
-DTSTAMP:20261211T062911Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
+UID:357dba3bfa36dbbdcced@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Labandera1312
 LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
-DESCRIPTION:Social de club - Match Play - Parejas\nInscripción: abre el 9 
- de diciembre\, cierra el 15 de diciembre.\nFicha oficial: https://www.golf
- directo.com/micro/game/6b1962a99af606a7ba883f4e/summary\nConfirma fechas y
-  condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76083\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1962a99af606a7ba883f4e/summary
+URL:https://www.nextcaddy.com/tour/76083
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0bd102199a1aeaf98f@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Ladies Day - 3\,2\,1 Competition
+LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  11 de diciembre\, cierra el 15 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b1bd85bea654e51d2627c71/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1bd85bea654e51d2627c71/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4368d8971028dbdec05c@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Pairs Texas Scramble
@@ -70,7 +84,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099a8b2e2e559e331e02f3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:511943f3b0a10bbf6b8a@banderin.es
-DTSTAMP:20261211T062911Z
+DTSTAMP:20261211T224402Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harry Rose Trophy - 9 Holes
@@ -82,5 +96,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b099982156256dec59d0a7b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd2ce76def9b36b7175@banderin.es
+DTSTAMP:20261211T224402Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
+LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
+DESCRIPTION:Social de club - Match Play - Parejas\nInscripción: abre el 9 
+ de diciembre\, cierra el 15 de diciembre.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b1962a99af606a7ba883f4e/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1962a99af606a7ba883f4e/summary
 END:VEVENT
 END:VCALENDAR
