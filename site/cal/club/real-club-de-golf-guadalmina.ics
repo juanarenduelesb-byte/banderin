@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:43c51c9d9a267cebff9d@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Texas Scramble Mensual
@@ -25,8 +25,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76042
 END:VEVENT
 BEGIN:VEVENT
+UID:d1d72a3648ef86a9c918@banderin.es
+DTSTAMP:20261212T212122Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Hombres Texas Scramble a Tiro X 4 Norte 14.12
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Medal Play - Parejas\nInscripción: abre el 12
+  de diciembre\, cierra el 12 de diciembre.\nPrecio: Gratis.\nFicha oficial
+ : https://www.nextcaddy.com/tour/76109\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76109
+END:VEVENT
+BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6fe58bb5782768f1d909@banderin.es
-DTSTAMP:20261212T062809Z
+UID:7d430a901d28f12748dc@banderin.es
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Somabay Worlcup Invitational & Final
 LOCATION:Golf el Rompido\, Cartaya\, Huelva
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1aa0a35e9b15052dbccc14/summary\nConfirm
+ //www.golfdirecto.com/micro/game/6b1bd9b5ea654e51d2a755be/summary\nConfirm
  a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1aa0a35e9b15052dbccc14/summary
+URL:https://www.golfdirecto.com/micro/game/6b1bd9b5ea654e51d2a755be/summary
 END:VEVENT
 END:VCALENDAR

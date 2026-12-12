@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:2e9930c8845ac0cd5e82@banderin.es
+DTSTAMP:20261212T212122Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Candy Cane
+LOCATION:Rota Club de Golf\, Rota Naval\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  11 de diciembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76058\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76058
+END:VEVENT
+BEGIN:VEVENT
 UID:8b147b586a24b9176578@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Partida de Liguilla Temporada 2026-27 Especial Navidad

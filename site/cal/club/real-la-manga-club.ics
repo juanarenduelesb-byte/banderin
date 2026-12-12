@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:776525ffa2a7ef8b0f19@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:I Match Cuadrangular - Fgcv/Rfag/Fgclm/Fgrm
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6ae88192020a09e5bde8f4c2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bb4337ef3ba869288008@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Mensual Navidad Club Carthago
@@ -40,9 +40,9 @@ URL:https://www.golfdirecto.com/micro/game/6afccaf6698e8624fb8f7873/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4202acc822e0752211f0@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Acompañantes
 LOCATION:Real la Manga Club\, Los Belones\, Murcia
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
@@ -54,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6b040a58d2ed4f3d1c6c2238/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:46047565632da258c069@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Torneo Anibal Club de Golf Sábado 12.12.26
@@ -67,8 +67,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1975489af606a7ba6c157b/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:a802019bf46889749df3@banderin.es
+DTSTAMP:20261212T212122Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lady Golfer Competition 15th December
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1d0e92f143ca3a0efcf78f/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1d0e92f143ca3a0efcf78f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e2a37fc3fec78e2b3fd8@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Día Internacional de la Mujer Golfista 2027

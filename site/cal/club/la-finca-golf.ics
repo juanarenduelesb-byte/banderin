@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:99e398a39160e3751ab6@banderin.es
-DTSTAMP:20261212T062809Z
+UID:e1116a57abe3112983c1@banderin.es
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 SUMMARY:Final VII Circuito La Finca Resort
 LOCATION:La Finca Golf
 DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
- tps://www.golfdirecto.com/micro/game/6afac5ac23d5370df067b99e/summary\nCon
+ tps://www.golfdirecto.com/micro/game/6b1d69f1f143ca3a0e108234/summary\nCon
  firma fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afac5ac23d5370df067b99e/summary
+URL:https://www.golfdirecto.com/micro/game/6b1d69f1f143ca3a0e108234/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:847b7d7018779e456149@banderin.es
-DTSTAMP:20261212T062809Z
+DTSTAMP:20261212T212122Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Rencontre AGFCB 04 – La Finca Golf – Mardi 2 février – 79 
