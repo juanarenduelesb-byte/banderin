@@ -1,15 +1,15 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 212 torneos en juego; en los próximos 14 días, 457; en total en la web, 1469. Comunidad con más torneos este finde: Andalucía (80).**
+**Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 223 torneos en juego; en los próximos 14 días, 471; en total en la web, 1473. Comunidad con más torneos este finde: Andalucía (88).**
 
-Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026-12-11). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026-12-12). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
 ## Fin de semana del sábado 12 dic y domingo 13 dic
 
-- 212 torneos en juego. En los próximos 14 días: 457. En total en la web: 1469.
-- Por comunidad: Andalucía 80, Región de Murcia 22, Comunidad de Madrid 19, Comunitat Valenciana 18, Cataluña 18, Castilla y León 16, Illes Balears 13, Galicia 12, Principado de Asturias 4, Canarias 4, Aragón 2, La Rioja 1, Castilla-La Mancha 1, Melilla 1, País Vasco 1.
-- Provincias con más torneos: Murcia 22, Málaga 22, Cádiz 20, Madrid 17, Sevilla 13, Alicante 13, Illes Balears 13, Huelva 10.
-- Por tipo: Social de club 139, Juvenil 48, Circuito comercial 9, Absoluto 5, Clubes y equipos 4, Benéfico 3.
+- 223 torneos en juego. En los próximos 14 días: 471. En total en la web: 1473.
+- Por comunidad: Andalucía 88, Región de Murcia 23, Comunidad de Madrid 19, Comunitat Valenciana 18, Cataluña 18, Castilla y León 16, Illes Balears 13, Galicia 12, Principado de Asturias 4, Canarias 4, Castilla-La Mancha 3, Aragón 2, La Rioja 1, Melilla 1, País Vasco 1.
+- Provincias con más torneos: Málaga 25, Murcia 23, Cádiz 22, Madrid 17, Sevilla 13, Alicante 13, Illes Balears 13, Huelva 10.
+- Por tipo: Social de club 150, Juvenil 48, Circuito comercial 9, Absoluto 5, Clubes y equipos 4, Benéfico 3.
 
 ## Torneos del fin de semana por comunidad
 
@@ -26,7 +26,7 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 - sábado 12 dic: Amigosmirafloes (Miraflores Golf, Málaga) · Social de club · Stableford
 - sábado 12 dic: Arruzafa golf- STABILIT EUROPA (Arruzafa Golf, Córdoba) · Social de club · Stableford
 - sábado 12 dic: Campeonato Andalucía Femenino Categoría Mid Amateur (Golf Río Real, Málaga) · Mid-Amateur · Medal Play
-- … y 68 más.
+- … y 76 más.
 
 ### Región de Murcia
 - viernes 11 dic: Cuadrangular Senior (Por confirmar, Murcia) · Senior · Sin indicar
@@ -41,7 +41,7 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 - sábado 12 dic: Torneo Acompañantes (Real la Manga Club, Murcia) · Social de club · Stableford
 - sábado 12 dic: Torneo Anibal Club de Golf Sábado 12.12.26 (Real la Manga Club, Murcia) · Social de club · Stableford
 - sábado 12 dic: V Prueba (Final) Liga Challenge Alhama Signature (Alhama Signature, Murcia) · Social de club · Stableford
-- … y 10 más.
+- … y 11 más.
 
 ### Comunidad de Madrid
 - sábado 12 dic: Circuito Forus Torneo Benéfico Navidad (Forus Golf las Rejas, Madrid) · Benéfico · Fourball
@@ -55,7 +55,7 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 - sábado 12 dic: Torneo Navidad Escuela 18 Hoyos (Real Club de Golf las Rozas de Madrid, Madrid) · Juvenil · Stableford
 - sábado 12 dic: Torneo Navidad Escuela 9 Hoyos (Real Club de Golf las Rozas de Madrid, Madrid) · Juvenil · Stableford
 - sábado 12 dic: Torneo Privado de Somontes (Escuela de la Real Federación de Golf de Madrid, Madrid) · Social de club · Stableford
-- sábado 12 dic: Torneo de Navidad 2026 (Club de Golf la Dehesa, Madrid) · Social de club · Match Play
+- sábado 12 dic: Torneo de Navidad 2026 (Club de Golf la Dehesa, Madrid) · Social de club · Scramble
 - … y 7 más.
 
 ### Comunitat Valenciana
@@ -144,15 +144,17 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 - domingo 13 dic: III Prueba Ranking Juvenil 18 Hoyos - Especial Invierno (Las Palmeras Golf Club, Las Palmas) · Juvenil · Stableford
 - domingo 13 dic: III Prueba Ranking Juvenil 9 Hoyos - Especial Invierno (Las Palmeras Golf Club, Las Palmas) · Juvenil · Stableford
 
+### Castilla-La Mancha
+- sábado 12 dic: Final RANKING (Golf Talavera, Toledo) · Social de club · Stableford
+- sábado 12 dic: Torneo Golf & Friends (Copia) (Campo de Golf Layos, Toledo) · Social de club · Stableford
+- domingo 13 dic: 21º Torneo Navidad Damas Layos (Campo de Golf Layos, Toledo) · Social de club · Scramble
+
 ### Aragón
 - domingo 13 dic: Mejicana Social (Club de Golf de Guara, Huesca) · Social de club · Scramble
 - domingo 13 dic: Torneo Cursillistas (Arcosur Golf, Zaragoza) · Social de club · Greensome
 
 ### La Rioja
 - sábado 12 dic: Copa Piquillo & Crianza - Jornada 3 (Rioja Alta Golf Club, La Rioja) · Social de club · Stableford
-
-### Castilla-La Mancha
-- sábado 12 dic: Final RANKING (Golf Talavera, Toledo) · Social de club · Stableford
 
 ### Melilla
 - sábado 12 dic: Club Amigos del Golf ÚLTIMA JORNADA DE LIGA (Club Campo de Golf Ciudad de Melilla, Melilla) · Social de club · Stableford
@@ -162,6 +164,9 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 
 ## Cambios recientes
 
+- Retirado: Torneo de Navidad 2026 (Club de Golf la Dehesa)
+- Retirado: Somabay Worlcup Invitational & Final (Golf el Rompido)
+- Retirado: Final VII Circuito La Finca Resort (La Finca Golf)
 - Retirado: League Final / Final de la Liga (Club de Golf la Reserva de Sotogrande)
 - Retirado: Gjg Grand Final By Gpa (Desert Springs Golf Club)
 - Retirado: Torneo Inciación (Arruzafa Golf)
@@ -169,9 +174,6 @@ Generado el sábado 12 dic de 2026 con los datos de la web (actualizados el 2026
 - Retirado: 2ª jornada fase final TEAM CUP2026 (Aldeamayor Club de Golf)
 - Retirado: Los Estacas - Sabado 12/12/26 - Levante (Meliá Villaitana Golf)
 - Retirado: Torneo Benefico Ningun Niño sin Juguete (Las Palmeras Golf Club)
-- Retirado: Torneo de Navidad Privado LJG - 23 de Diciembre - 10:00 (Escuela de la Real Federación de Golf de Madrid)
-- Retirado: Grupo Jesús Berrocal (Montecastillo Barceló Golf Club)
-- Retirado: Torneo Personal Sotogrande (The Alto Club)
 
 ## Métricas de la última semana
 
