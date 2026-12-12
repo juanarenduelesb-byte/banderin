@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:119302113266ba3a5a54@banderin.es
-DTSTAMP:20261211T224402Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Torneo Navidad 2026 Barnuevo
-LOCATION:Golf Santander S.a.\, Boadilla del Monte\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1926ed1275ae8b059cff38/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1926ed1275ae8b059cff38/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:7138f765c3c51371c836@banderin.es
-DTSTAMP:20261211T224402Z
+DTSTAMP:20261212T062809Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Roll & Golf Diciembre
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b150d3e3ab6aea692f3159f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f76e23a14c681abc1503@banderin.es
-DTSTAMP:20261211T224402Z
+DTSTAMP:20261212T062809Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Circuito Grow Sports (Final 2026)
