@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-10 09:53 UTC
+Actualizado: 2026-12-12 09:26 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Actualizado: 2026-12-10 09:53 UTC
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-10 08:14 | 🟢 ok | Sin correos de usuarios. 1 hilo nuevo en 5 días (8/12): spam de indexregister.live, sin acción. 0 borradores. |
-| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-10 09:27 | 🟡 aviso | Reel «El tiempo del golf · finde 12-13» (motor tiempo, SIN VOZ, 24,5 s): 170 torneos sábado 12 o domingo 13 (excluidos 1 suspendido y 1 comi |
+| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-12 09:26 | 🟡 aviso | Carrusel «923 torneos de 2027 ya tienen fecha» (8 láminas, motor carrusel, tipo agenda/datos): enero 200 (sábado 30, 15), 60 del 1 al 10/1 c |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A3 | 2026-12-01 10:11 | 🟡 aviso | Páginas «Torneos de golf este fin de semana» para España, 18 comunidades y provincias (47; 26 indexables hoy) en seo.py. Revisión: 0 errores |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A1 para proponer · A3 para construir lo aprobado | 2026-12-10 09:53 | 🟢 ok | Sin issues aprobados; nueva propuesta P-002: botón «¿Te falta pareja?» en la ficha de los 175 torneos por parejas, enlazado a Banderín Socia |

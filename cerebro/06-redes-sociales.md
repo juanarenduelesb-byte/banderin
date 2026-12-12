@@ -21,6 +21,7 @@
 | Embudo de filtros «¿Cuántos puedes jugar tú?» (motor `embudo`) | Encaja contigo: del total del finde a los tuyos, comentar cuántos salen | `cuantos.py` (8/12, datos caducan el domingo) |
 | El tiempo del golf sin voz («Alerta naranja por cena de empresa») | Torneos del finde 12-13/12 por comunidad: 170; Murcia, 2.ª | `finde12.py` (10/12, `NOVO = True`, sin créditos de Picsart) |
 | Carrusel «¿Stableford o Fourball?» (diccionario) | Modalidades de juego, etiquetar pareja | `marketing/carrusel/piezas/2026-12-05-modalidades.json` |
+| Carrusel «923 torneos de 2027 ya tienen fecha» (agenda / datos) | Calendario 2027 publicado, guardar y etiquetar | `marketing/carrusel/piezas/2026-12-12-calendario-2027.json` (12/12; las cifras de 2027 suben cada semana) |
 
 **Lo que hemos aprendido (HIPÓTESIS hasta tener métricas)**
 - Los primeros 2 segundos deciden: gancho visual o frase rara, nunca el logo.

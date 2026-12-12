@@ -1,0 +1,77 @@
+{
+"formato": "carrusel",
+"laminas": [
+{
+"tipo": "portada",
+"antetitulo": "Para guardar · 2027",
+"titulo": "923 torneos de 2027 ya tienen fecha.",
+"cursiva": "Y aún sin uvas.",
+"texto": "Los torneos amateur de 2027 ya publicados, mes a mes."
+},
+{
+"tipo": "cifra",
+"antetitulo": "Enero",
+"cifra": "200",
+"titulo": "torneos en enero",
+"texto": "El mes más lleno de lo que ya se ha publicado. Solo el sábado 30 hay 15."
+},
+{
+"tipo": "normal",
+"antetitulo": "Del 1 al 10 de enero · 60 torneos",
+"titulo": "Para bajar el roscón",
+"texto": "11 ya lo dicen en el nombre: Año Nuevo, Cap d'Any, Reyes y hasta un Torneo del Roscón.",
+"cita": "La mejor excusa para salir de casa el día 2."
+},
+{
+"tipo": "lista",
+"antetitulo": "Mes a mes",
+"titulo": "El primer semestre ya asoma",
+"items": [
+"Febrero · 148",
+"Marzo · 127",
+"Abril · 99",
+"Mayo · 117",
+"Junio · 86"
+],
+"texto": "Julio, 81. De agosto a diciembre, solo 65 por ahora."
+},
+{
+"tipo": "lista",
+"antetitulo": "Quién ha sacado más calendario",
+"titulo": "Los más madrugadores",
+"items": [
+"Cataluña · 250",
+"Comunitat Valenciana · 241",
+"Andalucía · 123",
+"Illes Balears · 86",
+"Región de Murcia · 84"
+],
+"texto": "¿Tu comunidad sale corta? No es que se juegue menos: aún faltan calendarios por publicar."
+},
+{
+"tipo": "lista",
+"antetitulo": "Para cada uno",
+"titulo": "Ya con fecha en 2027",
+"items": [
+"125 absolutos: rankings, circuitos y campeonatos",
+"68 de senior",
+"63 femeninos",
+"55 juveniles",
+"30 de pitch & putt"
+]
+},
+{
+"tipo": "cifra",
+"antetitulo": "Tu agenda",
+"cifra": "923",
+"titulo": "planes para 2027, y subiendo",
+"texto": "¿Con quién estrenas el año? Etiquétalo. Datos a 12/12/2026. Fuentes: federaciones, clubes y golfdirecto.com."
+},
+{
+"tipo": "cta",
+"antetitulo": "Para no perderte ninguno",
+"titulo": "Busca por mes y provincia en",
+"texto": "Todos los torneos en un sitio, y avisos cuando sale uno que encaja contigo. Guarda el post para enero."
+}
+]
+}
