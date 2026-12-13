@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:8543770034a4717328de@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneo Golf & Friends (Copia)
-LOCATION:Campo de Golf Layos\, Layos\, Toledo
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1ceffbea654e51d27afe68/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1ceffbea654e51d27afe68/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:9ec29b9a0fe5963bfaca@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:21º Torneo Navidad Damas Layos
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1d35dc5f1440b2b6da2998/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe55e20db964a21a9903@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Golf Getafe Series_5ª Prueba_i Torneo Jesus Carrasco
@@ -54,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0f40a6c64eb432a9f628b5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c986895e5ab12f3660@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Torneo no valido
@@ -68,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6a994dec9430f16c660869b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8617c930e1ef4b2a9117@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Lcsc Fin de Semana Match Play Jornada 4

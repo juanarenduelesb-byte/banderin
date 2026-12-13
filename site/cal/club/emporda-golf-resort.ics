@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2a8af5223c918f8405ef@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneig Social De Nadal
-LOCATION:Empordà Golf Resort\, Gualta\, Girona
-DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
- .com/es/campeonatos/torneig-social-de-nadal-2026-12-12\nConfirma fechas y 
- condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/torneig-social-de-nadal-2026-12-
- 12
-END:VEVENT
-BEGIN:VEVENT
 UID:04aa33782762ce90b70d@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Especial Birdie Club
@@ -40,7 +25,7 @@ URL:https://www.catgolf.com/es/campeonatos/especial-birdie-club-2026-12-19
 END:VEVENT
 BEGIN:VEVENT
 UID:064afd8f19e74c252188@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271004
 SUMMARY:Campionat de Catalunya Interclubs Boys & Girls 2027

@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ea8ad65727a6ed686ff4@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Proshop Christmas Tournament
-LOCATION:Valle del Este Hotel Golf Spa\, Vera\, Almería
-DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
- e el 16 de noviembre\, cierra el 11 de diciembre.\nFicha oficial: https://
- www.golfdirecto.com/micro/game/6afb6f6a5445bc1029f8a626/summary\nConfirma 
- fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afb6f6a5445bc1029f8a626/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:d4a40146f4ecaffc999f@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Club Championship 2026
@@ -40,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b12d3c114fdd02483e65a81/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:63caf51e461cc92f47ca@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Member´s Rollup
@@ -54,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b12e42114fdd02483e6db77/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c9bdaa32831b3ee33be8@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Member´s Rollup

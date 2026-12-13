@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e847f646be6970cbc76d@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneig Nadalenc 2026
-LOCATION:Golf Club Peralada\, Peralada\, Girona
-DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
- w.golfdirecto.com/micro/game/6b1a717bea654e51d254887e/summary\nConfirma fe
- chas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1a717bea654e51d254887e/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:4a35f710dd8d9b6432ef@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Pro Am Tadesan

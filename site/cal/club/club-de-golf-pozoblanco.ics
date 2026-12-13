@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a7ac8eb81f6867d1b315@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final Escuela Adultos AJGOLFPRO
-LOCATION:Club de Golf Pozoblanco\, Pozoblanco\, Córdoba
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 3 de d
- iciembre\, cierra el 11 de diciembre.\nPrecio: Gratis.\nFicha oficial: htt
- ps://www.nextcaddy.com/tour/75861\nConfirma fechas y condiciones en la web
-  del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75861
-END:VEVENT
-BEGIN:VEVENT
 UID:90b76f7f6a2f20ca3193@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Liga de Principiantes 26/27\, Jornada 2
@@ -41,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/76039
 END:VEVENT
 BEGIN:VEVENT
 UID:2dc445911bf44dd1ef05@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Trofeo de Navidad 2026

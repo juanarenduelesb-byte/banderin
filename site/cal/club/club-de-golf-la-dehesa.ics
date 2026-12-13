@@ -10,37 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9d4ebbfc8b5edb4afaee@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Final Circuito Access Series "La Dehesa"
-LOCATION:Club de Golf la Dehesa\, Villanueva de la Cañada\, Madrid
-DESCRIPTION:Absoluto - Stableford - Individual\nInscripción: abre el 16 de
-  noviembre\, cierra el 7 de diciembre.\nPrecio: 21\,5 €.\nFicha oficial:
-  https://www.nextcaddy.com/tour/70866\nConfirma fechas y condiciones en la
-  web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/70866
-END:VEVENT
-BEGIN:VEVENT
-UID:3faecbe711b8d90eaac3@banderin.es
-DTSTAMP:20261212T212122Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Torneo de Navidad 2026
-LOCATION:Club de Golf la Dehesa\, Villanueva de la Cañada\, Madrid
-DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b1b0dee5e9b15052dc86a05/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1b0dee5e9b15052dc86a05/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:41641e987594e8f374ae@banderin.es
-DTSTAMP:20261212T212122Z
+DTSTAMP:20261213T051246Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:No Plomex Tour 2026 (Copia)
