@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d1d72a3648ef86a9c918@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hombres Texas Scramble a Tiro X 4 Norte 14.12
@@ -25,8 +25,68 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76109
 END:VEVENT
 BEGIN:VEVENT
+UID:e8220eb4a8645b983de4@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Ind Stb 18h Norte 15.12
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76131\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76131
+END:VEVENT
+BEGIN:VEVENT
+UID:f55dd2ce3d5268e338ec@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Ind Stb 9h Norte 15.12
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76132\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76132
+END:VEVENT
+BEGIN:VEVENT
+UID:b572be17eeec048f8b01@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Medal Norte 15.12.26
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76130\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76130
+END:VEVENT
+BEGIN:VEVENT
+UID:edeb2d8b42877bf5d270@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Torneo Papitos Navidad 2026
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76126\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76126
+END:VEVENT
+BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

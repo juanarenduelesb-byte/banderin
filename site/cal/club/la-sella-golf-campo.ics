@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:74fc471a09469690e46d@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Amigos Jose S. Valero Diciembre 2027
@@ -24,8 +24,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1bcde8ea654e51d295358c/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:cfeae0269c8d9aac4965@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Torneo de Navidad 2026
+LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1e5c0362fb5ae575b065de/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1e5c0362fb5ae575b065de/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The 12 Final

@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:776525ffa2a7ef8b0f19@banderin.es
-DTSTAMP:20261213T051246Z
+UID:ca2833ae82ef395daf81@banderin.es
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:I Match Cuadrangular - Fgcv/Rfag/Fgclm/Fgrm
 LOCATION:Real la Manga Club\, Los Belones\, Murcia
-DESCRIPTION:Clubes y equipos - Fourball - Parejas\nFicha oficial: https://w
- ww.golfdirecto.com/micro/game/6ae88192020a09e5bde8f4c2/summary\nConfirma f
- echas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Clubes y equipos - Match Play - Equipos\nFicha oficial: https:/
+ /www.golfdirecto.com/micro/game/6ae881a5020a09e5bdebf535/summary\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ae88192020a09e5bde8f4c2/summary
+URL:https://www.golfdirecto.com/micro/game/6ae881a5020a09e5bdebf535/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4202acc822e0752211f0@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Acompañantes
@@ -39,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b040a58d2ed4f3d1c6c2238/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a802019bf46889749df3@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Lady Golfer Competition 15th December
@@ -52,8 +52,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1d0e92f143ca3a0efcf78f/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:57d10662e7ee1e28df1d@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Rglmc Mid Month 4bbb - 16.12.2026 - North Course
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b1ea9d7bf4bc26d85638024/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1ea9d7bf4bc26d85638024/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e2a37fc3fec78e2b3fd8@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Día Internacional de la Mujer Golfista 2027

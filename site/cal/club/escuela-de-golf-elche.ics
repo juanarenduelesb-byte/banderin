@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Escuela de Golf Elche
+X-WR-CALDESC:Torneos de golf: Escuela de Golf Elche. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1913ef662380a5496728@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Let It Snow\, Let It Swing- Descubre el Golf
+LOCATION:Escuela de Golf Elche\, Elx/elche\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  18 de noviembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6afdafce9c9e80fccf4bd315/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6afdafce9c9e80fccf4bd315/summary
+END:VEVENT
+END:VCALENDAR

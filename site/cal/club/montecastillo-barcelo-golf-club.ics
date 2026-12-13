@@ -11,12 +11,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3f419f4740f43bc22f48@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo Abonados 13/12/26
 LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
   12 de diciembre\, cierra el 12 de diciembre.\nPrecio: Gratis.\nFicha ofic
  ial: https://www.nextcaddy.com/tour/76106\nConfirma fechas y condiciones e
  n la web del organizador. Vía Banderín.

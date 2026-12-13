@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:8d0c829323142490b628@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Torneo Aniversario Golf Los Palos
+LOCATION:Campo de Golf los Palos\, Guaza\, Santa Cruz de Tenerife
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1edcc862fb5ae5752ba38a/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1edcc862fb5ae5752ba38a/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:04e82d37f1b4aa7bdf91@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo de Navidad

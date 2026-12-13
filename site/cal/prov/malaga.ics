@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:33e331030a0d8d1d2a78@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Club d Golf Marbella
@@ -27,7 +27,7 @@ URL:https://www.golfdirecto.com/micro/game/6b19b5249af606a7ba6454d0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a08df9199f207f3f7887@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Grupo la Caixa
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/76095
 END:VEVENT
 BEGIN:VEVENT
 UID:357dba3bfa36dbbdcced@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Labandera1312
@@ -54,8 +54,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76083
 END:VEVENT
 BEGIN:VEVENT
+UID:f507d88c7cf89d664688@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Legs 14/12/26
+LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76122\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76122
+END:VEVENT
+BEGIN:VEVENT
 UID:20d43a2e771e7c4dfa7b@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Pg Junior Golf Circuit - Dec.
@@ -69,7 +84,7 @@ URL:https://www.nextcaddy.com/tour/68965
 END:VEVENT
 BEGIN:VEVENT
 UID:9aa1aedc8fcec2a0188e@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Texas Scramble 13-12-26
@@ -84,7 +99,7 @@ URL:https://www.nextcaddy.com/tour/76111
 END:VEVENT
 BEGIN:VEVENT
 UID:034d074143e4efe8d213@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Torneo de Navidad
@@ -98,8 +113,22 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75595
 END:VEVENT
 BEGIN:VEVENT
+UID:81c697193887c3debd34@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:d
+LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76114\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76114
+END:VEVENT
+BEGIN:VEVENT
 UID:d1d72a3648ef86a9c918@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Hombres Texas Scramble a Tiro X 4 Norte 14.12
@@ -113,8 +142,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76109
 END:VEVENT
 BEGIN:VEVENT
+UID:62a71bd0a2d4b311bdef@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Monday Club 14-12-26
+LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76133\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76133
+END:VEVENT
+BEGIN:VEVENT
 UID:e25c81701e6a098d82f2@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Winter Amateur Series (3 rounds)
@@ -128,8 +172,53 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/71876
 END:VEVENT
 BEGIN:VEVENT
+UID:e8220eb4a8645b983de4@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Ind Stb 18h Norte 15.12
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76131\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76131
+END:VEVENT
+BEGIN:VEVENT
+UID:f55dd2ce3d5268e338ec@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Ind Stb 9h Norte 15.12
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76132\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76132
+END:VEVENT
+BEGIN:VEVENT
+UID:b572be17eeec048f8b01@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Damas Medal Norte 15.12.26
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76130\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76130
+END:VEVENT
+BEGIN:VEVENT
 UID:2dbe807336734b2ee243@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Liga Social Cab. Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -144,7 +233,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaeca84ea1573c17aebc386/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a448d7d6a41839b12946@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Salida domingo
@@ -159,7 +248,7 @@ URL:https://www.nextcaddy.com/tour/75622
 END:VEVENT
 BEGIN:VEVENT
 UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Skandinavisk Match 15/12
@@ -174,7 +263,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b0e632a66e6901b5e2da@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Torneo Benéfico Anne Axarquía 2026
@@ -188,8 +277,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76065
 END:VEVENT
 BEGIN:VEVENT
+UID:edeb2d8b42877bf5d270@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Torneo Papitos Navidad 2026
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76126\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76126
+END:VEVENT
+BEGIN:VEVENT
 UID:cf0bd102199a1aeaf98f@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Ladies Day - 3\,2\,1 Competition
@@ -203,8 +307,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1bd85bea654e51d2627c71/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:13bfd832eaf9388f6563@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Liga entre semana Club de Golf Crisol
+LOCATION:Banus Executive Golf\, Nueva Andalucia\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76137\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76137
+END:VEVENT
+BEGIN:VEVENT
 UID:9397617da60dfc837d8b@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Liga Social Damas Volvo Vypsa Heineken - Malaga Costa & Bebidas
@@ -219,7 +337,7 @@ URL:https://www.golfdirecto.com/micro/game/6aaecb58ea1573c17a4709d8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:51cad761b7eda80c700d@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Campeonato Internacional de Andalucía Dobles Senior
@@ -234,7 +352,7 @@ URL:https://www.nextcaddy.com/tour/61171
 END:VEVENT
 BEGIN:VEVENT
 UID:4368d8971028dbdec05c@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas Pairs Texas Scramble
@@ -249,7 +367,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099a8b2e2e559e331e02f3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:268dc703ee44d4bfc2f7@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Competicion Semanal 19/12
@@ -264,7 +382,7 @@ URL:https://www.nextcaddy.com/tour/75936
 END:VEVENT
 BEGIN:VEVENT
 UID:11f0c52973a4fa2d9424@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV TORNEO ACADEMIA INFANTIL 2026-2027 - 2ª y 3ª Categoría
@@ -279,7 +397,7 @@ URL:https://www.nextcaddy.com/tour/75718
 END:VEVENT
 BEGIN:VEVENT
 UID:50a32e137b93c8f663c0@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo Academia Infantil 2026-2027 - 1ª Categoría
@@ -294,7 +412,7 @@ URL:https://www.nextcaddy.com/tour/75717
 END:VEVENT
 BEGIN:VEVENT
 UID:e435f3cb4c44614e4c7e@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo Academia Infantil 2026-2027 - 4ª Categoría
@@ -309,7 +427,7 @@ URL:https://www.nextcaddy.com/tour/75719
 END:VEVENT
 BEGIN:VEVENT
 UID:97b6bddf7fdedd0273e0@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Cudeca 2026
@@ -324,7 +442,7 @@ URL:https://www.nextcaddy.com/tour/75582
 END:VEVENT
 BEGIN:VEVENT
 UID:023ed4bcf9d26e70daee@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:XXIII Trofeo Asesoria Muñoz-Zurita
@@ -338,7 +456,7 @@ URL:https://www.nextcaddy.com/tour/76031
 END:VEVENT
 BEGIN:VEVENT
 UID:6e48d308de7f95eb1e91@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Copa Presidente 2026
@@ -352,8 +470,38 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b01804131175f0c99ebd4d3/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:f7df2c460bcb9f7ff7a3@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Skandinavisk Match 22/12
+LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
+DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
+ 13 de diciembre\, cierra el 21 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1e9573bf4bc26d853f21f2/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1e9573bf4bc26d853f21f2/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:125f6f1cfea39dfb9188@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ladies Day - Individual Stableford Non Qualifier
+LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 22 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b1e7041e36662de54748e3d/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1e7041e36662de54748e3d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:511943f3b0a10bbf6b8a@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Harry Rose Trophy - 9 Holes
@@ -368,7 +516,7 @@ URL:https://www.golfdirecto.com/micro/game/6b099982156256dec59d0a7b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:097d77d14ed707a61c5b@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Fin de año Club de Golf Marbella
@@ -382,7 +530,7 @@ URL:https://www.golfdirecto.com/micro/game/6af56fefcb197af66bf87ff7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eb8827c0ec2c7090e9f4@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador Málaga Golf - 3ª Categoría
@@ -397,7 +545,7 @@ URL:https://www.nextcaddy.com/tour/72627
 END:VEVENT
 BEGIN:VEVENT
 UID:f1fbe1518b25918ff316@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Final Nacional - Parador de Malaga Golf - 1ª y 2ª Categoría
@@ -412,7 +560,7 @@ URL:https://www.nextcaddy.com/tour/72626
 END:VEVENT
 BEGIN:VEVENT
 UID:83821345680db06e3eeb@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:V Torneo Padres e Hijos TEM2026 GROSS DENTISTAS Costa del Sol Chapa
@@ -428,7 +576,7 @@ URL:https://www.nextcaddy.com/tour/71808
 END:VEVENT
 BEGIN:VEVENT
 UID:ebbe3d63de85410493ff@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Fina Liga Inf. 9h Benjamines
@@ -443,7 +591,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097ac6156256dec5b274d0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4158a7a3bb28b7720194@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Final Infantil Social 18h 2026 IX Prueba
@@ -458,7 +606,7 @@ URL:https://www.golfdirecto.com/micro/game/6b097a9e2e2e559e33305265/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:baa718a19edfc4e25e5d@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Empleados & Abonados
@@ -472,8 +620,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/69151
 END:VEVENT
 BEGIN:VEVENT
+UID:987d5ce692b3a7847f24@banderin.es
+DTSTAMP:20261213T204114Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Ladies Day - 3 Little Pigs
+LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  13 de diciembre\, cierra el 29 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b1e745f62fb5ae575754c5f/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1e745f62fb5ae575754c5f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:50edfbbbdd3d8b5a5538@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos 2026
@@ -488,7 +651,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:efa4b6e18842dde2cf38@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos Par 3
@@ -503,7 +666,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefad5e64dbfd6f4e0563b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7881a3b05362e62e643f@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:La Cala Resort - End of Year Tournament
@@ -518,7 +681,7 @@ URL:https://www.golfdirecto.com/micro/game/6a8817db96dc2a94e1eec253/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026
@@ -533,7 +696,7 @@ URL:https://www.nextcaddy.com/tour/68574
 END:VEVENT
 BEGIN:VEVENT
 UID:57ecf94b789631fa5a4b@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Away - Santa Maria - Ladies Western League
@@ -548,7 +711,7 @@ URL:https://www.golfdirecto.com/micro/game/6ab6f97a8cfbb19c03fca11e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cdef426c5210979b581f@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:T3 La Cala Junior Golf League 26-27
@@ -563,7 +726,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf7657b0e08ac015af1696/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd2ce76def9b36b7175@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
@@ -578,7 +741,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1962a99af606a7ba883f4e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:065ded78153bf9906208@banderin.es
-DTSTAMP:20261213T051246Z
+DTSTAMP:20261213T204114Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:T4 La Cala Junior Golf League 26-27
