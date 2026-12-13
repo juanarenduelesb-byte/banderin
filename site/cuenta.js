@@ -286,8 +286,10 @@ $('pcuBorrar').onclick = () => {
     // Enlaces pedidos desde la app de iOS: llegan con los tokens en el hash (#access_token=…&type=recovery),
     // que el cliente PKCE de la web no recoge solo.
     const h = new URLSearchParams(location.hash.replace(/^#/, ''));
-    if (h.get('access_token') && h.get('refresh_token')) {
-      await SB.auth.setSession({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token') }).catch(() => {});
+    // Solo si no hay ya una sesión: un enlace preparado por otro no puede cambiarte de cuenta sin que lo notes.
+    if (h.get('access_token') && h.get('refresh_token') && /^(recovery|signup|magiclink|invite|email_change)$/.test(h.get('type') || '')) {
+      const { data: ya } = await SB.auth.getSession();
+      if (!ya || !ya.session) await SB.auth.setSession({ access_token: h.get('access_token'), refresh_token: h.get('refresh_token') }).catch(() => {});
     }
     const { data } = await SB.auth.getSession();
     USER = data && data.session ? data.session.user : null;
