@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:82e58c90109a28637d3f@banderin.es
+DTSTAMP:20261214T234807Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Salamanca Vs Zamora
+LOCATION:La Valmuza Golf\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Social de club - Match Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b1ff47512b3030d34f10930/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1ff47512b3030d34f10930/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:77fcc35a173cf8deb3b9@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:VI Torneo Navidad 2026

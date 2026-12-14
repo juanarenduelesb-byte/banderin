@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f507d88c7cf89d664688@banderin.es
-DTSTAMP:20261214T090319Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Legs 14/12/26
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
-  13 de diciembre\, cierra el 13 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76122\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76122
-END:VEVENT
-BEGIN:VEVENT
-UID:4a57ab55476d067d2be4@banderin.es
-DTSTAMP:20261214T090319Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Skandinavisk Match 15/12
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
- 8 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adf583305d0e598f3de5fd6/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:268dc703ee44d4bfc2f7@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Competicion Semanal 19/12
@@ -53,20 +23,5 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75936
-END:VEVENT
-BEGIN:VEVENT
-UID:f7df2c460bcb9f7ff7a3@banderin.es
-DTSTAMP:20261214T090319Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Skandinavisk Match 22/12
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Clubes y equipos - Stableford - Equipos\nInscripción: abre el 
- 13 de diciembre\, cierra el 21 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b1e9573bf4bc26d853f21f2/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1e9573bf4bc26d853f21f2/summary
 END:VEVENT
 END:VCALENDAR

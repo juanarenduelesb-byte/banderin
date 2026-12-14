@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3b37ec463efc3061f945@banderin.es
-DTSTAMP:20261214T090319Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Sjgs Monday
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1ce221ea654e51d29b98a5/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1ce221ea654e51d29b98a5/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:cf3b3129ef93f8e4013e@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Torneo Escuela 18/12/26
@@ -40,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0c0ae18c7ce25ee63db42e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:41634147b1fd664d52f0@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Mensual Juvenil - Serena Golf

@@ -11,14 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fe078ba853674c4f4b96@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cestas de Navidad 2026
 LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  23 de octubre\, cierra el 18 de diciembre.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary

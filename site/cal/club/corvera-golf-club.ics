@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Corvera Golf Club
+X-WR-CALDESC:Torneos de golf: Corvera Golf Club. Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2624b723daf1ba65f65c@banderin.es
+DTSTAMP:20261214T234807Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Strokers GS 2027 Round 4
+LOCATION:Corvera Golf Club
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  14 de diciembre\, cierra el 29 de mayo.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b1fde7e12b3030d34309551/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1fde7e12b3030d34309551/summary
+END:VEVENT
+END:VCALENDAR

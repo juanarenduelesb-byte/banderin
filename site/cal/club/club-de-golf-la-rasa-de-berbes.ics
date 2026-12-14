@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e229d545b73da37265c1@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Trofeo Navidad 2026-Parejas
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 9 d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b18640195b94bd8e9bf1993/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce12bd32e1b13e31712@banderin.es
+DTSTAMP:20261214T234807Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Incripcion a la Liguilla social 2027
+LOCATION:Club de Golf la Rasa de Berbes\, Ribadesella\, Asturias
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  17 de diciembre\, cierra el 3 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b201d5962fb5ae575d6168d/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b201d5962fb5ae575d6168d/summary
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:428859cee6fb62e357e7@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:X Circuito P&P Ruta del Vino
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1e601ee36662de5436a259/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3219f04941b0168492f8@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:3ª Prueba LIGA SENIOR 2026-27
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b117c280fd4b0cfdb335443/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d36cf42c8abf6dc839c4@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo Navidad 2026
@@ -56,21 +56,22 @@ URL:https://www.golfdirecto.com/micro/game/6b081bef33682f5705bd307b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fe078ba853674c4f4b96@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cestas de Navidad 2026
 LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  23 de octubre\, cierra el 18 de diciembre.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adb7342042bd6a99e2e3161/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:56b0e10c9cc80f9e5fd5@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:IV Torneo "Cesta de Navidad" a Tafona do Peregrino
@@ -84,8 +85,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1ae8135e9b15052d66a82f/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:a0ce83a15e2b5105f3d1@banderin.es
+DTSTAMP:20261214T234807Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Vuelta procesable - Escuela Infantil 26/27
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b1fbafd12b3030d348d1590/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1fbafd12b3030d348d1590/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:ca8454fe4b1f9e22c56f@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Circuito Barbanza Arousa. Final A Pobra Do Caramiñal
@@ -100,7 +115,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac4cc8f457edc1ace68df14/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c395c2e59ee46b181f56@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Pro Am Scramble de Navidad
@@ -114,8 +129,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0866ca15c295799703321c/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:7a32ebeb6352f0e1592c@banderin.es
+DTSTAMP:20261214T234807Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Torneo Familiar Scramble Navidad 2026
+LOCATION:Club de Golf Paderne\, Paderne (san Xoan)\, A Coruña
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 14 d
+ e diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b200ef112b3030d3402fc5d/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b200ef112b3030d3402fc5d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:72ad3eb14133086350c6@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:XXIV Campeonato Juvenil Crema de Navidad "Memorial José Luis Catoi
@@ -131,7 +161,7 @@ URL:https://www.golfdirecto.com/micro/game/6943ecab4d9bda75305f7465/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c1189602ff217e88c07e@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo Fin de Año
@@ -145,7 +175,7 @@ URL:https://www.golfdirecto.com/micro/game/6949740fd6b8a9e4131109ad/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f7a778faf61609ecf4b8@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:6ª Prueba LIGA SENIOR 2026-27
@@ -159,7 +189,7 @@ URL:https://www.golfdirecto.com/micro/game/6a6c49dc09f4121c48721035/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:acc34298a02ff9912bb7@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:7ª Prueba Final LIGA SENIOR 2026-27
@@ -173,7 +203,7 @@ URL:https://www.golfdirecto.com/micro/game/6a6c4a1809f4121c487b22fb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0a22e07ffb6d9e039a09@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
@@ -188,7 +218,7 @@ URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
 END:VEVENT
 BEGIN:VEVENT
 UID:c8f6072c93a047abd902@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:VI Liga Femenina – Club de Golf Torrepacheco
@@ -203,7 +233,7 @@ URL:https://fgolfmurcia.com/evento/vi-liga-femenina-club-de-golf-torrepache
 END:VEVENT
 BEGIN:VEVENT
 UID:104a91703c5186a24f02@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
@@ -218,7 +248,7 @@ URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
 END:VEVENT
 BEGIN:VEVENT
 UID:eee5005462ffbfb6fbd3@banderin.es
-DTSTAMP:20261214T090319Z
+DTSTAMP:20261214T234807Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Ruta do Viño - Prueba 8 Miño
