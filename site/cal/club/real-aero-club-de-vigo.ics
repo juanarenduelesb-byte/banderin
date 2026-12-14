@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:454026704cc01e16378b@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Cestas de Navidad
-LOCATION:Real Aero Club de Vigo\, Vigo\, Pontevedra
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  1 de diciembre\, cierra el 12 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6966c696cb999c8d228a1c04/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6966c696cb999c8d228a1c04/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:51306664ca8ed87a624d@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Navidad Padres & Hijos 18
@@ -40,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6963e0789c21a39f585d6a69/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:abb026fdbeb7a0afdb7d@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Navidad Padres & Hijos 5
@@ -54,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6963e0a89c21a39f5862cfc0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:23de0bf1bb368ba63570@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Navidad Padres & Hijos 9

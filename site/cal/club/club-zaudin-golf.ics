@@ -10,50 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:838d798dce73fb25936f@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Torneo Escuela 13 Diciembre 2026 9 Hoyos
-LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
-DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
- extcaddy.com/tour/76050\nConfirma fechas y condiciones en la web del organ
- izador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76050
-END:VEVENT
-BEGIN:VEVENT
-UID:42e8036d3e0a5e46e448@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Torneo Escuela 13 de Dicembre 5 Hoyos
-LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
- extcaddy.com/tour/76051\nConfirma fechas y condiciones en la web del organ
- izador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76051
-END:VEVENT
-BEGIN:VEVENT
-UID:643a10fa00db2ad0bcab@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Torneo Escuela 13 de Diciembre 2026 18 Hoyos
-LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
-DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
- extcaddy.com/tour/76049\nConfirma fechas y condiciones en la web del organ
- izador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76049
-END:VEVENT
-BEGIN:VEVENT
 UID:cbe2543529b841bfd54f@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Lig. Damas Jornada 4 15/12/26

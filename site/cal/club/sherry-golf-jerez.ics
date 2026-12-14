@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d108b51fcb92475cfd42@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Jóvenes Golfistas de Navidad: Torneo Juvenil Papá Noel
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 13 de 
- noviembre\, cierra el 10 de diciembre.\nPrecio: 26 €.\nFicha oficial: ht
- tps://www.nextcaddy.com/tour/75292\nConfirma fechas y condiciones en la we
- b del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75292
-END:VEVENT
-BEGIN:VEVENT
-UID:47ad4dbd541f6a738641@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Pequeños Golfistas de Navidad: Torneo Infantil Papá Noel (P&P)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 13 de 
- octubre\, cierra el 10 de diciembre.\nPrecio: 20 €.\nFicha oficial: http
- s://www.nextcaddy.com/tour/75293\nConfirma fechas y condiciones en la web 
- del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75293
-END:VEVENT
-BEGIN:VEVENT
 UID:a6458c4a27c0d3b24ecd@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Sherry International Golf Group (SIGG) - Martes 15 diciembre 2026 (
@@ -57,7 +27,7 @@ URL:https://www.nextcaddy.com/tour/76115
 END:VEVENT
 BEGIN:VEVENT
 UID:7b82b0bb9099603158d6@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Sherry International Golf Group (SIGG) - Jueves 17 diciembre 2026 (
@@ -73,7 +43,7 @@ URL:https://www.nextcaddy.com/tour/76116
 END:VEVENT
 BEGIN:VEVENT
 UID:5cf4329c042d20c36231@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Torneo ZOF - Domingo 20 Diciembre 2026 (Grupo privado)
@@ -88,7 +58,7 @@ URL:https://www.nextcaddy.com/tour/75175
 END:VEVENT
 BEGIN:VEVENT
 UID:911270a10f547f9ad048@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:"Premio familia Morenés" (Grupo Privado)
@@ -103,7 +73,7 @@ URL:https://www.nextcaddy.com/tour/75837
 END:VEVENT
 BEGIN:VEVENT
 UID:5373510a2c86bfa651d6@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Medina Vs The Rest of the World (Grupo Privado)
@@ -118,7 +88,7 @@ URL:https://www.nextcaddy.com/tour/76007
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)

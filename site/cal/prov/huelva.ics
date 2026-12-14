@@ -10,81 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7d430a901d28f12748dc@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Somabay Worlcup Invitational & Final
-LOCATION:Golf el Rompido\, Cartaya\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b1bd9b5ea654e51d2a755be/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1bd9b5ea654e51d2a755be/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:d73959292e8f98fa47e9@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:13ª Jornada Camaleón Golf
-LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  7 de diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b166fa4416dec3de39aa270/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:830445cf7b3d44ce461c@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:5ª Jornada Lpgh XXVI Edición. (Dunas-Bellavista)
-LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
-  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6afe33f59c9e80fccf03246d/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afe33f59c9e80fccf03246d/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:858acfb3a118c03832df@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:5ª Jornada Lpgh XXVI Edición.(Islantilla-Portil)
-LOCATION:Islantilla Golf Resort\, S.l\, Lepe\, Huelva
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 3 de
-  diciembre\, cierra el 11 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6afe33589c9e80fccffbf069/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afe33589c9e80fccffbf069/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:6bc185c23c210ad18878@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Torneo de Principiantes
-LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/75921\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75921
-END:VEVENT
-BEGIN:VEVENT
 UID:3c110eeed5afe2e3eb98@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Infantil 4 Hoyos
@@ -98,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75959
 END:VEVENT
 BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb
@@ -112,7 +39,7 @@ URL:https://www.nextcaddy.com/tour/75814
 END:VEVENT
 BEGIN:VEVENT
 UID:5691ed19a82a790cb964@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:14ª Jornada Camaleçon Golf 26/27 (4 PALOS)

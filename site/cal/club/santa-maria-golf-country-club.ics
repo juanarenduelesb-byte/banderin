@@ -10,37 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9aa1aedc8fcec2a0188e@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Texas Scramble 13-12-26
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 12 d
- e diciembre\, cierra el 12 de diciembre.\nPrecio: Gratis.\nFicha oficial: 
- https://www.nextcaddy.com/tour/76111\nConfirma fechas y condiciones en la 
- web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76111
-END:VEVENT
-BEGIN:VEVENT
-UID:81c697193887c3debd34@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:d
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76114\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76114
-END:VEVENT
-BEGIN:VEVENT
 UID:62a71bd0a2d4b311bdef@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Monday Club 14-12-26

@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:bfff6be0c7023417957a@banderin.es
-DTSTAMP:20261213T204114Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Torneig del Fred
-LOCATION:Club de Golf Castellterçol\, Castellterçol\, Barcelona
-DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
- .com/es/campeonatos/torneig-del-fred-2026-12-12\nConfirma fechas y condici
- ones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/torneig-del-fred-2026-12-12
-END:VEVENT
-BEGIN:VEVENT
 UID:23816f1809a716ae8956@banderin.es
-DTSTAMP:20261213T204114Z
+DTSTAMP:20261214T041538Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270503
 SUMMARY:CIRCUIT NACIONAL 5A CATEGORIA 2027 (Castellterçol)
