@@ -47,7 +47,7 @@
    "ruta": "cerebro/07-metricas.md",
    "titulo": "07 · Métricas",
    "resumen": "Métrica norte: suscriptores activos a los avisos (tabla suscriptores, estado='activo', D1).",
-   "palabras": 200
+   "palabras": 270
   },
   {
    "ruta": "cerebro/08-negocio.md",
@@ -100,8 +100,8 @@
   {
    "ruta": "cerebro/semana.md",
    "titulo": "Semana en Banderín",
-   "resumen": "Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 212 torneos en juego; en los próximos 14 días, 457; en total en la web, 1469. Comunidad con más torneos este finde: Andalucía (80).",
-   "palabras": 2723
+   "resumen": "Resumen: el fin de semana del sábado 12 dic y domingo 13 dic hay 99 torneos en juego; en los próximos 14 días, 384; en total en la web, 1373. Comunidad con más torneos este finde: Andalucía (39).",
+   "palabras": 1833
   }
  ]
 }

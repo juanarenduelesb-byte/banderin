@@ -2,12 +2,12 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-12 09:26 UTC
+Actualizado: 2026-12-14 07:19 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
 | [Director de Banderín](equipo/ceo.md) | Cuando le escribes en la oficina | A1 | — | sin ejecutar |  |
-| [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | 2026-12-07 07:20 | 🟡 aviso | W50: 14 activos (+7; 11 reales, eran 4). 7 altas confirmadas, 3 perdidas por caducar y 3 pendientes. Torneos 1.195 (+214, Valenciana 7→127); |
+| [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A1 | 2026-12-14 07:19 | 🟡 aviso | W51: 15 activos (+1; 12 reales). 1 sola alta y 3 perdidas por caducar. Primera medida de Supabase: 58 cuentas de la app (+5), 4 veces más qu |
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A3 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
