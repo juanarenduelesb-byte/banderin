@@ -7,6 +7,8 @@ entender y posicionar la web:
   site/torneos-golf/index.html                 todas las comunidades
   site/torneos-golf/<comunidad>/index.html     una por comunidad
   site/torneos-golf/<comunidad>/<provincia>/   una por provincia
+  site/torneos-golf/[<comunidad>/[<provincia>/]]este-fin-de-semana/   lo que se juega este finde
+  site/torneos-golf/[<comunidad>/]navidad/     torneos de Navidad (y otras temporadas de TEMPORADAS)
   site/en/index.html                           portada en inglés (copia de index.html)
   site/sitemap.xml
   y rellena en site/index.html los enlaces del pie y la descripción.
@@ -69,6 +71,20 @@ ALIAS = {
 }
 MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 DIA = ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom']
+DIA_LARGO = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
+# Fin de semana igual que «Este finde» en site/app.js: el sábado que viene (o el de ayer si hoy es domingo)
+# y el domingo; si ya ha empezado, desde hoy.
+_SAT = TODAY + dt.timedelta(days=(5 - TODAY.weekday()) % 7) if TODAY.weekday() != 6 else TODAY - dt.timedelta(days=1)
+WE = (max(_SAT, TODAY).isoformat(), (_SAT + dt.timedelta(days=1)).isoformat())
+FINDE = 'este-fin-de-semana'
+# Temporadas con página propia («torneos de golf de Navidad»). Un torneo entra si se juega dentro de la ventana
+# o si lleva la fiesta en el nombre y se juega cerca (ventana de nombre). Las ventanas pueden cruzar el año.
+TEMPORADAS = [
+    {'slug': 'navidad', 'nombre': 'Navidad', 'ini': (12, 20), 'fin': (1, 6), 'kw_ini': (12, 1), 'kw_fin': (1, 15),
+     'kw': r'navid|nadal|nochebuena|nochevieja|a[nñ]o nuevo|reyes|christmas|xmas|turr[oó]n|bel[eé]n|pap[aá] noel|santa claus|san silvestre|inocentes',
+     'dias': [((12, 24), 'Nochebuena'), ((12, 25), 'Navidad'), ((12, 31), 'Nochevieja'), ((1, 1), 'Año Nuevo'), ((1, 6), 'Reyes')]},
+]
+MIN_TEMP = 3  # con menos torneos la página de temporada no se indexa (España) o no se genera (comunidad)
 e = html.escape
 
 
@@ -314,6 +330,99 @@ def month_groups(ts, here=None):
     return ''.join(out)
 
 
+def in_weekend(t):
+    return t['s'] <= WE[1] and (t.get('e') or t['s']) >= WE[0]
+
+
+def we_label():
+    """«sábado 5 y domingo 6 de diciembre» (o solo el domingo si ya es domingo)."""
+    a, b = d(WE[0]), d(WE[1])
+    if a == b:
+        return '%s %d de %s' % (DIA_LARGO[b.weekday()], b.day, MES[b.month - 1])
+    if a.month == b.month:
+        return '%s %d y %s %d de %s' % (DIA_LARGO[a.weekday()], a.day, DIA_LARGO[b.weekday()], b.day, MES[b.month - 1])
+    return '%s %d de %s y %s %d de %s' % (DIA_LARGO[a.weekday()], a.day, MES[a.month - 1], DIA_LARGO[b.weekday()], b.day, MES[b.month - 1])
+
+
+def we_short():
+    """«5-6 dic» para el título."""
+    a, b = d(WE[0]), d(WE[1])
+    if a == b:
+        return '%d %s' % (b.day, MES[b.month - 1][:3])
+    return ('%d-%d %s' % (a.day, b.day, MES[b.month - 1][:3])) if a.month == b.month else ('%d %s-%d %s' % (a.day, MES[a.month - 1][:3], b.day, MES[b.month - 1][:3]))
+
+
+def fit(*titles):
+    """El primer título que cabe en 60 caracteres (Google corta los más largos); si ninguno, el último."""
+    return next((x for x in titles if len(x) <= 60), titles[-1])
+
+
+def we_link(path, n):
+    return '<a class="btn ghost" href="%s%s/">Este fin de semana: %s</a>' % (path, FINDE, plural(n, 'torneo', 'torneos'))
+
+
+def weekend_page(path, place, ts_all, crumb_items, extra_nav, counts, current_ccaa, cal=None, by_ccaa=False):
+    """Página «Torneos de golf este fin de semana en <lugar>». Devuelve True si tiene torneos (indexable)."""
+    ts = [t for t in ts_all if in_weekend(t)]
+    n = len(ts)
+    lbl = we_label()
+    title = fit('Torneos de golf este fin de semana en %s | Banderín' % place,
+                'Torneos de golf este finde en %s | Banderín' % place,
+                'Torneos de golf este fin de semana en %s' % place)
+    if n:
+        desc = ('%s de golf este fin de semana (%s) en %s, con su club y el enlace para inscribirte. '
+                'Revisado cada mañana.' % (plural(n, 'torneo', 'torneos').capitalize(), we_short(), place))
+        opn = sum(1 for t in ts if is_open(t))
+        clubs = len({t.get('club') for t in ts if t.get('club')})
+        intro = 'Este fin de semana (%s) se %s %s de golf en %s, en %s. ' % (
+            lbl, 'juega' if n == 1 else 'juegan', plural(n, 'torneo', 'torneos'), place, plural(clubs, 'club', 'clubes'))
+        if opn:
+            intro += ('%d siguen con la inscripción abierta. ' % opn) if opn > 1 else 'Uno sigue con la inscripción abierta. '
+        intro += 'Cada torneo enlaza a su ficha oficial para inscribirte.'
+    else:
+        desc = 'Torneos de golf este fin de semana en %s: qué se juega y dónde inscribirse. Revisado cada mañana.' % place
+        intro = ('Este fin de semana (%s) no hay torneos de golf publicados en %s. Abajo tienes los próximos, '
+                 'y los de este finde en el resto de España.' % (lbl, place))
+    fq = [('¿Qué torneos de golf hay este fin de semana en %s?' % place,
+           ('Este fin de semana (%s) hay %s en %s; la lista de arriba los ordena por día.' % (lbl, plural(n, 'torneo', 'torneos'), place))
+           if n else 'Este fin de semana no hay ninguno publicado. Más arriba tienes los próximos.'),
+          ('¿Todavía me puedo inscribir?',
+           'Depende de cada torneo: los que marcan «Inscripción abierta» aún admiten jugadores. El resto ya cerró el plazo '
+           'o se inscribe directamente en el club; la ficha oficial lo indica.'),
+          ('¿Cada cuánto se actualiza?',
+           'Cada mañana se revisan las webs de las federaciones, los clubes y las plataformas de inscripción. El lunes la página '
+           'pasa a mostrar el fin de semana siguiente.')]
+    faq_html = '<section class="faq"><h2>Preguntas frecuentes</h2>%s</section>' % ''.join(
+        '<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in fq)
+    if n:
+        listing = day_groups(ts, by_ccaa)
+    else:
+        nxt = [t for t in ts_all if t['s'] > WE[1]][:8]
+        listing = ('<section class="month"><h2>Próximos torneos en %s</h2><ol class="evs">%s</ol></section>' % (
+            e(place), ''.join(event_li(t) for t in nxt))) if nxt else ''
+        listing += ('<p class="cta"><a class="btn ghost" href="/%s/%s/">Este finde en toda España</a></p>' % (HUB, FINDE)) if place != 'España' else ''
+    page(path, title, desc, 'Torneos de golf este fin de semana en %s' % place, lbl.capitalize(), place, ts,
+         crumb_items, extra_nav, counts, current_ccaa, cal=cal, intro=intro, faq_html=faq_html, here=path, listing=listing)
+    return bool(n)
+
+
+def day_groups(ts, by_ccaa=False):
+    """Torneos agrupados por día (los de varios días, en el primero que cae en el finde)."""
+    out, cur = [], None
+    for t in sorted(ts, key=lambda t: (max(t['s'], WE[0]), (t.get('ccaa') or '') if by_ccaa else '', t['n'])):
+        k = max(t['s'], WE[0])
+        if k != cur:
+            if cur:
+                out.append('</ol></section>')
+            x = d(k)
+            out.append('<section class="month"><h2>%s %d de %s</h2><ol class="evs">' % (DIA_LARGO[x.weekday()].capitalize(), x.day, MES[x.month - 1]))
+            cur = k
+        out.append(event_li(t))
+    if cur:
+        out.append('</ol></section>')
+    return ''.join(out)
+
+
 def faq(place):
     qs = [
         ('¿Cómo me inscribo en un torneo de golf en %s?' % place,
@@ -371,14 +480,14 @@ def cats(ts):
         '<li>%s <b>%d</b></li>' % (e(k), v) for k, v in sorted(c.items(), key=lambda x: -x[1]))
 
 
-def page(path, title, desc, h1, eyebrow, place, ts, crumb_items, extra_nav, counts, current_ccaa, alias=None, cal=None, intro=None, faq_html=None, here=None, extra_ld=()):
+def page(path, title, desc, h1, eyebrow, place, ts, crumb_items, extra_nav, counts, current_ccaa, alias=None, cal=None, intro=None, faq_html=None, here=None, extra_ld=(), listing=None, robots=None):
     cr_html, cr_ld = crumbs(crumb_items)
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'description': desc,
            'url': BASE + path, 'inLanguage': 'es', 'isPartOf': {'@type': 'WebSite', 'name': 'Banderín', 'url': BASE + '/'},
            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(ts), 'itemListElement': [
                {'@type': 'ListItem', 'position': i + 1, 'item': event_ld(t)} for i, t in enumerate(ts[:60])]}},
           cr_ld] + list(extra_ld)
-    robots = 'index,follow,max-image-preview:large' if ts else 'noindex,follow'
+    robots = robots or ('index,follow,max-image-preview:large' if ts else 'noindex,follow')
     intro = intro or stats_text(ts, place)
     if alias:
         intro += ' Incluye %s.' % alias
@@ -388,11 +497,110 @@ def page(path, title, desc, h1, eyebrow, place, ts, crumb_items, extra_nav, coun
             '<a class="btn ghost" href="/#calendario">Ver el calendario</a>%s</p>'
             '<p class="upd">Se actualiza cada mañana.</p></section>' % (e(eyebrow), e(h1), e(intro), cats(ts), cal_link(cal) if ts and cal else ''),
             extra_nav,
-            month_groups(ts, here) if ts else '',
+            listing if listing is not None else month_groups(ts, here) if ts else '',
             top_clubs(ts) if not here else '', faq_html or faq(place), regions_nav(counts, current_ccaa), '</main>', footer(''), '</body></html>']
     out = SITE / path.strip('/') / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text('\n'.join(body), encoding='utf-8')
+
+
+def temp_window(tp):
+    """Fechas (ini, fin, kw_ini, kw_fin) de la próxima temporada que aún no ha terminado."""
+    def rng(a, b, y):
+        x = dt.date(y, *a)
+        z = dt.date(y + (1 if b < a else 0), *b)
+        return x, z
+    for y in (TODAY.year - 1, TODAY.year):
+        ini, fin = rng(tp['ini'], tp['fin'], y)
+        if fin >= TODAY:
+            break
+    kin = dt.date(ini.year, *tp['kw_ini'])
+    kfin = dt.date(ini.year + (1 if tp['kw_fin'] < tp['kw_ini'] else 0), *tp['kw_fin'])
+    return ini, fin, kin, kfin
+
+
+def temp_ts(tp, ts):
+    ini, fin, kin, kfin = temp_window(tp)
+    kw = re.compile(tp['kw'], re.I)
+    a, b, ka, kb = ini.isoformat(), fin.isoformat(), kin.isoformat(), kfin.isoformat()
+    return [t for t in ts if (t['s'] <= b and (t.get('e') or t['s']) >= a)
+            or (kw.search(t['n']) and t['s'] <= kb and (t.get('e') or t['s']) >= ka)]
+
+
+def temp_years(tp):
+    ini, fin = temp_window(tp)[:2]
+    return str(ini.year) if ini.year == fin.year else '%d-%s' % (ini.year, str(fin.year)[2:])
+
+
+def season_page(tp, path, place, ts_all, crumb_items, extra_nav, counts, current_ccaa, min_n=MIN_TEMP):
+    """Página «Torneos de golf de <temporada> en <lugar>». Devuelve el número de torneos (indexable si >= min_n)."""
+    ts = temp_ts(tp, ts_all)
+    n = len(ts)
+    ini, fin = temp_window(tp)[:2]
+    nom, yrs = tp['nombre'], temp_years(tp)
+    kw = re.compile(tp['kw'], re.I)
+    en = '' if place == 'España' else ' en %s' % place
+    title = fit('Torneos de golf de %s %s%s | Banderín' % (nom, yrs, en), 'Torneos de golf de %s%s | Banderín' % (nom, en),
+                'Torneos de golf de %s%s' % (nom, en))
+    # El rango que se cuenta es el real: los torneos con la fiesta en el nombre pueden caer antes o después de la ventana.
+    desde = min([ini.isoformat()] + [max(t['s'], ISO) for t in ts])
+    hasta = max([fin.isoformat()] + [t['s'] for t in ts])
+    rango = 'del %s al %s' % (flong(desde), flong(hasta))
+    if n:
+        clubs = len({t.get('club') for t in ts if t.get('club')})
+        nk = sum(1 for t in ts if kw.search(t['n']))
+        opn = sum(1 for t in ts if is_open(t))
+        desc = ('%s de golf en %s %s%s (%s): fechas, clubes e inscripción. Revisado cada mañana.'
+                % (plural(n, 'torneo', 'torneos').capitalize(), nom, yrs, en, rango))
+        intro = 'En %s %s (%s) hay %s de golf%s, en %s. ' % (nom, yrs, rango, plural(n, 'torneo', 'torneos'), en, plural(clubs, 'club', 'clubes'))
+        if nk:
+            intro += ('%d llevan la %s en el nombre. ' % (nk, nom)) if nk > 1 else 'Uno lleva la %s en el nombre. ' % nom
+        if opn:
+            intro += ('%d tienen la inscripción abierta ahora mismo. ' % opn) if opn > 1 else 'Uno tiene la inscripción abierta ahora mismo. '
+        intro += 'Cada torneo enlaza a su ficha oficial para inscribirte.'
+    else:
+        desc = 'Torneos de golf de %s%s: qué se juega %s y dónde inscribirse. Revisado cada mañana.' % (nom, en, rango)
+        intro = ('Todavía no hay torneos de %s publicados%s (%s). Los clubes suelen publicarlos unas semanas antes; '
+                 'abajo tienes los próximos.' % (nom, en, rango))
+    # Días señalados: cuántos torneos caen en cada uno
+    marks = []
+    for (m, dd), lbl in tp.get('dias', []):
+        x = dt.date(ini.year + (1 if (m, dd) < tp['ini'] else 0), m, dd).isoformat()
+        k = sum(1 for t in ts if t['s'] <= x <= (t.get('e') or t['s']))
+        marks.append((lbl, x, k))
+    dias_html = ('<ul class="chips" aria-label="Días señalados">%s</ul>' % ''.join(
+        '<li>%s, %s <b>%d</b></li>' % (e(l), e(fday(x)), k) for l, x, k in marks)) if n and marks else ''
+    fq = [('¿Qué torneos de golf hay en %s%s?' % (nom, en),
+           ('%s %s hay %s%s, %s. La lista de arriba los ordena por fecha.' % (nom, yrs, plural(n, 'torneo', 'torneos'), en, rango))
+           if n else 'Todavía no hay ninguno publicado. Vuelve en unos días: la lista se revisa cada mañana.'),
+          ('¿Se juega al golf en los días de fiesta?',
+           ('Sí, aunque menos. %s.' % '; '.join('%s: %s' % (l, plural(k, 'torneo', 'torneos')) for l, x, k in marks)) if n else
+           'Algunos clubes organizan torneos especiales en los festivos; aparecerán aquí en cuanto los publiquen.'),
+          ('¿Cómo me inscribo?',
+           'Cada torneo enlaza a su ficha oficial en la federación, el club o la plataforma de inscripción. La inscripción y el pago '
+           'se hacen allí; muchos torneos de estas fechas son solo para socios, y la ficha lo indica.')]
+    faq_html = '<section class="faq"><h2>Preguntas frecuentes</h2>%s</section>' % ''.join(
+        '<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in fq)
+    if n:
+        listing = month_groups(ts)
+    else:
+        nxt = ts_all[:8]
+        listing = ('<section class="month"><h2>Próximos torneos%s</h2><ol class="evs">%s</ol></section>' % (
+            e(en), ''.join(event_li(t) for t in nxt))) if nxt else ''
+    robots = None if n >= min_n else 'noindex,follow'
+    page(path, title, desc, 'Torneos de golf de %s%s' % (nom, en), '%s %s' % (nom, yrs), place, ts, crumb_items,
+         dias_html + extra_nav, counts, current_ccaa, intro=intro, faq_html=faq_html, listing=listing, robots=robots)
+    return n
+
+
+def temp_link(tp, path, n):
+    return '<a class="btn ghost" href="%s%s/">Torneos de %s: %d</a>' % (path, tp['slug'], e(tp['nombre']), n)
+
+
+def temp_visible(tp):
+    """Se enlaza desde las demás páginas 45 días antes de empezar y hasta que termina."""
+    ini, fin = temp_window(tp)[:2]
+    return ini - dt.timedelta(days=45) <= TODAY <= fin
 
 
 def cal_link(cal):
@@ -478,6 +686,8 @@ def main():
     (hub_dir / 'index.html').write_text('\n'.join(hub), encoding='utf-8')
     pages.append(('/%s/' % HUB, True))
 
+    we_ccaa = {}  # comunidad -> torneos este finde
+    temp_ccaa = {}  # temporada -> {comunidad: torneos}
     for c, (short, provs) in CCAA.items():
         ts = by_c.get(c, [])
         cs = ccaa_slug(c)
@@ -488,10 +698,34 @@ def main():
         title = 'Torneos de golf en %s: calendario e inscripción | Banderín' % short
         desc = ('Calendario de %s de golf en %s: fechas, clubes, precios e inscripción. Revisado cada mañana en federaciones y clubes.'
                 % (plural(n, 'torneo', 'torneos'), short)) if n else ('Torneos de golf en %s: calendario de federaciones y clubes, revisado cada mañana.' % short)
+        nwe = sum(1 for t in ts if in_weekend(t))
+        tlinks = []
+        for tp in TEMPORADAS:
+            k = len(temp_ts(tp, ts))
+            if k >= MIN_TEMP:
+                tpath = path + tp['slug'] + '/'
+                season_page(tp, tpath, short, ts, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), (tp['nombre'], tpath)],
+                            '<p class="cta"><a class="btn ghost" href="%s">Todos los torneos en %s</a>'
+                            '<a class="btn ghost" href="/%s/%s/">%s en toda España</a></p>' % (path, e(short), HUB, tp['slug'], e(tp['nombre'])),
+                            counts, c)
+                pages.append((tpath, True))
+                temp_ccaa.setdefault(tp['slug'], {})[c] = k
+                if temp_visible(tp):
+                    tlinks.append(temp_link(tp, path, k))
         page(path, title, desc, 'Torneos de golf en %s' % short, c, short, ts,
              [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path)],
-             subnav('Por provincia', plinks), counts, c, ALIAS.get(c), ('ccaa', c))
+             (('<p class="cta">%s%s</p>' % (we_link(path, nwe) if nwe else '', ''.join(tlinks))) if nwe or tlinks else '') + subnav('Por provincia', plinks), counts, c, ALIAS.get(c), ('ccaa', c))
         pages.append((path, bool(n)))
+        if n:
+            wpath = path + FINDE + '/'
+            wlinks = ['<a href="/%s/%s/%s/%s/">%s <span>%d</span></a>' % (HUB, cs, slug(p), FINDE, e(p), k) for p in provs
+                      for k in [sum(1 for t in by_p.get((c, p), []) if in_weekend(t))] if k]
+            ok = weekend_page(wpath, short, ts, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), ('Este fin de semana', wpath)],
+                              '<p class="cta"><a class="btn ghost" href="%s">Todos los torneos en %s</a></p>' % (path, e(short)) +
+                              subnav('Este finde por provincia', wlinks), counts, c, ('ccaa', c))
+            pages.append((wpath, ok))
+            if ok:
+                we_ccaa[c] = nwe
         for p in provs:
             pts = by_p.get((c, p), [])
             ppath = '%s%s/' % (path, slug(p))
@@ -501,10 +735,19 @@ def main():
             title = 'Torneos de golf en %s: calendario e inscripción | Banderín' % p
             desc = ('Calendario de %s de golf en %s (%s): fechas, clubes, precios e inscripción, revisado cada mañana.'
                     % (plural(pn, 'torneo', 'torneos'), p, c)) if pn else ('Torneos de golf en %s (%s): calendario de federaciones y clubes, revisado cada mañana.' % (p, c))
+            pwe = sum(1 for t in pts if in_weekend(t))
             page(ppath, title, desc, 'Torneos de golf en %s' % p, c, p, pts,
                  [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), (p, ppath)],
-                 subnav('Otras provincias de %s' % c, sib), counts, c, ALIAS.get(p), ('prov', p))
+                 (('<p class="cta">%s</p>' % we_link(ppath, pwe)) if pwe else '') + subnav('Otras provincias de %s' % c, sib),
+                 counts, c, ALIAS.get(p), ('prov', p))
             pages.append((ppath, bool(pn)))
+            if pn:
+                wpath = ppath + FINDE + '/'
+                ok = weekend_page(wpath, p, pts, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), (p, ppath), ('Este fin de semana', wpath)],
+                                  '<p class="cta"><a class="btn ghost" href="%s">Todos los torneos en %s</a>'
+                                  '<a class="btn ghost" href="%s%s/">Este finde en %s</a></p>' % (ppath, e(p), path, FINDE, e(short)),
+                                  counts, c, ('prov', p))
+                pages.append((wpath, ok))
 
     # Una página por club
     for sg, c in sorted(CLUBS.items()):
@@ -613,6 +856,34 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text('\n'.join(body), encoding='utf-8')
         pages.append((path, True))
+
+    # Este fin de semana en toda España, con enlace a cada comunidad
+    wpath = '/%s/%s/' % (HUB, FINDE)
+    wl = ['<a href="/%s/%s/%s/">%s <span>%d</span></a>' % (HUB, ccaa_slug(c), FINDE, e(CCAA[c][0].replace('la Comunidad', 'Comunidad').replace('el País', 'País')), k)
+          for c, k in sorted(we_ccaa.items(), key=lambda x: -x[1])]
+    ok = weekend_page(wpath, 'España', T, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), ('Este fin de semana', wpath)],
+                      subnav('Este finde por comunidad', wl), counts, None, by_ccaa=True)
+    pages.append((wpath, ok))
+    nwe_all = sum(1 for t in T if in_weekend(t))
+    if nwe_all:
+        hp = hub_dir / 'index.html'
+        hp.write_text(hp.read_text(encoding='utf-8').replace(
+            '<a class="btn primary" href="/#lista">Abrir el buscador</a>',
+            '<a class="btn primary" href="/#lista">Abrir el buscador</a>' + we_link('/%s/' % HUB, nwe_all), 1), encoding='utf-8')
+
+    # Temporadas en toda España (Navidad...), con enlace a cada comunidad que tiene la suya
+    for tp in TEMPORADAS:
+        tpath = '/%s/%s/' % (HUB, tp['slug'])
+        tl = ['<a href="/%s/%s/%s/">%s <span>%d</span></a>' % (HUB, ccaa_slug(c), tp['slug'], e(CCAA[c][0].replace('la Comunidad', 'Comunidad').replace('el País', 'País')), k)
+              for c, k in sorted(temp_ccaa.get(tp['slug'], {}).items(), key=lambda x: -x[1])]
+        k = season_page(tp, tpath, 'España', T, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (tp['nombre'], tpath)],
+                        subnav('%s por comunidad' % tp['nombre'], tl), counts, None)
+        pages.append((tpath, k >= MIN_TEMP))
+        if k >= MIN_TEMP and temp_visible(tp):
+            hp = hub_dir / 'index.html'
+            hp.write_text(hp.read_text(encoding='utf-8').replace(
+                '<a class="btn primary" href="/#lista">Abrir el buscador</a>',
+                '<a class="btn primary" href="/#lista">Abrir el buscador</a>' + temp_link(tp, '/%s/' % HUB, k), 1), encoding='utf-8')
 
     # Índice de clubes
     if CLUBS:
