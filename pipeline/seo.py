@@ -87,6 +87,25 @@ TEMPORADAS = [
 MIN_TEMP = 3  # con menos torneos la página de temporada no se indexa (España) o no se genera (comunidad)
 e = html.escape
 
+# Marca: «banderin» a secas lo acaparan las tiendas de banderines; Google tiene que saber que Banderín = banderin.es.
+MARCA = 'Banderín (banderin.es)'
+TITULO_PORTADA = 'Torneos de golf en España: calendario | %s' % MARCA
+TITULO_PORTADA_EN = 'Golf tournaments in Spain: calendar | %s' % MARCA
+MARCA_DESC = ('Todos los torneos de golf amateur de España en un solo sitio: calendario, inscripción y precios de federaciones '
+              'y clubes, revisados cada mañana.')
+MARCA_LD = {'@context': 'https://schema.org', '@graph': [
+    {'@type': 'WebSite', '@id': BASE + '/#web', 'url': BASE + '/', 'name': 'Banderín', 'alternateName': ['banderin.es', 'Banderín golf'],
+     'description': MARCA_DESC, 'inLanguage': ['es', 'en'], 'publisher': {'@id': BASE + '/#org'}},
+    {'@type': 'Organization', '@id': BASE + '/#org', 'name': 'Banderín', 'alternateName': 'banderin.es', 'url': BASE + '/',
+     'logo': {'@type': 'ImageObject', 'url': BASE + '/icons/icon-512.png', 'width': 512, 'height': 512},
+     'image': BASE + '/og.jpg', 'description': MARCA_DESC, 'email': 'juanarenduelesb@gmail.com',
+     'sameAs': ['https://www.instagram.com/banderin.es/'], 'parentOrganization': {'@id': 'https://esclusa.eu/#org'}},
+    {'@type': 'Organization', '@id': 'https://esclusa.eu/#org', 'name': 'Esclusa', 'url': 'https://esclusa.eu'}]}
+
+
+def miles(n):
+    return '{:,}'.format(n).replace(',', '.')
+
 
 def slug(s):
     s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
@@ -281,6 +300,7 @@ def tid(u):
             return out
 
 
+PLACES = {}  # ruta de comunidad o provincia -> nombre corto; se rellena en main() (enlaces de la portada)
 CLUBS = {}  # slug del club -> {'name','path',...}; se rellena en main() antes de generar páginas
 MIN_CLUB = 2  # un club tiene página propia con 2 o más torneos próximos (con menos sería contenido fino)
 
@@ -457,6 +477,47 @@ def stats_text(ts, place):
     return txt + 'Cada torneo enlaza a su ficha oficial para inscribirte.'
 
 
+def place_lede(ts, place):
+    """Párrafo inicial de comunidades y provincias: cifras del día, los próximos torneos y los clubes con más torneos."""
+    txt = stats_text(ts, place)
+    if not ts:
+        return txt
+    txt = txt.replace(' Cada torneo enlaza a su ficha oficial para inscribirte.', '')
+    fut = [t for t in ts if t['s'] >= ISO]
+    if fut:
+        d0 = fut[0]['s']
+        day = [t for t in fut if t['s'] == d0]
+        when = 'Hoy' if d0 == ISO else 'Mañana' if d0 == (TODAY + dt.timedelta(days=1)).isoformat() else 'El %s' % flong(d0)
+        names = ['%s%s' % (t['n'], ' en ' + t['club'] if t.get('club') else '') for t in day[:3]]
+        if len(day) > 3:
+            names.append('%d más' % (len(day) - 3))
+        txt += ' %s se %s %s.' % (when, 'juega' if len(day) == 1 else 'juegan', y_list(names))
+    c = {}
+    for t in ts:
+        if t.get('club'):
+            c[t['club']] = c.get(t['club'], 0) + 1
+    best = [n for n, v in sorted(c.items(), key=lambda x: (-x[1], x[0]))[:3] if v > 1]
+    if len(best) > 1:
+        txt += ' Los clubes con más torneos son %s.' % y_list(best)
+    return txt + ' Cada torneo enlaza a su ficha oficial para inscribirte.'
+
+
+def y_list(xs):
+    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' y ' + xs[-1]
+
+
+def bare(name):
+    """«la Comunidad Valenciana» -> «Comunidad Valenciana», para títulos del tipo «Torneos de golf Madrid»."""
+    return re.sub(r'^(la|el) ', '', name)
+
+
+def place_title(name):
+    # La búsqueda real es «torneos de golf Madrid» (sin «en»): va en el título; el H1 dice «Torneos de golf en Madrid».
+    b = bare(name)
+    return fit('Torneos de golf %s: calendario e inscripción | Banderín' % b, 'Torneos de golf %s: calendario | Banderín' % b,
+               'Torneos de golf %s | Banderín' % b)
+
+
 def top_clubs(ts, k=12):
     c = {}
     for t in ts:
@@ -483,7 +544,7 @@ def cats(ts):
 def page(path, title, desc, h1, eyebrow, place, ts, crumb_items, extra_nav, counts, current_ccaa, alias=None, cal=None, intro=None, faq_html=None, here=None, extra_ld=(), listing=None, robots=None):
     cr_html, cr_ld = crumbs(crumb_items)
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'description': desc,
-           'url': BASE + path, 'inLanguage': 'es', 'isPartOf': {'@type': 'WebSite', 'name': 'Banderín', 'url': BASE + '/'},
+           'url': BASE + path, 'inLanguage': 'es', 'isPartOf': {'@type': 'WebSite', '@id': BASE + '/#web', 'name': 'Banderín', 'url': BASE + '/'},
            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(ts), 'itemListElement': [
                {'@type': 'ListItem', 'position': i + 1, 'item': event_ld(t)} for i, t in enumerate(ts[:60])]}},
           cr_ld] + list(extra_ld)
@@ -609,6 +670,25 @@ def cal_link(cal):
     return '<a class="btn ghost" href="%s" title="Se actualiza solo en tu calendario">Suscribirme al calendario</a>' % e(web)
 
 
+def buscadas(counts, by_p, k=8):
+    """Enlaces de la portada a las páginas de lugar que más ve Google (agentes/historico/gsc.json), con el texto que se busca."""
+    imp = {}
+    try:
+        g = json.loads((SITE.parent / 'agentes' / 'historico' / 'gsc.json').read_text(encoding='utf-8'))
+        for r in g.get('paginas', []):
+            imp[r['url'].replace(BASE, '')] = r.get('impresiones', 0)
+    except (OSError, ValueError, KeyError):
+        pass
+    # Desempate por número de torneos: sin datos de Google salen las comunidades con más torneos
+    n = {'/%s/%s/' % (HUB, ccaa_slug(c)): v for c, v in counts.items()}
+    n.update({'/%s/%s/%s/' % (HUB, ccaa_slug(c), slug(p)): len(v) for (c, p), v in by_p.items() if c in CCAA and p in CCAA[c][1]})
+    best = sorted((x for x in PLACES if n.get(x)), key=lambda x: (-imp.get(x, 0), -n.get(x, 0), x))[:k]
+    if not best:
+        return ''
+    return ('<div class="fregions"><h4>Las más buscadas</h4><nav aria-label="Las más buscadas">%s</nav></div>' %
+            ''.join('<a href="%s">Torneos de golf en %s</a>' % (x, e(PLACES[x])) for x in best))
+
+
 def subnav(title, links):
     if not links:
         return ''
@@ -631,6 +711,7 @@ def main():
         if t.get('club'):
             grp.setdefault(slug(t['club']), []).append(t)
     CLUBS.clear()
+    PLACES.clear()
     for sg, ts in grp.items():
         if not sg or len(ts) < MIN_CLUB:
             continue
@@ -695,7 +776,8 @@ def main():
         plinks = ['<a href="/%s/%s/%s/">%s <span>%d</span></a>' % (HUB, cs, slug(p), e(p), len(by_p.get((c, p), [])))
                   for p in provs if by_p.get((c, p))]
         n = len(ts)
-        title = 'Torneos de golf en %s: calendario e inscripción | Banderín' % short
+        title = place_title(short)
+        PLACES[path] = short
         desc = ('Calendario de %s de golf en %s: fechas, clubes, precios e inscripción. Revisado cada mañana en federaciones y clubes.'
                 % (plural(n, 'torneo', 'torneos'), short)) if n else ('Torneos de golf en %s: calendario de federaciones y clubes, revisado cada mañana.' % short)
         nwe = sum(1 for t in ts if in_weekend(t))
@@ -714,7 +796,8 @@ def main():
                     tlinks.append(temp_link(tp, path, k))
         page(path, title, desc, 'Torneos de golf en %s' % short, c, short, ts,
              [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path)],
-             (('<p class="cta">%s%s</p>' % (we_link(path, nwe) if nwe else '', ''.join(tlinks))) if nwe or tlinks else '') + subnav('Por provincia', plinks), counts, c, ALIAS.get(c), ('ccaa', c))
+             (('<p class="cta">%s%s</p>' % (we_link(path, nwe) if nwe else '', ''.join(tlinks))) if nwe or tlinks else '') + subnav('Por provincia', plinks), counts, c, ALIAS.get(c), ('ccaa', c),
+             intro=place_lede(ts, short))
         pages.append((path, bool(n)))
         if n:
             wpath = path + FINDE + '/'
@@ -732,14 +815,15 @@ def main():
             sib = ['<a href="/%s/%s/%s/"%s>%s <span>%d</span></a>' % (HUB, cs, slug(q), ' aria-current="page"' if q == p else '', e(q),
                                                                      len(by_p.get((c, q), []))) for q in provs if by_p.get((c, q))]
             pn = len(pts)
-            title = 'Torneos de golf en %s: calendario e inscripción | Banderín' % p
+            title = place_title(p)
+            PLACES[ppath] = p
             desc = ('Calendario de %s de golf en %s (%s): fechas, clubes, precios e inscripción, revisado cada mañana.'
                     % (plural(pn, 'torneo', 'torneos'), p, c)) if pn else ('Torneos de golf en %s (%s): calendario de federaciones y clubes, revisado cada mañana.' % (p, c))
             pwe = sum(1 for t in pts if in_weekend(t))
             page(ppath, title, desc, 'Torneos de golf en %s' % p, c, p, pts,
                  [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), (p, ppath)],
                  (('<p class="cta">%s</p>' % we_link(ppath, pwe)) if pwe else '') + subnav('Otras provincias de %s' % c, sib),
-                 counts, c, ALIAS.get(p), ('prov', p))
+                 counts, c, ALIAS.get(p), ('prov', p), intro=place_lede(pts, p))
             pages.append((ppath, bool(pn)))
             if pn:
                 wpath = ppath + FINDE + '/'
@@ -768,6 +852,8 @@ def main():
         intro += 'Cada torneo enlaza a su ficha oficial para inscribirte.'
         pv = c['prov']
         pp = next((('/%s/%s/%s/' % (HUB, ccaa_slug(cc), slug(pv))) for cc, (_, provs) in CCAA.items() if pv in provs and cc == c['ccaa']), None)
+        uni = c['ccaa'] in CCAA and not CCAA[c['ccaa']][1]  # comunidad de una sola provincia: su página es la de la provincia
+        pv_name = CCAA[c['ccaa']][0] if uni else pv
         crumb = [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB)]
         if c['ccaa'] in CCAA:
             crumb.append((c['ccaa'], '/%s/%s/' % (HUB, ccaa_slug(c['ccaa']))))
@@ -776,8 +862,9 @@ def main():
         crumb.append((nm, path))
         near = sorted([o for o in CLUBS.values() if o is not c and o['prov'] == pv and pv], key=lambda o: -len(o['ts']))[:12]
         sub = subnav('Otros clubes en %s' % pv, ['<a href="%s">%s <span>%d</span></a>' % (o['path'], e(o['name']), len(o['ts'])) for o in near]) if near else ''
-        if pp:
-            sub = '<p class="cta"><a class="btn ghost" href="%s">Todos los torneos en %s</a></p>' % (pp, e(pv)) + sub
+        if pp or uni:
+            sub = '<p class="cta"><a class="btn ghost" href="%s">Torneos de golf en %s</a></p>' % (
+                pp or '/%s/%s/' % (HUB, ccaa_slug(c['ccaa'])), e(pv_name)) + sub
         fq = [('¿Qué torneos de golf hay en %s?' % nm,
                'Ahora mismo hay %s en %s. La lista de arriba se actualiza cada mañana.' % (plural(n, 'torneo', 'torneos'), nm)),
               ('¿Cómo me inscribo en un torneo de %s?' % nm,
@@ -913,24 +1000,26 @@ def main():
     s = idx.read_text(encoding='utf-8')
     links = ''.join('<a href="/%s/%s/">%s</a>' % (HUB, ccaa_slug(c), e(c)) for c in sorted(CCAA, key=slug) if counts[c])
     block = ('<!--seo:links--><div class="fregions"><h4>Torneos por comunidad</h4><nav aria-label="Torneos por comunidad">'
-             '<a href="/%s/">Todas las comunidades</a>%s</nav></div><!--/seo:links-->' % (HUB, links))
+             '<a href="/%s/">Todas las comunidades</a>%s</nav></div>%s<!--/seo:links-->' % (HUB, links, buscadas(counts, by_p)))
     s = re.sub(r'<!--seo:links-->.*?<!--/seo:links-->', lambda m: block, s, flags=re.S)
     hund = max(100, len(T) // 100 * 100)
-    desc = ('Calendario de los torneos de golf de España: más de %d de federaciones y clubes, con fechas, precios '
-            'e inscripción. Actualizado cada mañana.' % hund)
+    desc = ('%s: los torneos de golf de España en un calendario, más de %s de federaciones y clubes, con fechas '
+            'e inscripción. Actualizado cada mañana.' % (MARCA, miles(hund)))
     s = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*(")',
                lambda m: m.group(1) + desc + m.group(2), s)
+    s = re.sub(r'<title>[^<]*</title>', lambda m: '<title>%s</title>' % e(TITULO_PORTADA), s, count=1)
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">%s</script>'
+               % json.dumps(MARCA_LD, ensure_ascii=False).replace('</', '<\\/'), s, count=1, flags=re.S)
     s = versionar(s)
     idx.write_text(s, encoding='utf-8')
 
     # Portada en inglés: misma aplicación, servida en /en/
     en = s.replace('<html lang="es">', '<html lang="en">', 1)
-    en_desc = ('Every golf tournament in Spain in one calendar: more than %d from federations and clubs, with dates, prices '
-               'and entry links. Updated every morning.' % hund)
+    en_desc = ('%s: every golf tournament in Spain in one calendar, more than %s from federations and clubs, with dates '
+               'and entry links. Updated every morning.' % (MARCA, '{:,}'.format(hund)))
     en = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*(")',
                 lambda m: m.group(1) + en_desc + m.group(2), en)
-    en = en.replace('<title>Calendario de torneos de golf en España | Banderín</title>',
-                    '<title>Golf tournament calendar for Spain | Banderín</title>', 1)
+    en = en.replace('<title>%s</title>' % e(TITULO_PORTADA), '<title>%s</title>' % e(TITULO_PORTADA_EN), 1)
     en = en.replace('<link rel="canonical" href="%s/">' % BASE, '<link rel="canonical" href="%s/en/">' % BASE, 1)
     en = en.replace('<meta property="og:url" content="%s/">' % BASE, '<meta property="og:url" content="%s/en/">' % BASE, 1)
     en = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Every golf tournament in Spain, in one place">', en, count=1)

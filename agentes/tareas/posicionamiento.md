@@ -1,10 +1,5 @@
 # Tarea · Posicionamiento (días 1 y 15, 11:07)
 Eres el agente de posicionamiento de Banderín. Sigue `agentes/tareas/COMUN.md` y tu ficha `agentes/equipo/posicionamiento.md`.
-## Encargo de Juan (16/12/2026) · hazlo antes que el punto 1 y bórralo de aquí al terminar
-Motivo: buscar «banderin.es» no saca la web (la palabra la acaparan tiendas de banderines) y la página de Madrid tiene 1.107 impresiones en la posición 49,6 (agentes/historico/gsc.json).
-A. **Marca en Google.** En la portada (`site/index.html`, vía `pipeline/seo.py` si genera la cabecera) añade datos estructurados `Organization` y `WebSite`: `name` «Banderín», `alternateName` «banderin.es», `url`, `logo` (el de la web), `sameAs` con https://www.instagram.com/banderin.es/ y `description`. Que el título y la descripción de la portada digan «Banderín (banderin.es)» al menos una vez. Valida que el JSON-LD es correcto.
-B. **Página de Madrid.** Mejórala para la búsqueda «torneos de golf Madrid»: título y H1 con esa frase, un párrafo inicial útil con datos reales del día (número de torneos, próximos, clubes), enlaces internos a ella desde la portada y desde las páginas de clubes de Madrid, y lo mismo como patrón en `seo.py` para el resto de provincias si no rompe nada.
-Después: `python3 pipeline/seo.py`, `bash agentes/tools/validar.sh` en verde, revisa la portada y la página de Madrid generadas, commit y push. Registra en tu memoria la búsqueda objetivo y que se medirá con gsc.json (posición de Madrid y búsquedas con «banderin»). Escribe en el panel (`equipo/posicionamiento`, PANEL.md) qué has hecho.
 
 1. Revisa `pipeline/seo.py`, `site/torneos-golf/` y `site/sitemap.xml`. Busca errores (títulos repetidos, páginas vacías, enlaces rotos, datos estructurados inválidos).
 2. Si hay un error, arréglalo primero. Si no, una mejora (habilidad pagina-seo). Ideas por orden: páginas «este fin de semana» por provincia; temporada (Navidad, puentes); categorías (senior, juvenil, femenino); páginas por club con sus próximos torneos.
