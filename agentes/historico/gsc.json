@@ -1,0 +1,337 @@
+{
+ "actualizado": "2026-12-15T11:45:00Z",
+ "sitio": "sc-domain:banderin.es",
+ "desde": "2026-11-16",
+ "hasta": "2026-12-13",
+ "fuente": "Search Console (leído en el navegador el 15/12)",
+ "total": {
+  "clics": 234,
+  "impresiones": 7656,
+  "ctr": 3.1,
+  "posicion": 18.3
+ },
+ "serie": [
+  {
+   "d": "2026-11-16",
+   "clics": 10,
+   "impresiones": 165
+  },
+  {
+   "d": "2026-11-17",
+   "clics": 7,
+   "impresiones": 142
+  },
+  {
+   "d": "2026-11-18",
+   "clics": 4,
+   "impresiones": 158
+  },
+  {
+   "d": "2026-11-19",
+   "clics": 4,
+   "impresiones": 220
+  },
+  {
+   "d": "2026-11-20",
+   "clics": 2,
+   "impresiones": 305
+  },
+  {
+   "d": "2026-11-21",
+   "clics": 9,
+   "impresiones": 318
+  },
+  {
+   "d": "2026-11-22",
+   "clics": 10,
+   "impresiones": 393
+  },
+  {
+   "d": "2026-11-23",
+   "clics": 15,
+   "impresiones": 334
+  },
+  {
+   "d": "2026-11-24",
+   "clics": 7,
+   "impresiones": 266
+  },
+  {
+   "d": "2026-11-25",
+   "clics": 9,
+   "impresiones": 310
+  },
+  {
+   "d": "2026-11-26",
+   "clics": 8,
+   "impresiones": 300
+  },
+  {
+   "d": "2026-11-27",
+   "clics": 5,
+   "impresiones": 258
+  },
+  {
+   "d": "2026-11-28",
+   "clics": 8,
+   "impresiones": 326
+  },
+  {
+   "d": "2026-11-29",
+   "clics": 8,
+   "impresiones": 289
+  },
+  {
+   "d": "2026-11-30",
+   "clics": 8,
+   "impresiones": 279
+  },
+  {
+   "d": "2026-12-01",
+   "clics": 12,
+   "impresiones": 302
+  },
+  {
+   "d": "2026-12-02",
+   "clics": 10,
+   "impresiones": 285
+  },
+  {
+   "d": "2026-12-03",
+   "clics": 7,
+   "impresiones": 220
+  },
+  {
+   "d": "2026-12-04",
+   "clics": 7,
+   "impresiones": 224
+  },
+  {
+   "d": "2026-12-05",
+   "clics": 14,
+   "impresiones": 255
+  },
+  {
+   "d": "2026-12-06",
+   "clics": 9,
+   "impresiones": 264
+  },
+  {
+   "d": "2026-12-07",
+   "clics": 6,
+   "impresiones": 272
+  },
+  {
+   "d": "2026-12-08",
+   "clics": 15,
+   "impresiones": 273
+  },
+  {
+   "d": "2026-12-09",
+   "clics": 8,
+   "impresiones": 289
+  },
+  {
+   "d": "2026-12-10",
+   "clics": 5,
+   "impresiones": 278
+  },
+  {
+   "d": "2026-12-11",
+   "clics": 9,
+   "impresiones": 232
+  },
+  {
+   "d": "2026-12-12",
+   "clics": 7,
+   "impresiones": 326
+  },
+  {
+   "d": "2026-12-13",
+   "clics": 11,
+   "impresiones": 373
+  }
+ ],
+ "busquedas": [
+  {
+   "q": "torneos de golf españa 2025",
+   "clics": 0,
+   "impresiones": 215,
+   "posicion": 83.2
+  },
+  {
+   "q": "torneos de golf para aficionados",
+   "clics": 0,
+   "impresiones": 151,
+   "posicion": 63.1
+  },
+  {
+   "q": "torneos de golf abiertos",
+   "clics": 0,
+   "impresiones": 125,
+   "posicion": 58.8
+  },
+  {
+   "q": "master andalucia golf",
+   "clics": 0,
+   "impresiones": 93,
+   "posicion": 58.3
+  },
+  {
+   "q": "mygolf torneos",
+   "clics": 0,
+   "impresiones": 86,
+   "posicion": 72.1
+  },
+  {
+   "q": "el saler golf torneos",
+   "clics": 0,
+   "impresiones": 74,
+   "posicion": 8.6
+  },
+  {
+   "q": "torneo de golf madrid",
+   "clics": 0,
+   "impresiones": 73,
+   "posicion": 55.4
+  },
+  {
+   "q": "torneos golf elche",
+   "clics": 0,
+   "impresiones": 65,
+   "posicion": 30.1
+  },
+  {
+   "q": "reserva torneos de golf madrid",
+   "clics": 0,
+   "impresiones": 64,
+   "posicion": 63.4
+  },
+  {
+   "q": "golf ria de vigo torneos",
+   "clics": 2,
+   "impresiones": 61,
+   "posicion": 8.3
+  },
+  {
+   "q": "torneos de golf madrid",
+   "clics": 6,
+   "impresiones": 57,
+   "posicion": 41.8
+  },
+  {
+   "q": "golf el saler torneos",
+   "clics": 1,
+   "impresiones": 55,
+   "posicion": 6.2
+  },
+  {
+   "q": "torneo golf cadiz",
+   "clics": 0,
+   "impresiones": 50,
+   "posicion": 48.5
+  },
+  {
+   "q": "infinitum golf torneos",
+   "clics": 0,
+   "impresiones": 48,
+   "posicion": 9.1
+  },
+  {
+   "q": "torneos de golf",
+   "clics": 1,
+   "impresiones": 43,
+   "posicion": 60.7
+  },
+  {
+   "q": "torneos golf girona",
+   "clics": 0,
+   "impresiones": 44,
+   "posicion": 35.3
+  },
+  {
+   "q": "torneos de golf andalucia",
+   "clics": 2,
+   "impresiones": 5,
+   "posicion": 34.6
+  },
+  {
+   "q": "torneos golf catalunya",
+   "clics": 1,
+   "impresiones": 8,
+   "posicion": 14.1
+  },
+  {
+   "q": "banderin golf",
+   "clics": 1,
+   "impresiones": 6,
+   "posicion": 2.0
+  }
+ ],
+ "paginas": [
+  {
+   "url": "https://banderin.es/torneos-golf/madrid/",
+   "clics": 25,
+   "impresiones": 1107
+  },
+  {
+   "url": "https://banderin.es/",
+   "clics": 10,
+   "impresiones": 309
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/cataluna/",
+   "clics": 9,
+   "impresiones": 406
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/andalucia/",
+   "clics": 9,
+   "impresiones": 332
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/galicia/",
+   "clics": 9,
+   "impresiones": 115
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/murcia/",
+   "clics": 7,
+   "impresiones": 184
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/extremadura/",
+   "clics": 7,
+   "impresiones": 52
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/club/granada-club-de-golf/",
+   "clics": 7,
+   "impresiones": 45
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/baleares/",
+   "clics": 6,
+   "impresiones": 258
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/comunidad-valenciana/valencia/",
+   "clics": 6,
+   "impresiones": 127
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/asturias/",
+   "clics": 6,
+   "impresiones": 124
+  },
+  {
+   "url": "https://banderin.es/torneos-golf/la-rioja/",
+   "clics": 5,
+   "impresiones": 32
+  }
+ ],
+ "indexacion": {
+  "indexadas": 226,
+  "no_indexadas": 74
+ }
+}
