@@ -6,10 +6,10 @@
 
 ## Pasos
 
-1. Si el conector de Metricool no está disponible: sube la pieza a Google Drive (carpeta «Banderín · Reels», crea la carpeta si no existe), registra «aviso: Metricool sin conectar» y termina.
-2. Consulta la mejor hora de publicación de Instagram en Metricool para hoy.
-3. Crea la publicación programada (reel o carrusel) con texto, portada y hashtags.
-4. Registra el enlace o id de la publicación.
+1. Si el conector de Metricool no está disponible o la marca banderin.es (blogId 8917931) no tiene Instagram: deja la pieza «lista» en el panel con su vídeo, registra «aviso: Metricool sin Instagram» y termina.
+2. Copia el MP4 y la portada JPG a site/redes/<fecha>-<tema>.mp4|.jpg, commit y push, y espera a que https://banderin.es/redes/… responda 200 (Metricool pide URL pública y copia el archivo).
+3. Crea la publicación programada (REEL o carrusel) a la hora del plan, con texto, hashtags, media y videoThumbnailUrl.
+4. Pon la pieza en «programada» en el panel con el enlace del planificador y registra el id.
 
 ## Resultado
 
@@ -17,7 +17,7 @@ Publicación programada.
 
 ## Lista de control
 
-- ¿La hora es hoy y en el futuro?
+- ¿La hora es futura y respeta D-018 (una al día, 12 h de margen)?
 
 ## Quién la usa
 
