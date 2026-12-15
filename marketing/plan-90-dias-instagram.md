@@ -52,7 +52,7 @@ Encargo de Juan del 15/12/2026. Lo sigue el planificador de redes cada domingo (
 
 Una sola llamada a la acción por pieza. Portada, pie y llamada a la acción listos antes de programar.
 
-## Calendario por semanas (3 piezas: martes 20:30, jueves 20:30, sábado 19:00; redes produce el sábado a las 10:23)
+## Calendario por semanas (3 piezas: martes, jueves y sábado a las 18:00, la mejor hora de la tarde según Metricool; a las 20:30 hay la mitad de gente)
 
 | Semana | Fechas | Martes | Jueves | Sábado | Foco |
 |---|---|---|---|---|---|

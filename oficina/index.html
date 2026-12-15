@@ -457,7 +457,13 @@ a.card:hover{border-color:light-dark(#CFC6AF,#35503F);box-shadow:0 12px 32px rgb
 <section class="band"><div class="in">
   <div class="sec-h"><div><h2>Instagram · últimos 30 días</h2><p class="lead" id="igUpd"></p></div></div>
   <div class="stats" id="igK"></div>
+  <div class="stats" id="igK2" style="margin-top:16px"></div>
   <div class="card" style="margin-top:16px"><div class="hd"><h3>Alcance por día</h3><span class="legend"><span>Personas distintas que vieron algo de la cuenta</span></span></div><div id="igChart"></div></div>
+  <div class="bento" style="margin-top:16px">
+    <div class="card c-6"><div class="hd"><h3>Qué formato funciona</h3><span>alcance medio por reel</span></div><div class="rk" id="igFmt"></div></div>
+    <div class="card c-6"><div class="hd"><h3>Cuándo está tu gente</h3><span>más oscuro, más gente conectada</span></div><div id="igHeat"></div><p class="hint" id="igHeatN"></p></div>
+  </div>
+  <div class="card" style="margin-top:16px" id="igAud"><div class="hd"><h3>Audiencia</h3><span>edad, sexo y país</span></div><p class="hint" id="igAudT"></p></div>
   <div class="card" style="margin-top:16px" id="igLect" hidden><div class="hd"><h3>Qué nos dicen</h3><span>Analista</span></div><p class="lectura" id="igLectT"></p></div>
 </div></section>
 <section class="band redes"><div class="in">
@@ -626,10 +632,22 @@ function renderStats(){
   const reels=(ig.reels||[]).slice().sort((a,b)=>(b.alcance||0)-(a.alcance||0));
   const r30=(ig.reels||[]).filter(r=>r.fecha&&(Date.now()-pd(r.fecha))<30*864e5).length;
   $('igK').innerHTML=[[ig.seguidores,'Seguidores'],[sum(se,'alcance'),'Personas alcanzadas'],[sum(se,'vistas'),'Visualizaciones'],[sum(se,'interacciones'),'Interacciones'],[r30,'Reels publicados']].map(([v,l])=>'<div><b>'+fmt(v)+'</b><span>'+esc(l)+'</span></div>').join('');
+  const T=ig.totales||{};
+  $('igK2').innerHTML=[[T.cuentas,'Cuentas que interactuaron'],[T.compartidos,'Veces compartido'],[T.guardados,'Veces guardado'],[T.tiempo_medio!=null?String(T.tiempo_medio).replace('.',',')+' s':null,'Tiempo medio que ven un reel'],[T.retienen!=null?String(Math.round(T.retienen))+' %':null,'Se quedan más de 3 segundos']].map(([v,l])=>'<div><b>'+(typeof v==='number'?fmt(v):esc(v==null?'—':v))+'</b><span>'+esc(l)+'</span></div>').join('');
+  const F=ig.formatos||[],mf=Math.max(1,...F.map(x=>x.alcance_medio));
+  $('igFmt').innerHTML=F.map((x,i)=>'<div class="r"><span class="n">'+(i+1)+'</span><span class="t">'+esc(x.formato)+'<small>'+x.reels+' reels · '+fmt(x.compartidos)+' compartidos · '+fmt(x.guardados)+' guardados</small></span><span class="bw"><i style="width:'+Math.round(100*x.alcance_medio/mf)+'%"></i></span><span class="v">'+fmt(x.alcance_medio)+'</span></div>').join('')||'<p class="hint">Sin datos.</p>';
+  const H=ig.mejor_hora;
+  if(H&&H.length===7){const h0=6,h1=24,cw=600/(h1-h0+1),ch=26,mx=Math.max(...H.flat());let sv='<svg class="chart" viewBox="0 0 640 '+(7*ch+24)+'" role="img" aria-label="Mejor hora para publicar">';
+    ['L','M','X','J','V','S','D'].forEach((d,r)=>{sv+='<text x="0" y="'+(r*ch+18)+'">'+d+'</text>';for(let h=h0;h<h1;h++){const v=H[r][h]/mx;sv+='<rect x="'+(30+(h-h0)*cw)+'" y="'+(r*ch+2)+'" width="'+(cw-2)+'" height="'+(ch-4)+'" rx="3" style="fill:var(--deep2);opacity:'+(0.06+0.94*v).toFixed(2)+'"><title>'+['lunes','martes','miércoles','jueves','viernes','sábado','domingo'][r]+' '+h+':00</title></rect>'}});
+    [6,10,14,18,22].forEach(h=>{sv+='<text x="'+(30+(h-h0)*cw)+'" y="'+(7*ch+18)+'">'+h+'h</text>'});$('igHeat').innerHTML=sv+'</svg>';
+    const best=[];H.forEach((row,r)=>row.forEach((v,h)=>best.push([v,r,h])));best.sort((a,b)=>b[0]-a[0]);const dn=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
+    $('igHeatN').textContent='Mejores momentos: '+best.slice(0,3).map(b=>dn[b[1]]+' a las '+b[2]+':00').join(', ')+'. Por la tarde, las 18:00: es la hora de las piezas.'}
+  else{$('igHeat').innerHTML='<p class="hint">Sin datos.</p>'}
+  $('igAudT').textContent=ig.demografia?'':(ig.demografia_nota||'Sin datos todavía.');
   $('igChart').innerHTML=se.length?bars(se.map(x=>x.alcance||0),se.map(x=>x.d),{alt:'Alcance diario de Instagram'}):'<p class="hint">Sin datos.</p>';
   $('igLect').hidden=!ig.lectura;$('igLectT').textContent=ig.lectura||'';
   const mx=Math.max(1,...reels.map(r=>r.alcance||0));
-  $('igRk').innerHTML=reels.map((r,i)=>{const inner='<span class="n">'+(i+1)+'</span><span class="t">'+esc(r.titulo||'Reel')+'<small>'+esc(fd(r.fecha))+' · '+fmt(r.vistas)+' vistas · '+fmt(r.interacciones)+' interacciones</small></span><span class="bw"><i style="width:'+Math.round(100*(r.alcance||0)/mx)+'%"></i></span><span class="v">'+fmt(r.alcance)+'</span>';
+  $('igRk').innerHTML=reels.map((r,i)=>{const inner='<span class="n">'+(i+1)+'</span><span class="t">'+esc(r.titulo||'Reel')+'<small>'+esc(fd(r.fecha))+' · '+fmt(r.vistas)+' vistas · '+fmt(r.interacciones)+' interacciones'+(r.compartidos!=null?' · '+fmt(r.compartidos)+' compartidos · '+fmt(r.guardados)+' guardados · se ve '+String(r.tiempo).replace('.',',')+' s · '+Math.round(r.retienen)+' % pasa de 3 s':'')+'</small></span><span class="bw"><i style="width:'+Math.round(100*(r.alcance||0)/mx)+'%"></i></span><span class="v">'+fmt(r.alcance)+'</span>';
     return safe(r.url)?'<a href="'+esc(safe(r.url))+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="r">'+inner+'</div>'}).join('')||'<p class="hint">Sin reels todavía.</p>';
   const g=S.estadisticas.google;
   if(!g||!g.total){$('gBox').innerHTML='<div class="empty">Search Console aún no está conectado. Cuando lo esté, aquí salen los clics, las impresiones, las búsquedas y las páginas que más traen. Se actualiza solo cada mañana.</div>'}
