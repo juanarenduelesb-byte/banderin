@@ -41,6 +41,7 @@ No pongas `agente` si el equipo puede seguir trabajando sin ello (así la oficin
 
 ### `estadisticas/instagram` y `estadisticas/banderin` (analista, lunes; redes puede refrescar `instagram`)
 - `instagram`: Metricool, marca banderin.es (blogId 8917931). `{"seguidores", "seguidores_nota", "serie": [{"d": "AAAA-MM-DD", "alcance", "vistas", "interacciones", "contenido"}] (últimos 30 días; IGEV06, IGEV05, IGEV38, IGEV37), "reels": [{"fecha", "titulo" (primera frase del pie, corta), "url", "alcance", "vistas", "interacciones"}] (IGRE01, IGRE03, IGRE06, IGRE11, IGRE23, IGRE09), "actualizado", "fuente", "lectura": "<3–4 frases: qué funciona, qué no y qué hacer, con cifras>"}`.
+- `google`: copia de `agentes/historico/gsc.json` (Search Console, 28 días: `total`, `serie`, `busquedas`, `paginas`). La escribe el actualizador.
 - `banderin`: `{"serie": [{"fecha", "torneos", "suscriptores"}] (de agentes/historico/metricas.csv, una fila por fecha), "actualizado", "fuente"}`.
 
 ### `archivo/<id>` (cualquiera que entregue algo)

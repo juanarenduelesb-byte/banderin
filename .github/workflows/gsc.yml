@@ -1,0 +1,29 @@
+name: Search Console
+# Sin IA: cada mañana guarda clics, impresiones, búsquedas y páginas de Google en agentes/historico/gsc.json.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: gsc, cancel-in-progress: false }
+jobs:
+  gsc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Leer Search Console
+        env:
+          GSC_CREDENCIALES: ${{ secrets.GSC_CREDENCIALES }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+        run: |
+          pip install -q cryptography
+          python3 agentes/tools/gsc.py
+      - name: Guardar
+        run: |
+          git config user.name "banderin-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add agentes/historico/gsc.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Search Console $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

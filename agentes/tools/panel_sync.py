@@ -70,5 +70,10 @@ def archivo():
     return A
 
 
+def google():
+    p = os.path.join(RAIZ, 'agentes/historico/gsc.json')
+    return json.load(open(p)) if os.path.exists(p) else None
+
+
 if __name__ == '__main__':
-    json.dump({'equipo': equipo(), 'banderin': banderin(), 'archivo': archivo()}, sys.stdout, ensure_ascii=False, indent=1)
+    json.dump({'equipo': equipo(), 'banderin': banderin(), 'google': google(), 'archivo': archivo()}, sys.stdout, ensure_ascii=False, indent=1)

@@ -453,7 +453,7 @@ a.card:hover{border-color:light-dark(#CFC6AF,#35503F);box-shadow:0 12px 32px rgb
 
 <!-- ================= ESTADÍSTICAS ================= -->
 <div class="page" data-page="estadisticas" hidden>
-<section class="ph band"><div class="in row"><div><h1>Estadísticas</h1><p class="lead" id="stSub">Instagram, desde Metricool, y la web, desde las métricas semanales.</p></div></div></section>
+<section class="ph band"><div class="in row"><div><h1>Estadísticas</h1><p class="lead" id="stSub">Instagram, desde Metricool; Google, desde Search Console; y la web, desde las métricas semanales.</p></div></div></section>
 <section class="band"><div class="in">
   <div class="sec-h"><div><h2>Instagram · últimos 30 días</h2><p class="lead" id="igUpd"></p></div></div>
   <div class="stats" id="igK"></div>
@@ -465,7 +465,9 @@ a.card:hover{border-color:light-dark(#CFC6AF,#35503F);box-shadow:0 12px 32px rgb
   <div class="rk" id="igRk"></div>
 </div></section>
 <section class="band"><div class="in">
-  <div class="sec-h"><div><h2>La web</h2><p class="lead">Torneos en la web y suscriptores activos a los avisos, semana a semana.</p></div></div>
+  <div class="sec-h"><div><h2>La web en Google</h2><p class="lead" id="gUpd">Búsquedas de Google que llevan a banderin.es, últimos 28 días.</p></div></div>
+  <div id="gBox"></div>
+  <div class="sec-h" style="margin-top:40px"><div><h2>La web</h2><p class="lead">Torneos en la web y suscriptores activos a los avisos, semana a semana.</p></div></div>
   <div class="bento"><div class="card c-6"><div class="hd"><h3>Torneos próximos</h3><span id="wT"></span></div><div id="chT"></div></div><div class="card c-6"><div class="hd"><h3>Suscriptores activos</h3><span id="wS"></span></div><div id="chS"></div></div></div>
 </div></section>
 </div>
@@ -629,6 +631,13 @@ function renderStats(){
   const mx=Math.max(1,...reels.map(r=>r.alcance||0));
   $('igRk').innerHTML=reels.map((r,i)=>{const inner='<span class="n">'+(i+1)+'</span><span class="t">'+esc(r.titulo||'Reel')+'<small>'+esc(fd(r.fecha))+' · '+fmt(r.vistas)+' vistas · '+fmt(r.interacciones)+' interacciones</small></span><span class="bw"><i style="width:'+Math.round(100*(r.alcance||0)/mx)+'%"></i></span><span class="v">'+fmt(r.alcance)+'</span>';
     return safe(r.url)?'<a href="'+esc(safe(r.url))+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="r">'+inner+'</div>'}).join('')||'<p class="hint">Sin reels todavía.</p>';
+  const g=S.estadisticas.google;
+  if(!g||!g.total){$('gBox').innerHTML='<div class="empty">Search Console aún no está conectado. Cuando lo esté, aquí salen los clics, las impresiones, las búsquedas y las páginas que más traen. Se actualiza solo cada mañana.</div>'}
+  else{$('gUpd').textContent='Del '+fd(g.desde)+' al '+fd(g.hasta)+' · actualizado '+ago(g.actualizado)+'.';const gs=g.serie||[],mxq=Math.max(1,...(g.busquedas||[]).map(x=>x.impresiones||0));
+    $('gBox').innerHTML='<div class="stats" style="grid-template-columns:repeat(4,minmax(0,1fr))">'+[[g.total.clics,'Clics desde Google'],[g.total.impresiones,'Veces que salimos'],[String(g.total.ctr).replace('.',',')+' %','Porcentaje de clics'],[String(g.total.posicion).replace('.',','),'Posición media']].map(([v,l])=>'<div><b>'+(typeof v==='number'?fmt(v):esc(v))+'</b><span>'+esc(l)+'</span></div>').join('')+'</div>'+
+    '<div class="card" style="margin-top:16px"><div class="hd"><h3>Clics por día</h3><span>Google</span></div>'+bars(gs.map(x=>x.clics||0),gs.map(x=>x.d),{alt:'Clics diarios desde Google',h:150})+'</div>'+
+    '<div class="bento" style="margin-top:16px"><div class="card c-7"><div class="hd"><h3>Qué buscan</h3><span>por veces que salimos</span></div><div class="rk">'+(g.busquedas||[]).slice().sort((a,b)=>b.impresiones-a.impresiones).slice(0,12).map((x,i)=>'<div class="r"><span class="n">'+(i+1)+'</span><span class="t">'+esc(x.q)+'<small>'+fmt(x.clics)+' clics · posición '+esc(String(x.posicion).replace('.',','))+'</small></span><span class="bw"><i style="width:'+Math.round(100*x.impresiones/mxq)+'%"></i></span><span class="v">'+fmt(x.impresiones)+'</span></div>').join('')+'</div></div>'+
+    '<div class="card c-5"><div class="hd"><h3>Páginas que más traen</h3><span>clics</span></div><div class="mini-l">'+(g.paginas||[]).slice(0,10).map(x=>'<div><span class="p" style="min-width:5ch;text-align:right;color:var(--ink)">'+fmt(x.clics)+'</span><span>'+esc(String(x.url).replace(/^https:\/\/(www\.)?banderin\.es/,'')||'/')+'</span></div>').join('')+'</div></div></div>'}
   const w=(S.estadisticas.banderin||{}).serie||[];
   $('chT').innerHTML=line(w.map(x=>x.torneos),w.map(x=>x.fecha));$('chS').innerHTML=line(w.map(x=>x.suscriptores),w.map(x=>x.fecha));
   const dl=(f)=>w.length>1?(w[w.length-1][f]-w[w.length-2][f]>=0?'+':'')+fmt(w[w.length-1][f]-w[w.length-2][f])+' frente a la medida anterior':'';

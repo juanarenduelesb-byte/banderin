@@ -3,7 +3,7 @@ Mantienes al día el Centro de control de Juan (slug `28f41315-54cc-4837-af21-2d
 
 1. `git pull --rebase` y `python3 agentes/tools/panel_sync.py > /tmp/sync.json`.
 2. **Equipo:** para cada agente de `sync.equipo`, si `ultima` es más nueva que la del panel, escribe `equipo/<agente>` (sin tocar `trabajando` si es `true` y tiene menos de 1 hora; si lleva más de 2 horas en `true`, ponlo en `false`).
-3. **Web:** si `sync.banderin.serie` tiene una fecha nueva, actualiza `estadisticas/banderin`.
+3. **Web:** si `sync.banderin.serie` tiene una fecha nueva, actualiza `estadisticas/banderin`. Si `sync.google` existe y su `actualizado` es más nuevo que el de `estadisticas/google`, cópialo tal cual a `estadisticas/google` (Search Console, lo deja el flujo `gsc.yml` cada mañana).
 4. **Archivo:** añade a `archivo/` los elementos de `sync.archivo` que no existan. No borres nada.
 5. **Instagram (Metricool, marca banderin.es, blogId 8917931):**
    - `getAnalyticsDataByMetrics` de los últimos 30 días (IGEV01, IGEV37, IGEV05, IGEV06, IGEV38) y de reels desde el 1/11 (IGRE01, IGRE03, IGRE06, IGRE11, IGRE23, IGRE09). Reescribe `estadisticas/instagram` con `seguidores`, `serie`, `reels` y `actualizado`. Conserva la `lectura` (la escribe el analista los lunes).
