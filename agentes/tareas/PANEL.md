@@ -26,9 +26,9 @@ Una pieza por publicación. Campos:
 Juan cambia `estado` a `publicada` o `descartada` desde el panel: no lo pises. Si una pieza está `descartada`, no la produzcas.
 
 ### `esperan/<tema>` (cualquiera)
-Lo que solo puede hacer Juan. `{"titulo", "detalle", "prioridad": "alta|media|baja", "de": "<departamento>", "agente": "<id>", "enlace": "https://…", "fecha": "AAAA-MM-DD", "estado": "pendiente"}`.
+Solo lo que necesita físicamente la cuenta, la firma o el dinero de Juan (D-020). Las decisiones no van aquí: las toma el agente y las anota. `{"titulo", "detalle", "prioridad": "alta|media|baja", "de": "<departamento>", "agente": "<id>", "enlace": "https://…", "fecha": "AAAA-MM-DD", "estado": "pendiente"}`.
 Juan lo marca `hecha`. Si ves que ya está resuelto (p. ej. Metricool ya tiene Instagram), ponlo tú en `hecha`. No dupliques: busca antes por tema.
-Lo que pongas aquí va también en `agentes/PREGUNTAS.md` si es una decisión.
+No pongas `agente` si el equipo puede seguir trabajando sin ello (así la oficina no lo pinta como «espera tu decisión»).
 
 ### `opiniones/<AAAA-MM-DD>-<fuente>-<n>` (atención)
 `{"fecha", "fuente": "App Store|Google Play|Correo|Social", "estrellas": 1-5 (si hay), "texto": "<resumen o cita corta, sin datos personales>", "accion": "<qué hacemos con ello>"}`.

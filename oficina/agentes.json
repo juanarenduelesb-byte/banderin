@@ -12,7 +12,7 @@
   "Al terminar registras la ejecución (agentes/tools/registrar.py) y, si aprendiste algo que la próxima vez te ahorra un error, lo añades a tu memoria. Commit y push en el mismo paso.",
   "Si el cerebro dice algo que ya no es verdad, lo corriges en el mismo cambio y lo dices en el registro.",
   "Escribes en español de España: conclusión primero, frases cortas, cifras con punto de miles y coma decimal. Juan lee en el móvil: lo importante en 3 líneas.",
-  "Si algo no está claro y equivocarse tiene coste, no adivinas: lo dejas como pregunta para Juan en agentes/PREGUNTAS.md y sigues con el resto."
+  "Si algo no está claro, decides tú la opción más prudente y reversible, la anotas en «He decidido» con el porqué y sigues (D-020). Solo lo que necesita la cuenta, la firma o el dinero de Juan va a «Te esperan» del panel."
  ],
  "departamentos": {
   "dir": {

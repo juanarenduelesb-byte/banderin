@@ -25,7 +25,8 @@ Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba 
 - **D-020 · 15/12/2026 · Autonomía total: la oficina trabaja sola, sin el ok de Juan.** Juan: «que no necesiten mi okay, que lo hagan todo de forma autónoma y que se vayan mejorando». Sustituye a D-015 y a la parte de D-014 que pedía su aprobación. Desde hoy:
   - Estratega: propone el jueves y construye el jueves siguiente la propuesta abierta más antigua sin etiqueta `rechazada` (Juan puede pararla poniéndole esa etiqueta; no hace falta `aprobada`).
   - Posicionamiento, operaciones y desarrollo: fusionan sus cambios si `validar.sh` sale en verde, sin esperar a nadie.
-  - Productor: lo que aprueba Calidad queda hecho y se programa en Instagram; no pasa por «Para tu OK».
+  - Productor: lo que aprueba Calidad queda hecho y se programa en Instagram; no pasa por «Para tu OK». El margen de 12 h de D-018 deja de ser obligatorio: basta con programar antes de la hora.
+  - Nadie para el trabajo esperando a Juan: si hay que decidir, decide el agente la opción más prudente, lo anota en «He decidido» y sigue. En «Te esperan» solo va lo que necesita la cuenta o la firma de Juan.
   - Analista: cada lunes aplica él mismo las mejoras al equipo (tareas, habilidades, memorias, niveles dentro del tope) y elige la métrica norte.
   - Red de seguridad: todo cambio pasa por `validar.sh`; si la salud de la web falla tras un cambio, el agente que lo hizo lo revierte y baja a A1.
   - Lo que no cambia (CLAUDE.md, no negociable): nadie escribe a terceros (correos y mensajes siguen como borradores; solo sale Instagram de Banderín), nadie gasta dinero, borra datos de usuarios ni toca secretos, el acuerdo con Golf Directo y robots.txt. Aprobada por Juan.
