@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo de Golf de Salamanca
+X-WR-CALDESC:Torneos de golf: Campo de Golf de Salamanca. Se actualiza cada
+  mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d33286589ef46db54cf9@banderin.es
+DTSTAMP:20261215T150555Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Prueba Clasificatoria Gran Premio (Zarapicos)
+LOCATION:Campo de Golf de Salamanca\, Zarapicos\, Salamanca
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76179\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76179
+END:VEVENT
+END:VCALENDAR
