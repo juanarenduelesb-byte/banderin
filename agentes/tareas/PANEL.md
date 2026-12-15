@@ -39,6 +39,16 @@ Lo que pongas aquí va también en `agentes/PREGUNTAS.md` si es una decisión.
 ### `kpis/actual` (analista)
 `{"torneos", "torneos_fecha", "suscriptores", "suscriptores_nota", "cuentas", "cuentas_nota", "actualizado", "fuente"}`. Las notas dicen con qué se compara («+5 en la semana»).
 
+### `estadisticas/instagram` y `estadisticas/banderin` (analista, lunes; redes puede refrescar `instagram`)
+- `instagram`: Metricool, marca banderin.es (blogId 8917931). `{"seguidores", "seguidores_nota", "serie": [{"d": "AAAA-MM-DD", "alcance", "vistas", "interacciones", "contenido"}] (últimos 30 días; IGEV06, IGEV05, IGEV38, IGEV37), "reels": [{"fecha", "titulo" (primera frase del pie, corta), "url", "alcance", "vistas", "interacciones"}] (IGRE01, IGRE03, IGRE06, IGRE11, IGRE23, IGRE09), "actualizado", "fuente", "lectura": "<3–4 frases: qué funciona, qué no y qué hacer, con cifras>"}`.
+- `banderin`: `{"serie": [{"fecha", "torneos", "suscriptores"}] (de agentes/historico/metricas.csv, una fila por fecha), "actualizado", "fuente"}`.
+
+### `archivo/<id>` (cualquiera que entregue algo)
+Lo que crees y Juan deba poder encontrar: `{"carpeta": "Informes/Semanales" | "Producto/Propuestas" | "Redes/Guiones e ideas" | "Redes/Publicado en Instagram" | "Seguridad" | "Cerebro" | …, "nombre", "tipo": "documento|video|imagen|enlace|carpeta|instagram", "url": "<https://… o /_blob/…>", "fecha", "fuente": "<agente>", "desc": "<una línea>"}`. Las piezas con vídeo y los encargos con resultado salen solos; no los dupliques. Un documento del repositorio se enlaza a `https://github.com/juanarenduelesb-byte/banderin/blob/main/<ruta>`.
+
+### `tasks/<id>` (encargos)
+Los encargos que Juan pide desde la página IA del panel o desde la oficina. Los procesa el Productor (`productor.md`). No los borres.
+
 ## Avisos a Juan
 Juan quiere tres canales: el panel, el móvil (la notificación de la tarea) y su Gmail.
 - Correo: solo el planificador (domingo) y redes (el día que toca subir una pieza). `send_message` del conector de Gmail a la propia cuenta conectada (la de Juan; saca la dirección del remitente de un mensaje de `in:sent`). Asunto corto, cuerpo de 3–6 líneas con el enlace al panel: https://claude.ai/artifact/64K6NMwg1bfVxdaNkM617e. Nunca a nadie más.
