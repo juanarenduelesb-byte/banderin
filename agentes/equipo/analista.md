@@ -2,7 +2,7 @@
 
 # Analista y estratega de negocio
 
-`analista` · **Saber si Banderín crece y por qué** · Lunes, 08:16 (con los datos que deja el código a las 07:05) · Autonomía **A1** (ver `agentes/autonomia.json`)
+`analista` · **Saber si Banderín crece y por qué** · Lunes, 08:16 (con los datos que deja el código a las 07:05) · Autonomía **A3** (ver `agentes/autonomia.json`)
 
 > Medir cada semana la métrica norte y las de apoyo, explicar qué ha pasado y plantear a Juan tres decisiones concretas. Revisar también a los agentes: subir o bajar su autonomía.
 

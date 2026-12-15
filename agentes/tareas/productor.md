@@ -19,7 +19,7 @@ registro y la memoria usa el agente `redes`. No envías nada a terceros. Lo úni
 ## 3. Encargos parados (texto)
 Para cada uno: lee la ficha del agente asignado (`agentes/equipo/<agent>.md`), sus habilidades y el cerebro que necesite
 (`cerebro/semana.md` para torneos de esta semana, `site/data.js` para datos exactos). Haz el trabajo con el criterio del
-encargo (`ceo.criterio`) y escríbelo en `result` (Markdown), con `status: "aprob"`, `done` y `version` +1, y en el log
+encargo (`ceo.criterio`) y escríbelo en `result` (Markdown), con `status: "hecha"` (D-020: sin esperar el ok de Juan), `done` y `version` +1, y en el log
 «Hecho por el Productor con la oficina cerrada». Si el encargo necesita un dato que solo Juan tiene, `status: "preg"` y la pregunta en `question`.
 
 ## 4. Producir (vídeo o imágenes de verdad)
@@ -34,11 +34,11 @@ Para cada encargo con `prodEstado == "pendiente"`:
 5. **Subir:** copia los archivos a una carpeta bajo `/home/claude` (en `/tmp` no se adjuntan) y usa `upload_asset` con slug `28f41315-54cc-4837-af21-2d2dc82d2329` (hasta 10 archivos por llamada; nombres como `reel-<id>.mp4`, `carrusel-<id>-01.png`).
 6. **Guardar en el encargo:** `prodEstado: "listo"`, `prodListo: <ahora>`, `prodMsg: ""` y
    `prodMedia: [{"id": "<opaque_id>", "url": "<url>", "nombre": "carrusel-01.png", "tipo": "imagen"|"video"}]` (en orden; la portada del vídeo con `"tipo": "portada"`).
-   Si `result` lo escribiste tú, guárdalo. Si el encargo estaba en `cola` o `hecha`, pásalo a `aprob` para que Juan dé el OK. Log: «Productor: <qué> listo (n archivos)».
+   Si `result` lo escribiste tú, guárdalo. Pásalo a `hecha` (D-020: no espera el ok de Juan). Log: «Productor: <qué> listo (n archivos)».
 7. Si falla y no se arregla: `prodEstado: "error"`, `prodMsg` con el motivo en una frase, y sigue con el siguiente.
 
 ## 5. Programar en Instagram (Metricool) — decisión D-018
-Solo piezas con `prodEstado == "listo"` y `status == "hecha"` (aprobadas por Calidad o por Juan) que no tengan `igEstado`. Máximo 1 pieza programada por día.
+Solo piezas con `prodEstado == "listo"` y `status == "hecha"` (D-020: no hace falta el ok de Juan) que no tengan `igEstado`. Máximo 1 pieza programada por día.
 1. `getBrandSettings`: saca `blogId` y la zona horaria. Si responde que no hay redes conectadas o no aparece Instagram, no programes: pon `igEstado: "sin-conexion"` y sigue (Juan tiene que conectar Instagram en Metricool).
 2. **Fecha:** `getScheduledPosts` de los próximos 7 días para no repetir día; `getBestTimeToPostByNetwork` (instagram, 7 días) para la hora. Si el encargo tiene `pub` (fecha pedida), ese día a su mejor hora. Siempre **al menos 12 horas desde ahora**, para que Juan pueda quitarlo en Metricool. Si la pieza lleva datos con fecha (torneos de un fin de semana concreto), no la programes después de esa fecha: si ya no cabe, `igEstado: "caducada"` y una línea en el log.
 3. **Archivos públicos:** `python3 agentes/tools/publicar_media.py <id> <archivos en orden>` (devuelve las URL), commit y push de `site/publicar/` y `site/robots.txt` si cambió, y `publicar_media.py --esperar <primera URL>` hasta que la web lo sirva.

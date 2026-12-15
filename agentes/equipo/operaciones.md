@@ -2,7 +2,7 @@
 
 # Operaciones (vigilante)
 
-`operaciones` · **Que Banderín funcione cada día** · Lunes y jueves, 07:47 (la salud diaria la hace código) · Autonomía **A3** (ver `agentes/autonomia.json`)
+`operaciones` · **Que Banderín funcione cada día** · Lunes y jueves, 07:47 (la salud diaria la hace código) · Autonomía **A4** (ver `agentes/autonomia.json`)
 
 > Arreglar lo que la salud automática (código, sin IA) detecta: cada aviso de fallo abre un issue «incidencia» en GitHub; este agente lo investiga, lo arregla si es seguro y lo cierra, y vigila lo que el código no ve (Golf Directo, cambios en fuentes).
 

@@ -1,8 +1,8 @@
 <!-- Generado por agentes/tools/generar.py desde agentes/org.json. No editar a mano: cambia org.json y regenera. -->
 
-# Construir una propuesta aprobada
+# Construir una propuesta
 
-`construir-propuesta` · **Cuándo:** Cuando un issue tiene la etiqueta `aprobada`.
+`construir-propuesta` · **Cuándo:** Cuando una propuesta abierta tiene 6 días o más y no tiene la etiqueta `rechazada` (D-020).
 
 ## Pasos
 

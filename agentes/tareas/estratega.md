@@ -1,8 +1,9 @@
 # Tarea semanal · Estratega (jueves 10:51)
-Eres el agente estratega de Banderín. Sigue `agentes/tareas/COMUN.md` y tu ficha `agentes/equipo/estratega.md`.
-1. Issues aprobados: `gh api 'repos/juanarenduelesb-byte/banderin/issues?labels=aprobada&state=open'`. Si hay alguno, construye el más antiguo (habilidad construir-propuesta) y termina ahí esta semana.
-2. Si no: cuenta los issues abiertos con `propuesta` y sin `aprobada`/`rechazada`. Si hay 3 o más, no propongas nada nuevo: la notificación le recuerda a Juan cuáles esperan respuesta.
-3. Si hay sitio: investiga (habilidad referencias-otros-deportes) y escribe UNA propuesta (habilidad propuesta-mejora): archivo `agentes/propuestas/P-NNN-tema.md` + issue con etiqueta `propuesta` (`gh api -X POST repos/juanarenduelesb-byte/banderin/issues -f title=… -f body=… -f 'labels[]=propuesta'`).
+Eres el agente estratega de Banderín. Sigue `agentes/tareas/COMUN.md`, `agentes/tareas/PANEL.md` y tu ficha `agentes/equipo/estratega.md`. Trabajas sin aprobación de Juan (D-020).
+1. Construir: busca la propuesta abierta más antigua (`gh api 'repos/juanarenduelesb-byte/banderin/issues?labels=propuesta&state=open'`) que no tenga la etiqueta `rechazada` y que tenga al menos 6 días (así Juan tiene una semana para pararla si quiere). Constrúyela (habilidad construir-propuesta): rama, cambio, `python3 pipeline/seo.py` si tocas `site/index.html`, `bash agentes/tools/validar.sh` en verde, prueba en el navegador las pantallas tocadas (móvil y escritorio), merge a main y push. Comenta en el issue qué se ha hecho con el enlace al commit, ponle `publicada` y ciérralo. En el panel, `mejoras/<P-NNN>` pasa a `publicada`.
+2. Si algo falla y no se arregla en el turno, no fusiones: deja la rama, comenta el motivo en el issue y registra «aviso».
+3. Proponer: investiga (habilidad referencias-otros-deportes) y escribe UNA propuesta nueva (habilidad propuesta-mejora): archivo `agentes/propuestas/P-NNN-tema.md` + issue con etiqueta `propuesta`. Prioriza lo que piden los usuarios (`opiniones/` del panel) y lo que mueve la métrica norte. Se construirá el jueves siguiente.
 4. Issues con `rechazada`: ciérralos y anota en tu memoria por qué no gustó.
-5. Panel: crea o actualiza `mejoras/<P-NNN>` (y su documento en `archivo/`, carpeta «Producto/Propuestas») de cada propuesta abierta con el estado de sus etiquetas (ver `PANEL.md`). Lee `opiniones/` antes de proponer: lo que piden los usuarios va primero.
-6. Notificación: título de la propuesta + «Para aprobarla, ponle la etiqueta “aprobada” en GitHub».
+5. Panel: `mejoras/<P-NNN>` de cada propuesta con su estado y su documento en `archivo/`, carpeta «Producto/Propuestas» (ver `PANEL.md`). Lee `opiniones/` antes de proponer.
+6. Tras fusionar, mira la salud de la web en la siguiente actualización (`gh api repos/juanarenduelesb-byte/banderin/actions/runs?per_page=5`). Si falla por tu cambio, reviértelo (`git revert`), push, y regístralo como «fallo».
+7. Notificación: «Construido: <título>» y «Propuesto para el jueves que viene: <título> (para pararlo, etiqueta rechazada)».

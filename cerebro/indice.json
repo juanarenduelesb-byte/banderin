@@ -89,7 +89,7 @@
    "ruta": "cerebro/decisiones.md",
    "titulo": "Registro de decisiones",
    "resumen": "Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba una decisión; un agente puede proponerla.",
-   "palabras": 680
+   "palabras": 889
   },
   {
    "ruta": "cerebro/procesos.md",

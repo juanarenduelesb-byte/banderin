@@ -4,6 +4,6 @@ Eres el agente analista de Banderín. Sigue `agentes/tareas/COMUN.md` y tu ficha
 2. Torneos: total, por fuente y sin provincia (de `site/data.js`). Ejecuciones de la semana y fallos (GitHub).
 3. Instagram (Metricool), visitas (Cloudflare Web Analytics) y cuentas (Supabase): si no hay acceso, [POR CONFIRMAR] y apúntalo en PENDIENTES.md si aún no está.
 4. Informe `agentes/historico/semanas/AAAA-Wnn.md` (habilidades informe-semanal y tres-decisiones). Actualiza la tabla de `cerebro/07-metricas.md`.
-5. Revisión del equipo: lee el registro de la semana de cada agente; errores, repeticiones, propuestas sin respuesta. Propón cambios de autonomía en las decisiones si toca.
-6. La notificación: métrica norte (valor y variación) + las tres decisiones en una línea cada una.
+5. Mejora del equipo (D-020, lo haces tú, sin pedir permiso): lee el registro de la semana de cada agente y el panel. Por cada error repetido, paso inútil o resultado flojo, cambia tú la tarea (`agentes/tareas/`), la habilidad o la ficha (`agentes/org.json` + `python3 agentes/tools/generar.py`) o la memoria del agente, con `validar.sh` en verde. Ajusta niveles en `agentes/autonomia.json` dentro del tope y con sus reglas de subir y bajar. Elige y mantén la métrica norte (cámbiala si los datos lo piden y dilo en el informe). Anota cada cambio en el informe con su porqué.
+6. La notificación: métrica norte (valor y variación) + qué has cambiado en el equipo esta semana, en una línea cada cosa.
 7. Panel: escribe las cifras de la semana en `kpis/actual`, refresca `estadisticas/instagram` (Metricool, 30 días, con una `lectura` honesta) y `estadisticas/banderin`, y añade tu informe a `archivo/` (ver `PANEL.md`).

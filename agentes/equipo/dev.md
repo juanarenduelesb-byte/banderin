@@ -2,7 +2,7 @@
 
 # Desarrollo web
 
-`dev` · **Construye en la web y el pipeline** · Cuando hay una propuesta aprobada o un arreglo · Autonomía **A3** (ver `agentes/autonomia.json`)
+`dev` · **Construye en la web y el pipeline** · Cuando hay una propuesta que construir o un arreglo · Autonomía **A3** (ver `agentes/autonomia.json`)
 
 > Construir con cuidado lo aprobado: cambios pequeños, probados en móvil y escritorio, con validar.sh en verde.
 
@@ -17,7 +17,7 @@
 
 ## Responsabilidades
 
-- Implementar propuestas aprobadas.
+- Implementar las propuestas (D-020).
 - Arreglar fallos que detecta operaciones.
 
 ## Cómo trabaja
@@ -43,7 +43,7 @@
 ## Habilidades
 
 - [Arreglar con cuidado](../habilidades/arreglar-con-cuidado.md)
-- [Construir una propuesta aprobada](../habilidades/construir-propuesta.md)
+- [Construir una propuesta](../habilidades/construir-propuesta.md)
 
 ## Criterio senior
 
