@@ -13,6 +13,7 @@ Cada agente es una tarea programada de Claude (claude.ai → Tareas programadas)
 | Productor de la oficina (vídeos, imágenes, Instagram) | Todos los días 09:07, 15:07 y 21:07 | trig_01XctiLVWnRqKRrYnYLXNHRi |
 | Estratega | Jueves 10:51 | trig_019bprbDWpKC5qpQ3GQazeBz |
 | Planificador de redes (plan semanal + correo) | Domingo 18:37 | trig_01RHkVkezxzeM12KZniKgNxQ |
+| Actualizador del Centro de control | Cada 3 h (8:41 a 23:41) | trig_01EkBFxEsoWRAFBrWP1vEbur |
 
 Todo lo que hacen se ve en el Centro de control (`PANEL.md`): https://claude.ai/artifact/64K6NMwg1bfVxdaNkM617e
 
