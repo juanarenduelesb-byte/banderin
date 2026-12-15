@@ -37,6 +37,7 @@ ffmpeg -i <salida>.mp4 -c:v copy -af alimiter=limit=0.89 -c:a aac -b:a 192k fina
 | `meteoro` | Animación: crema solar y meteorito → la web por dentro | `meteoro.py` |
 | `reloj` | Cuenta atrás (reloj HH:MM:SS) + escenas del motor genérico; `src` pone la fuente al pie | `escape.py` |
 | `embudo` | Embudo de filtros: píldoras que se suman y la cifra que baja (escena `filter`) + escenas del motor genérico | `cuantos.py` |
+| `loteria` | Sorteo de Navidad: bola dorada que entra rodando con la cifra, sello de premio (escena `ball`: num, label, prize, sub, at, labelAt) + escenas del motor genérico; `cards` admite `zoom` | `gordo.py` |
 | `doc`, `wrap` | Expediente y «Wrapped» | `doc.py`, `wrap.py` |
 
 Reglas de un buen reel: gancho en el primer segundo, un solo mensaje, datos reales de `site/data.js`,
