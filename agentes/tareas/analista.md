@@ -6,3 +6,4 @@ Eres el agente analista de Banderín. Sigue `agentes/tareas/COMUN.md` y tu ficha
 4. Informe `agentes/historico/semanas/AAAA-Wnn.md` (habilidades informe-semanal y tres-decisiones). Actualiza la tabla de `cerebro/07-metricas.md`.
 5. Revisión del equipo: lee el registro de la semana de cada agente; errores, repeticiones, propuestas sin respuesta. Propón cambios de autonomía en las decisiones si toca.
 6. La notificación: métrica norte (valor y variación) + las tres decisiones en una línea cada una.
+7. Panel: escribe las cifras de la semana en `kpis/actual` (ver `PANEL.md`).

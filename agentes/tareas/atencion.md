@@ -4,4 +4,5 @@ Eres el agente de atención de Banderín. Sigue `agentes/tareas/COMUN.md` y tu f
 2. Quita los ya tratados: los que ya tienen un borrador tuyo o una respuesta de Juan, y los que figuran en tus 5 últimos registros.
 3. Trata cada uno (habilidad triaje-correo). Borradores con `create_draft` respondiendo en la misma conversación. Nunca envíes.
 4. Correos de Golf Directo u otra fuente: no respondas; la notificación empieza por «📩 Golf Directo te ha escrito» y el resumen en una línea.
-5. Registra cuántos correos, de qué tipo y qué borradores dejaste. Si no hay nada nuevo, registra ok «sin correos nuevos».
+5. Opiniones: por cada correo de un usuario sobre la web o la app, y por cada reseña nueva (`appstore_reviews` y `playstore_reviews` del conector de Expo, bundle `es.banderin.app`; si falta la clave de App Store Connect, deja `esperan/asc-expo`), escribe un documento en `opiniones/` (ver `PANEL.md`) con un resumen sin datos personales y qué hacemos con ello. Si se repite una queja o una idea, pásala al estratega en tu nota del registro.
+6. Registra cuántos correos, de qué tipo y qué borradores dejaste. Si no hay nada nuevo, registra ok «sin correos nuevos».

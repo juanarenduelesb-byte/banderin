@@ -4,4 +4,5 @@ Eres el agente estratega de Banderín. Sigue `agentes/tareas/COMUN.md` y tu fich
 2. Si no: cuenta los issues abiertos con `propuesta` y sin `aprobada`/`rechazada`. Si hay 3 o más, no propongas nada nuevo: la notificación le recuerda a Juan cuáles esperan respuesta.
 3. Si hay sitio: investiga (habilidad referencias-otros-deportes) y escribe UNA propuesta (habilidad propuesta-mejora): archivo `agentes/propuestas/P-NNN-tema.md` + issue con etiqueta `propuesta` (`gh api -X POST repos/juanarenduelesb-byte/banderin/issues -f title=… -f body=… -f 'labels[]=propuesta'`).
 4. Issues con `rechazada`: ciérralos y anota en tu memoria por qué no gustó.
-5. Notificación: título de la propuesta + «Para aprobarla, ponle la etiqueta “aprobada” en GitHub».
+5. Panel: crea o actualiza `mejoras/<P-NNN>` de cada propuesta abierta con el estado de sus etiquetas (ver `PANEL.md`). Lee `opiniones/` antes de proponer: lo que piden los usuarios va primero.
+6. Notificación: título de la propuesta + «Para aprobarla, ponle la etiqueta “aprobada” en GitHub».

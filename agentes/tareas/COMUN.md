@@ -4,7 +4,8 @@
 1. Repositorio: si no existe `/home/claude/banderin`, clónalo (`git clone https://github.com/juanarenduelesb-byte/banderin /home/claude/banderin`); si existe, `git pull --rebase`.
 2. Lee, en este orden: `CLAUDE.md`, `agentes/REGLAS.md`, `agentes/equipo/<tú>.md`, `agentes/memoria/<tú>.md`, `cerebro/README.md` y las fichas del cerebro que pide tu ficha, y tus 5 últimas líneas en `agentes/historico/registro.jsonl` (`grep '"agente": "<tú>"' agentes/historico/registro.jsonl | tail -5`).
 3. Lee `agentes/PREGUNTAS.md`: si Juan ha contestado algo tuyo, aplícalo y mueve la pregunta a «Cerradas».
-4. Nadie te está mirando: no hagas preguntas en el chat. Si algo bloquea, apúntalo en `agentes/PREGUNTAS.md` y sigue con lo demás.
+4. Panel: marca que estás trabajando (`equipo/<tú>` → `trabajando: true`, ver `agentes/tareas/PANEL.md`).
+5. Nadie te está mirando: no hagas preguntas en el chat. Si algo bloquea, apúntalo en `agentes/PREGUNTAS.md` y sigue con lo demás.
 
 ## Herramientas
 - GitHub: `gh api repos/juanarenduelesb-byte/banderin/...` (API REST; GraphQL no funciona aquí). Para lanzar la actualización: `gh api -X POST repos/juanarenduelesb-byte/banderin/actions/workflows/actualizar.yml/dispatches -f ref=main`.
@@ -14,6 +15,7 @@
 
 ## Cierre
 1. `python3 agentes/tools/registrar.py --agente <tú> --resultado ok|aviso|fallo --resumen "…" [--dato clave=valor] [--enlace …]`.
-2. Lección nueva, si la hay, en `agentes/memoria/<tú>.md`.
-3. `git add -A agentes cerebro <lo que hayas cambiado> && git commit -m "<agente>: <qué>" -m "Co-Authored-By: Claude <noreply@anthropic.com>"`; `git pull --rebase` y `git push` (si el push falla por cambios nuevos, repite pull --rebase y push hasta 3 veces).
-4. Tu último mensaje es la notificación que ve Juan en el móvil: 1–3 líneas, conclusión primero, y qué necesita de él (si algo).
+2. Panel: escribe tu turno en `equipo/<tú>` y, si necesitas algo de Juan, un documento en `esperan/` (ver `PANEL.md`).
+3. Lección nueva, si la hay, en `agentes/memoria/<tú>.md`.
+4. `git add -A agentes cerebro <lo que hayas cambiado> && git commit -m "<agente>: <qué>" -m "Co-Authored-By: Claude <noreply@anthropic.com>"`; `git pull --rebase` y `git push` (si el push falla por cambios nuevos, repite pull --rebase y push hasta 3 veces).
+5. Tu último mensaje es la notificación que ve Juan en el móvil: 1–3 líneas, conclusión primero, y qué necesita de él (si algo).

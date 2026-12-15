@@ -109,8 +109,8 @@ PR = [('P01', 'Actualizar torneos', 'actualizar.yml, 3 veces al día'), ('P02', 
       ('P10', 'Posicionamiento en Google', 'agente de posicionamiento'), ('P11', 'Alianzas', 'agente comercial'), ('P12', 'Informe semanal', 'agente analista')]
 w(os.path.join(od, 'procesos.py'), '# Generado por generar.py\nPROCESOS = ' + repr([dict(id=i, nombre=n, depende=[], especialistas=[], desc=d) for i, n, d in PR]) + '\n')
 w(os.path.join(ROOT, 'cerebro', 'procesos.md'), '# Procesos de Banderín\n\nLo que funciona solo, con su código o su agente.\n\n| Id | Proceso | Cómo |\n|---|---|---|\n' + ''.join(f'| {i} | {n} | {d} |\n' for i, n, d in PR))
-# Oficina: bloque de datos de oficina/index.html (entre «DATOS DE …» y «ESTADO Y ALMACÉN»)
-IP = os.path.join(ROOT, 'oficina', 'index.html')
+# Oficina: bloque de datos de oficina/oficina.html (index.html es el Centro de control) (entre «DATOS DE …» y «ESTADO Y ALMACÉN»)
+IP = os.path.join(ROOT, 'oficina', 'oficina.html')
 if os.path.exists(IP):
     J = lambda x: json.dumps(x, ensure_ascii=False)
     DEPS_ = O.get('departamentos', {})
