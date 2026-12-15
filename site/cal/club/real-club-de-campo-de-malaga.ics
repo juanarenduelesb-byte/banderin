@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:023ed4bcf9d26e70daee@banderin.es
-DTSTAMP:20261214T234807Z
+UID:39e6b987ebdd7d1e995c@banderin.es
+DTSTAMP:20261215T103731Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:XXIII Trofeo Asesoria Muñoz-Zurita
+SUMMARY:XXIII Trofeo Asesoria Muñoz Zurita
 LOCATION:Real Club de Campo de Malaga\, Malaga\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76031\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/76172\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76031
+URL:https://www.nextcaddy.com/tour/76172
 END:VEVENT
 END:VCALENDAR
