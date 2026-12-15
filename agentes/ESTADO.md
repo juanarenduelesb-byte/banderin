@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-15 11:32 UTC
+Actualizado: 2026-12-15 11:36 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|

@@ -431,6 +431,7 @@ a.card:hover{border-color:light-dark(#CFC6AF,#35503F);box-shadow:0 12px 32px rgb
   <a class="card c-5" href="#decisiones"><div class="hd"><h3>Te esperan</h3><span>Decisiones</span></div><div class="big" id="hWaitN">0</div><div class="mini-l" id="hWait"></div></a>
   <a class="card c-5" href="#estadisticas"><div class="hd"><h3>Instagram, 30 días</h3><span>Estadísticas</span></div><div id="hStats"></div></a>
   <div class="card c-7"><div class="hd"><h3>Pide algo al equipo</h3><a class="more" href="#ia">Abrir IA →</a></div><p class="hint">Pregunta lo que quieras de Banderín o encarga un trabajo: un reel, un informe, un correo en borrador.</p><div class="chips" id="hChips"></div><form class="ask" id="hAsk"><input id="hAskI" placeholder="Escribe aquí" aria-label="Pregunta o encargo"><button class="btn g" type="submit">Enviar</button></form></div>
+  <a class="card c-12" href="#ia"><div class="hd"><h3>Tus encargos</h3><span>Lo que has pedido y en qué punto está</span></div><div class="mini-l" id="hEnc"></div></a>
   <a class="card c-6" href="#archivo"><div class="hd"><h3>Lo último del archivo</h3><span>Archivo</span></div><div class="mini-l" id="hFiles"></div></a>
   <a class="card c-6" href="#equipo"><div class="hd"><h3>Actividad del equipo</h3><span>Equipo</span></div><div class="mini-l" id="hFeed"></div></a>
 </div></section>
@@ -592,9 +593,12 @@ function renderHome(){
   $('hStats').innerHTML=se.length?'<div style="display:flex;gap:28px;flex-wrap:wrap"><div><div class="big">'+fmt(sum(se,'alcance'))+'</div><span class="hint">personas alcanzadas</span></div><div><div class="big">'+fmt(ig.seguidores)+'</div><span class="hint">seguidores</span></div></div>'+bars(se.map(x=>x.alcance||0),se.map(x=>x.d),{h:80,labels:false}):'<p class="hint">Las cifras llegan cuando el analista las lea de Metricool.</p>';
   $('hFiles').innerHTML=files().sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha))).slice(0,4).map(f=>'<div>'+ico(f.tipo)+'<span>'+esc(f.nombre)+' <span class="hint">· '+esc(fd(f.fecha))+'</span></span></div>').join('')||'<p class="hint">Vacío.</p>';
   $('hFeed').innerHTML=feed().slice(0,4).map(x=>'<div><span class="p" style="color:var(--mut)">'+esc(ago(x.ultima))+'</span><span><b>'+esc(nm(x.id))+'</b> · '+esc(String(x.resumen||'').slice(0,110))+'</span></div>').join('');
+  const EN=encargos().slice(0,5);$('hEnc').innerHTML=EN.map(t=>'<div><span class="p" style="color:'+(EST_C[t.status]||'var(--mut)')+'">'+esc(TST[t.status]||t.status||'')+'</span><span>'+esc(t.title||'Encargo')+' <span class="hint">· '+esc(nm(t.agent)||'Dirección')+' · '+esc(fd(t.created))+'</span></span></div>').join('')||'<p class="hint">Aún no has encargado nada. Pídelo en IA.</p>';
   $('hChips').innerHTML=['¿Qué reel ha funcionado mejor?','¿Qué tengo pendiente esta semana?','Hazme un carrusel con los torneos de Reyes'].map(c=>'<button class="chip2" type="button" data-ask="'+esc(c)+'">'+esc(c)+'</button>').join('');
 }
 const sum=(a,f)=>a.reduce((s,x)=>s+(+x[f]||0),0);
+const encargos=()=>list('tasks').filter(t=>!t.piece&&!/^Pieza:/.test(t.title||'')).sort((a,b)=>String(b.created).localeCompare(String(a.created)));
+const EST_C={cola:'var(--mut)',marcha:'var(--warn)',revision:'var(--warn)',aprob:'var(--gold2)',hecha:'var(--ok)',preg:'var(--coral)',error:'var(--coral)'};
 
 /* ---------- gráficos (SVG propio) ---------- */
 function bars(vals,labs,o){o=o||{};const W=600,H=o.h||200,pb=o.labels===false?4:24,n=vals.length||1,mx=Math.max(1,...vals),bw=W/n;
@@ -683,7 +687,7 @@ function renderTeam(){
 function files(){
   const F=list('archivo').map(f=>Object.assign({},f));
   list('piezas').filter(p=>safe(p.video)||safe(p.portada)).forEach(p=>F.push({id:'p-'+p.id,carpeta:'Redes/Reels y carruseles',nombre:p.titulo,tipo:safe(p.video)?'video':'imagen',fecha:p.fecha,fuente:'Redes',pieza:p.id}));
-  list('tasks').filter(t=>t.result||(t.prodMedia&&t.prodMedia.length)).forEach(t=>F.push({id:'t-'+t.id,carpeta:'Encargos de la oficina',nombre:t.title||'Encargo',tipo:'encargo',fecha:t.done||t.created,fuente:nm(t.agent)||'Oficina',task:t.id}));
+  encargos().filter(t=>t.result||(t.prodMedia&&t.prodMedia.length)).forEach(t=>F.push({id:'t-'+t.id,carpeta:'Encargos de la oficina',nombre:t.title||'Encargo',tipo:'encargo',fecha:t.done||t.created,fuente:nm(t.agent)||'Oficina',task:t.id}));
   return F;
 }
 function renderArchivo(){
@@ -735,7 +739,7 @@ function renderChat(){
   const m=S.chat.length?S.chat:[{r:'a',t:'Hola, Juan. Pregúntame por el plan de redes, las cifras de Instagram, lo que tienes pendiente o cualquier cosa del cerebro de Banderín. Si quieres que el equipo haga algo, cambia a «Encargar al equipo».'}];
   $('msgs').innerHTML=m.map(x=>'<div class="msg '+(x.r==='u'?'u':'a')+(x.enc?' enc':'')+'">'+esc(x.t)+(x.src?'<span class="src">'+esc(x.src)+'</span>':'')+'</div>').join('');
   $('msgs').scrollTop=$('msgs').scrollHeight;
-  const E=list('tasks').sort((a,b)=>String(b.created).localeCompare(String(a.created))).slice(0,8);
+  const E=encargos().slice(0,8);
   $('encL').innerHTML=E.map(t=>'<button class="enc-i" type="button" data-task="'+esc(t.id)+'"><b>'+esc(t.title||'Encargo')+'</b><span>'+esc(TST[t.status]||t.status||'')+' · '+esc(nm(t.agent)||'sin asignar')+' · '+esc(fd(t.created))+'</span></button>').join('')||'<p class="hint">Aún no has encargado nada.</p>';
 }
 function setMode(m){S.mode=m;$('mAsk').setAttribute('aria-pressed',m==='ask');$('mEnc').setAttribute('aria-pressed',m==='enc');
@@ -804,7 +808,7 @@ let O3=null;
 const pendA=id=>list('esperan').some(e=>e.estado!=='hecha'&&e.agente===id);
 const bridge={isDark:()=>document.documentElement.dataset.theme==='dark'||(document.documentElement.dataset.theme!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches),
   departments:()=>DEP,agents:()=>A,agent:id=>A.find(a=>a.id===id),deptName:id=>(DEP.find(d=>d.id===id)||{}).n||'',deptColor:id=>(DEP.find(d=>d.id===id)||{}).c||'#888',
-  states:()=>{const o={};A.forEach(a=>{const e=S.equipo[a.id]||{};o[a.id]=e.trabajando?'work':pendA(a.id)?'wait':'free'});return o},
+  states:()=>{const o={};const act=new Set(list('tasks').filter(t=>['cola','marcha','revision'].includes(t.status)&&!(t.created&&Date.now()-new Date(t._ts||t.created)>864e5*2)).map(t=>t.agent));A.forEach(a=>{const e=S.equipo[a.id]||{};o[a.id]=(e.trabajando||act.has(a.id))?'work':pendA(a.id)?'wait':'free'});return o},
   conversation:()=>null,currentTask:()=>null,depFilter:()=>null,setDepFilter:()=>{},toggleDep:()=>{},
   openAgent:()=>{location.hash='equipo'},openBrain:()=>{location.href='oficina.html'},openTask:()=>{},approve:()=>{},brainLabel:()=>'Cerebro de Banderín',onQuality:()=>{},onWalk:()=>{}};
 function mount3D(){
