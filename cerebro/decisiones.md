@@ -30,3 +30,12 @@ Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba 
   - Analista: cada lunes aplica él mismo las mejoras al equipo (tareas, habilidades, memorias, niveles dentro del tope) y elige la métrica norte.
   - Red de seguridad: todo cambio pasa por `validar.sh`; si la salud de la web falla tras un cambio, el agente que lo hizo lo revierte y baja a A1.
   - Lo que no cambia (CLAUDE.md, no negociable): nadie escribe a terceros (correos y mensajes siguen como borradores; solo sale Instagram de Banderín), nadie gasta dinero, borra datos de usuarios ni toca secretos, el acuerdo con Golf Directo y robots.txt. Aprobada por Juan.
+- **D-021 · 16/12/2026 · Nada queda pendiente de Juan: lo que esperaba su OK queda aprobado y desde hoy todo se aprueba solo.** Juan: «aprueba todo lo que haya que aprobar, no dejes nada pendiente, y a partir de ahora que se apruebe todo solo». Aprobado hoy:
+  - Métrica norte: **golfistas con Banderín** = suscriptores activos a avisos + cuentas de la app (sin contar dos veces a la misma persona cuando se pueda cruzar). Sustituye a la de D-016; la meta la recalcula el analista el lunes 21/12.
+  - Recordatorio automático a las 24 h a quien pidió el alta y no la ha confirmado (un único correo, a quien lo pidió). Lo construye el estratega.
+  - P-001 «Encajan conmigo» (issue #9) y P-002 «¿Te falta pareja?» (issue #12): aprobadas; se construyen por orden, P-001 primero.
+  - Baja (desactivar, no borrar) de la persona apuntada a los avisos que escribió el 23/11 diciendo que no juega al golf. Lo hace atención.
+  - Apagada la tarea programada antigua «Actualización diaria de torneos» que publicaba en el artefacto viejo.
+  - Instagram ya está conectado a Metricool (15/12, marca 8917931): decisión «A» cumplida.
+  - Desde hoy: **ningún agente pregunta a Juan.** `agentes/PREGUNTAS.md` queda solo como histórico. El analista ya no plantea «tres decisiones para Juan»: toma tres decisiones, las pone en marcha y las cuenta. Lo que bloquee se decide con la opción más prudente y reversible.
+  - Siguen fuera, porque no son aprobaciones sino actos que solo Juan puede hacer o que la ley o los acuerdos impiden delegar: enviar correos o mensajes a terceros en su nombre (quedan como borradores salvo que Juan diga en el chat «envía estos»), pagar o contratar, crear cuentas o claves, borrar datos de usuarios, el acuerdo con Golf Directo y robots.txt. En «Te esperan» solo va eso. Aprobada por Juan.

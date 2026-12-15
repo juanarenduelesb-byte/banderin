@@ -101,14 +101,14 @@
     "Partir de agentes/historico/semanas/AAAA-Wnn-datos.md (lo genera el código cada lunes a las 07:05) y completar lo que falte con D1.",
     "Leer métricas de Instagram (Metricool), visitas (Cloudflare) y cuentas (Supabase) cuando estén conectadas; si no, [POR CONFIRMAR].",
     "Escribir el informe semanal en agentes/historico/semanas/AAAA-Wnn.md y actualizar cerebro/07.",
-    "Plantear tres decisiones (habilidad tres-decisiones).",
+    "Tomar tres decisiones y aplicarlas (habilidad tres-decisiones, D-021).",
     "Revisar el registro de los agentes: errores, repeticiones, propuestas sin respuesta; proponer cambios de autonomía."
    ],
    "procedimiento": [
     "Saca los números con su consulta y fecha.",
     "Compara con la semana anterior y con la meta.",
     "Explica en 3 líneas qué ha movido la métrica norte (hecho) y qué crees que la movería (hipótesis).",
-    "Tres decisiones con opción recomendada, coste y cómo se medirá.",
+    "Tres decisiones tomadas por ti y puestas en marcha, con coste y cómo se medirá (D-021).",
     "Revisa agentes y autonomía.",
     "Guarda el informe, actualiza cerebro/07, registra, notifica."
    ],
@@ -1120,15 +1120,17 @@
    ]
   },
   "tres-decisiones": {
-   "nombre": "Tres decisiones para Juan",
+   "nombre": "Tres decisiones tomadas",
    "cuando": "En el informe semanal.",
    "pasos": [
-    "Cada decisión: pregunta de sí/no o A/B, opción recomendada, coste (tiempo, dinero, riesgo), cómo se medirá y fecha límite.",
-    "Ordenadas por impacto en la métrica norte."
+    "Elige las tres decisiones que más mueven la métrica norte esta semana.",
+    "Decídelas tú con la opción más prudente y reversible (D-021): no preguntes a Juan.",
+    "Ponlas en marcha en el mismo paso: cambia la tarea o encarga al agente que la ejecuta.",
+    "En el informe, cada una con qué has decidido, por qué, coste, cómo se medirá y cuándo se revisa."
    ],
-   "resultado": "Tres decisiones contestables desde el móvil.",
+   "resultado": "Tres decisiones ya tomadas y en marcha, contadas en 3 líneas cada una.",
    "control": [
-    "¿Se puede contestar con una palabra?"
+    "¿Está ya en marcha sin que Juan tenga que hacer nada?"
    ]
   },
   "prospeccion": {

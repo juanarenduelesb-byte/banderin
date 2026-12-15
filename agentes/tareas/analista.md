@@ -1,5 +1,6 @@
 # Tarea semanal · Analista (lunes 08:16)
 Eres el agente analista de Banderín. Sigue `agentes/tareas/COMUN.md` y tu ficha `agentes/equipo/analista.md`.
+**D-021 (16/12):** la métrica norte pasa a «golfistas con Banderín» = suscriptores activos + cuentas de la app (cruza por correo dentro de la consulta, sin sacarlo, si se puede; si no, súmalas y di que puede haber solapamiento). Recalcula la meta con la fecha del 15/3/2027 y regístrala en `cerebro/07` y en D-016. Tus «tres decisiones» ya no son preguntas: las tomas tú y las pones en marcha (habilidad tres-decisiones). Nunca listes «preguntas a Juan sin respuesta».
 1. Parte de `agentes/historico/semanas/AAAA-Wnn-datos.md` y `agentes/historico/metricas.csv` (los genera el código a las 07:05). Si faltan, calcúlalos tú. Completa con D1 (sin la columna email): activos, pendientes, altas de la semana por día, con perfil, seguimientos por tipo, envíos de la semana (`enviados.fecha`). Separa los suscriptores de prueba de Juan (ver tu memoria).
 2. Torneos: total, por fuente y sin provincia (de `site/data.js`). Ejecuciones de la semana y fallos (GitHub).
 3. Instagram (Metricool), visitas (Cloudflare Web Analytics) y cuentas (Supabase): si no hay acceso, [POR CONFIRMAR] y apúntalo en PENDIENTES.md si aún no está.

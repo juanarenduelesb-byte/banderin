@@ -35,6 +35,8 @@ cp = os.path.join(H, 'metricas.csv'); prev = None
 campos = ['fecha', 'suscriptores_activos', 'pendientes', 'altas_semana', 'con_perfil', 'activos_ultima_semana', 'avisos_enviados_semana', 'torneos', 'sin_provincia']
 if os.path.exists(cp):
     filas = list(csv.DictReader(open(cp))); prev = filas[-1] if filas else None
+    if prev and prev.get('fecha') == M['fecha']:
+        print('Las métricas de hoy ya están guardadas; no se repiten.'); raise SystemExit(0)
 nuevo = not os.path.exists(cp)
 with open(cp, 'a', newline='') as f:
     w = csv.DictWriter(f, fieldnames=campos, extrasaction='ignore')

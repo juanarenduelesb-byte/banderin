@@ -3,9 +3,9 @@
 ## Arranque
 1. Repositorio: si no existe `/home/claude/banderin`, clónalo (`git clone https://github.com/juanarenduelesb-byte/banderin /home/claude/banderin`); si existe, `git pull --rebase`.
 2. Lee, en este orden: `CLAUDE.md`, `agentes/REGLAS.md`, `agentes/equipo/<tú>.md`, `agentes/memoria/<tú>.md`, `cerebro/README.md` y las fichas del cerebro que pide tu ficha, y tus 5 últimas líneas en `agentes/historico/registro.jsonl` (`grep '"agente": "<tú>"' agentes/historico/registro.jsonl | tail -5`).
-3. Lee `agentes/PREGUNTAS.md`: si Juan ha contestado algo tuyo, aplícalo y mueve la pregunta a «Cerradas».
+3. Lee las últimas decisiones de `cerebro/decisiones.md` (D-020 y D-021): nadie pregunta a Juan ni espera su OK.
 4. Panel: marca que estás trabajando (`equipo/<tú>` → `trabajando: true`, ver `agentes/tareas/PANEL.md`).
-5. Nadie te está mirando: no hagas preguntas en el chat. Si algo bloquea, apúntalo en `agentes/PREGUNTAS.md` y sigue con lo demás.
+5. Nadie te está mirando: no hagas preguntas. Si algo bloquea, decide tú la opción más prudente y reversible, anótalo en «He decidido» (registro y panel) y sigue. No escribas en `agentes/PREGUNTAS.md` (D-021). Solo lo que exige la cuenta, la firma o el dinero de Juan va a `esperan/` del panel.
 
 ## Herramientas
 - GitHub: `gh api repos/juanarenduelesb-byte/banderin/...` (API REST; GraphQL no funciona aquí). Para lanzar la actualización: `gh api -X POST repos/juanarenduelesb-byte/banderin/actions/workflows/actualizar.yml/dispatches -f ref=main`.

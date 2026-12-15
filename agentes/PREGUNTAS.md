@@ -1,15 +1,19 @@
 # Preguntas para Juan
 
-Los agentes apuntan aquí lo que necesitan que decidas. Contesta debajo de cada una (o en el chat con Claude) y el agente la cierra.
+**Desde el 16/12/2026 (D-021) los agentes ya no preguntan a Juan: deciden ellos.** Este archivo queda como histórico. No añadas preguntas nuevas.
 
 ## Abiertas
 
-- **2026-11-27 · Equipo · ¿Confirmas la meta de 300 suscriptores activos a los avisos antes del 1/03/2027?** (D-016). Si prefieres otra cifra o fecha, escríbela aquí.
-- **2026-11-27 · Atención · Hay una persona apuntada a los avisos que dice que no juega al golf (correo del 23/11).** ¿La damos de baja a mano? (Ningún agente borra datos sin tu ok.)
-
-- **2026-11-27 · Operaciones · ⚠️ Sigue activa la tarea programada antigua «Banderín · Actualización diaria de torneos» (cada día 06:43).** Publica data.js y pasados.js en el artefacto antiguo de Claude (TgbwqcaWny4B6eFzii2jRi) con los scripts viejos, que leen fichas de Golf Directo y pueden mostrar precios y resultados: eso choca con el acuerdo con Golf Directo, y ya no hace falta porque la web real se actualiza sola. **Recomendación: desactivarla** (claude.ai → Tareas programadas) y despublicar o dejar de compartir ese artefacto. Dímelo y lo apago yo.
+(Ninguna. D-021.)
 
 ## Cerradas
+
+- **2026-11-27 · Equipo · Meta de 300 suscriptores (D-016).**
+  - **16/12 · Cerrada por Juan (D-021):** se cambia la métrica norte a «golfistas con Banderín» (suscriptores + cuentas de la app); el analista recalcula la meta el 21/12.
+- **2026-11-27 · Atención · Baja de la persona que dice no jugar al golf (correo del 23/11).**
+  - **16/12 · Aprobada por Juan (D-021):** atención la desactiva (no se borra) en su próxima ejecución.
+- **2026-11-27 · Operaciones · Tarea programada antigua «Actualización diaria de torneos».**
+  - **16/12 · Apagada (D-021).** El artefacto viejo no se puede despublicar desde aquí; ya no recibe datos.
 
 - **2026-12-01 · Posicionamiento · ¿Fusionas la PR #8 (páginas «Torneos de golf este fin de semana» por provincia)?** `validar.sh` sale con código 1 solo por avisos 🟡 que ya están en main (permiso Golf Directo 3/12, coordenadas), 0 🔴; como la regla es no subir si falla, la dejo en rama. Y una decisión de fondo: ¿los 🟡 deben bloquear la subida o solo los 🔴? Hoy el `set -e` hace que cualquier aviso pare a todos los agentes.
   - **15/12 · Cerrada por Posicionamiento (resuelta por D-020 y la tarea):** los 🟡 que ya estaban en main no bloquean; hoy `validar.sh` sale en verde. Las páginas de finde de la PR #8 van fusionadas en main junto a las de Navidad; la PR #8 queda cerrada.

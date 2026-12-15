@@ -26,3 +26,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-15 · Metricool ya tiene Instagram (marca banderin.es, blogId **8917931**; el 8417141 era una marca vacía de otra cuenta). Metricool pide el vídeo por URL pública: usa `agentes/tools/publicar_media.py` (como el Productor), haz push, espera con `--esperar` y prográmalo con `media` y `videoThumbnailUrl` (Metricool copia el archivo a su servidor) · conversación con Juan
 
 - 2026-12-15 · Datos de Metricool: el 71 % salta en los 3 primeros segundos y se ve 6,7 s de media. La primera frase es el dato o la pregunta, sin logo ni introducción. Publicar a las 18:00 (pico de tarde), no a las 20:30. Lo que más se comparte es la utilidad («Busca torneos en una sola página», 10 compartidos) · Centro de control
+
+- 16/12 (Juan, datos de Metricool): lo que más alcance dio fue el «Wrapped» (733) y «Busca torneos en una sola página» (717): datos propios y utilidad clara. Los reels de marca sueltos («Banderin.es») y los de anuncio de la app se quedaron en 31–59. Repetir lo primero; no hacer más de lo segundo.

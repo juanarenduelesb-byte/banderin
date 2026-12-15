@@ -2,7 +2,8 @@ name: Métricas semanales
 # Sin IA: cada lunes cuenta suscriptores, altas, avisos y torneos y lo guarda en agentes/historico/.
 on:
   schedule:
-    - cron: "5 6 * * 1"
+    - cron: "23 5 * * 1"
+    - cron: "41 8 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
