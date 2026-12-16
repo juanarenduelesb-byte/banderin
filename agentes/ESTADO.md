@@ -2,11 +2,11 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-15 23:56 UTC
+Actualizado: 2026-12-16 08:16 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
-| [Director de Banderín](equipo/ceo.md) | Cuando le escribes en la oficina | A1 | — | sin ejecutar |  |
+| [Director de Banderín](equipo/ceo.md) | Cuando le escribes en la oficina | A1 | 2026-12-16 08:16 | 🟢 ok | Productor: plan único Google, Instagram y descargas (encargo de Juan). Norte: cuentas de la app (58). Instagram a 300 el 15/3. Seis páginas  |
 | [Analista y estratega de negocio](equipo/analista.md) | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A3 | 2026-12-14 07:19 | 🟡 aviso | W51: 15 activos (+1; 12 reales). 1 sola alta y 3 perdidas por caducar. Primera medida de Supabase: 58 cuentas de la app (+5), 4 veces más qu |
 | [Registro de decisiones](equipo/dec.md) | Cuando hay una decisión | A1 | — | sin ejecutar |  |
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
