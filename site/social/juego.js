@@ -353,7 +353,7 @@ function paint(soft) {
   const back = V.mode === 'demo' ? '<a class="back" href="/social/">‹ Social</a>' : V.mode === 'pub' ? '<a class="back" href="/social/">‹ Banderín Social</a>' : `<a class="back" href="#partida/${esc(V.id)}">‹ La partida</a>`;
   const ban = V.mode === 'demo' ? '<div class="banner">Ejemplo para probar sin cuenta: nada se guarda en Banderín. Crea una partida para jugarla de verdad con tus amigos.</div>'
     : V.mode === 'local' ? '<div class="banner">El directo entre móviles se está activando: por ahora el marcador se guarda solo en este móvil.</div>'
-    : V.mode === 'pub' ? '<div class="banner">Lo estás viendo en directo. Se actualiza solo.</div>' : '';
+    : V.mode === 'pub' ? '<div class="banner">Lo estás viendo en directo. Se actualiza solo.</div><a class="btn soft block" style="margin:10px 0 0" href="https://apps.apple.com/es/app/id6841592290" target="_blank" rel="noopener">⛳ Hecho con Banderín · Descarga la app y juega tus partidas así</a>' : '';
   const scrollY = window.scrollY;
   V.el.innerHTML = `<div class="bj">${back}
     <div class="bhead"><div><span class="tag">${G.nuevo ? 'Nuevo juego' : esc(f.n)}</span><h1 style="margin-top:6px">${esc(title)}</h1>${G.juegan ? `<div style="color:var(--muted);font-size:14px;margin-top:4px">Se juegan: ${esc(G.juegan)}</div>` : ''}</div></div>
