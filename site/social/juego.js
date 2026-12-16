@@ -214,9 +214,9 @@ function demoGame() {
     sc: [[4, 6, 3, 5, 4, 4, 5, 4, 5, 4], [4, 5, 3, 4, 5, 3, 5, 4, 4, 4], [5, 6, 4, 5, 4, 3, 6, 5, 4, 5], [6, 7, 3, 5, 6, 4, 6, 6, 5, 5]].map(r => r.concat(Array(8).fill(null))) };
 }
 function fromRow(j, golpes) {
-  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null, i: x.i != null ? +x.i : null, b: x.b ? String(x.b).slice(0, 20) : null }));
+  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null, i: x.i != null ? +x.i : null, b: x.b ? String(x.b).slice(0, 24) : null, s: x.s === 'F' || x.s === 'M' ? x.s : null, e: x.e === 'senior' || x.e === 'junior' ? x.e : null }));
   const sc = p.map(() => Array(18).fill(null)); (golpes || []).forEach(r => { const [i, h, v] = Array.isArray(r) ? r : [r.jugador, r.hoyo, r.golpes]; if (sc[i] && h >= 1 && h <= 18) sc[i][h - 1] = v; });
-  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0, barras: Array.isArray(j.campo.barras) ? j.campo.barras.slice(0, 8) : null } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
+  return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0, barras: Array.isArray(j.campo.barras) ? j.campo.barras.slice(0, 12) : null } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
 }
 // ───────── Tarjetas de los campos (OpenStreetMap + validadas por jugadores) ─────────
 let TJ = null;
@@ -251,7 +251,7 @@ function aplicaT(x) {
     if (x.si) { const nine = x.si.every(v => v <= 9); G.si = nine ? x.si.map(v => v * 2 - 1).concat(x.si.map(v => v * 2)) : x.si.concat(x.si.map(v => v % 2 ? v + 1 : v - 1)); }
   }
   G.campo = { id: x.id, n: tName(x).slice(0, 90), src: x.src || 'osm', h9: n === 9 ? 1 : 0, sinsi: x.si ? 0 : 1,
-    barras: Array.isArray(x.barras) && x.barras.length ? x.barras.slice(0, 8).map(b => [String(b.b).slice(0, 20), b.sl || null, b.vc != null ? b.vc : null, b.par || null, b.m || null]) : null };
+    barras: Array.isArray(x.barras) && x.barras.length ? x.barras.filter(b => b.sl && b.vc != null).concat(x.barras.filter(b => !(b.sl && b.vc != null))).slice(0, 12).map(b => [String(b.b).slice(0, 24), b.sl || null, b.vc != null ? b.vc : null, b.par || null, b.m || null]) : null };
   G.p.forEach(p => { const B = barrasCampo(); if (B && p.b && !B.some(b => b[0] === p.b)) p.b = null; const c = chDe(p); if (c != null) p.h = c; });
 }
 async function autoT() { // partida nueva: se carga la tarjeta si el nombre del campo coincide con una sola
@@ -341,8 +341,8 @@ function setGolpe(i, h, v) {
   }, 450));
 }
 async function saveJuego(extra = {}) {
-  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => Object.assign({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null }, x.i != null && x.i !== '' ? { i: +x.i } : {}, x.b ? { b: x.b } : {})), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9, barras: G.campo.barras || undefined } : {}), terminada: !!G.terminada, ...extra };
-  if (JSON.stringify(row.campo).length > 590) { const c = Object.assign({}, row.campo); delete c.barras; row.campo = c; } // hasta que se amplíe el límite en Supabase
+  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => Object.assign({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null }, x.i != null && x.i !== '' ? { i: +x.i } : {}, x.b ? { b: x.b } : {}, x.s ? { s: x.s } : {}, x.e ? { e: x.e } : {})), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9, barras: G.campo.barras || undefined } : {}), terminada: !!G.terminada, ...extra };
+  if (JSON.stringify(row.campo).length > 1450 && row.campo.barras) { const c = Object.assign({}, row.campo); c.barras = c.barras.filter(b => b[1]).map(b => b.slice(0, 4)); if (JSON.stringify(c).length > 1450) delete c.barras; row.campo = c; } // límite de Supabase: 1.500
   if (V.mode !== 'db') { delete G.nuevo; saveLocal(); return true; }
   try { const r = await C.SB.from('social_juegos').upsert(row); if (r.error) throw r.error; delete G.nuevo; return true; } catch (e) { C.toast(C.errMsg ? C.errMsg(e) : 'No se ha podido guardar.'); return false; }
 }
@@ -505,7 +505,7 @@ function tAjustes(box) {
   };
 }
 function barraRow(p, i) {
-  const B = barrasCampo(), opts = (B ? B.map(b => b[0]) : BARRAS.map(b => b[0]));
+  const B = barrasCampo(), esM = n => /mujer/i.test(n), suyas = B && p.s ? B.filter(b => esM(b[0]) === (p.s === 'F')) : B, opts = (suyas && suyas.length ? suyas.map(b => b[0]) : B ? B.map(b => b[0]) : BARRAS.map(b => b[0]));
   const c = chDe(p), x = B && p.b ? B.find(b => b[0] === p.b) : null;
   const note = c != null ? `Hándicap de campo ${c}: índice ${String(p.i).replace('.', ',')} · slope ${x[1]} · VC ${String(x[2]).replace('.', ',')}` : p.b && B ? 'Escribe su índice para calcularlo' : !B ? 'Sin slope de este campo: hándicap de campo a mano' : '';
   return `<div class="pbar"><span class="bdot" style="background:${bCol(p.b)}"></span><select class="in" id="bjb${i}" aria-label="Barras de ${esc(p.n)}"><option value="">Barras…</option>${opts.map(o => `<option${o === p.b ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select><input class="in" id="bji${i}" inputmode="decimal" placeholder="Índice" value="${p.i != null ? esc(String(p.i).replace('.', ',')) : ''}" aria-label="Índice de hándicap de ${esc(p.n)}"><small>${esc(note)}</small></div>`;
