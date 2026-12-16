@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3c421017670a42e73858@banderin.es
-DTSTAMP:20261216T062415Z
+DTSTAMP:20261216T163825Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Liga Seniors Diciembre
@@ -23,20 +23,5 @@ DESCRIPTION:Senior - Stableford - Individual\nInscripción: abre el 6 de di
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/697895295dc6a5fcc734eaaa/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:44b36475d705df25af94@banderin.es
-DTSTAMP:20261216T062415Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Premio Feliz Navidad
-LOCATION:Barberan y Collar\, Madrid\, Madrid
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 4 de
-  diciembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6a7d8de261fd16bcfcae5c39/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6a7d8de261fd16bcfcae5c39/summary
 END:VEVENT
 END:VCALENDAR

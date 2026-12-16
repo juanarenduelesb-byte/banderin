@@ -37,6 +37,7 @@
   <url><loc>https://banderin.es/torneos-golf/canarias/las-palmas/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/canarias/las-palmas/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/canarias/santa-cruz-de-tenerife/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/canarias/santa-cruz-de-tenerife/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/cantabria/navidad/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/cantabria/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/castilla-y-leon/navidad/</loc></url>
@@ -80,7 +81,9 @@
   <url><loc>https://banderin.es/torneos-golf/comunidad-valenciana/valencia/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/comunidad-valenciana/valencia/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/extremadura/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/extremadura/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/extremadura/badajoz/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/extremadura/badajoz/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/extremadura/caceres/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/galicia/navidad/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/galicia/</loc></url>
@@ -103,6 +106,8 @@
   <url><loc>https://banderin.es/torneos-golf/pais-vasco/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/pais-vasco/alava/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/pais-vasco/alava/este-fin-de-semana/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/pais-vasco/bizkaia/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/pais-vasco/bizkaia/este-fin-de-semana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/pais-vasco/gipuzkoa/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/la-rioja/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/a-determinar/</loc></url>
@@ -115,8 +120,10 @@
   <url><loc>https://banderin.es/torneos-golf/club/altaona-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/altea-club-de-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/arcosur-golf/</loc></url>
-  <url><loc>https://banderin.es/torneos-golf/club/barberan-y-collar/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/benalmadena-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/bonalba-golf-resort/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/buenavista-golf/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/c-d-barbanza-pitch-and-putt/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/c-d-la-faisanera-golf-segovia/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/cabanillas-casa-de-campo-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/camiral/</loc></url>
@@ -157,6 +164,7 @@
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-la-rasa-de-berbes/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-la-reserva-de-sotogrande/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-llavaneras/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-olivar-de-la-hinojosa/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-paderne/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-playa-serena/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-de-golf-ria-de-vigo/</loc></url>
@@ -173,11 +181,13 @@
   <url><loc>https://banderin.es/torneos-golf/club/club-golf-d-aro/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-hato-verde/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/club-son-quint-golf/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/club-zaudin-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/desert-springs-golf-club/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/don-tello-club-de-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/e-g-monteprincipe/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/eg-monteprincipe/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/el-encin-golf/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/el-paraiso-golf-club/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/el-plantio-club-de-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/el-robledal-golf/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/el-valle-golf/</loc></url>
@@ -234,6 +244,7 @@
   <url><loc>https://banderin.es/torneos-golf/club/rcg-la-penaza/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/real-aero-club-de-santiago/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/real-aero-club-de-vigo/</loc></url>
+  <url><loc>https://banderin.es/torneos-golf/club/real-club-de-campo-de-malaga/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/real-club-de-golf-de-cerdana/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/real-club-de-golf-de-manises/</loc></url>
   <url><loc>https://banderin.es/torneos-golf/club/real-club-de-golf-el-prat/</loc></url>

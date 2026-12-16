@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club Sevilla Golf
+X-WR-CALDESC:Torneos de golf: Real Club Sevilla Golf. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:270b85b5141ad8cbdd21@banderin.es
+DTSTAMP:20261216T163825Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Final Circuito Social
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76210\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76210
+END:VEVENT
+END:VCALENDAR
