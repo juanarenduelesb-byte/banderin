@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-16 08:35 UTC
+Actualizado: 2026-12-16 20:15 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Actualizado: 2026-12-16 08:35 UTC
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A4 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-14 08:14 | 🟢 ok | Sin correos de usuarios. 2 hilos nuevos en 5 días: venta en frío de gptready.es (10/12) y spam de indexregister.live (11/12), sin acción. 0  |
-| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-16 08:35 | 🟢 ok | Reel «¿Cuántos puedes jugar tú este finde?» (19-20/12, tres perfiles) hecho y programado en Metricool para el viernes 18 a las 18:00 |
+| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-16 20:15 | 🟢 ok | Productor: carrusel «284 torneos» (8 láminas, data.js 16/12) listo en la oficina y programado en Metricool el sáb 19/12 a las 10:00 (hoy ya  |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-10 09:53 | 🟢 ok | Sin issues aprobados; nueva propuesta P-002: botón «¿Te falta pareja?» en la ficha de los 175 torneos por parejas, enlazado a Banderín Socia |
