@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:"IS";font-weight:400;src:url(/fonts/public-sans-latin-400-normal.woff2)}
+@font-face{font-family:"IS";font-weight:600;src:url(/fonts/public-sans-latin-600-normal.woff2)}
+@font-face{font-family:"IS";font-weight:700;src:url(/fonts/public-sans-latin-700-normal.woff2)}
+@font-face{font-family:"ISerif";font-weight:400;src:url(/fonts/libre-caslon-display-latin-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"IS",sans-serif}
+.s{position:absolute;inset:0;padding:96px 88px 160px;display:flex;flex-direction:column;justify-content:center}
+.g{background:radial-gradient(120% 80% at 20% 0%,#1d4a33 0%,#123323 55%,#0c2419 100%);color:#F4EFE3}
+.c{background:#F4EFE3;color:#123323}
+.eb{font-weight:600;font-size:28px;letter-spacing:.18em;text-transform:uppercase;color:#D9B978}
+.c .eb{color:#8a6a1f}
+h1{font-family:"ISerif";font-weight:400;font-size:128px;line-height:1.0;margin-top:36px}
+h2{font-family:"ISerif";font-weight:400;font-size:92px;line-height:1.04;margin-top:28px}
+.n{font-family:"ISerif";font-size:300px;line-height:.85;color:#D9B978;font-variant-numeric:tabular-nums;margin-top:40px}
+.c .n{color:#123323}
+.u{font-family:"ISerif";font-size:64px;margin-top:6px}
+p{font-size:44px;line-height:1.35;margin-top:34px;max-width:880px}
+.gold{color:#D9B978}.c .gold{color:#8a6a1f}
+.l{margin-top:44px;display:flex;flex-direction:column;gap:18px}
+.t{border-radius:20px;padding:24px 30px;font-size:34px;line-height:1.25;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.g .t{background:rgba(244,239,227,.08);border:1px solid rgba(244,239,227,.14)}
+.c .t{background:#FAF7EE;border:1px solid #E5DCC6}
+.t b{font-weight:600}.t i{font-style:normal;font-size:24px;opacity:.75;white-space:nowrap}
+.f{position:absolute;left:88px;right:88px;bottom:64px;display:flex;justify-content:space-between;align-items:flex-end;font-size:22px;opacity:.75}
+.logo{font-weight:700;font-size:30px;letter-spacing:-.01em;opacity:1}
+.pg{font-size:24px;font-weight:600}
+.flag{position:absolute;right:88px;top:96px;width:90px}
+.row{display:flex;gap:60px;margin-top:40px}.row div{flex:1}
+.mid{font-family:"ISerif";font-size:170px;line-height:.9;color:#D9B978}
+.c .mid{color:#123323}
+.btn{display:inline-block;margin-top:56px;background:#F2D27E;color:#123323;font-weight:700;font-size:56px;padding:30px 60px;border-radius:999px}
+</style><body><div id="r"></div><script>
+const SRC='Datos de banderin.es a 16/12/2026 · golfdirecto.com, NextCaddy y federaciones';
+const F=(i,dark)=>`<div class="f"><span class="logo">banderín</span><span>${i<7?SRC:''}</span><span class="pg">${i}/7</span></div>`;
+const S=[
+`<div class="s g">
+<span class="eb">Del 24 de diciembre al 6 de enero</span><h1>¿Golf en Navidad?<br><span class="gold">Hay 126 torneos.</span></h1>
+<p>Día a día, para que elijas cuándo jugar estas fiestas. Guárdalo y pásaselo a tu partida.</p>${F(1)}</div>`,
+`<div class="s c"><span class="eb">Nochebuena y Navidad</span><div class="row"><div><div class="mid">8</div><div class="u">el 24</div></div><div><div class="mid">0</div><div class="u">el 25</div></div></div>
+<p>En Nochebuena hay ocho para jugar antes de la cena. El día de Navidad, ni uno: descansa.</p>
+<div class="l"><div class="t"><b>Torneo Especial Nochebuena 9 Hoyos</b><i>Aranjuez · Madrid</i></div><div class="t"><b>Torneo especial de Nochebuena</b><i>Barbanza · A Coruña</i></div></div>${F(2)}</div>`,
+`<div class="s g"><span class="eb">Sábado 26 y domingo 27</span><div class="n">36</div><div class="u">torneos el primer finde</div>
+<p>El domingo 27 es el día fuerte de las fiestas: <span class="gold">23 torneos, 11 en Andalucía.</span></p>
+<div class="l"><div class="t"><b>Torneo de Navidad</b><i>Buenavista Golf · Tenerife</i></div><div class="t"><b>Torneo Familiar Scramble Navidad</b><i>Paderne · A Coruña</i></div></div>${F(3)}</div>`,
+`<div class="s c"><span class="eb">Del lunes 28 al miércoles 30</span><div class="n">38</div><div class="u">torneos entre fiestas</div>
+<p>Si tienes días libres, esta es la semana: entre 10 y 15 torneos cada día, sobre todo en Andalucía, Murcia, la Comunitat Valenciana y Cataluña.</p>${F(4)}</div>`,
+`<div class="s g"><span class="eb">Nochevieja y Año Nuevo</span><div class="row"><div><div class="mid">13</div><div class="u">el 31</div></div><div><div class="mid">1</div><div class="u">el 1 de enero</div></div></div>
+<p>Último golpe del año el 31, cinco de ellos en Andalucía. El 1 de enero solo hay uno, para valientes:</p>
+<div class="l"><div class="t"><b>Torneo de Año Nuevo</b><i>La Reserva de Sotogrande · Cádiz</i></div></div>${F(5)}</div>`,
+`<div class="s c"><span class="eb">Del 2 al 6 de enero</span><div class="n">30</div><div class="u">torneos hasta Reyes</div>
+<div class="l"><div class="t"><b>Torneo de Reyes</b><i>Montepríncipe · Madrid · 2/1</i></div><div class="t"><b>Torneo de Reyes</b><i>Cierro Grande · Asturias · 3/1</i></div><div class="t"><b>Torneo Reyes Magos</b><i>La Loma · Córdoba · 3/1</i></div><div class="t"><b>Torneo de Reyes «El Décimo»</b><i>Fontanals · Girona · 3/1</i></div></div>${F(6)}</div>`,
+`<div class="s g" style="justify-content:center;align-items:flex-start"><span class="eb">Tu torneo de Navidad</span><h2>Búscalo por provincia y fecha.<br><span class="gold">Gratis.</span></h2>
+<p>Los 126, con fecha, club y enlace a la fuente para apuntarte. Se actualiza tres veces al día.</p><span class="btn">banderin.es</span>
+<p style="font-size:30px;opacity:.8">Comenta qué día juegas tú.</p>${F(7)}</div>`];
+document.getElementById('r').innerHTML=S[+(new URLSearchParams(location.search).get('s')||1)-1];
+</script></body></html>
