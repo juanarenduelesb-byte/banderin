@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a6458c4a27c0d3b24ecd@banderin.es
-DTSTAMP:20261215T150555Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Sherry International Golf Group (SIGG) - Martes 15 diciembre 2026 (
- Grupo privado)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  13 de diciembre\, cierra el 14 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76115\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76115
-END:VEVENT
-BEGIN:VEVENT
 UID:7b82b0bb9099603158d6@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Sherry International Golf Group (SIGG) - Jueves 17 diciembre 2026 (
@@ -42,8 +26,23 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76116
 END:VEVENT
 BEGIN:VEVENT
+UID:4f1c8adeb16afcbee870@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Torneo Boda María y Miguel (Grupo Privado)
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  14 de diciembre\, cierra el 16 de diciembre.\nPrecio: 52 €.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76187\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76187
+END:VEVENT
+BEGIN:VEVENT
 UID:5cf4329c042d20c36231@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Torneo ZOF - Domingo 20 Diciembre 2026 (Grupo privado)
@@ -58,7 +57,7 @@ URL:https://www.nextcaddy.com/tour/75175
 END:VEVENT
 BEGIN:VEVENT
 UID:911270a10f547f9ad048@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:"Premio familia Morenés" (Grupo Privado)
@@ -73,7 +72,7 @@ URL:https://www.nextcaddy.com/tour/75837
 END:VEVENT
 BEGIN:VEVENT
 UID:5373510a2c86bfa651d6@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Medina Vs The Rest of the World (Grupo Privado)
@@ -88,7 +87,7 @@ URL:https://www.nextcaddy.com/tour/76007
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)

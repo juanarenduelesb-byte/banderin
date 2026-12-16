@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1913ef662380a5496728@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Let It Snow\, Let It Swing- Descubre el Golf
@@ -23,5 +23,35 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6afdafce9c9e80fccf4bd315/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:08549209d363597619f3@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:9 Hoyos - VIII Liga Juvenil Ege 3/8
+LOCATION:Escuela de Golf Elche\, Elx/elche\, Alicante
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 15 de 
+ diciembre\, cierra el 14 de enero.\nFicha oficial: https://www.golfdirecto
+ .com/micro/game/6b2174fe04c6989d9ea20929/summary\nConfirma fechas y condic
+ iones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2174fe04c6989d9ea20929/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:260ffd14cd387f9e4994@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:VIII Liga Juvenil 18h Ege 3/8
+LOCATION:Escuela de Golf Elche\, Elx/elche\, Alicante
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 15 de 
+ diciembre\, cierra el 14 de enero.\nFicha oficial: https://www.golfdirecto
+ .com/micro/game/6b216eab04c6989d9efeb3f7/summary\nConfirma fechas y condic
+ iones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b216eab04c6989d9efeb3f7/summary
 END:VEVENT
 END:VCALENDAR

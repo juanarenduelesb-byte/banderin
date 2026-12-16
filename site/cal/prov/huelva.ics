@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:10719346e48c1de9ac95@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Pool
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76195\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76195
+END:VEVENT
+BEGIN:VEVENT
 UID:3c110eeed5afe2e3eb98@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Infantil 4 Hoyos
@@ -25,7 +39,7 @@ URL:https://www.nextcaddy.com/tour/75959
 END:VEVENT
 BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pdmb
@@ -39,7 +53,7 @@ URL:https://www.nextcaddy.com/tour/75814
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a8bdb5f7408d57b98e@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad 2026
@@ -54,7 +68,7 @@ URL:https://www.nextcaddy.com/tour/76139
 END:VEVENT
 BEGIN:VEVENT
 UID:5691ed19a82a790cb964@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:14ª Jornada Camaleçon Golf 26/27 (4 PALOS)
@@ -66,5 +80,47 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a74a4fc3375991d502a0@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
+LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:76fc8a89452c7a349ad4@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:6ª Jornada Lpgh XXVI Edición (Portil-Old Course)
+LOCATION:Golf Nuevo Portil\, El Portil\, Huelva
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b2171a09e2c13564fd46f43/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2171a09e2c13564fd46f43/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:99d43c378a769fc35df9@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:6ª Jornada Lpgh XXVI Edición (Links -Dunas)
+LOCATION:Isla Canela Links\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b2170349e2c13564fb0a450/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2170349e2c13564fb0a450/summary
 END:VEVENT
 END:VCALENDAR

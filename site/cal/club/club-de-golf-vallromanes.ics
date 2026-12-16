@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:19bba16304f1e5baa18e@banderin.es
-DTSTAMP:20261215T150555Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Open Vallromanes Golf & brunch
-LOCATION:Club de Golf Vallromanes\, Vallromanes\, Barcelona
-DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
- .com/es/campeonatos/open-vallromanes-golf-brunch-2026-12-15\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/open-vallromanes-golf-brunch-202
- 6-12-15
-END:VEVENT
-BEGIN:VEVENT
 UID:fe317bab4a3e649ab7b2@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:53è Interclubs Femeni de Catalunya - Liguilla 2027 (Vallromanes)

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d8a8bdb5f7408d57b98e@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad 2026
@@ -23,5 +23,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76139
+END:VEVENT
+BEGIN:VEVENT
+UID:a74a4fc3375991d502a0@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
+LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
 END:VEVENT
 END:VCALENDAR

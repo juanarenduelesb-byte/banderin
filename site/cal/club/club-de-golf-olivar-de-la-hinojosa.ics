@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6e8ea5e86f5820b68229@banderin.es
-DTSTAMP:20261215T150555Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Torneo AESGOLF Navidad Dobles Indistintos M1
-LOCATION:Club de Golf Olivar de la Hinojosa\, Madrid\, Madrid
-DESCRIPTION:Senior - Fourball - Parejas\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/69401724892dbc936353b8dd/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/69401724892dbc936353b8dd/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:91b0f62c0e5daf12f9f2@banderin.es
-DTSTAMP:20261215T150555Z
+DTSTAMP:20261216T015241Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Final de Ranking Benjamín

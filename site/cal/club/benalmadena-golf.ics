@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Benalmadena Golf
+X-WR-CALDESC:Torneos de golf: Benalmadena Golf. Se actualiza cada mañana. 
+ https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f4be071cbb25d2f6a828@banderin.es
+DTSTAMP:20261216T015241Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Torneo Benéfico Club de Golf Crisol 2026
+LOCATION:Benalmadena Golf\, Benalmádena\, Málaga
+DESCRIPTION:Benéfico - Stableford - Individual\nFicha oficial: https://www
+ .nextcaddy.com/tour/76136\nConfirma fechas y condiciones en la web del org
+ anizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76136
+END:VEVENT
+END:VCALENDAR
