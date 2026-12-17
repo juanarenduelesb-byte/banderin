@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-17 09:25 UTC
+Actualizado: 2026-12-17 09:54 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Actualizado: 2026-12-17 09:25 UTC
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-17 09:25 | 🟢 ok | Hoy no se produce: el reel «¿Stableford o medal?» ya estaba programado en Metricool para hoy 17/12 a las 18:00 (comprobado: una sola vez; el |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
-| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-10 09:53 | 🟢 ok | Sin issues aprobados; nueva propuesta P-002: botón «¿Te falta pareja?» en la ficha de los 175 torneos por parejas, enlazado a Banderín Socia |
+| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-17 09:54 | 🟢 ok | Construido el recordatorio de alta (D-021): un único correo entre las 24 y 44 h a quien pidió avisos y no confirmó, con el mismo enlace; nun |
 | [Desarrollo web](equipo/dev.md) | Cuando hay una propuesta que construir o un arreglo | A3 | — | sin ejecutar |  |
 | [Calidad y revisión](equipo/calj.md) | En cada entrega de la oficina | A1 | — | sin ejecutar |  |
 | [Legal y privacidad](equipo/leg.md) | Cuando algo toca datos o terceros | A1 | — | sin ejecutar |  |

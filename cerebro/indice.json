@@ -64,8 +64,8 @@
   {
    "ruta": "cerebro/10-legal-y-privacidad.md",
    "titulo": "10 · Legal y privacidad",
-   "resumen": "- RGPD: los avisos usan doble confirmación; bajas de 1 clic; limpieza de altas sin confirmar e inactivas (avisos.py).",
-   "palabras": 154
+   "resumen": "- RGPD: los avisos usan doble confirmación; bajas de 1 clic; limpieza de altas sin confirmar e inactivas (avisos.py). Quien no confirma recibe un único recordatorio entre las 24 y las 44 h, con el mis",
+   "palabras": 181
   },
   {
    "ruta": "cerebro/11-glosario.md",

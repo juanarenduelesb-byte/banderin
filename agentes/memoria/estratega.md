@@ -9,3 +9,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-03 · Para contar datos de la web: `node` con `new Function("window",fs.readFileSync("site/data.js"))(w)` y usar `w.TORNEOS` · P-001
 - 2026-12-10 · El uso de Social se cuenta en Supabase (proyecto `banderin`, id jdyawzbvxucamibbqdzg) con `execute_sql`: `social_partidas` (tipo partida/torneo) y `social_perfiles`; solo recuentos, nunca datos personales · P-002
 - 2026-12-10 · Antes de proponer algo, busca si ya existe en otra parte de la web (Social ya tenía «busca pareja»): a menudo el problema no es la función sino dónde está · P-002
+- 2026-12-17 · Correos de avisos: prueba local con `D1_SQLITE=<sqlite con db/schema.sql>` y `BREVO_API_URL` apuntando a un servidor falso; el token de confirmación de Python debe coincidir con `confirmToken` de lib/avisos.js (compruébalo con node). Sin `sqlite3` en el sistema: usa `python3 -c sqlite3…executescript` · recordatorio D-021
+- 2026-12-17 · Los cambios en `pipeline/avisos.py` no se ven hasta la siguiente actualización (3 al día): revisa el paso «Avisos por correo» de esa ejecución el jueves siguiente · recordatorio D-021
