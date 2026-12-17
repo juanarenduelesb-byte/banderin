@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf Lomas-Bosque
+X-WR-CALDESC:Torneos de golf: Real Club de Golf Lomas-Bosque. Se actualiza 
+ cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:17060884d8145ef2bb2d@banderin.es
+DTSTAMP:20261217T121547Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Globo Fm
+LOCATION:Real Club de Golf Lomas-Bosque\, Madrid
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b23973c82b49fdcaf346fb7/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b23973c82b49fdcaf346fb7/summary
+END:VEVENT
+END:VCALENDAR

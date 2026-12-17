@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b0ae89c4e86cf73b7b0f@banderin.es
-DTSTAMP:20261217T012456Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Peraleja Golf New Year'S Tournament
-LOCATION:Club de Golf la Peraleja\, Sucina\, Murcia
-DESCRIPTION:Circuito comercial - Fourball - Parejas\nInscripción: abre el 
- 3 de diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.go
- lfdirecto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary\nConfirma fechas
-  y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b116fd70fd4b0cfdb3bb4d0/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:b904eaca1357eefc2760@banderin.es
-DTSTAMP:20261217T012456Z
+DTSTAMP:20261217T121547Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Mensual Juvenil - Peraleja Golf

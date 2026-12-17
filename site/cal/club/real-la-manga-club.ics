@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:517b783f82613df5ef07@banderin.es
+DTSTAMP:20261217T121547Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Individual Stableford - 18.12.2026 -South Course
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b238578f900d12a0377faa8/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b238578f900d12a0377faa8/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:00caa3744171d452461b@banderin.es
+DTSTAMP:20261217T121547Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Club de Golf Valle de las Uvas- 19.12.2026- North Course
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b239619f900d12a037ab969/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b239619f900d12a037ab969/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e2a37fc3fec78e2b3fd8@banderin.es
-DTSTAMP:20261217T012456Z
+DTSTAMP:20261217T121547Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Día Internacional de la Mujer Golfista 2027

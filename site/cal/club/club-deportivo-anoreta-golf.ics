@@ -10,18 +10,18 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:baa718a19edfc4e25e5d@banderin.es
-DTSTAMP:20261217T012456Z
+UID:dbb41838c4b93e1671db@banderin.es
+DTSTAMP:20261217T121547Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Empleados & Abonados
+SUMMARY:Empleados vs Abonados. EQUIPO ABONADOS
 LOCATION:Club Deportivo Añoreta Golf\, Rincon de la Victoria\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  13 de marzo\, cierra el 13 de marzo.\nPrecio: Gratis.\nFicha oficial: htt
- ps://www.nextcaddy.com/tour/69151\nConfirma fechas y condiciones en la web
-  del organizador. Vía Banderín.
+  17 de diciembre\, cierra el 21 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76248\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/69151
+URL:https://www.nextcaddy.com/tour/76248
 END:VEVENT
 END:VCALENDAR
