@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ce441b729f090056e430@banderin.es
-DTSTAMP:20261217T121547Z
+UID:de6cc5de7c04346bbe8b@banderin.es
+DTSTAMP:20261217T182201Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Navidad
 LOCATION:la Envia Golf\, Vicar\, Almería
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76068\nConfirma fechas y condiciones en la web de
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76269\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76068
+URL:https://www.nextcaddy.com/tour/76269
 END:VEVENT
 END:VCALENDAR

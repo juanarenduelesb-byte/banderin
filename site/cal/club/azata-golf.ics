@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:f09d9cdc18d7a818e7e7@banderin.es
-DTSTAMP:20261217T121547Z
+DTSTAMP:20261217T182201Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Aigs _ 18/12/2026
@@ -22,5 +22,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76254
+END:VEVENT
+BEGIN:VEVENT
+UID:9ae0fb8a24144116efc6@banderin.es
+DTSTAMP:20261217T182201Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:IX Ranking 20/12/2026
+LOCATION:Azata Golf\, Estepona\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76264\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76264
 END:VEVENT
 END:VCALENDAR

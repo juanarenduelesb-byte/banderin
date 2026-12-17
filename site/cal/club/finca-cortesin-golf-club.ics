@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Finca Cortesin Golf Club
+X-WR-CALDESC:Torneos de golf: Finca Cortesin Golf Club. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9723c9a6bfd72223dfed@banderin.es
+DTSTAMP:20261217T182201Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Finca Cortesín - San Miguel XVII Circuito Andalucia Golf Challenge
+  Costa del Sol Destino República Dominicana By Globalia
+LOCATION:Finca Cortesin Golf Club\, Casares\, Málaga
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary
+END:VEVENT
+END:VCALENDAR
