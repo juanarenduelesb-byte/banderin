@@ -17,6 +17,7 @@ Variables de entorno (en GitHub: secretos del repositorio):
                  o D1_SQLITE=<ruta> para pruebas en local.
 """
 import base64
+import calendar
 import datetime as dt
 import hashlib
 import hmac
@@ -25,6 +26,7 @@ import json
 import os
 import sqlite3
 import sys
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -306,6 +308,89 @@ def send(sub, subject, body, txt, unsub):
             raise RuntimeError('Brevo %s' % r.status)
 
 
+# ------------------------------------------------------------------ recordatorio de alta (D-021)
+# Quien pidió los avisos y no ha pulsado el enlace recibe UN recordatorio a partir de las 24 h,
+# por el mismo canal (Brevo) y con el mismo enlace, que vale hasta las 48 h (lib/avisos.js, confirmToken).
+# Nunca hay un segundo: queda anotado en «enviados» antes de enviar, aunque el envío falle.
+
+RECORDATORIO = 'recordatorio-alta'
+RECORDATORIO_DESDE_H, RECORDATORIO_HASTA_H = 24, 44  # deja al menos 4 h de enlace válido
+RECORDATORIO_MAX = 50  # por pasada: freno si alguien llenara la base de altas falsas
+
+
+def _b36(n):
+    s = ''
+    while True:
+        n, r = divmod(n, 36)
+        s = '0123456789abcdefghijklmnopqrstuvwxyz'[r] + s
+        if not n:
+            return s
+
+
+def confirm_token(sid, creado):
+    """Mismo cálculo que confirmToken en lib/avisos.js: id.<ms en base 36>.firma."""
+    d = dt.datetime.fromisoformat(creado.replace('Z', '+00:00'))
+    t = _b36(calendar.timegm(d.utctimetuple()) * 1000 + d.microsecond // 1000)
+    sig = hmac.new(os.environ['LINK_SECRET'].encode(), ('confirmar|' + sid + '|' + t).encode(), hashlib.sha256).digest()
+    return sid + '.' + t + '.' + base64.urlsafe_b64encode(sig).decode().rstrip('=')[:32]
+
+
+def compose_recordatorio(sub, site):
+    en = sub['idioma'] == 'en'
+    lang = 'en' if en else 'es'
+    url = site + '/api/avisos/confirmar?t=' + urllib.parse.quote(confirm_token(sub['id'], sub['creado']), safe='')
+    if en:
+        subject, pre = 'One click left to turn on your alerts', 'You asked for Banderín alerts but have not confirmed yet.'
+        title, body = 'Your alerts are not on yet', 'You asked for Banderín alerts with this email, but it still needs confirming. It takes one click:'
+        lista = ['When entries open and close', 'New tournaments at your clubs and provinces', 'Date changes and cancellations',
+                 'On Thursdays, what is on this weekend in your region']
+        btn = 'Confirm my alerts'
+        foot = ('This is the only reminder we will send. The link works until 48 hours after you asked; without confirming you will '
+                'get nothing and your address will be deleted in 7 days.')
+        why = 'You get this email because Banderín alerts were requested for this address.'
+    else:
+        subject, pre = 'Te falta un clic para activar tus avisos', 'Pediste avisos de Banderín, pero falta confirmarlos.'
+        title, body = 'Tus avisos aún no están activos', 'Pediste avisos de Banderín con este correo, pero falta confirmarlo. Es un clic:'
+        lista = ['Cuándo abre y cierra la inscripción', 'Torneos nuevos en tus clubes y provincias', 'Cambios de fecha y cancelaciones',
+                 'Los jueves, lo que se juega el fin de semana en tu comunidad']
+        btn = 'Confirmar mis avisos'
+        foot = ('Es el único recordatorio que te enviamos. El enlace vale hasta 48 horas después de pedirlo; sin confirmar no recibirás '
+                'nada y tu dirección se borrará en 7 días.')
+        why = 'Recibes este correo porque se han pedido avisos de Banderín con esta dirección.'
+    inner = (correo.h1(title) + correo.para(correo.e(body), margin='0 0 14px') + correo.bullets(lista) +
+             correo.button(url, btn) + correo.para(correo.e(foot), 13, '#6B776F', '26px 0 0'))
+    html_body = correo.shell(lang, subject, pre, 'Alerts' if en else 'Avisos', inner, correo.footer(lang, why=why), site)
+    txt = title + '\n\n' + body + '\n- ' + '\n- '.join(lista) + '\n\n' + url + '\n\n' + foot
+    return subject, html_body, txt, url
+
+
+def recordatorios(db, site, now):
+    iso = lambda d: d.strftime('%Y-%m-%dT%H:%M:%S.000Z')
+    rows = db.q("SELECT s.id, s.email, s.idioma, s.creado FROM suscriptores s WHERE s.estado = 'pendiente' AND s.creado <= ? AND s.creado > ? "
+                "AND NOT EXISTS (SELECT 1 FROM enviados e WHERE e.suscriptor = s.id AND e.clave = ?) ORDER BY s.creado LIMIT ?",
+                (iso(now - dt.timedelta(hours=RECORDATORIO_DESDE_H)), iso(now - dt.timedelta(hours=RECORDATORIO_HASTA_H)),
+                 RECORDATORIO, RECORDATORIO_MAX))
+    enviados = errores = 0
+    for s in rows:
+        db.q('INSERT OR IGNORE INTO enviados (suscriptor, clave, fecha) VALUES (?, ?, ?)', (s['id'], RECORDATORIO, ISO))
+        subject, body, txt, _ = compose_recordatorio(s, site)
+        payload = {'sender': {'name': 'Banderín', 'email': os.environ['AVISOS_FROM']}, 'to': [{'email': s['email']}],
+                   'subject': subject, 'htmlContent': body, 'textContent': txt}
+        req = urllib.request.Request(os.environ.get('BREVO_API_URL', 'https://api.brevo.com') + '/v3/smtp/email', method='POST',
+                                     data=json.dumps(payload).encode(),
+                                     headers={'api-key': os.environ['BREVO_API_KEY'], 'Content-Type': 'application/json',
+                                              'Accept': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if r.status >= 300:
+                    raise RuntimeError('Brevo %s' % r.status)
+            enviados += 1
+        except Exception as ex:  # no se reintenta: un solo correo como mucho
+            errores += 1
+            print('avisos: error enviando un recordatorio:', ex)
+    print('avisos: %d recordatorios de alta enviados, %d errores' % (enviados, errores))
+
+
 # ------------------------------------------------------------------ principal
 
 def main():
@@ -341,6 +426,10 @@ def main():
     db.q("DELETE FROM enviados WHERE suscriptor IN (SELECT id FROM suscriptores WHERE ultima_actividad < ?)", (old,))
     db.q("DELETE FROM suscriptores WHERE ultima_actividad < ?", (old,))
     db.q("DELETE FROM enviados WHERE fecha < ?", ((TODAY - dt.timedelta(days=120)).isoformat(),))
+    try:
+        recordatorios(db, site, now)
+    except Exception as ex:  # el recordatorio nunca para los avisos del día
+        print('avisos: fallo en los recordatorios de alta:', ex)
     if not ev and not JUEVES:
         print('avisos: ninguna novedad hoy')
         return

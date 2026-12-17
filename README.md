@@ -55,7 +55,7 @@ Piezas:
   muestra «Próximamente».
 - `db/schema.sql`: base de datos D1 (correo, idioma y lo que sigue cada persona).
 - `pipeline/avisos.py`: lo ejecuta la actualización diaria; manda como mucho un correo
-  al día por persona, sin repetir avisos, y limpia altas sin confirmar e inactivas.
+  al día por persona, sin repetir avisos, y limpia altas sin confirmar e inactivas. A quien no confirma le manda un único recordatorio a las 24 h.
 
 Activar los avisos (requisitos: dominio propio, datos del titular en el aviso legal y
 cuenta de Brevo con el dominio verificado):
