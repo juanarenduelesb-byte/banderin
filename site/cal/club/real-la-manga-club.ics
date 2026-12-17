@@ -10,36 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:be85481b9f658fc553b5@banderin.es
-DTSTAMP:20261216T214400Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Perra Galga 16-12-26
-LOCATION:Real la Manga Club\, Los Belones\, Murcia
-DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b21ce1f9e2c13564f874d8c/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b21ce1f9e2c13564f874d8c/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:57d10662e7ee1e28df1d@banderin.es
-DTSTAMP:20261216T214400Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Rglmc Mid Month 4bbb - 16.12.2026 - North Course
-LOCATION:Real la Manga Club\, Los Belones\, Murcia
-DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b1ea9d7bf4bc26d85638024/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1ea9d7bf4bc26d85638024/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:e2a37fc3fec78e2b3fd8@banderin.es
-DTSTAMP:20261216T214400Z
+DTSTAMP:20261217T012456Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Día Internacional de la Mujer Golfista 2027

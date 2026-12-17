@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fe2ae9a8cc7643c027ff@banderin.es
-DTSTAMP:20261216T214400Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Circuito Senior 3ª Prueba (Navidad) 16-12-26
-LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
- z
-DESCRIPTION:Senior - Stableford - Individual\nPrecio: 10 €.\nFicha oficia
- l: https://www.nextcaddy.com/tour/76163\nConfirma fechas y condiciones en 
- la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76163
-END:VEVENT
-BEGIN:VEVENT
 UID:9537171b71ae0faada40@banderin.es
-DTSTAMP:20261216T214400Z
+DTSTAMP:20261217T012456Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Torneo de Navidad Viernes 18-12-26
@@ -41,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/76164
 END:VEVENT
 BEGIN:VEVENT
 UID:39cff5f0ddf725e2ad89@banderin.es
-DTSTAMP:20261216T214400Z
+DTSTAMP:20261217T012456Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad Viernes 19-12-26
