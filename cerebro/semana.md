@@ -1,19 +1,21 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 19 dic y domingo 20 dic hay 158 torneos en juego; en los próximos 14 días, 343; en total en la web, 1361. Comunidad con más torneos este finde: Andalucía (49).**
+**Resumen: el fin de semana del sábado 19 dic y domingo 20 dic hay 166 torneos en juego; en los próximos 14 días, 335; en total en la web, 1368. Comunidad con más torneos este finde: Andalucía (54).**
 
-Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-12-17). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el viernes 18 dic de 2026 con los datos de la web (actualizados el 2026-12-18). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
 ## Fin de semana del sábado 19 dic y domingo 20 dic
 
-- 158 torneos en juego. En los próximos 14 días: 343. En total en la web: 1361.
-- Por comunidad: Andalucía 49, Comunitat Valenciana 20, Comunidad de Madrid 15, Castilla y León 15, Galicia 12, Región de Murcia 12, Cataluña 11, Illes Balears 7, Canarias 4, Principado de Asturias 3, Aragón 3, Castilla-La Mancha 3, País Vasco 2, Navarra 1, Extremadura 1.
-- Provincias con más torneos: Madrid 15, Alicante 13, Murcia 12, Málaga 11, Cádiz 11, Sevilla 10, Valladolid 10, Illes Balears 7.
-- Por tipo: Social de club 103, Juvenil 35, Circuito comercial 9, Benéfico 4, Profesional 3, Absoluto 2.
+- 166 torneos en juego. En los próximos 14 días: 335. En total en la web: 1368.
+- Por comunidad: Andalucía 54, Comunitat Valenciana 21, Comunidad de Madrid 18, Castilla y León 15, Galicia 12, Región de Murcia 12, Cataluña 11, Illes Balears 7, Canarias 4, Principado de Asturias 3, Aragón 3, Castilla-La Mancha 3, País Vasco 2, Extremadura 1.
+- Provincias con más torneos: Madrid 18, Málaga 14, Alicante 13, Sevilla 12, Murcia 12, Valladolid 10, Cádiz 9, Illes Balears 7.
+- Por tipo: Social de club 108, Juvenil 36, Circuito comercial 10, Benéfico 4, Profesional 4, Absoluto 2.
 
 ## Torneos del fin de semana por comunidad
 
 ### Andalucía
+- sábado 19 dic: Amigos de Miraflores (Miraflores Golf, Málaga) · Social de club · Stableford
+- sábado 19 dic: C.G Playa Granada - Torneo de Navidad (Los Moriscos Club de Golf, Granada) · Social de club · Stableford
 - sábado 19 dic: Campeonato Internacional de Andalucía Dobles Senior (Golf Torrequebrada, Málaga) · Senior · Medal Play
 - sábado 19 dic: Christmas Pairs Texas Scramble (Miraflores Golf, Málaga) · Social de club · Scramble
 - sábado 19 dic: Christmas Texas Scramble (The San Roque Club, Cádiz) · Social de club · Scramble
@@ -24,9 +26,7 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - sábado 19 dic: IV TORNEO ACADEMIA INFANTIL 2026-2027 - 2ª y 3ª Categoría (Escuela de Golf Miguel ángel Jiménez, Málaga) · Juvenil · Stableford
 - sábado 19 dic: IV Torneo Academia Infantil 2026-2027 - 1ª Categoría (Escuela de Golf Miguel ángel Jiménez, Málaga) · Juvenil · Stableford
 - sábado 19 dic: IV Torneo Academia Infantil 2026-2027 - 4ª Categoría (Escuela de Golf Miguel ángel Jiménez, Málaga) · Juvenil · Stableford
-- sábado 19 dic: Infantil 4 Hoyos (la Monacilla Golf Club, Huelva) · Juvenil · Stableford
-- sábado 19 dic: Member´s Rollup (Valle del Este Hotel Golf Spa, Almería) · Social de club · Stableford
-- … y 37 más.
+- … y 42 más.
 
 ### Comunitat Valenciana
 - sábado 19 dic: Fin de Trimestre Escuela de Golf Bonalba Infantil By Tangible (Club de Golf de Bonalba, Alicante) · Juvenil · Stableford
@@ -41,7 +41,7 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - sábado 19 dic: Torneo la Gallina - Navidad en Parejas (Club de Golf el Plantio, Alicante) · Social de club · Scramble
 - sábado 19 dic: VIII Torneo Memorial Alfonso Pinto (Club de Golf el Bosque, Valencia) · Social de club · Fourball
 - sábado 19 dic: XVII Torneo Navidad Font del Llop 2026 (Club de Golf Font del Llop, Alicante) · Social de club · Scramble
-- … y 8 más.
+- … y 9 más.
 
 ### Comunidad de Madrid
 - sábado 19 dic: Campeonato Social Navidad (Real Club de Golf las Rozas de Madrid, Madrid) · Social de club · Stableford
@@ -52,11 +52,11 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - sábado 19 dic: Torneo Navidad la Dehesa 2026 (Club de Golf la Dehesa, Madrid) · Social de club · Stableford
 - domingo 20 dic: Copa 2 Escuelas (El Encin Golf, Madrid) · Juvenil · Stableford
 - domingo 20 dic: II Ryder Cup Tres Cantos-Colmenar (Ciudad Deportiva Juan Antonio Samaranch, Madrid) · Social de club · Fourball
+- domingo 20 dic: Premio Feliz Navidad (Barberan y Collar, Madrid) · Social de club · Fourball
+- domingo 20 dic: The Drawdrivers 2026 (Golf Santander S.a., Madrid) · Social de club · Stableford
 - domingo 20 dic: Torneo Domingo 20/12 (Club de Golf la Dehesa, Madrid) · Social de club · Stableford
 - domingo 20 dic: Torneo Navidad - Ggc (El Robledal Golf, Madrid) · Social de club · Stableford
-- domingo 20 dic: Torneo Social Parejas Navidad Scramble (Club de Golf Aranjuez, Madrid) · Social de club · Scramble
-- domingo 20 dic: Torneo de Navidad Encín Golf (El Encin Golf, Madrid) · Social de club · Stableford
-- … y 3 más.
+- … y 6 más.
 
 ### Castilla y León
 - sábado 19 dic: 3º Jornada Liga Infantil 18 Hoyos (Escuela de Golf de Castilla y Leon, Valladolid) · Juvenil · Stableford
@@ -77,10 +77,10 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - viernes 18 dic: Torneo Navidad 2026 (Club de Golf Paderne, A Coruña) · Social de club · Stableford
 - sábado 19 dic: Cestas de Navidad 2026 (Club Campomar, A Coruña) · Social de club · Stableford
 - sábado 19 dic: IV Torneo "Cesta de Navidad" a Tafona do Peregrino (Real Aero Club de Santiago, A Coruña) · Social de club · Greensome
-- sábado 19 dic: Torneo de Noveles (Club de Golf Ria de Vigo, Pontevedra) · Social de club · Stableford
 - sábado 19 dic: Vuelta procesable - Escuela Infantil 26/27 (Club Compostela Pitch & Putt, A Coruña) · Juvenil · Medal Play
 - sábado 19 dic: XXIX Torneo de Navidad (Club de Golf Lugo S.a., Lugo) · Social de club · Stableford
 - domingo 20 dic: 13ª Jornada Race To Barbanza (2ª Vuelta) (C.D. Barbanza Pitch And Putt, A Coruña) · Social de club · Stableford
+- domingo 20 dic: 2ªliga de Equipos 1ª Prueba (Real Montealegre Club de Golf, Ourense) · Clubes y equipos · Stableford
 - domingo 20 dic: III Pro Am Scramble de Navidad (Real Aero Club de Santiago, A Coruña) · Social de club · Scramble
 - domingo 20 dic: Navidad Padres & Hijos 18 (Real Aero Club de Vigo, Pontevedra) · Social de club · Foursome
 - domingo 20 dic: Navidad Padres & Hijos 5 (Real Aero Club de Vigo, Pontevedra) · Social de club · Foursome
@@ -90,7 +90,7 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 ### Región de Murcia
 - sábado 19 dic: Campeonato Absoluto Juvenil - Golf Altorreal (Club de Golf Altorreal, Murcia) · Juvenil · Medal Play
 - sábado 19 dic: Campeonato Absoluto Juvenil - Golf Altorreal Stroke Play (Club de Golf Altorreal, Murcia) · Juvenil · Medal Play
-- sábado 19 dic: Club de Golf Valle de las Uvas- 19.12.2026- North Course (Real la Manga Club, Murcia) · Social de club · Scramble
+- sábado 19 dic: Club de Golf Valle de las Uvas - 19.12.2026 - Campo Norte (Real la Manga Club, Murcia) · Social de club · Scramble
 - sábado 19 dic: Cpto Absoluto Juvenil - 9 Hoyos Stableford (Club de Golf Altorreal, Murcia) · Juvenil · Stableford
 - sábado 19 dic: Cpto Absoluto Juvenil - Benjamines Stroke Play (Club de Golf Altorreal, Murcia) · Juvenil · Medal Play
 - sábado 19 dic: Partida 19d (Alhama Signature, Murcia) · Social de club · Stableford
@@ -107,7 +107,7 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - sábado 19 dic: Christmas Tournament - Only Members (Camiral, Girona) · Circuito comercial · Fourball
 - sábado 19 dic: Especial Birdie Club (Empordà Golf Resort, Girona) · Social de club · Sin indicar
 - sábado 19 dic: Final Catalunya Promesa (Golf de Pals, Girona) · Social de club · Stableford
-- sábado 19 dic: Recorrido Executive - el Navideño By Oak Restaurante J (Club de Golf Barcelona, Barcelona) · Social de club · Scramble
+- sábado 19 dic: Recorrido Executive - el Navideño By Oak Restaurante (Club de Golf Barcelona, Barcelona) · Social de club · Scramble
 - sábado 19 dic: Torneig Associacio "La Caixa" (Golf Club Peralada, Girona) · Social de club · Stableford
 - sábado 19 dic: Torneig Social Nadalenc (Torremirona Golf Club, Girona) · Social de club · Scramble
 - sábado 19 dic: Torneig de Nadal (Club de Golf D'Aro, Girona) · Social de club · Fourball
@@ -148,24 +148,21 @@ Generado el jueves 17 dic de 2026 con los datos de la web (actualizados el 2026-
 - sábado 19 dic: Final Ranking FVG (Club de Golf Larrabea, Álava) · Absoluto · Fourball
 - sábado 19 dic: Ryder 2026 (Derio Golf, Bizkaia) · Social de club · Scramble
 
-### Navarra
-- sábado 19 dic: Torneo de Navidad Scramble Equipos 4 (Club de Golf Ulzama, Navarra) · Clubes y equipos · Medal Play
-
 ### Extremadura
 - domingo 20 dic: Golf Fox Navidad26 (Don Tello Club de Golf, Badajoz) · Social de club · Stableford
 
 ## Cambios recientes
 
-- Retirado: Torneo Escuela 18/12/26 (Serena Golf)
-- Retirado: Empleados & Abonados (Club Deportivo Añoreta Golf)
-- Retirado: Peraleja Golf New Year'S Tournament (Club de Golf la Peraleja)
-- Retirado: RFC Florian Deppermann (Club Son Quint Golf)
-- Retirado: afdhgtrd (Real Club de Golf Lomas-Bosque)
-- Retirado: Barbacoa (La Roca Golf)
-- Retirado: Torneig Dels Dilluns 9 Forats (Golf Taradell)
-- Retirado: Open Vallromanes Golf & brunch (Club de Golf Vallromanes)
-- Retirado: Liga Seniors Diciembre (Barberan y Collar)
-- Retirado: 9 Forats (La Roca Golf)
+- Retirado: Pro Am Inf HCP 0-16 (Club de Golf la Cañada)
+- Retirado: Pro Am Inf HCP 16.1 a 30 (Club de Golf la Cañada)
+- Retirado: Pro Am Inf HCP 30.1 a 54 (Club de Golf la Cañada)
+- Retirado: Club de Golf Valle de las Uvas- 19.12.2026- North Course (Real la Manga Club)
+- Retirado: Liga 9 Hoyos Cccgolf 8810. Jornada III (Cabanillas Casa de Campo Golf)
+- Retirado: Cica Golf (Camiral)
+- Retirado: Cica Golf (Camiral)
+- Retirado: Cica Golf (Camiral)
+- Retirado: Campionat de Catalunya Dobles Sènior 2027 (Infinitum Golf)
+- Retirado: Deutscher Golf Club (Campo de Golf Lo Romero)
 
 ## Métricas de la última semana
 
