@@ -10,8 +10,38 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:9092f1f43a7c866a3715@banderin.es
+DTSTAMP:20261218T181021Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Escuela Infantil Navidad
+LOCATION:Club de Golf Pozoblanco\, Pozoblanco\, Córdoba
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 18 de 
+ diciembre\, cierra el 18 de diciembre.\nPrecio: Gratis.\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76302\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76302
+END:VEVENT
+BEGIN:VEVENT
+UID:a311cf49683979286356@banderin.es
+DTSTAMP:20261218T181021Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Torneo Escuela Infantil 20 dic P&P
+LOCATION:Club de Golf Pozoblanco\, Pozoblanco\, Córdoba
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 18 de 
+ diciembre\, cierra el 18 de diciembre.\nPrecio: Gratis.\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76303\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76303
+END:VEVENT
+BEGIN:VEVENT
 UID:2dc445911bf44dd1ef05@banderin.es
-DTSTAMP:20261218T115434Z
+DTSTAMP:20261218T181021Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Trofeo de Navidad 2026

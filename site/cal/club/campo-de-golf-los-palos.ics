@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:b2d70b8d5b90d90cf7fa@banderin.es
+DTSTAMP:20261218T181021Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Torneo Navidad Academia
+LOCATION:Campo de Golf los Palos\, Guaza\, Santa Cruz de Tenerife
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2522843fb1582cb069fe15/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2522843fb1582cb069fe15/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:92a754e147a4f6292d11@banderin.es
-DTSTAMP:20261218T115434Z
+DTSTAMP:20261218T181021Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Memorial - Turnier 2026

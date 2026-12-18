@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ab2c1ea0a57a2a666cec@banderin.es
-DTSTAMP:20261218T115434Z
+DTSTAMP:20261218T181021Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Play & Win 4bbb Sur 19.12
+SUMMARY:Play & Win 4bbb Sur 19.12 Cancelada
 LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   17 de diciembre\, cierra el 17 de diciembre.\nPrecio: Gratis.\nFicha ofic
@@ -26,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/76250
 END:VEVENT
 BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261218T115434Z
+DTSTAMP:20261218T181021Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf la Herreria
+X-WR-CALDESC:Torneos de golf: Real Club de Golf la Herreria. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:654b95abaaa5e049d16e@banderin.es
+DTSTAMP:20261218T181021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Torneo de la Ilusión 2026
+LOCATION:Real Club de Golf la Herreria\, San Lorenzo de el Escorial\, Madri
+ d
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de diciembre\, cierra el 21 de diciembre.\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b0ff523d917c8110aea45d8/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b0ff523d917c8110aea45d8/summary
+END:VEVENT
+END:VCALENDAR
