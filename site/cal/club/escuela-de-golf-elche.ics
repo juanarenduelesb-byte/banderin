@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1913ef662380a5496728@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Let It Snow\, Let It Swing- Descubre el Golf
@@ -26,21 +26,22 @@ URL:https://www.golfdirecto.com/micro/game/6afdafce9c9e80fccf4bd315/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3dacf9f54dadf87d57@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo de Invierno Ege 2027
 LOCATION:Escuela de Golf Elche\, Elx/elche\, Alicante
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b229f919678a7de7194ab8a/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  16 de diciembre\, cierra el 7 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b229f919678a7de7194ab8a/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b229f919678a7de7194ab8a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:08549209d363597619f3@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:9 Hoyos - VIII Liga Juvenil Ege 3/8
@@ -55,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2174fe04c6989d9ea20929/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:260ffd14cd387f9e4994@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:VIII Liga Juvenil 18h Ege 3/8

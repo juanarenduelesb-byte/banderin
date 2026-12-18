@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d9105af8350b3aad16c1@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Segolfcat
@@ -25,23 +25,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1a92305e9b15052d3ac334/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:fab614e49b6affab79c5@banderin.es
-DTSTAMP:20261218T080219Z
+UID:a303cb17dda1b670daa8@banderin.es
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270131
 SUMMARY:Campionat de Catalunya Dobles Sènior 2027
 LOCATION:Infinitum Golf\, Vila-seca\, Tarragona
-DESCRIPTION:Senior - Parejas\nFicha oficial: https://www.catgolf.com/es/cam
- peonatos/campionat-de-catalunya-dobles-senior-2027-2027-01-30\nConfirma fe
- chas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Senior - Fourball - Parejas\nInscripción: abre el 18 de diciem
+ bre\, cierra el 29 de enero.\nFicha oficial: https://www.golfdirecto.com/m
+ icro/game/6b2516d73fb1582cb014dbc5/summary\nConfirma fechas y condiciones 
+ en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/campionat-de-catalunya-dobles-se
- nior-2027-2027-01-30
+URL:https://www.golfdirecto.com/micro/game/6b2516d73fb1582cb014dbc5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:430c7168b809733059ee@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:Circuit Nacional 5a Categoria 2027 (Infinitum)

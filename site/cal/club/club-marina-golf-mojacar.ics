@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:be873d3d2cedd79e870e@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Torneo de Navidad 2026
 LOCATION:Club Marina Golf-Mojacar\, Mojacar\, Almería
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  28 de noviembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.
+  28 de noviembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
  golfdirecto.com/micro/game/6b0ac71c007c19588d63b122/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT

@@ -10,48 +10,18 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:948e53d3e4c4763481ba@banderin.es
-DTSTAMP:20261218T080219Z
+UID:b330ba75a17a1ff4634e@banderin.es
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Pro Am Inf HCP 0-16
+SUMMARY:Pro Am Inf-2026
 LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  7 de diciembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofici
- al: https://www.nextcaddy.com/tour/75942\nConfirma fechas y condiciones en
-  la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75942
-END:VEVENT
-BEGIN:VEVENT
-UID:e47bb0631bad949d8e5b@banderin.es
-DTSTAMP:20261218T080219Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Pro Am Inf HCP 16.1 a 30
-LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de noviembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75943\nConfirma fechas y condiciones e
+  19 de noviembre\, cierra el 12 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76277\nConfirma fechas y condiciones e
  n la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75943
-END:VEVENT
-BEGIN:VEVENT
-UID:f0a536ed8d48b8d4cb87@banderin.es
-DTSTAMP:20261218T080219Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Pro Am Inf HCP 30.1 a 54
-LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de noviembre\, cierra el 16 de diciembre.\nPrecio: 25 €.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/75945\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75945
+URL:https://www.nextcaddy.com/tour/76277
 END:VEVENT
 END:VCALENDAR

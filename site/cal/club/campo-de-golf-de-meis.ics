@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo de Golf de Meis
+X-WR-CALDESC:Torneos de golf: Campo de Golf de Meis. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:64bc7c64b053bd0e0e34@banderin.es
+DTSTAMP:20261218T115434Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:2ª Prueba Ranking Gallego Absoluto 2027
+LOCATION:Campo de Golf de Meis\, Meis\, Pontevedra
+DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 18 de
+  diciembre\, cierra el 14 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b239dfdf900d12a033a6e7e/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b239dfdf900d12a033a6e7e/summary
+END:VEVENT
+END:VCALENDAR

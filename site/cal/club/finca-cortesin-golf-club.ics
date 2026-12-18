@@ -11,15 +11,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9723c9a6bfd72223dfed@banderin.es
-DTSTAMP:20261218T080219Z
+DTSTAMP:20261218T115434Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Finca Cortesín - San Miguel XVII Circuito Andalucia Golf Challenge
   Costa del Sol Destino República Dominicana By Globalia
 LOCATION:Finca Cortesin Golf Club\, Casares\, Málaga
-DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
- tps://www.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary\nCon
- firma fechas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 17 de diciembre\, cierra el 12 de febrero.\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary
