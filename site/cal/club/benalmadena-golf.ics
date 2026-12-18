@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dd998a7d7b5f38eb028a@banderin.es
-DTSTAMP:20261217T182201Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Liga los Jueves al Golf
-LOCATION:Benalmadena Golf\, Benalmádena\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76197\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76197
-END:VEVENT
-BEGIN:VEVENT
 UID:f4be071cbb25d2f6a828@banderin.es
-DTSTAMP:20261217T182201Z
+DTSTAMP:20261218T080219Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo Benéfico Club de Golf Crisol 2026

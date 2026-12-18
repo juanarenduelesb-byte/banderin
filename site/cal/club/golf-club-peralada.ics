@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4a35f710dd8d9b6432ef@banderin.es
-DTSTAMP:20261217T182201Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Pro Am Tadesan
-LOCATION:Golf Club Peralada\, Peralada\, Girona
-DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
- w.golfdirecto.com/micro/game/6b1aa3005e9b15052df1455e/summary\nConfirma fe
- chas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1aa3005e9b15052df1455e/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:5791786e7721a0c1b36e@banderin.es
-DTSTAMP:20261217T182201Z
+DTSTAMP:20261218T080219Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneig Associacio "La Caixa"

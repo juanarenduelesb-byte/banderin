@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:71a93efaff602fffe3f1@banderin.es
-DTSTAMP:20261217T182201Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Ranking 9 Hoyos
-LOCATION:Club de Golf Zamora Valderrey\, Zamora\, Zamora
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  15 de diciembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b20fab504c6989d9e6c3bd5/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b20fab504c6989d9e6c3bd5/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:fefe2aed1e31040313dd@banderin.es
-DTSTAMP:20261217T182201Z
+DTSTAMP:20261218T080219Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ranking 9 Hoyos

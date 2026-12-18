@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Novo Sancti Petri Golf Club
+X-WR-CALDESC:Torneos de golf: Real Novo Sancti Petri Golf Club. Se actualiz
+ a cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b8b4c18d937d8b9d5b5e@banderin.es
+DTSTAMP:20261218T080219Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Torneo Jerez Club de Golf
+LOCATION:Real Novo Sancti Petri Golf Club\, Chiclana de la Frontera\, Cádi
+ z
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b241504f900d12a0363c564/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b241504f900d12a0363c564/summary
+END:VEVENT
+END:VCALENDAR

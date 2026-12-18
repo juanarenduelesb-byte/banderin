@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:be726d91a2d648fa7347@banderin.es
-DTSTAMP:20261217T182201Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Liga Señora
-LOCATION:Real Club de Campo de Malaga\, Malaga\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76202\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76202
-END:VEVENT
-BEGIN:VEVENT
 UID:39e6b987ebdd7d1e995c@banderin.es
-DTSTAMP:20261217T182201Z
+DTSTAMP:20261218T080219Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:XXIII Trofeo Asesoria Muñoz Zurita
