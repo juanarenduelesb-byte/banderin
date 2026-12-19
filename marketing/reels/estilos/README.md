@@ -33,7 +33,7 @@ Palabras que entran al golpe de voz, zooms, destellos y temblor en los remates.
 - **Lleva:** 6–9 escenas de una idea, remate en dorado, tarjeta de torneo real cuando se cita uno.
 - **Comprobar:** ¿cada chiste cabe en una línea? ¿el torneo citado existe en `site/data.js` con esa fecha?
 
-## 3. Chat del grupo (de ReelFactory 007)
+## 3. Chat del grupo (de ReelFactory 007) · motor `kin` + `kin/chat.js`
 La conversación del grupo de golf en un móvil genérico (sin marca de app), burbujas que entran cada 0,4–0,5 s y un giro final.
 - **Encaja con:** «¿alguien sabe si hay torneo el domingo?», el que se entera tarde, el que nunca lee las bases, quedar para jugar en pareja.
 - **No encaja con:** estadísticas, más de dos o tres personas hablando, más de 10 burbujas.
@@ -65,4 +65,4 @@ Marcador de televisión deportiva con dos lados y una cifra que estalla en el ce
 ---
 
 ## Motores existentes (ver `../README.md`)
-`tips` (consejos), `top5`, `aa` (antes y ahora), `embudo` (filtros con cifras), `kin` (estilos 1 y 2). Los estilos 3 a 6 aún no tienen motor: el primero que se use se construye en `kin` como una escena nueva y se añade aquí.
+`tips` (consejos), `top5`, `aa` (antes y ahora), `embudo` (filtros con cifras), `kin` (estilos 1 y 2). Los estilos 4 a 6 aún no tienen motor: el primero que se use se construye en `kin` como una escena nueva y se añade aquí.
