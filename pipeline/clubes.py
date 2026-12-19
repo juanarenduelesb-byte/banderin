@@ -27,7 +27,7 @@ def key(name):  # para emparejar «Real Club Valderrama» con «Real Club de Gol
 
 def fix_city(c):  # «Caldas, las» -> «Las Caldas»
     m = re.match(r'^(.*), (el|la|los|las|o|a|os|as|es|sa|ses|l\'|els|les)$', c or '', re.I)
-    c = (m.group(2) + ' ' + m.group(1)) if m else (c or '')
+    c = (m.group(2) + ' ' + m.group(1)) if m else re.sub(r', de$', '', c or '')  # «Mogan, de» -> «Mogan»
     return ' '.join(w if w.lower() in ('de', 'del', 'la', 'las', 'los', 'el', 'y', 'i', 'd\'') and i else w[:1].upper() + w[1:] for i, w in enumerate(c.split()))
 
 
@@ -76,7 +76,9 @@ for t in T:  # los de Banderín mandan: sus nombres son los que salen en los tor
 for slug, ts in json.load(open(os.path.join(HERE, 'datos', 'rfeg_clubes.json'))).items():
     ts = [x for x in ts if x != 'Ver Club']
     holes = 0
-    if ts and re.match(r'^\d+ hoyos$', ts[0]): holes = int(ts[0].split()[0]); ts = ts[1:]
+    while ts and re.match(r'^\d+ (hoyos|h cortos)$', ts[0]):  # «18 hoyos», «9 h cortos»: el campo largo y el corto
+        if ts[0].endswith('hoyos'): holes = max(holes, int(ts[0].split()[0]))
+        ts = ts[1:]
     if not holes or len(ts) < 3: continue  # sin campo propio: no es un sitio donde quedar a jugar
     name, city, prov = ts[0], fix_city(ts[1]), PROVS.get(norm(ts[2]), ts[2])
     k = key(name) or norm(name)
