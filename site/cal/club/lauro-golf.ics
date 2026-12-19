@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b635db0cb565c6596a9d@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Dirty Dozen 18/12/2027
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  17 de diciembre\, cierra el 17 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76231\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76231
-END:VEVENT
-BEGIN:VEVENT
 UID:268dc703ee44d4bfc2f7@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Competicion Semanal 19/12

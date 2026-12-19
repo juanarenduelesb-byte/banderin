@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9e2333fe990691b0c014@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:13ª Jornada Race To Barbanza
-LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  17 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b23bad582b49fdcaf15d3ad/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b23bad582b49fdcaf15d3ad/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:96d4e92c1b5b16c6cf0d@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:13ª Jornada Race To Barbanza (2ª Vuelta)
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b23bb37f900d12a0348d057/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5efdae4c1a4fee9d4f4a@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Torneo especial de NOCHEBUENA
@@ -56,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b227e821989257527ec5d80/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8e4c18b0838ae8bb04fd@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo especial Fin de Año
@@ -71,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2280034ea1177453e60ee0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8454fe4b1f9e22c56f@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Circuito Barbanza Arousa. Final A Pobra Do Caramiñal

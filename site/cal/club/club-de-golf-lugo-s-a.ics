@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3396b83ca49f1a722566@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:XXIX Torneo de Navidad
+SUMMARY:XXIX Torneo de Navidad (Aplazado)
 LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   11 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
@@ -23,5 +23,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b169e55499990097cf1a8a5/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:1b59381ab9e52c455bf7@banderin.es
+DTSTAMP:20261219T111846Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:XXIX Torneo de Navidad Solo Jugadores Sabado
+LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2665b63fb1582cb05d0476/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2665b63fb1582cb05d0476/summary
 END:VEVENT
 END:VCALENDAR

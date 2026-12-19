@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3da9e6c6cfaec512332f@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:( 08:00 HRq ) Feck-It-Father Xmas Is Coming
-LOCATION:Hacienda Riquelme Golf\, Sucina\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b23c44a82b49fdcafee7739/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b23c44a82b49fdcafee7739/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:94c9b4a039fc1fcded04@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Rencontre AGFCB 03 – Hacienda Riquelme – Mardi 26 janvier – 7

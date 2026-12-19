@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:c504450d9e8c0d4d5719@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Torneo de Golf Social Navidad 2026 Viernes
-LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76212\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76212
-END:VEVENT
-BEGIN:VEVENT
 UID:aba476bdf01cf8ae6dbb@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Golf Social Navidad 2026 Sabado

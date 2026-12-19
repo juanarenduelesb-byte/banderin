@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b2d70b8d5b90d90cf7fa@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Torneo Navidad Academia
-LOCATION:Campo de Golf los Palos\, Guaza\, Santa Cruz de Tenerife
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b2522843fb1582cb069fe15/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2522843fb1582cb069fe15/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:d44309dfd4f116c18ab3@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Partida\, No Oficial
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b222d19f35f8c5bd5c7a851/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:92a754e147a4f6292d11@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Memorial - Turnier 2026
@@ -53,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b24fdc3a7fcb4c87ba02cfe/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:04e82d37f1b4aa7bdf91@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo de Navidad
@@ -68,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6aef3cf1e0349cc290cb21e5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:eb99beae0ca3c3ee63d8@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Escapada Peñon (Prueba para la App)

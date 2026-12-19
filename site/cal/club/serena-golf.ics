@@ -10,37 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:eb8a250aa640cab5e8a8@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Sjgs Friday Counting
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b216df09e2c13564f68bb2f/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b216df09e2c13564f68bb2f/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:fc09bd236848a6dc0083@banderin.es
-DTSTAMP:20261218T181021Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Torneo Escuela 18/12/26
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 17 de 
- diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b23bf7a82b49fdcaf075cff/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b23bf7a82b49fdcaf075cff/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:539e6a4cedb7e2778473@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Celts' Open
@@ -53,8 +24,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b227cea4ea117745355372d/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:c113792b316c824afa5e@banderin.es
+DTSTAMP:20261219T111846Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Sjgs Monday Counting
+LOCATION:Serena Golf\, Los Alcazares\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b263ef6c0b813c2ace1ca8b/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b263ef6c0b813c2ace1ca8b/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:41634147b1fd664d52f0@banderin.es
-DTSTAMP:20261218T181021Z
+DTSTAMP:20261219T111846Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Mensual Juvenil - Serena Golf
