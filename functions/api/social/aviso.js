@@ -1,6 +1,6 @@
 // Banderín Social - avisos por correo. Solo lo llama la base de datos (Supabase, pg_net) con la llave
 // compartida SOCIAL_AVISO_SECRETO; un navegador no puede usarlo. Ver db/social.sql («Avisos por correo»).
-import { json, readJson, normEmail, sendMail, mailShell, h1, para, button } from '../../../lib/avisos.js';
+import { json, readJson, normEmail } from '../../../lib/avisos.js';
 import { enviarPush } from '../../../lib/apns.js';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -48,11 +48,7 @@ export async function onRequestPost({ request, env }) {
   const origin = String(env.SITE_URL || 'https://banderin.es').replace(/\/+$/, '');
   const m = redactar(d, origin);
   if (!m) return json({ error: 'tipo' }, 400);
-  const pie = 'Recibes este correo porque tienes un perfil en Banderín Social. Puedes apagar estos avisos en Social → Mi perfil → Editar perfil.';
-  const htmlBody = mailShell({ lang: 'es', origin, title: m.asunto, pre: m.texto, eyebrow: 'Social',
-    inner: h1(m.titulo) + para(m.texto) + button(m.url, m.boton),
-    footer: pie.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '<br>Banderín · banderin.es' });
-  await sendMail(env, { to: para_, subject: m.asunto, htmlBody, text: m.texto + '\n\n' + m.url + '\n\n' + pie });
+  // Los avisos de Social solo van a la app (push): nunca por correo.
   // Push a la app de iPhone (si la persona la tiene y la llave de Apple está configurada).
   const push = await enviarPush(env, d.dispositivos, {
     titulo: m.titulo, texto: m.texto, tipo: d.tipo === 'amistad' || d.tipo === 'amigo' ? 'amigos' : 'partida',
