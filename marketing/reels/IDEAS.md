@@ -5,3 +5,4 @@
 3. «¿Cuántos puedes jugar tú?»: «Hándicap 18, sénior, de Madrid: ¿cuántos torneos puedes jugar este finde?».
    Tarjetas que caen en verde (encaja) o rojo (juvenil, solo socios…). Cierre: «¿Y tú? Mete tu hándicap en banderin.es».
 4. «Que no se te escape»: cuenta atrás de cierre de inscripción, notificaciones de aviso, «Síguelo y te avisamos».
+5. [HECHO 19-12-2026: banderin-reel-parejas.mp4] «¿Scramble, fourball, greensome o foursome?»: las cuatro modalidades por parejas con el recorrido de cada golpe dibujado sobre un hoyo (Reglas 22 y 23 de la R&A, Procedimientos del Comité 9B y 9C) y los 95 torneos por parejas hasta el 31/1. Motor kin, voz, música y efecto de golpe de ElevenLabs.

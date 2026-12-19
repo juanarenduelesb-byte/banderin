@@ -23,6 +23,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0b2318;font-family:"
 #logo{position:absolute;left:64px;top:70px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:38px}
 #src{position:absolute;left:60px;right:60px;bottom:70px;text-align:center;font-size:24px;opacity:0}
 svg{overflow:visible}
+svg .w{transform-box:fill-box;transform-origin:center}
 </style><body><div id="bg"></div>
 <svg id="rings" viewBox="-1300 -1300 2600 2600"><g fill="none" stroke="#F4EFE3" stroke-width="3" id="rg"></g></svg>
 <div id="cam"></div><div id="flash"></div><div id="bar"></div>
@@ -35,7 +36,7 @@ let SC=[],DUR=30,SRC='';
 function prep(cfg){SC=cfg.scenes;DUR=cfg.dur;document.getElementById('src').textContent=cfg.src||'';
  const cam=document.getElementById('cam');cam.innerHTML='';
  SC.forEach((s,i)=>{const d=document.createElement('div');d.className='sc';d.id='s'+i;d.innerHTML=s.html;cam.appendChild(d);
-  s.el=d;s.parts=[...d.querySelectorAll('[data-at]')];});}
+  s.el=d;s.parts=[...d.querySelectorAll('[data-at]')];s.parts.forEach(p=>{if(p.dataset.k=='draw'){p._L=p.getTotalLength();p.style.strokeDasharray=p._L;}});});}
 function render(t){
  document.getElementById('bar').style.width=(100*t/DUR)+'%';
  document.getElementById('rings').style.transform=`rotate(${t*4}deg) scale(${1+0.04*Math.sin(t*0.8)})`;
@@ -55,6 +56,9 @@ function render(t){
    else if(k=='drop'){const y=E.cl((lt-a)/0.5);const b=Math.abs(Math.cos(y*Math.PI*2.5))*(1-y);tr=`translateY(${-900*(1-E.out(y))-160*b}px)`;}
    else if(k=='strike'){p.style.setProperty('--w',(E.out(x)*100)+'%');op=1;}
    else if(k=='count'){const n=+p.dataset.n;p.textContent=Math.round(n*E.out(E.cl((lt-a)/0.6)));tr=`scale(${0.6+0.4*E.back(x)})`;}
+   else if(k=='draw'){const d=+(p.dataset.d||0.45);const y=E.cl((lt-a)/d);p.style.strokeDashoffset=p._L*(1-E.out(y));op=y>0?1:0;tr='';}
+   else if(k=='fade'){op=1-0.75*E.cl((lt-a)/0.3);tr='';}
+   else if(k=='ring'){tr=`scale(${0.2+0.8*E.back(x)})`;}
    else if(k=='wig'){tr=`rotate(${Math.sin((lt-a)*18)*6*Math.max(0,1-(lt-a)/0.8)}deg) scale(${0.5+0.5*E.back(x)})`;}
    p.style.transform=tr;p.style.opacity=op;});
  });
