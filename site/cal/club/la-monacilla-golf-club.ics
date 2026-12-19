@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3c110eeed5afe2e3eb98@banderin.es
-DTSTAMP:20261219T111846Z
+DTSTAMP:20261219T173631Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Infantil 4 Hoyos
@@ -25,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75959
 END:VEVENT
 BEGIN:VEVENT
 UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261219T111846Z
+DTSTAMP:20261219T173631Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Torneo de Navidad
@@ -37,5 +37,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75814
+END:VEVENT
+BEGIN:VEVENT
+UID:10a5ba7ff98c7b1292da@banderin.es
+DTSTAMP:20261219T173631Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Partida Domingo 19
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76318\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76318
 END:VEVENT
 END:VCALENDAR

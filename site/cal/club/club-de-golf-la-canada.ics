@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e29b66ac567ad6e59ba0@banderin.es
+DTSTAMP:20261219T173631Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:PROAM Inf_scramble
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Profesional - Stableford - Parejas\nInscripción: abre el 19 de
+  diciembre\, cierra el 19 de diciembre.\nPrecio: Gratis.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76314\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76314
+END:VEVENT
+BEGIN:VEVENT
 UID:b330ba75a17a1ff4634e@banderin.es
-DTSTAMP:20261219T111846Z
+DTSTAMP:20261219T173631Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Pro Am Inf-2026

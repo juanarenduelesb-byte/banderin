@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:19c986284ef14ef7e711@banderin.es
-DTSTAMP:20261219T111846Z
+DTSTAMP:20261219T173631Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Partida Navidad Noveles
@@ -24,8 +24,36 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2641f272e5a52972d09cf4/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:0d065ecede3696b42caf@banderin.es
+DTSTAMP:20261219T173631Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Partida Navidad Academy 9 Hoyos
+LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b26aacb72e5a52972cd464e/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b26aacb72e5a52972cd464e/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f9f96adb6ac4cd9ebae9@banderin.es
+DTSTAMP:20261219T173631Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Partida Navidad Golf Academy 18 Hoyos
+LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b26a88c1393e9b879c071ee/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b26a88c1393e9b879c071ee/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261219T111846Z
+DTSTAMP:20261219T173631Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The 12 Final
