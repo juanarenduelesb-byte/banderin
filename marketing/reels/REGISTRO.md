@@ -1,0 +1,13 @@
+# Registro de piezas
+
+Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de las últimas 10. El actualizador o el analista rellenan alcance y «pasa 3 s» (IGRE28) cuando hay datos de Metricool.
+
+| Fecha | Pieza | Estilo | Gancho | Voz / música | Alcance | Pasa 3 s |
+|---|---|---|---|---|---|---|
+| 15/12 | Gordo (169 torneos) | embudo | «Este año, el Gordo te toca seguro» | Picsart / pista | | |
+| 16/12 | Carrusel ¿Golf en Navidad? | carrusel | «¿Golf en Navidad? Hay 126 torneos» | — | | |
+| 17/12 | Stableford o medal | tips | «¿Stableford o medal?» | — | | |
+| 18/12 | ¿Cuántos puedes jugar tú? | embudo | «¿Cuántos torneos puedes jugar tú este finde?» | Picsart / pista | | |
+| 19/12 | Carrusel formatos (284 torneos) | carrusel | «¿Qué se juega de verdad?» | — | | |
+| 19/12 | Golf en Navidad. Nivel: familia | 2 · tipográfico | «Golf en Navidad. Nivel: familia» | ElevenLabs Jaime / ElevenLabs | | |
+| lista | ¿Scramble, fourball, greensome o foursome? | 1 · diagrama | «¿Scramble, fourball, greensome o foursome?» | ElevenLabs Jaime / ElevenLabs + golpe | | |
