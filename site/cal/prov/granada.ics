@@ -10,37 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e67b5732f4fdc2522a85@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:C.G Playa Granada - Torneo de Navidad
-LOCATION:Los Moriscos Club de Golf\, Motril\, Granada
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76275\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76275
-END:VEVENT
-BEGIN:VEVENT
-UID:08b67ec4eb1fa6ff84bf@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Trofeo de Navidad "Banco de Alimentos de Granada"
-LOCATION:Granada Club de Golf\, Las Gabias\, Granada
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  25 de noviembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b040e27d2ed4f3d1c07e966/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b040e27d2ed4f3d1c07e966/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:d0b60107d66e4615dce1@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Liga Infantil 9 Hoyos Rojas
@@ -55,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ee6e8c64eb432a95a6224/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5811a300002da5a2aa@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Liga Infantil Pequecircuito Campo Practicas
@@ -70,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ee720c64eb432a960e280/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c7d6afe43f088db0dcf9@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Peña Parejas Diciembre
@@ -84,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6b215de704c6989d9ebff89e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e228e9af7f26c79e1d15@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Pool Tpc las Gabias Diciembre
@@ -98,7 +69,7 @@ URL:https://www.golfdirecto.com/micro/game/6b23b7ad82b49fdcaf8cf6d6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:effc7a643cc4179f9976@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Pool los Tempranillos Diciembre

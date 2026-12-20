@@ -10,81 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3c110eeed5afe2e3eb98@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Infantil 4 Hoyos
-LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
-DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
- extcaddy.com/tour/75959\nConfirma fechas y condiciones en la web del organ
- izador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75959
-END:VEVENT
-BEGIN:VEVENT
-UID:f7f58301492e3638c600@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Masters Rd 14.
-LOCATION:Isla Canela Links\, Ayamonte\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de diciembre\, cierra el 19 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76307\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76307
-END:VEVENT
-BEGIN:VEVENT
-UID:a9e6df35155567e37df2@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:TORNEO XV Liga Externa Escuela Pública de Golf La Cartuja 2026-27
-LOCATION:Golf el Rompido\, Cartaya\, Huelva
-DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b24ebf4ca03d41344975e05/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b24ebf4ca03d41344975e05/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:2ace0234908c9bc4236e@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Torneo de Navidad
-LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  23 de noviembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.
- nextcaddy.com/tour/75814\nConfirma fechas y condiciones en la web del orga
- nizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75814
-END:VEVENT
-BEGIN:VEVENT
-UID:d8a8bdb5f7408d57b98e@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Torneo de Navidad 2026
-LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  14 de diciembre\, cierra el 14 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76139\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76139
-END:VEVENT
-BEGIN:VEVENT
 UID:5691ed19a82a790cb964@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:14ª Jornada Camaleçon Golf 26/27 (4 PALOS)
@@ -99,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b169953b82165c53f32f8e5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:10a5ba7ff98c7b1292da@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Partida Domingo 19
@@ -113,7 +40,7 @@ URL:https://www.nextcaddy.com/tour/76318
 END:VEVENT
 BEGIN:VEVENT
 UID:a74a4fc3375991d502a0@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
@@ -127,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:76fc8a89452c7a349ad4@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Portil-Old Course)
@@ -141,7 +68,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171a09e2c13564fd46f43/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:99d43c378a769fc35df9@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Links -Dunas)

@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f7f58301492e3638c600@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Masters Rd 14.
-LOCATION:Isla Canela Links\, Ayamonte\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  19 de diciembre\, cierra el 19 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76307\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76307
-END:VEVENT
-BEGIN:VEVENT
 UID:99d43c378a769fc35df9@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Links -Dunas)

@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:011d3fcd17cac7a8467a@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final Catalunya Promesa
-LOCATION:Golf de Pals\, Pals\, Girona
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/693bf841be210588773d5b41/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/693bf841be210588773d5b41/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:1eed5bf2b3d97a68bc47@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Torneig la Caixa Desembre
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2653b81393e9b879d31ad1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:264827dccbf0fee3c82f@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Circuit Nacional 5a Categoria 2027 (Pals)

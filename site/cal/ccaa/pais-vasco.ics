@@ -10,36 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:90b558f5c1f029d14812@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Final Ranking FVG
-LOCATION:Club de Golf Larrabea\, Legutiano\, Álava
-DESCRIPTION:Absoluto - Fourball - Parejas\nFicha oficial: https://www.golfd
- irecto.com/micro/game/6af82d22d032fed27e633cfe/summary\nConfirma fechas y 
- condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6af82d22d032fed27e633cfe/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:9eccc2b00a5d03425ed6@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Ryder 2026
-LOCATION:Derio Golf\, Derio\, Bizkaia
-DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b224ad1198925752725d2d7/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b224ad1198925752725d2d7/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:be205f341d505442a69b@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Torneo Infantil Amigo Invisible 18 Hoyos
@@ -54,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07f5a36549a3fb78d4a913/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fcadafb29049fa4c9a@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Torneo Infantil Amigo Invisible 9 Hoyos
@@ -69,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07f687a705699f01c79ae8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8c13de870f2ae1e530e7@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:XV Premio Familiar 18 Hoyos
@@ -84,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07f83ca705699f0115076d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b4cf9439400bd8e47ec2@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:XV Premio Familiar 9 Hoyos
@@ -99,7 +71,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07f87ea705699f0121c87d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6212134fa21376b56309@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Premio Infantil Escuela 18 Hoyos
@@ -114,7 +86,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07f6f1a705699f01da1ae1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5995aec4b1d695ef504e@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Premio Infantil Escuela 9 Hoyos

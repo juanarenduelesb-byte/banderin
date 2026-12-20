@@ -10,37 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2338a5d30cd412b72484@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrian 2026_sábado
-LOCATION:Aldeamayor Club de Golf\, Aldeamayor de San Martin\, Valladolid
-DESCRIPTION:Benéfico - Stableford - Individual\nInscripción: abre el 5 de
-  diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6b13c228af48b2e0e4a0de95/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b13c228af48b2e0e4a0de95/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:96321f1a3d81d38409a3@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrián 2026
-LOCATION:Aldeamayor Club de Golf\, Aldeamayor de San Martin\, Valladolid
-DESCRIPTION:Benéfico - Stableford - Individual\nFicha oficial: https://www
- .golfdirecto.com/micro/game/6b0063439ff2c182e53ab4c2/summary\nConfirma fec
- has y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0063439ff2c182e53ab4c2/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:d8a4f5f6d9bc7f293410@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Trofeo Benéfico Memorial Javier Sanchidrián 2026_domingo

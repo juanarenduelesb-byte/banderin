@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:763ca05964e75eec7a2c@banderin.es
-DTSTAMP:20261219T173631Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Partida 19d
-LOCATION:Alhama Signature\, Alhama de Murcia\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  16 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b2316a29678a7de71e291da/summary\nConfirma fech
- as y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2316a29678a7de71e291da/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:757535c3f504a35d2ad4@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Alamo Golf Society OoM Rd 1
@@ -41,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6ad606f66a3a1de0ec9f2460/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f08ac85b83e4e8d09dff@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Liga Masculina
@@ -55,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b12b7cef2473c9e25b189d1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a950ce347292e1f27514@banderin.es
-DTSTAMP:20261219T173631Z
+DTSTAMP:20261220T014306Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Mensual Juvenil - Alhama Signature Golf
