@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-19 09:24 UTC
+Actualizado: 2026-12-20 16:39 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Actualizado: 2026-12-19 09:24 UTC
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A4 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-17 08:14 | 🟡 aviso | Sin correos nuevos en 5 días. Baja aprobada en D-021 no aplicada: el camino de baja borra la fila (D1 no tiene estado inactivo) y el conecto |
-| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-19 09:24 | 🟢 ok | Hoy no se produce: «El golf en Navidad» ya está programado en Metricool para hoy 19/12 a las 18:00 (una sola vez). El carrusel «284 torneos» |
+| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-20 16:39 | 🟢 ok | Semana 52 hecha y programada: 22 parejas (ya estaba), 23 «¿Te faltan dos?», 26 10:00 «Mito: en Navidad el golf se para», 27 «Propósitos 2027 |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-17 09:54 | 🟢 ok | Construido el recordatorio de alta (D-021): un único correo entre las 24 y 44 h a quien pidió avisos y no confirmó, con el mismo enlace; nun |

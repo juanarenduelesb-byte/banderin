@@ -65,4 +65,4 @@ Marcador de televisión deportiva con dos lados y una cifra que estalla en el ce
 ---
 
 ## Motores existentes (ver `../README.md`)
-`tips` (consejos), `top5`, `aa` (antes y ahora), `embudo` (filtros con cifras), `kin` (estilos 1 y 2). Los estilos 4 a 6 aún no tienen motor: el primero que se use se construye en `kin` como una escena nueva y se añade aquí.
+`tips` (consejos), `top5`, `aa` (antes y ahora), `embudo` (filtros con cifras), `kin` (estilos 1 y 2). El estilo 5 (mito y dato) ya está en `kin` con solo configuración: `kin/mito.js` (etiqueta, cita con barra `strike`, cifra con `count`, barras por comunidad). Los estilos 4 y 6 aún no tienen motor: el primero que se use se construye en `kin` como una escena nueva y se añade aquí.
