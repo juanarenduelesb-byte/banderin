@@ -4,11 +4,11 @@ Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de 
 
 | Fecha | Pieza | Estilo | Gancho | Voz / música | Alcance | Pasa 3 s |
 |---|---|---|---|---|---|---|
-| 15/12 | Gordo (169 torneos) | embudo | «Este año, el Gordo te toca seguro» | Picsart / pista | | |
+| 15/12 | Gordo (169 torneos) | embudo | «Este año, el Gordo te toca seguro» | Picsart / pista | 132 | 23 % |
 | 16/12 | Carrusel ¿Golf en Navidad? | carrusel | «¿Golf en Navidad? Hay 126 torneos» | — | | |
-| 17/12 | Stableford o medal | tips | «¿Stableford o medal?» | — | | |
-| 18/12 | ¿Cuántos puedes jugar tú? | embudo | «¿Cuántos torneos puedes jugar tú este finde?» | Picsart / pista | | |
+| 17/12 | Stableford o medal | tips | «¿Stableford o medal?» | — | 31 | 10 % |
+| 18/12 | ¿Cuántos puedes jugar tú? | embudo | «¿Cuántos torneos puedes jugar tú este finde?» | Picsart / pista | 112 | 30 % |
 | 19/12 | Carrusel formatos (284 torneos) | carrusel | «¿Qué se juega de verdad?» | — | | |
-| 19/12 | Golf en Navidad. Nivel: familia | 2 · tipográfico | «Golf en Navidad. Nivel: familia» | ElevenLabs Jaime / ElevenLabs | | |
+| 19/12 | Golf en Navidad. Nivel: familia | 2 · tipográfico | «Golf en Navidad. Nivel: familia» | ElevenLabs Jaime / ElevenLabs | **521** | **51,7 %** |
 | 22/12 | ¿Scramble, fourball, greensome o foursome? | 1 · diagrama | «¿Scramble, fourball, greensome o foursome?» | ElevenLabs Jaime / ElevenLabs + golpe | | |
 | 20/12 | Chat del grupo «¿Alguien sabe si hay torneo?» | 3 · chat del grupo | «En todo grupo de golf hay uno que pregunta esto» | voces por personaje ElevenLabs / ElevenLabs + pops | | |

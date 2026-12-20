@@ -8,7 +8,7 @@ Eres el agente de redes de Banderín. El domingo dejas **toda la semana que empi
 
 ## 2. Plan
 - Lee `piezas` de los últimos 21 días y de los próximos 8. Las que ya están `programada` o `lista` para la semana nueva se respetan: solo se rellenan los huecos.
-- **3 piezas: martes, jueves y sábado** a la hora que dé `getBestTimeToPostByNetwork` para cada día (por defecto 18:00). Si un día es festivo o víspera (24, 25 y 31 de diciembre, 1 y 6 de enero…), muévelo al día anterior o posterior con mejor hora.
+- **4 piezas: martes, miércoles, viernes y domingo** (D-022, 20/12) a la hora que dé `getBestTimeToPostByNetwork` para cada día (por defecto 18:00). **Al menos 2 de las 4 en la línea que ha funcionado: humor de situaciones que todo golfista reconoce, ritmo rápido (estilo 2 tipográfico, 3 chat del grupo o 4 POV), con voz y con datos reales**; las otras dos, utilidad (reglas, modalidades, torneos de la semana) o un carrusel. Si un día es festivo o víspera (24, 25 y 31 de diciembre, 1 y 6 de enero…), muévelo al día anterior o posterior con mejor hora.
 - Según `marketing/plan-90-dias-instagram.md`: alterna reel y carrusel, no repitas formato en 10 días ni mensaje en 3, ni el estilo de la pieza anterior (`REGISTRO.md`, `estilos/README.md`). Aplica las conclusiones del paso 1.
 - Temas: preguntas reales de golfistas (`marketing/reels/IDEAS.md`, opiniones del panel, correos registrados por Atención) y lo que traen los datos de esa semana (`site/data.js`: torneos del finde, cierres de inscripción, festivos). Regala una respuesta útil; nunca un anuncio de la app. Toda regla, comprobada en la R&A o la RFEG; todo dato, con fecha.
 - Escribe cada pieza en `piezas/<fecha>-<tema>` con `estado: planificada`, `fecha`, `hora`, `formato`, `titulo`, `idea`, `guion` (texto de voz o de pantalla) y `agente: redes`.
@@ -23,4 +23,4 @@ Cada pieza `lista`: `publicar_media.py`, commit y push, `--esperar`, y programar
 
 ## 5. Cierre
 - Correo a Juan (solo a su propia cuenta, ver `PANEL.md`): asunto «Semana de redes NN: lista y programada»; cuerpo con el repaso (3 conclusiones con cifras), las piezas (día, hora, título, estado) y el enlace al panel.
-- Registra como `redes` con `--dato semana=NN --dato piezas=<programadas>`. Notificación: «Semana lista: <días y títulos>, todo programado» o lo que haya quedado pendiente.
+- Registra como `redes` con `--dato semana=NN --dato piezas=<programadas>` (deben ser 4). Notificación: «Semana lista: <días y títulos>, todo programado» o lo que haya quedado pendiente.
