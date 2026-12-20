@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:efd0b5b8d2106954b4b9@banderin.es
+DTSTAMP:20261220T112939Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ryder Navideña "Los Miercoles"
+LOCATION:Real Club Golf las Palmas\, Santa Brigida (capital Municipal)\, La
+ s Palmas
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b276925600b6611ce4505b4/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b276925600b6611ce4505b4/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:ab614d05c6dafcdf10ed@banderin.es
-DTSTAMP:20261220T014306Z
+DTSTAMP:20261220T112939Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:⚠️ Pruebas para la Web

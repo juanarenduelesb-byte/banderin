@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Baviera Golf
+X-WR-CALDESC:Torneos de golf: Baviera Golf. Se actualiza cada mañana. http
+ s://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:c492fb3ba8b3747467d7@banderin.es
+DTSTAMP:20261220T112939Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:25 Aniversario Baviera Golf
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76038\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76038
+END:VEVENT
+BEGIN:VEVENT
+UID:ade71d8fc89b9219dbc0@banderin.es
+DTSTAMP:20261220T112939Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Liga Prinzipiante Diciembre
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  17 de diciembre\, cierra el 17 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76239\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76239
+END:VEVENT
+END:VCALENDAR

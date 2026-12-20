@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Lauro Golf
+X-WR-CALDESC:Torneos de golf: Lauro Golf. Se actualiza cada mañana. https:
+ //banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1378b95966b80e163665@banderin.es
+DTSTAMP:20261220T112939Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Legs 21/12/26
+LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  20 de diciembre\, cierra el 20 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76323\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76323
+END:VEVENT
+BEGIN:VEVENT
+UID:621298302e618f39bacf@banderin.es
+DTSTAMP:20261220T112939Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Competicion Semanal 26/12
+LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  20 de diciembre\, cierra el 20 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76320\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76320
+END:VEVENT
+END:VCALENDAR
