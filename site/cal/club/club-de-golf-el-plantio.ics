@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:c9c49fd0ab2d950a25a5@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:El Plantio Stableford
@@ -23,5 +23,21 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b05fafbcfb57efc14f67cfc/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f07333d0796624cb6b1f@banderin.es
+DTSTAMP:20261220T174626Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Rencontre AGFCB 12 - Club de Golf El Plantio - Individuel Stablefor
+ d- 70€ / 83€ + 5€ PAF - 28 places disponibles - Procesable
+LOCATION:Club de Golf el Plantio\, Bacarot\, Alicante
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  20 de diciembre\, cierra el 25 de abril.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b27c0b8f429a080449594fe/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b27c0b8f429a080449594fe/summary
 END:VEVENT
 END:VCALENDAR

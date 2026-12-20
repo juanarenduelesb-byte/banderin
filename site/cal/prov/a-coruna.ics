@@ -10,23 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d36cf42c8abf6dc839c4@banderin.es
-DTSTAMP:20261220T112939Z
+UID:a39b86a54fbfe913331b@banderin.es
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261225
 SUMMARY:Torneo Navidad 2026
 LOCATION:Club de Golf Paderne\, Paderne (san Xoan)\, A Coruña
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  26 de noviembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b081bef33682f5705bd307b/summary\nConfirma fech
+  17 de diciembre\, cierra el 23 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b24088682b49fdcafca30eb/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b081bef33682f5705bd307b/summary
+URL:https://www.golfdirecto.com/micro/game/6b24088682b49fdcafca30eb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:96d4e92c1b5b16c6cf0d@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:13ª Jornada Race To Barbanza (2ª Vuelta)
@@ -41,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b23bb37f900d12a0348d057/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c395c2e59ee46b181f56@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:III Pro Am Scramble de Navidad
@@ -56,7 +56,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0866ca15c295799703321c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5efdae4c1a4fee9d4f4a@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Torneo especial de NOCHEBUENA
@@ -71,7 +71,7 @@ URL:https://www.golfdirecto.com/micro/game/6b227e821989257527ec5d80/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7a32ebeb6352f0e1592c@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Familiar Scramble Navidad 2026
@@ -85,8 +85,23 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b200ef112b3030d3402fc5d/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:25541968342176e2b0c8@banderin.es
+DTSTAMP:20261220T174626Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Torneo Navideño Padres e Hijos
+LOCATION:C.D. Barbanza Pitch And Putt\, Boiro (boiro)\, A Coruña
+DESCRIPTION:Juvenil - Scramble - Parejas\nInscripción: abre el 20 de dicie
+ mbre\, cierra el 24 de diciembre.\nFicha oficial: https://www.golfdirecto.
+ com/micro/game/6b27fb04a8c8b0cd9d83090e/summary\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b27fb04a8c8b0cd9d83090e/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e2659b4d87917a97d02b@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo de Navidad 2026
@@ -101,7 +116,7 @@ URL:https://www.golfdirecto.com/micro/game/6b23c78682b49fdcaf953818/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:72ad3eb14133086350c6@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:XXIV Campeonato Juvenil Crema de Navidad "Memorial José Luis Catoi
@@ -117,7 +132,7 @@ URL:https://www.golfdirecto.com/micro/game/6943ecab4d9bda75305f7465/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c1189602ff217e88c07e@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo Fin de Año
@@ -131,7 +146,7 @@ URL:https://www.golfdirecto.com/micro/game/6949740fd6b8a9e4131109ad/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8e4c18b0838ae8bb04fd@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo especial Fin de Año
@@ -146,7 +161,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2280034ea1177453e60ee0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8454fe4b1f9e22c56f@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Circuito Barbanza Arousa. Final A Pobra Do Caramiñal
@@ -161,7 +176,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac4cc8f457edc1ace68df14/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f7a778faf61609ecf4b8@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:6ª Prueba LIGA SENIOR 2026-27
@@ -175,7 +190,7 @@ URL:https://www.golfdirecto.com/micro/game/6a6c49dc09f4121c48721035/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:acc34298a02ff9912bb7@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:7ª Prueba Final LIGA SENIOR 2026-27
@@ -189,7 +204,7 @@ URL:https://www.golfdirecto.com/micro/game/6a6c4a1809f4121c487b22fb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0a22e07ffb6d9e039a09@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
@@ -204,7 +219,7 @@ URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
 END:VEVENT
 BEGIN:VEVENT
 UID:c8f6072c93a047abd902@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:VI Liga Femenina – Club de Golf Torrepacheco
@@ -219,7 +234,7 @@ URL:https://fgolfmurcia.com/evento/vi-liga-femenina-club-de-golf-torrepache
 END:VEVENT
 BEGIN:VEVENT
 UID:104a91703c5186a24f02@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Circuito Pitch & Putt – Club de Golf Torrepacheco
@@ -234,7 +249,7 @@ URL:https://fgolfmurcia.com/evento/circuito-pitch-putt-club-de-golf-torrepa
 END:VEVENT
 BEGIN:VEVENT
 UID:eee5005462ffbfb6fbd3@banderin.es
-DTSTAMP:20261220T112939Z
+DTSTAMP:20261220T174626Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Ruta do Viño - Prueba 8 Miño
