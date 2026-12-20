@@ -89,7 +89,7 @@
    "ruta": "cerebro/decisiones.md",
    "titulo": "Registro de decisiones",
    "resumen": "Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba una decisión; un agente puede proponerla.",
-   "palabras": 1255
+   "palabras": 1358
   },
   {
    "ruta": "cerebro/procesos.md",
@@ -100,8 +100,8 @@
   {
    "ruta": "cerebro/semana.md",
    "titulo": "Semana en Banderín",
-   "resumen": "Resumen: el fin de semana del sábado 19 dic y domingo 20 dic hay 166 torneos en juego; en los próximos 14 días, 335; en total en la web, 1368. Comunidad con más torneos este finde: Andalucía (54).",
-   "palabras": 2640
+   "resumen": "Resumen: el fin de semana del sábado 19 dic y domingo 20 dic hay 87 torneos en juego; en los próximos 14 días, 258; en total en la web, 1294. Comunidad con más torneos este finde: Andalucía (26).",
+   "palabras": 1850
   }
  ]
 }
