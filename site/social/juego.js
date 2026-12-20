@@ -214,7 +214,7 @@ function demoGame() {
     sc: [[4, 6, 3, 5, 4, 4, 5, 4, 5, 4], [4, 5, 3, 4, 5, 3, 5, 4, 4, 4], [5, 6, 4, 5, 4, 3, 6, 5, 4, 5], [6, 7, 3, 5, 6, 4, 6, 6, 5, 5]].map(r => r.concat(Array(8).fill(null))) };
 }
 function fromRow(j, golpes) {
-  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null, i: x.i != null ? +x.i : null, b: x.b ? String(x.b).slice(0, 24) : null, s: x.s === 'F' || x.s === 'M' ? x.s : null, e: x.e === 'senior' || x.e === 'junior' ? x.e : null }));
+  const p = (j.jugadores || []).map(x => ({ n: String(x.n || 'Jugador').slice(0, 30), h: +x.h || 0, p: x.p ? 1 : 0, u: x.u || null, i: x.i != null ? +x.i : null, b: x.b ? String(x.b).slice(0, 24) : null, s: x.s === 'F' || x.s === 'M' ? x.s : null, e: x.e === 'senior' || x.e === 'junior' ? x.e : null, r: Array.isArray(x.r) ? x.r.filter(h => Number.isInteger(h) && h >= 0 && h < 18).slice(0, 18) : null }));
   const sc = p.map(() => Array(18).fill(null)); (golpes || []).forEach(r => { const [i, h, v] = Array.isArray(r) ? r : [r.jugador, r.hoyo, r.golpes]; if (sc[i] && h >= 1 && h <= 18) sc[i][h - 1] = v; });
   return { f: j.modalidad, juegan: j.juegan || '', par: (j.campo && j.campo.par) || PAR72.slice(), si: (j.campo && j.campo.si) || SI72.slice(), campo: j.campo && j.campo.id ? { id: String(j.campo.id).slice(0, 80), n: String(j.campo.n || '').slice(0, 90), src: j.campo.src || '', h9: j.campo.h9 ? 1 : 0, barras: Array.isArray(j.campo.barras) ? j.campo.barras.slice(0, 12) : null } : null, p, sc, terminada: !!j.terminada, publico: j.publico || null };
 }
@@ -328,7 +328,10 @@ async function pull() {
   } catch (e) { }
 }
 function setGolpe(i, h, v) {
+  const pr = G.p[i], conRaya = pr && pr.r && pr.r.includes(h); // cambiar los golpes quita la raya (hecha en la app)
+  if (conRaya) { pr.r = pr.r.filter(x => x !== h); if (!pr.r.length) pr.r = null; }
   G.sc[i][h] = v; saveLocal();
+  if (conRaya && V.mode === 'db') saveJuego();
   if (V.mode !== 'db') return;
   const k = i + '-' + h;
   if (V.edicion) { V.cambios.set(k, { partida: V.id, jugador: i, hoyo: h + 1, golpes: v }); barraEdicion(); return; }
@@ -341,7 +344,7 @@ function setGolpe(i, h, v) {
   }, 450));
 }
 async function saveJuego(extra = {}) {
-  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => Object.assign({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null }, x.i != null && x.i !== '' ? { i: +x.i } : {}, x.b ? { b: x.b } : {}, x.s ? { s: x.s } : {}, x.e ? { e: x.e } : {})), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9, barras: G.campo.barras || undefined } : {}), terminada: !!G.terminada, ...extra };
+  const row = { partida: V.id, modalidad: G.f, juegan: (G.juegan || '').slice(0, 60) || null, jugadores: G.p.map(x => Object.assign({ n: x.n, h: x.h, p: x.p ? 1 : 0, u: x.u || null }, x.i != null && x.i !== '' ? { i: +x.i } : {}, x.b ? { b: x.b } : {}, x.s ? { s: x.s } : {}, x.e ? { e: x.e } : {}, x.r && x.r.length ? { r: x.r } : {})), campo: Object.assign({ par: G.par, si: G.si }, G.campo && G.campo.id ? { id: G.campo.id, n: G.campo.n, src: G.campo.src, h9: G.campo.h9, barras: G.campo.barras || undefined } : {}), terminada: !!G.terminada, ...extra };
   if (JSON.stringify(row.campo).length > 1450 && row.campo.barras) { const c = Object.assign({}, row.campo); c.barras = c.barras.filter(b => b[1]).map(b => b.slice(0, 4)); if (JSON.stringify(c).length > 1450) delete c.barras; row.campo = c; } // límite de Supabase: 1.500
   if (V.mode !== 'db') { delete G.nuevo; saveLocal(); return true; }
   try { const r = await C.SB.from('social_juegos').upsert(row); if (r.error) throw r.error; delete G.nuevo; return true; } catch (e) { C.toast(C.errMsg ? C.errMsg(e) : 'No se ha podido guardar.'); return false; }
