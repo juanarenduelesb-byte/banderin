@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf Vista Hermosa
+X-WR-CALDESC:Torneos de golf: Real Club de Golf Vista Hermosa. Se actualiza
+  cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4d0a6f27379cbaf54e15@banderin.es
+DTSTAMP:20261221T213601Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mini PRO-AM Escuela 23-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/76359\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76359
+END:VEVENT
+BEGIN:VEVENT
+UID:f262ceaeebd30e6ec42d@banderin.es
+DTSTAMP:20261221T213601Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:T. Mayor/Menor Navidad 18 Hoyos 28-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Social de club - Stableford - Individual\nPrecio: 20 €.\nFich
+ a oficial: https://www.nextcaddy.com/tour/76366\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76366
+END:VEVENT
+BEGIN:VEVENT
+UID:8407e93ef241bd7dc470@banderin.es
+DTSTAMP:20261221T213601Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:T. Mayor/Menor Navidad 9 Hoyos 28-12-26
+LOCATION:Real Club de Golf Vista Hermosa\, El Puerto de Santa Maria\, Cádi
+ z
+DESCRIPTION:Social de club - Stableford - Individual\nPrecio: 20 €.\nFich
+ a oficial: https://www.nextcaddy.com/tour/76367\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76367
+END:VEVENT
+END:VCALENDAR
