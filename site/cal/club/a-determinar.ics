@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:57774ccfc86c5119fad2@banderin.es
+DTSTAMP:20261221T135428Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Preinscripción Liguilla Interclubs Femenina CV 2027
+LOCATION:A DETERMINAR
+DESCRIPTION:Clubes y equipos - Equipos\nInscripción: abre el 21 de diciemb
+ re\, cierra el 15 de enero.\nFicha oficial: https://golfcv.com/torneo_seek
+ /ver-torneo/?torneoid=2916\nConfirma fechas y condiciones en la web del or
+ ganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2916
+END:VEVENT
+BEGIN:VEVENT
 UID:70e5fcc5e496589d772d@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:XLIX Campeonato Juvenil de la CV (Pvace-Baic 2028) 18h
@@ -25,7 +40,7 @@ URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2875
 END:VEVENT
 BEGIN:VEVENT
 UID:f623b10458a19dac0908@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:XLIX Campeonato Juvenil de la CV (Pvace-Baic 2028) 9h
@@ -39,7 +54,7 @@ URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2876
 END:VEVENT
 BEGIN:VEVENT
 UID:23c67d1c4534da22aa5c@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271219
 SUMMARY:Gala PRO-AM FGCV 2027

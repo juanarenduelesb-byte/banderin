@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Aero Club de Santiago
+X-WR-CALDESC:Torneos de golf: Real Aero Club de Santiago. Se actualiza cada
+  mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7e574e01a9de975a38ca@banderin.es
+DTSTAMP:20261221T135428Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Cesta de Navidad Infantil - Grupo Revi
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Juvenil - Scramble - Parejas\nInscripción: abre el 21 de dicie
+ mbre\, cierra el 24 de diciembre.\nFicha oficial: https://www.golfdirecto.
+ com/micro/game/6b291cfe600b6611cee47423/summary\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b291cfe600b6611cee47423/summary
+END:VEVENT
+END:VCALENDAR

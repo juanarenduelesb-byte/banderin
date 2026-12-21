@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:43761a9bd6e0fed6c07d@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:8ª Jornada Lunes Liga Interna Golf Otoño 2026-2027
@@ -22,5 +22,19 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76282
+END:VEVENT
+BEGIN:VEVENT
+UID:ede473bfab24e76d737c@banderin.es
+DTSTAMP:20261221T135428Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Jueves Cartujano - Jª15 - 3T 26
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76341\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76341
 END:VEVENT
 END:VCALENDAR

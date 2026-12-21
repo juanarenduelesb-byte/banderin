@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:352d62907bc3af7aa0ab@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:VI This Is a Tradition
@@ -26,22 +26,37 @@ URL:https://www.golfdirecto.com/micro/game/6aff3bdf53aeeeb7e5deaf63/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0fac85ea3b167447ac2e@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Torneo Familiar de Reyes
+SUMMARY:Torneo Familiar de Reyes 18h
 LOCATION:Club de Golf Entrepinos\, Simancas\, Valladolid
-DESCRIPTION:Social de club - Greensome - Parejas\nInscripción: abre el 22 
- de diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfdirec
- to.com/micro/game/6b280264600b6611ce90119c/summary\nConfirma fechas y cond
- iciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 22 d
+ e diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b280264600b6611ce90119c/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b280264600b6611ce90119c/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:7636fd1c606530543859@banderin.es
+DTSTAMP:20261221T135428Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Torneo Familiar de Reyes 9h
+LOCATION:Club de Golf Entrepinos\, Simancas\, Valladolid
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 22 d
+ e diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b28da0ba8c8b0cd9dc6e1a1/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28da0ba8c8b0cd9dc6e1a1/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:2dbe98e0bd35bd637011@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:LIGA INFANTIL 18 hoyos 3ª jornada
@@ -55,7 +70,7 @@ URL:https://www.golfdirecto.com/micro/game/6af42dac713f44da3366bebd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e1a30b48ad7d39eba125@banderin.es
-DTSTAMP:20261221T074003Z
+DTSTAMP:20261221T135428Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:LIGA INFANTIL 9 hoyos 3ª jornada
