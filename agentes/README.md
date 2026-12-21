@@ -9,7 +9,7 @@ Siete agentes que trabajan solos con tareas programadas de Claude. Cada uno tien
 | Agente | Para qué | Cuándo | Autonomía | Métrica |
 |---|---|---|---|---|
 | [Director de Banderín](equipo/ceo.md) | Coordina la oficina | Cuando le escribes en la oficina | A1 | Encargos resueltos a la primera sin que Juan tenga que corregir. |
-| [Analista y estratega de negocio](equipo/analista.md) | Saber si Banderín crece y por qué | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A3 | Que cada lunes haya informe con datos fiables y tres decisiones; que Juan responda a la mayoría. |
+| [Analista y estratega de negocio](equipo/analista.md) | Saber si Banderín crece y por qué | Lunes, 08:16 (con los datos que deja el código a las 07:05) | A3 | Que cada lunes haya informe con datos fiables y tres decisiones aplicadas; que la métrica norte vaya en línea con su meta (130 cuentas el 15/3/2027). |
 | [Registro de decisiones](equipo/dec.md) | Secretaría | Cuando hay una decisión | A1 | Decisiones registradas con fecha, motivo y estado. |
 | [Bibliotecario](equipo/bib.md) | Cuida el cerebro | Cuando cambia algo | A1 | Fichas del cerebro sin datos caducados ni contradicciones. |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Que Banderín funcione cada día | Lunes y jueves, 07:47 (la salud diaria la hace código) | A4 | Días con todo en verde. Incidencias detectadas por el agente antes que por Juan (objetivo: 100 %). |

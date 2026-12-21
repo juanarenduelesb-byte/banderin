@@ -39,7 +39,8 @@ def consulta(tok, sitio, cuerpo):
 def main():
     bruto = os.environ.get('GSC_CREDENCIALES', '').strip()
     if not bruto:
-        print('GSC: sin credenciales (secreto GSC_CREDENCIALES); no hago nada.')
+        # ::warning:: hace que GitHub lo muestre en el resumen de la ejecución en vez de salir verde sin decir nada.
+        print('::warning::GSC: sin credenciales (secreto GSC_CREDENCIALES); no leo Search Console y gsc.json no se actualiza.')
         return 0
     cred = json.loads(bruto)
     sitio = os.environ.get('GSC_SITE') or 'sc-domain:banderin.es'

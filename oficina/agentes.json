@@ -107,7 +107,7 @@
    "dep": "dir",
    "lead": false,
    "nivel": "Autonomía A3 · Lunes, 08:16 (con los datos que deja el código a las 07:05)",
-   "mision": "Medir cada semana la métrica norte y las de apoyo, explicar qué ha pasado y plantear a Juan tres decisiones concretas. Revisar también a los agentes: subir o bajar su autonomía.",
+   "mision": "Medir cada semana la métrica norte (cuentas de la app) y las de apoyo, explicar qué ha pasado, tomar y poner en marcha tres decisiones y mejorar al equipo: tareas, habilidades, memorias y niveles de autonomía dentro del tope (D-020, D-021).",
    "responsabilidades": [
     "Partir de agentes/historico/semanas/AAAA-Wnn-datos.md (lo genera el código cada lunes a las 07:05) y completar lo que falte con D1.",
     "Leer métricas de Instagram (Metricool), visitas (Cloudflare) y cuentas (Supabase) cuando estén conectadas; si no, [POR CONFIRMAR].",
@@ -129,8 +129,8 @@
     "Guarda el informe, actualiza cerebro/07, registra, notifica."
    ],
    "reglas": [
-    "Tomar las decisiones que propone.",
-    "Cambiar la autonomía de un agente sin el ok de Juan."
+    "Activar, apagar o cambiar tareas programadas de otros agentes: lo cuenta en el informe y en la notificación.",
+    "Escribir a terceros, borrar datos de usuarios, gastar dinero o tocar secretos."
    ],
    "habilidades": [
     "leer-cerebro",
@@ -149,12 +149,13 @@
    ],
    "kpis": [
     "Informe cada lunes",
-    "Decisiones respondidas"
+    "Métrica norte frente a la meta",
+    "Decisiones aplicadas y medidas"
    ],
    "limites": [
-    "No decide.",
-    "Tomar las decisiones que propone.",
-    "Cambiar la autonomía de un agente sin el ok de Juan."
+    "Decide dentro de D-020 y D-021; lo que exige la cuenta, la firma o el dinero de Juan va a «Te esperan».",
+    "Activar, apagar o cambiar tareas programadas de otros agentes: lo cuenta en el informe y en la notificación.",
+    "Escribir a terceros, borrar datos de usuarios, gastar dinero o tocar secretos."
    ],
    "colabora": [
     {

@@ -13,3 +13,7 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-14 · Supabase se lee con el conector (proyecto `jdyawzbvxucamibbqdzg`, «banderin»): solo recuentos de `auth.users` y tablas `social_*`, nunca correos · W51
 - 2026-12-14 · `last_sign_in_at` no mide uso de la app (no cambia con sesión guardada) y «activos última semana» de D1 cuenta las altas como actividad: no las uses como uso real · W51
 - 2026-12-14 · 0 de 6 decisiones contestadas en W49–W50: no repitas más de una decisión sin respuesta y dale una salida si es «no» · W51
+- 2026-12-21 · Mira cada lunes `list_triggers` (solo lectura): operaciones estuvo 11 días con su tarea desactivada y el registro solo mostraba silencio · W52
+- 2026-12-21 · No ejecutes `metricas.py` en la sesión: sin claves de D1 deja una fila vacía (ya no la guarda desde W52); calcula con el conector y rellena tú · W52
+- 2026-12-21 · Un flujo en verde no es un dato: Search Console salía «success» sin credenciales; comprueba la fecha de `gsc.json` · W52
+- 2026-12-21 · Metricool carga el día anterior tarde: el lunes a las 08:00 el domingo suele faltar; da los seguidores con su fecha · W52

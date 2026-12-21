@@ -46,8 +46,8 @@
   {
    "ruta": "cerebro/07-metricas.md",
    "titulo": "07 · Métricas",
-   "resumen": "Métrica norte: suscriptores activos a los avisos (tabla suscriptores, estado='activo', D1).",
-   "palabras": 270
+   "resumen": "Métrica norte: cuentas de la app (Supabase auth.users, solo recuento; conector de Supabase). Decidida por el analista el 21/12/2026 (D-020, D-021; ver D-016). Meta: 130 el 15/3/2027 (techo 150); contr",
+   "palabras": 440
   },
   {
    "ruta": "cerebro/08-negocio.md",
@@ -89,7 +89,7 @@
    "ruta": "cerebro/decisiones.md",
    "titulo": "Registro de decisiones",
    "resumen": "Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba una decisión; un agente puede proponerla.",
-   "palabras": 1358
+   "palabras": 1423
   },
   {
    "ruta": "cerebro/procesos.md",

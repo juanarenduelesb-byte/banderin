@@ -38,10 +38,14 @@ if os.path.exists(cp):
     if prev and prev.get('fecha') == M['fecha']:
         print('Las métricas de hoy ya están guardadas; no se repiten.'); raise SystemExit(0)
 nuevo = not os.path.exists(cp)
-with open(cp, 'a', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=campos, extrasaction='ignore')
-    if nuevo: w.writeheader()
-    w.writerow(M)
+if 'error_d1' in M:
+    # Sin D1 (p. ej. ejecución local sin claves) no se guarda la fila: si no, la ejecución buena del día la daría por hecha.
+    print('Sin datos de D1: no guardo la fila de metricas.csv.')
+else:
+    with open(cp, 'a', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=campos, extrasaction='ignore')
+        if nuevo: w.writeheader()
+        w.writerow(M)
 def var(k):
     try: return f"{int(M[k]) - int(prev[k]):+d}" if prev else '—'
     except Exception: return '—'

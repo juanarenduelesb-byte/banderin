@@ -26,16 +26,20 @@ Encargo de Juan del 15/12/2026. Lo sigue el planificador de redes cada domingo (
 
 ## Metas y fechas (Analista)
 
-| Hito | Fecha objetivo | Seguidores | Cuentas de la app | Suscriptores activos |
-|---|---|---|---|---|
-| Hoy | 15/12 | 58 | 58 | 15 |
-| Control 1 | 31/12 | 120 | 75 | 20 |
-| Control 2 | 31/1 | 250 | 100 | 30 |
-| Control 3 | 28/2 | 380 | 125 | 45 |
-| **Fase 1** | **15/3** | **500** | **150** | **60** |
-| Fase 2 | junio 2027 (revisable) | 2.000 | 400 | 150 |
+Metas vigentes desde el 16/12 (Juan, `agentes/tareas/analista.md`); sustituyen a las de la primera versión del plan (120/250/380/500 seguidores y 75/100/125/150 cuentas), que eran demasiado altas para el ritmo real.
 
-- Ritmo necesario: unos 34 seguidores a la semana. Si dos controles seguidos quedan por debajo del 70 % del objetivo, el analista recorta lo que no funciona y lo dice en el informe del lunes.
+| Hito | Fecha objetivo | Seguidores | Cuentas de la app (norte) | Clics de Google (28 días) |
+|---|---|---|---|---|
+| Partida | 15/12 | 58 | 58 | 234 |
+| Control 1 | 31/12 | 90 | 68 | — |
+| Control 2 | 31/1 | 160 | 90 | 330 |
+| Control 3 | 28/2 | 240 | 115 | — |
+| **Fase 1** | **15/3** | **300** (techo 500) | **130** (techo 150) | **450** |
+| Fase 2 | junio 2027 (revisable) | [la recalcula el analista con el ritmo de febrero] | | |
+
+Suscriptores activos a los avisos: secundaria, sin meta propia (17 el 21/12).
+
+- Ritmo necesario: unos 20 seguidores a la semana desde el 21/12 (66 → 300 en 12 semanas). Si dos controles seguidos quedan por debajo del 70 % del objetivo, el analista recorta lo que no funciona y lo dice en el informe del lunes.
 - La fase 2 empieza solo si se cumple la fase 1. Su fecha la recalcula el analista con el ritmo real de febrero.
 
 ## Formatos (rotación, nunca el mismo en menos de 10 días)
@@ -52,7 +56,11 @@ Encargo de Juan del 15/12/2026. Lo sigue el planificador de redes cada domingo (
 
 Una sola llamada a la acción por pieza. Portada, pie y llamada a la acción listos antes de programar.
 
-## Calendario por semanas (3 piezas: martes, jueves y sábado a las 18:00, la mejor hora de la tarde según Metricool; a las 20:30 hay la mitad de gente)
+## Calendario por semanas
+
+Desde D-022 (20/12) son **4 piezas: martes, miércoles, viernes y domingo**, al menos 2 de humor de situaciones con voz y datos; la tabla de abajo es la rotación de formatos de partida (3 por semana) y el planificador la adapta. El formato E (consejo) queda en pausa hasta el control del 31/12 (analista, 21/12: «¿Stableford o medal?» 31 de alcance, el peor de la semana).
+
+Tabla original (3 piezas: martes, jueves y sábado a las 18:00, la mejor hora de la tarde según Metricool; a las 20:30 hay la mitad de gente)
 
 | Semana | Fechas | Martes | Jueves | Sábado | Foco |
 |---|---|---|---|---|---|
