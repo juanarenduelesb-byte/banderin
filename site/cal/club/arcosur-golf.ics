@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9f33bc7068d35264842e@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Liga 4ª y 5ª Categoría 2026 _ J10
-LOCATION:Arcosur Golf\, Zaragoza\, Zaragoza
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  9 de diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b198405e81151c33777cde2/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b198405e81151c33777cde2/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:a78d122d8cdaba212c9e@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:Campeonato de Aragón de Pitch & Putt 2027

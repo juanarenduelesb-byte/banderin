@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a3da1b80e9d9554b6aba@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Golf Fox Navidad26
-LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b225c90f35f8c5bd5ee39a2/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b225c90f35f8c5bd5ee39a2/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:0275ba72e3b6722dfda8@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:IV Prueba Circuito Senior
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c8d12b24c44b015e26db/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3921305d2d4aa4538dea@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Campeonato de Profesionales y Pro Am

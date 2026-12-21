@@ -10,201 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d799c8899ae7a8695c9b@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Copa 2 Escuelas
-LOCATION:El Encin Golf\, Alcala de Henares\, Madrid
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 10 de 
- diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b081d1f33682f5705ddb684/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b081d1f33682f5705ddb684/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:5f630b1749e35d4f4742@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Final de Ranking Benjamín
-LOCATION:Club de Golf Olivar de la Hinojosa\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 7 de d
- iciembre\, cierra el 14 de diciembre.\nPrecio: Gratis.\nFicha oficial: htt
- ps://www.nextcaddy.com/tour/76317\nConfirma fechas y condiciones en la web
-  del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76317
-END:VEVENT
-BEGIN:VEVENT
-UID:4f4aa639457046143673@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:II Ryder Cup Tres Cantos-Colmenar
-LOCATION:Ciudad Deportiva Juan Antonio Samaranch\, Colmenar Viejo\, Madrid
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 8 de
-  diciembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6b187aec95b94bd8e949168f/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b187aec95b94bd8e949168f/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:44b36475d705df25af94@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Premio Feliz Navidad
-LOCATION:Barberan y Collar\, Madrid\, Madrid
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 4 de
-  diciembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.golfdi
- recto.com/micro/game/6a7d8de261fd16bcfcae5c39/summary\nConfirma fechas y c
- ondiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6a7d8de261fd16bcfcae5c39/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:c2f460ef3ebe48773227@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:The Drawdrivers 2026
-LOCATION:Golf Santander S.a.\, Boadilla del Monte\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b23d7e0affc7002d4d478fe/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b23d7e0affc7002d4d478fe/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:c5a965c0b5cd6900c962@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Domingo 20/12
-LOCATION:Club de Golf la Dehesa\, Villanueva de la Cañada\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b2275419678a7de71e8be87/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2275419678a7de71e8be87/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:81b511565fd6899692b3@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Navidad - Ggc
-LOCATION:El Robledal Golf\, Villalbilla\, Madrid
-DESCRIPTION:Social de club - Stableford - Parejas\nFicha oficial: https://w
- ww.golfdirecto.com/micro/game/6aabbf6eac3438945f492c77/summary\nConfirma f
- echas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6aabbf6eac3438945f492c77/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:b1b2e2b69b31f2874387@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Simpatizantes 20/12/2026 (Copia)
-LOCATION:Real Club de Golf las Rozas de Madrid\, Monte Rozas\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b23fedaf900d12a03d1cc1f/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b23fedaf900d12a03d1cc1f/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:a968d7fbc628b9ab2011@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Social Parejas Navidad Scramble
-LOCATION:Club de Golf Aranjuez\, Aranjuez\, Madrid
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 12 d
- e diciembre\, cierra el 18 de diciembre.\nFicha oficial: https://www.golfd
- irecto.com/micro/game/6aedb1f702e839445a68f3a6/summary\nConfirma fechas y 
- condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6aedb1f702e839445a68f3a6/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:3e127dcf8bca76fab5f8@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo de Navidad Encín Golf
-LOCATION:El Encin Golf\, Alcala de Henares\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  5 de diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b0819b9a705699f016ce531/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0819b9a705699f016ce531/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:15cb6cbe4cace326d625@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo de Navidad Escuela Juvenil de Competición y Perfeccionamien
- to Dobles Fourball Indistinto
-LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Stableford - Parejas\nInscripción: abre el 10 de dic
- iembre\, cierra el 18 de diciembre.\nPrecio: Gratis.\nFicha oficial: https
- ://www.nextcaddy.com/tour/75572\nConfirma fechas y condiciones en la web d
- el organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75572
-END:VEVENT
-BEGIN:VEVENT
-UID:bbac43dfa66c9ff8387e@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo de Navidad Escuela Juvenil de Competición y Perfeccionamien
- to Dobles Fourball Indistinto ( SIN PAREJA )
-LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Juvenil - Stableford - Parejas\nInscripción: abre el 10 de dic
- iembre\, cierra el 17 de diciembre.\nPrecio: Gratis.\nFicha oficial: https
- ://www.nextcaddy.com/tour/76040\nConfirma fechas y condiciones en la web d
- el organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76040
-END:VEVENT
-BEGIN:VEVENT
-UID:1b713279cddce7c7cca2@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo de Navidad Grow Golf Club - El Robledal Golf
-LOCATION:El Robledal Golf\, Villalbilla\, Madrid
-DESCRIPTION:Circuito comercial - Individual\nFicha oficial: https://growspo
- rtsam.com/etn/torneo-de-navidad-grow-golf-club-el-robledal-golf/\nConfirma
-  fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://growsportsam.com/etn/torneo-de-navidad-grow-golf-club-el-robled
- al-golf/
-END:VEVENT
-BEGIN:VEVENT
 UID:cbc16a7603255f735911@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Memorial Enrique Flores
@@ -218,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b225aa519892575275a80c7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:90af0551a7045421e6b4@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:torneo privado pta del sol
@@ -233,7 +40,7 @@ URL:https://www.nextcaddy.com/tour/76297
 END:VEVENT
 BEGIN:VEVENT
 UID:96c0114a3618d3acfd17@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Final Ranking Juvenil “D. Luis Zornoza”
@@ -248,7 +55,7 @@ URL:https://www.nextcaddy.com/tour/74006
 END:VEVENT
 BEGIN:VEVENT
 UID:0d48f59a2657dcf0e2cc@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:I Torneo El Gordo de Navidad by Centro Nacional de Golf
@@ -263,7 +70,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0da487df5eec4afcfdcd65/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:1d12a4caf6ee18d865ca@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneo de 9 Hoyos 22/02/26
@@ -277,7 +84,7 @@ URL:https://www.golfdirecto.com/micro/game/6af9b8eb90f777ff014af61d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:085da4c34f9afbc3c45f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneo de Navidad Senior Stableford - Turno de Mañana 10:30 - Turn
@@ -293,7 +100,7 @@ URL:https://www.nextcaddy.com/tour/75581
 END:VEVENT
 BEGIN:VEVENT
 UID:654b95abaaa5e049d16e@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneo de la Ilusión 2026
@@ -309,7 +116,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0ff523d917c8110aea45d8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:df39394b3726a7088858@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:VIII Torneo Parejas Senior 2026/27 NAVIDAD
@@ -324,7 +131,7 @@ URL:https://www.golfdirecto.com/micro/game/6aeb2394e86c4f3aae838a37/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7b73a83a44ff2c6a0763@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Torneo Especial Nochebuena 9 Hoyos
@@ -339,7 +146,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1192660fd4b0cfdbbd1cec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9d2e5a8a2ede763e9029@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo de Navidad dobles GREENSOME - Turno de Mañana 10:30 - Turno
@@ -355,7 +162,7 @@ URL:https://www.nextcaddy.com/tour/76045
 END:VEVENT
 BEGIN:VEVENT
 UID:2577c95970e01a4006f3@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Gourmet Polo Swing 27 diciembre 2026
@@ -369,7 +176,7 @@ URL:https://www.golfdirecto.com/micro/game/6963879653e1040c777e2a11/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8733816f09a736e5705c@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Social Individual Navideño
@@ -384,7 +191,7 @@ URL:https://www.golfdirecto.com/micro/game/6b19481de81151c3376d5c72/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ace4eb7e83a6b74e63@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo de Navidad Escuela Juvenil ·11:00
@@ -399,7 +206,7 @@ URL:https://www.nextcaddy.com/tour/76182
 END:VEVENT
 BEGIN:VEVENT
 UID:2d932e35c6dd9b903596@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Final de la Liga Femenina
@@ -414,7 +221,7 @@ URL:https://www.nextcaddy.com/tour/75400
 END:VEVENT
 BEGIN:VEVENT
 UID:a29bc5282dfa6e59fcfc@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:IX Torneo Liga Senior 2026/27 Especial Navideño
@@ -429,7 +236,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1948d8c47b01ff6fcd1d4f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:646eb8597a473599764c@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Torneo de Reyes
@@ -444,7 +251,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1168717e862ac9f170aa11/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:100f77cfbe305a84affe@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo Individual Polo Swing Team 2027
@@ -458,7 +265,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd2de12b3030d340e4e4a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3e1c8f342d1272ca0553@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo Parejas Polo Swing Team 2027
@@ -472,7 +279,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd1dd80072c8af2d1f220/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:656ef736c4ed3b61982c@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Privado -Torneo Coiim - 12 Enero 2027
@@ -486,7 +293,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd23012b3030d34000f24/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57cbe764695311135415@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Torneo Circuito ¨Grupo GAT" - Prueba 1/20
@@ -500,7 +307,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd3acde82d4d3437f4b88/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:559d4e94de5a2bc2fe44@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:VI Liga Femenina - Cuarta Prueba
@@ -515,7 +322,7 @@ URL:https://www.golfdirecto.com/micro/game/6b129b794e152d038c08da8d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:44a79385b7f28e499612@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Cena Fin de Temporada. el Goloso
@@ -530,7 +337,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07e0cca705699f0129b63b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f76e23a14c681abc1503@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Circuito Grow Sports (Final 2026)
@@ -544,7 +351,7 @@ URL:https://www.golfdirecto.com/micro/game/6b09675d97848ac1daf19364/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fcdd008e801800be7a2a@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Copa 2 Escuelas
@@ -558,7 +365,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2282009678a7de713e4c60/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7dff045fdcd3a1fbaa9b@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Torneo Circuito ¨Grupo GAT" - Prueba 2/20
@@ -572,7 +379,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdbbe12b3030d34f2d0ca/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:dc77929bf403f9934603@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Torneo de Ganadores Encín-Olivar
@@ -586,7 +393,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fcacf12b3030d3448190d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:239e38b506bb0a413113@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Torneo Gourmet Polo Swing 30 Enero 2027
@@ -600,7 +407,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdc17de82d4d3436a0102/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:41641e987594e8f374ae@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:No Plomex Tour 2026 (Copia)
@@ -614,7 +421,7 @@ URL:https://www.golfdirecto.com/micro/game/6af1eb3c2f0e9df18bf97ce1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:45241f53830eb707f0e6@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Privado - Club de Golf de Arganda
@@ -628,7 +435,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdc8cde82d4d343766bc2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:37df5ab72b241b931acd@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Torneo Invierno Olivar
@@ -642,7 +449,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2286ea1989257527a7c974/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:be35dba06d2f94568ea9@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:I Prueba - 18h XXI Ranking Escuela 2027
@@ -657,7 +464,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0bb312b3030d348c46b0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:89f460fb27fa865a28f7@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:I Prueba - 6h XXI Ranking Escuela 2027 (Infantil)
@@ -672,7 +479,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0c8f12b3030d349d1ccb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:408410bf078faa1fb1c3@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:I Prueba - 9h XXI Ranking Escuela 2027 (Infantil)
@@ -687,7 +494,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cea62fb5ae575103248/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:61131ba24ac1ac1d1740@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270215
 SUMMARY:Jornada 2 - Liga Grow Golf Club
@@ -701,7 +508,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0969d0eba1771963d83caa/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:81837276800766d9db0a@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Copa 2 Escuelas
@@ -715,7 +522,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2287499678a7de715175de/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5cdd25610313d085d397@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Los Lunes al Golf
@@ -729,7 +536,7 @@ URL:https://www.golfdirecto.com/micro/game/6b22878ef35f8c5bd51fae65/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:30537e3bbf4847d6ae3e@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:I Prueba XV Ranking Liga Senior By Centro Nacional de Golf 2027
@@ -744,7 +551,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ee2d062fb5ae575527ccf/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a2ec4b3d106b38ac308f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Torneo de Invierno Encín Golf
@@ -758,7 +565,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fccd212b3030d34836ca3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d6d196adfc4f289a66a1@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:II Prueba XV Ranking Liga Senior By Centro Nacional de Golf 2027
@@ -773,7 +580,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ee93a62fb5ae57581e5b5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c01384a21ec8a1b3a378@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:II Prueba - 18h XXI Ranking Escuela 2027
@@ -788,7 +595,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cf862fb5ae575119088/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d5de0a9641b37168e510@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:II Prueba - 6h XXI Ranking Escuela 2027 (Infantil)
@@ -803,7 +610,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cf962fb5ae57511c24d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3494cf34099ed9ca6bea@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:II Prueba - 9h XXI Ranking Escuela 2027 (Infantil)
@@ -818,7 +625,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cf962fb5ae57511b20b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ec3ee0dd5e4eb324d086@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Torneo Dobles Mejor Bola Encín Golf
@@ -832,7 +639,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdaa562fb5ae575eec3f2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ef5bbd447a5d1e55cf2c@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Circuito 5ª Categoría
@@ -846,7 +653,7 @@ URL:https://www.golfdirecto.com/micro/game/6b19584c1275ae8b0569afb5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a12667c73d9d784d6994@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Vivo Golf Tour - Jornada 1
@@ -860,7 +667,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1a5e2e5e9b15052d98080b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3c18551986f7767c0d@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Circuito P&P - E.g. Monteprincipe
@@ -874,7 +681,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1a713dea654e51d24bc6f5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b7f3f76178e3cf6b445e@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Torneo de Primavera Encín Golf
@@ -888,7 +695,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd87d12b3030d34936b68/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:db430a58e8712dcba94f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Lcsc Entre Semana Match Play Jornada 1
@@ -902,7 +709,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07db866549a3fb78fcb3ab/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ee0239e08a92f1bd03@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:III Prueba XV Ranking Liga Senior By Centro Nacional de Golf 2027
@@ -917,7 +724,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ee95d12b3030d342ecf84/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:769446d6a59a6bd2ee51@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:III Prueba - 18h XXI Ranking Escuela 2027
@@ -932,7 +739,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cf912b3030d34a970ec/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:90691f9dfde6d00773b8@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:III Prueba - 6h XXI Ranking Escuela 2027 (Infantil)
@@ -947,7 +754,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfa12b3030d34a97fe6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:056e92f38f911906edce@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:III Prueba - 9h XXI Ranking Escuela 2027 (Infantil)
@@ -962,7 +769,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfa12b3030d34a978be/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b65edd04b1b7dc85d875@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:IV Prueba - 18h XXI Ranking Escuela 2027
@@ -977,7 +784,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfa12b3030d34a9871c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9ded40e0e307526df623@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:IV Prueba - 6h XXI Ranking Escuela 2027 (Infantil)
@@ -992,7 +799,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfb62fb5ae57511e17a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:60bd827b6728469a44f7@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:IV Prueba - 9h XXI Ranking Escuela 2027 (Infantil)
@@ -1007,7 +814,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfa12b3030d34a99428/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:0430c19c9b3259f698b9@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Vivo Golf Tour - Jornada 3
@@ -1021,7 +828,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0aa39d0a7cb5ba75de19cb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b438e394c91b19e34674@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Torneo Dobles Copa Canadá Encín Golf
@@ -1035,7 +842,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fce4c62fb5ae575c4b714/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:519c235a84e06d065ee5@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:IV Prueba XV Ranking Liga Senior By Centro Nacional de Golf 2027
@@ -1050,7 +857,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ee97c62fb5ae575915da9/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:16222b1eda4018d74189@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Lcsc Fin de Semana Match Play Jornada 3
@@ -1064,7 +871,7 @@ URL:https://www.golfdirecto.com/micro/game/6b07dd80a705699f01ecded5/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d3f9e8528788efbfee0a@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:V Prueba - 18h XXI Ranking Escuela 2027
@@ -1079,7 +886,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfb62fb5ae57511e8b0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:aa096f09572d7d446ff2@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:V Prueba - 6h XXI Ranking Escuela 2027 (Infantil)
@@ -1094,7 +901,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfb62fb5ae57511fceb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3453dd162ebd33ea9ffc@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:V Prueba - 9h XXI Ranking Escuela 2027 (Infantil)
@@ -1109,7 +916,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1f0cfb62fb5ae57511f02f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5d8606bd118a2b76b6ce@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Vivo Golf Tour - Jornada 4
@@ -1123,7 +930,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0aa5f55e9cc349cc6210a3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb3047cc32e0540b38f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Torneo de Verano Encín Golf
@@ -1137,7 +944,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdee8de82d4d343ac20ba/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:dfb3af644a73ec3ca927@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:V Prueba XV Ranking Liga Senior By Centro Nacional de Golf 2027
@@ -1152,7 +959,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1ee99a12b3030d343bc427/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:72fd5057aea943414ea4@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Circuito de Pitch And Putt - E.g. Monteprincipe

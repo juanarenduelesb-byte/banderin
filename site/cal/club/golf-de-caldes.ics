@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:79de1c81edd8e3d35837@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneig de NADAL - 9 Forats
-LOCATION:Golf de Caldes\, Caldes de Montbui\, Barcelona
-DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.catgolf
- .com/es/campeonatos/torneig-de-nadal-9-forats-2026-12-18\nConfirma fechas 
- y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.catgolf.com/es/campeonatos/torneig-de-nadal-9-forats-2026-1
- 2-18
-END:VEVENT
-BEGIN:VEVENT
 UID:b4662249b3551db29647@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270702
 SUMMARY:Circuit Nacional 5a Categoria 2027 (Caldes)
@@ -41,7 +26,7 @@ URL:https://www.catgolf.com/es/campeonatos/circuit-nacional-5a-categoria-20
 END:VEVENT
 BEGIN:VEVENT
 UID:128d686e0b087e2a3244@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:15a Lliga Juvenil 2027

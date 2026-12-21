@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d7c72fd0818b60b929f8@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Final Liga Infantil Provincial
-LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
- extcaddy.com/tour/76217\nConfirma fechas y condiciones en la web del organ
- izador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76217
-END:VEVENT
-BEGIN:VEVENT
 UID:421825e45acb311cb5ca@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Reservas Salidas 24 Diciembre 2026

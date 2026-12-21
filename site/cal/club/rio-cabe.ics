@@ -10,18 +10,33 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4f7b2a35c687c3fe4b7d@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Bazar Lago 2026
+UID:f1d56e8b72962578fdb5@banderin.es
+DTSTAMP:20261221T074003Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Torneo Navidad Tienda del Club
 LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  12 de diciembre\, cierra el 19 de diciembre.\nFicha oficial: https://www.
- golfdirecto.com/micro/game/6b1d97685e9b15052db81566/summary\nConfirma fech
+  20 de diciembre\, cierra el 26 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b281e8ba8c8b0cd9df61e43/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b1d97685e9b15052db81566/summary
+URL:https://www.golfdirecto.com/micro/game/6b281e8ba8c8b0cd9df61e43/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:1bca8b19e4a516fde84e@banderin.es
+DTSTAMP:20261221T074003Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Torneo Navidad Tienda del Club
+LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  20 de diciembre\, cierra el 26 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b281e8b600b6611cec1292d/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b281e8b600b6611cec1292d/summary
 END:VEVENT
 END:VCALENDAR

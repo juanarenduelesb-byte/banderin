@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a575d289b39695d3f9a1@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo Competidores Junior Academy
-LOCATION:Son Vida Club de Golf\, Palma de Mallorca\, Illes Balears
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 7 de d
- iciembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.golfdire
- cto.com/micro/game/6afc0fcf4cfcc17e468d2faa/summary\nConfirma fechas y con
- diciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afc0fcf4cfcc17e468d2faa/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:2e841f99da0b484264a9@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:I Prueba Circuito Femenino - Juaneda
@@ -40,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b169c97499990097c976dc2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ea121df12dae872e07@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:II Prueba Circuito Pentagonal Senior - Jardins Tramuntana

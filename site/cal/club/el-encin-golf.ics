@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d799c8899ae7a8695c9b@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Copa 2 Escuelas
-LOCATION:El Encin Golf\, Alcala de Henares\, Madrid
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 10 de 
- diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b081d1f33682f5705ddb684/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b081d1f33682f5705ddb684/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:3e127dcf8bca76fab5f8@banderin.es
-DTSTAMP:20261220T174626Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Torneo de Navidad Encín Golf
-LOCATION:El Encin Golf\, Alcala de Henares\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  5 de diciembre\, cierra el 17 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b0819b9a705699f016ce531/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0819b9a705699f016ce531/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:dc77929bf403f9934603@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Torneo de Ganadores Encín-Olivar
@@ -55,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fcacf12b3030d3448190d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a2ec4b3d106b38ac308f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Torneo de Invierno Encín Golf
@@ -69,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fccd212b3030d34836ca3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ec3ee0dd5e4eb324d086@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Torneo Dobles Mejor Bola Encín Golf
@@ -83,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fdaa562fb5ae575eec3f2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b7f3f76178e3cf6b445e@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Torneo de Primavera Encín Golf
@@ -97,7 +67,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fd87d12b3030d34936b68/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b438e394c91b19e34674@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Torneo Dobles Copa Canadá Encín Golf
@@ -111,7 +81,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1fce4c62fb5ae575c4b714/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb3047cc32e0540b38f@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Torneo de Verano Encín Golf

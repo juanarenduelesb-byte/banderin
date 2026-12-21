@@ -11,13 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:097d77d14ed707a61c5b@banderin.es
-DTSTAMP:20261220T174626Z
+DTSTAMP:20261221T074003Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Fin de año Club de Golf Marbella
 LOCATION:El Paraíso Golf Club\, Estepona\, Málaga
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  21 de diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.
+  20 de diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.
  golfdirecto.com/micro/game/6af56fefcb197af66bf87ff7/summary\nConfirma fech
  as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
