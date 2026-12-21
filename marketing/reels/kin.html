@@ -44,7 +44,7 @@ function render(t){
  SC.forEach(s=>{const on=t>=s.t0&&t<s.t1;s.el.style.display=on?'flex':'none';if(!on)return;
   const lt=t-s.t0, out=E.cl((t-(s.t1-0.18))/0.18);
   // entrada de escena: zoom punch
-  const ein=E.cl(lt/0.28); const sc=(s.zoom||1)*(0.86+0.14*E.back(ein))*(1+(s.still?0.004:0.025)*lt);
+  const ein=s.noin?1:E.cl(lt/0.28); const sc=(s.zoom||1)*(0.86+0.14*E.back(ein))*(1+(s.still?0.004:0.025)*lt);
   s.el.style.transform=`scale(${sc*(1+0.25*out)})`;s.el.style.opacity=1-out;
   if(lt<0.12&&s.t0>0)fl=Math.max(fl,(s.flash?0.55:0.18)*(1-lt/0.12));
   s.parts.forEach(p=>{const a=+p.dataset.at, k=p.dataset.k||'pop', x=E.cl((lt-a)/0.3);

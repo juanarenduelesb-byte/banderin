@@ -15,3 +15,4 @@ Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de 
 | 23/12 | ¿Te faltan dos? (Banderín Social) | 3 · chat del grupo (adaptado: móvil con la partida) | «¿El domingo os faltan dos?» | ElevenLabs Jaime / ElevenLabs | | |
 | 26/12 | Mito: en Navidad, el golf se para (109 torneos a Reyes) | 5 · mito y dato | «Mito: en Navidad, el golf se para» | ElevenLabs Jaime / ElevenLabs | | |
 | 27/12 | Propósitos de golf para 2027 | 2 · tipográfico | «Propósitos de golf para 2027» | ElevenLabs Jaime / ElevenLabs | | |
+| 2026-12 (lista) | Profesores y caddies | 1 diagrama/app + fotos IA | ¿Clase de golf sin llamar a nadie? | Jaime + música EL | — | — |
