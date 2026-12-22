@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1cc6101f9a07ac42c826@banderin.es
-DTSTAMP:20261221T213601Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Sherry International Golf Group (SIGG) - Lunes 21 diciembre 2026 (G
- rupo privado)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  17 de diciembre\, cierra el 20 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76273\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76273
-END:VEVENT
-BEGIN:VEVENT
 UID:70ac1de27b3bc2365bfc@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Torneo Golfeando - Miércoles 23 diciembre 2026 (Grupo privado)
@@ -42,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/76290
 END:VEVENT
 BEGIN:VEVENT
 UID:62139080de7a9ab9ec1b@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Sherry International Golf Group (SIGG) - Jueves 24 diciembre 2026 (
@@ -58,7 +42,7 @@ URL:https://www.nextcaddy.com/tour/76274
 END:VEVENT
 BEGIN:VEVENT
 UID:911270a10f547f9ad048@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:"Premio familia Morenés" (Grupo Privado)
@@ -73,7 +57,7 @@ URL:https://www.nextcaddy.com/tour/75837
 END:VEVENT
 BEGIN:VEVENT
 UID:89fd59e7c0d03ac07921@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Grupo Aguilera - Domingo 27 diciembre 2026 (Grupo privado)
@@ -88,7 +72,7 @@ URL:https://www.nextcaddy.com/tour/76370
 END:VEVENT
 BEGIN:VEVENT
 UID:5373510a2c86bfa651d6@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Medina Vs The Rest of the World (Grupo Privado)
@@ -103,7 +87,7 @@ URL:https://www.nextcaddy.com/tour/76007
 END:VEVENT
 BEGIN:VEVENT
 UID:be1a9f5d9636a5d16781@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Torneo Grupo Privado Herraiz (Grupo Privado)
@@ -118,7 +102,7 @@ URL:https://www.nextcaddy.com/tour/76345
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)

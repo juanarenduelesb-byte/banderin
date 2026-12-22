@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cbc16a7603255f735911@banderin.es
-DTSTAMP:20261221T213601Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Memorial Enrique Flores
-LOCATION:Golf Santander S.a.\, Boadilla del Monte\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b225aa519892575275a80c7/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b225aa519892575275a80c7/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:f76e23a14c681abc1503@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Circuito Grow Sports (Final 2026)

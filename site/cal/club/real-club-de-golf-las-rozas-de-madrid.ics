@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:16b677372703161ac257@banderin.es
-DTSTAMP:20261221T213601Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:LIV 26-27
-LOCATION:Real Club de Golf las Rozas de Madrid\, Monte Rozas\, Madrid
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b29802b600b6611ce2bcaeb/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b29802b600b6611ce2bcaeb/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:1d12a4caf6ee18d865ca@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneo de 9 Hoyos 22/02/26

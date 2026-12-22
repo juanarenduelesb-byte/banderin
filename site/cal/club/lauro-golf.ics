@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1378b95966b80e163665@banderin.es
-DTSTAMP:20261221T213601Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Legs 21/12/26
-LOCATION:Lauro Golf\, Alhaurin de la Torre\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  20 de diciembre\, cierra el 20 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76323\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76323
-END:VEVENT
-BEGIN:VEVENT
 UID:621298302e618f39bacf@banderin.es
-DTSTAMP:20261221T213601Z
+DTSTAMP:20261222T020907Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Competicion Semanal 26/12
