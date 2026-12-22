@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-22 09:28 UTC
+Actualizado: 2026-12-22 10:48 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Actualizado: 2026-12-22 09:28 UTC
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-21 08:14 | 🟡 aviso | Sin correos de usuarios. 1 hilo nuevo en 5 días (18/12): spam de searchregister.org (alta en buscadores), sin acción. 0 borradores. Reseñas  |
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-22 09:28 | 🟡 aviso | Parejas (hoy 18:00) corregido antes de salir: el vídeo decía 95 torneos por parejas y 44 scramble con datos del 18/12; hoy quedan 62 (25 scr |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
-| [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-08 10:47 | 🟢 ok | 3 borradores en Gmail para clubes canarios con calendario propio y 0 torneos en Banderín: Golf Las Américas, Maspalomas Golf (sin correo, fa |
+| [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-22 10:48 | 🟢 ok | 3 borradores nuevos en Gmail para clubes con calendario propio y 0 torneos en Banderín: Golf del Sur (Tenerife), Izki Golf y Larrabea (Álava |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-17 09:54 | 🟢 ok | Construido el recordatorio de alta (D-021): un único correo entre las 24 y 44 h a quien pidió avisos y no confirmó, con el mismo enlace; nun |
 | [Desarrollo web](equipo/dev.md) | Cuando hay una propuesta que construir o un arreglo | A3 | — | sin ejecutar |  |
 | [Calidad y revisión](equipo/calj.md) | En cada entrega de la oficina | A1 | — | sin ejecutar |  |
