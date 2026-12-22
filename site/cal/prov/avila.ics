@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:659a6b2c5ac2126e8c45@banderin.es
+DTSTAMP:20261222T131845Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Comienzo de Año 2027
+LOCATION:Club de Golf Candeleda\, Candeleda\, Ávila
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2a75a5988f91512cdc121f/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a75a5988f91512cdc121f/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:5fb720a826bdb25e98ad@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Ryder Grow Vs Navaluenga

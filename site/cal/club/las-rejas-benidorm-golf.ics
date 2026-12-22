@@ -11,14 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fcf11accc7882e77f5c7@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Puntuable de Pitch Putt CV 1/5
 LOCATION:Las Rejas Benidorm Golf\, Benidorm\, Alicante
-DESCRIPTION:Absoluto - Individual\nFicha oficial: https://golfcv.com/torneo
- _seek/ver-torneo/?torneoid=2786\nConfirma fechas y condiciones en la web d
- el organizador. Vía Banderín.
+DESCRIPTION:Absoluto - Individual\nInscripción: abre el 22 de diciembre\, 
+ cierra el 18 de enero.\nPrecio: 25 €.\nFicha oficial: https://golfcv.com
+ /torneo_seek/ver-torneo/?torneoid=2786\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2786

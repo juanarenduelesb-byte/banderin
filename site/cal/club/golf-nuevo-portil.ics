@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:c9e8c306a970e17b5f35@banderin.es
+DTSTAMP:20261222T131845Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:VII Copa Vacances
+LOCATION:Golf Nuevo Portil\, El Portil\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  21 de diciembre\, cierra el 21 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76375\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76375
+END:VEVENT
+BEGIN:VEVENT
 UID:76fc8a89452c7a349ad4@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Portil-Old Course)

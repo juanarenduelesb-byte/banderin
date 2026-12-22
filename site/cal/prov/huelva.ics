@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:c9e8c306a970e17b5f35@banderin.es
+DTSTAMP:20261222T131845Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:VII Copa Vacances
+LOCATION:Golf Nuevo Portil\, El Portil\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  21 de diciembre\, cierra el 21 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76375\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76375
+END:VEVENT
+BEGIN:VEVENT
 UID:911cf58509f09bc8708f@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:15ª Jornada Camaleón Golf 26/27 (Bola Color)
@@ -26,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6b28504b600b6611ceafcb6e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a74a4fc3375991d502a0@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
@@ -40,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:76fc8a89452c7a349ad4@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Portil-Old Course)
@@ -54,7 +69,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171a09e2c13564fd46f43/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:99d43c378a769fc35df9@banderin.es
-DTSTAMP:20261222T020907Z
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Links -Dunas)

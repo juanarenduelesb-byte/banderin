@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Luarca
+X-WR-CALDESC:Torneos de golf: Club de Golf Luarca. Se actualiza cada mañan
+ a. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:713b029910d75b06ac48@banderin.es
+DTSTAMP:20261222T131845Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:VI Liguilla P&P la Necora Jornada 5
+LOCATION:Club de Golf Luarca\, Luarca\, Asturias
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  22 de diciembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b2a4a65988f91512cd9d977/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a4a65988f91512cd9d977/summary
+END:VEVENT
+END:VCALENDAR

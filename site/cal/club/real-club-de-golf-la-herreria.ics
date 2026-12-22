@@ -10,19 +10,33 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:654b95abaaa5e049d16e@banderin.es
-DTSTAMP:20261222T020907Z
+UID:0b9891270f0d3c8bd421@banderin.es
+DTSTAMP:20261222T131845Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Torneo de la Ilusión 2026
+SUMMARY:Torneo de la Ilusión 2026 Primera vuelta
 LOCATION:Real Club de Golf la Herreria\, San Lorenzo de el Escorial\, Madri
  d
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  2 de diciembre\, cierra el 21 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b0ff523d917c8110aea45d8/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2a4a2dc200aeda97f4d3cf/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b0ff523d917c8110aea45d8/summary
+URL:https://www.golfdirecto.com/micro/game/6b2a4a2dc200aeda97f4d3cf/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:52cc6088d44c644f347e@banderin.es
+DTSTAMP:20261222T131845Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Torneo de la Ilusión 2026 Segunda vuelta
+LOCATION:Real Club de Golf la Herreria\, San Lorenzo de el Escorial\, Madri
+ d
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2a4a6dc200aeda97fd2cb0/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a4a6dc200aeda97fd2cb0/summary
 END:VEVENT
 END:VCALENDAR
