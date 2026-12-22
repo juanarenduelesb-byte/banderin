@@ -10,8 +10,37 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:faba58f8c8dc3b28fb13@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneo Juvenil de Reyes Golf Guadiana 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 22 de 
+ diciembre\, cierra el 7 de enero.\nFicha oficial: https://www.golfdirecto.
+ com/micro/game/6b2abfa4c200aeda977009f9/summary\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2abfa4c200aeda977009f9/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:fecad3ba97c4496cb245@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Prueba Ranking Juvenil Fexgolf Judex 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2acbca988f91512c97c8f4/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2acbca988f91512c97c8f4/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:729c51f1f0ef6bbd0860@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:V Prueba Circuito Senior
@@ -25,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c9082b24c44b016476d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5fbc14e5ed2742ebb6@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:IV Prueba Circuito de Mayores

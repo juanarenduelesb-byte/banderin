@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Marina Golf-Mojacar
+X-WR-CALDESC:Torneos de golf: Club Marina Golf-Mojacar. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cc778be4deeca2077430@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneo de Año Nuevo
+LOCATION:Club Marina Golf-Mojacar\, Mojacar\, Almería
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  22 de diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b2a9565c200aeda97d0bb10/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a9565c200aeda97d0bb10/summary
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,65 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:faba58f8c8dc3b28fb13@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneo Juvenil de Reyes Golf Guadiana 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 22 de 
+ diciembre\, cierra el 7 de enero.\nFicha oficial: https://www.golfdirecto.
+ com/micro/game/6b2abfa4c200aeda977009f9/summary\nConfirma fechas y condici
+ ones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2abfa4c200aeda977009f9/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a6d8a1740fb23be8a19c@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prueba Valedera Cadete
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ac3c7c200aeda979bd1f4/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ac3c7c200aeda979bd1f4/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:37fc50b5153726d6f6a0@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Prueba Rankin Juvenil Fexgolf Judex 2027
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2acb82988f91512c96a4f7/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2acb82988f91512c96a4f7/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:fecad3ba97c4496cb245@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Prueba Ranking Juvenil Fexgolf Judex 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2acbca988f91512c97c8f4/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2acbca988f91512c97c8f4/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:0275ba72e3b6722dfda8@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:IV Prueba Circuito Senior
@@ -24,8 +81,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15c8d12b24c44b015e26db/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:7a48de11d61b05e37a55@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Prueba Ranking Juvenil Fexgolf/Judex
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ad0e6c200aeda971f5a89/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ad0e6c200aeda971f5a89/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:729c51f1f0ef6bbd0860@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:V Prueba Circuito Senior
@@ -39,7 +110,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c9082b24c44b016476d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5fbc14e5ed2742ebb6@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:IV Prueba Circuito de Mayores
@@ -53,7 +124,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c1c30ae1bf78dd4be1db/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3921305d2d4aa4538dea@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Campeonato de Profesionales y Pro Am

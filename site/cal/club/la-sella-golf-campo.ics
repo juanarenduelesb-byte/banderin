@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:03411b9924f7531461c2@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Grupo Belgas
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b292e5ea8c8b0cd9d4192f0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The 12 Final
@@ -37,5 +37,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b0be0167758789493dabeb6/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:c9daf2a3dcf855861915@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:CLG 12 Series 2027 Round 5 - La Sella - 113248
+LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b2a99b0c200aeda97331680/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a99b0c200aeda97331680/summary
 END:VEVENT
 END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4a9832fcf12a5cc10ca3@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Torneito navideño
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2a31e5988f91512c635343/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:198995c57616a3a64775@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Oliva Nova Stableford
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b05f8ca37dbfef559d0c8f1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d4807383297fdb535c@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:4 Man Texas Scramble - Oliva Nova - 111541
@@ -51,5 +51,19 @@ DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1d2389f143ca3a0e8245e7/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a35367262371ae03f5e0@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CLG 12 Series 2027 Round 2 - Oliva Nova - 111547
+LOCATION:Campo de Golf Oliva-Nova\, Oliva\, Valencia
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b2a956e988f91512c8d110f/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2a956e988f91512c8d110f/summary
 END:VEVENT
 END:VCALENDAR

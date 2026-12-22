@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:b02b35e776c0e7b0db2c@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Prueba Valedera Cadete
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ac472c200aeda97b093b2/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ac472c200aeda97b093b2/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:855668252eda59e72a21@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:I Prueba Circuito de Mayores
@@ -25,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c0c12b24c44b0174a200/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5bc062080550ff981491@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:II Prueba Circuito Senior
@@ -39,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c84e0ae1bf78dd06e261/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:62e081137e299f74b005@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:I Prueba Circuito P&P
@@ -52,8 +66,50 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:7dd2e0741dc20c489a42@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:I Zonal Extremadura Castilla y Leon (Zarapicos)
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2acfa4988f91512cb3b420/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2acfa4988f91512cb3b420/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:9765a942769a46792d6f@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:I Zonal Extremadura Castilla y Leon (Zarapicos)
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2acfcbc200aeda9713115a/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2acfcbc200aeda9713115a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:b02d61ffcab40e093882@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Torneo Electricas Pitarch
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ad023c200aeda9717b03a/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ad023c200aeda9717b03a/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:018739f9fb8f639e62a4@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:II Prueba Circuito Senior
@@ -67,7 +123,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c88f0ae1bf78dd0b7f3b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3dd48ee136ec903c538a@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:II Prueba Circuito Mayores
@@ -81,7 +137,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5fb066e5fd78ebcc258d@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:III Prueba Circuito de P&P
@@ -94,8 +150,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:d4c1c133c48afd550c11@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Circuito Miguel Angel Jimenez 2027
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b2ad119c200aeda9720efe6/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ad119c200aeda9720efe6/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:45b7232b89b2f4f1fbb9@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:III Prueba Circuito de Mayores
@@ -108,8 +178,36 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:3c49de44ff042a8f6029@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:II Zonal Extremadura Castilla y Leon
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ad1f0988f91512cc9e4ef/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ad1f0988f91512cc9e4ef/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:15398320a33be2a666f4@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:II Zonal Extremadura Castilla y Leon (Copia)
+LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ad202988f91512ccc7ff3/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ad202988f91512ccc7ff3/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:852d051e197ce2b28e15@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:IV Torneo Dia Internacional de la Mujer Golfista
@@ -123,7 +221,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c5bd0ae1bf78ddbcb917/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2c1bd0afe9b442f2da@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:VI Prueba Circuito Senior
@@ -137,7 +235,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ae50895b4fdc130d5f2e@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Copa Extremadura Mid Amateur 2027
@@ -151,7 +249,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15cc732b24c44b01c28108/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb404acaa34f4753eb8@banderin.es
-DTSTAMP:20261222T131845Z
+DTSTAMP:20261222T195626Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Copa Extremadura Mid Amateur 2027

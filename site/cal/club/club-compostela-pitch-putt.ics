@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Compostela Pitch & Putt
+X-WR-CALDESC:Torneos de golf: Club Compostela Pitch & Putt. Se actualiza ca
+ da mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:05b439942043ef010dc1@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Torneo Fin de Año 2026
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  22 de diciembre\, cierra el 30 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b2aba17988f91512cf0ad10/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2aba17988f91512cf0ad10/summary
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Barberan y Collar
+X-WR-CALDESC:Torneos de golf: Barberan y Collar. Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:3309c8dc257e3c23c122@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Torneo Social Clasificatorio Enero
+LOCATION:Barberan y Collar\, Madrid\, Madrid
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de enero\, cierra el 14 de enero.\nFicha oficial: https://www.golfdirec
+ to.com/micro/game/6b1bf0d2ea654e51d21d06e1/summary\nConfirma fechas y cond
+ iciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b1bf0d2ea654e51d21d06e1/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:db5578f6d0eefba20646@banderin.es
+DTSTAMP:20261222T195626Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Torneo Senior Social Enero
+LOCATION:Barberan y Collar\, Madrid\, Madrid
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b2aaf5cc200aeda97ba078a/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2aaf5cc200aeda97ba078a/summary
+END:VEVENT
+END:VCALENDAR
