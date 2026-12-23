@@ -39,3 +39,9 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-20 · ElevenLabs desde la sesión: creative_generate_speech (eleven_v4, generations_count 1) devuelve en get_flow_run_status los tiempos de cada palabra (`words`): úsalos para poner t0/t1 y los `at` de las escenas sin silencedetect. El `url` de `media` se descarga con curl. La música (eleven_music_v2_5) puede salir con «Instrumental: Off»: compruébalo con creative_transcribe_audio (texto vacío = sin voz) · semana 52
 - 2026-12-20 · Mezcla: voz + música a 0,16, apad hasta la duración, y luego volume (+2,3 a +3,8 dB) + alimiter 0,84 da −14,3/−14,4 LUFS y pico −1,2 dB; loudnorm en una pasada se queda en −16. Render kin de 30 s ≈ 3 min por pieza, tres en paralelo caben. Las barras con cifra a la derecha se salen del 85 % si miden más de 560 px · semana 52
 - 2026-12-22 · Que una pieza ya esté `programada` no la exime de los controles: el día de publicar recuenta sus cifras con data.js de hoy. El reel de parejas (hecho el 18/12) decía 95 torneos y quedaban 62 porque el finde ya se había jugado. Si no cuadran y no hay voz nueva, corta la escena de cifras con ffmpeg (busca el hueco de la voz con RMS cada 50 ms), pon la cifra de hoy en el pie y actualiza el mismo post (`updateScheduledPost`, mismo uuid) · reel «parejas» 22/12
+
+## 23/12 · Ganchos y zona segura (D-023)
+- Fórmulas de gancho en `marketing/reels/ganchos.md`; cada pieza anota su número en REGISTRO.
+- Zona segura nueva: texto entre el 12 % y el 75 % de alto, fuera del 21 % derecho. Los reels hasta el 21/12 ponían el gancho a ~9 % de alto (debajo de la barra de Instagram): bajarlo a partir de ahora.
+- Nada de cebos «comenta X» o «etiqueta a 3» como cierre: Instagram los penaliza. Preguntas de verdad sí.
+- Lo que más mueve el alcance: envíos, luego guardados y comentarios. Mide envíos por cada 1.000 de alcance.

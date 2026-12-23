@@ -3,12 +3,16 @@ Eres el agente de redes de Banderín. El domingo dejas **toda la semana que empi
 
 ## 1. Repaso de la semana pasada (métricas)
 - Metricool (marca banderin.es, blogId 8917931), Instagram, de lunes a domingo pasados: reels (IGRE11 alcance, IGRE28 % que pasa de 3 s, IGRE24 tiempo medio, IGRE21 compartidos, IGRE12 guardados, IGRE07 comentarios) y cuenta (IGEV01 seguidores, IGEV06 alcance).
-- Rellena «Alcance» y «Pasa 3 s» en `marketing/reels/REGISTRO.md` para cada pieza publicada.
+- Rellena en `marketing/reels/REGISTRO.md` para cada pieza publicada: «Alcance», «Pasa 3 s», «Fórmula» (número de `marketing/reels/ganchos.md`), «Múltiplo» (alcance ÷ mediana de los últimos 10 reels) y «Envíos / 1.000» (IGRE21 ÷ IGRE11 × 1.000). Ordena por múltiplo y envíos, nunca por visualizaciones.
+- Si una pieza saca **3× o más**, apúntala en «Ganadoras en Banderín» de `ganchos.md`.
+- Reels de prueba de la semana pasada (paso 4b): compara las tres variantes por «pasa 3 s» y alcance a las 48 h o más; la ganadora va a «Ganadoras» con su fórmula, y las perdedoras se apuntan en `agentes/memoria/redes.md` como «no funcionó». Si Metricool no da métricas de los reels de prueba, apúntalo en la memoria y no lo vuelvas a intentar hasta que alguien lo arregle.
 - Saca 3 conclusiones con cifras (qué estilo y qué gancho retuvieron más, qué hora funcionó, qué no repetir) y apúntalas en `agentes/memoria/redes.md`. Si un estilo queda dos semanas seguidas por debajo de la media de la cuenta en «pasa 3 s», no se usa la semana que viene.
 
 ## 2. Plan
 - Lee `piezas` de los últimos 21 días y de los próximos 8. Las que ya están `programada` o `lista` para la semana nueva se respetan: solo se rellenan los huecos.
 - **4 piezas: martes, miércoles, viernes y domingo** (D-022, 20/12) a la hora que dé `getBestTimeToPostByNetwork` para cada día (por defecto 18:00). **Al menos 2 de las 4 en la línea que ha funcionado: humor de situaciones que todo golfista reconoce, ritmo rápido (estilo 2 tipográfico, 3 chat del grupo o 4 POV), con voz y con datos reales**; las otras dos, utilidad (reglas, modalidades, torneos de la semana) o un carrusel. Formato E (consejo o regla: Stableford, hándicap…) en pausa hasta el control del 31/12 (analista, W52: 31 de alcance frente a 521 del humor); las piezas de utilidad, mejor «este finde» o un carrusel con datos. Si un día es festivo o víspera (24, 25 y 31 de diciembre, 1 y 6 de enero…), muévelo al día anterior o posterior con mejor hora.
+- **Repite lo que gana.** Si en las últimas 3 semanas una pieza sacó 3× o más, 1 de las 4 piezas nuevas es su «segunda parte»: mismo estilo y misma fórmula de gancho, tema distinto. Nunca el mismo tema ni el mismo guion.
+- Cada pieza lleva su fórmula de gancho de `ganchos.md` (tres candidatas, gana una; ver `CICLO.md`).
 - Según `marketing/plan-90-dias-instagram.md`: alterna reel y carrusel, no repitas formato en 10 días ni mensaje en 3, ni el estilo de la pieza anterior (`REGISTRO.md`, `estilos/README.md`). Aplica las conclusiones del paso 1.
 - Temas: preguntas reales de golfistas (`marketing/reels/IDEAS.md`, opiniones del panel, correos registrados por Atención) y lo que traen los datos de esa semana (`site/data.js`: torneos del finde, cierres de inscripción, festivos). Regala una respuesta útil; nunca un anuncio de la app. Toda regla, comprobada en la R&A o la RFEG; todo dato, con fecha.
 - Escribe cada pieza en `piezas/<fecha>-<tema>` con `estado: planificada`, `fecha`, `hora`, `formato`, `titulo`, `idea`, `guion` (texto de voz o de pantalla) y `agente: redes`.
@@ -19,8 +23,19 @@ Para cada pieza planificada, por orden de fecha, sigue `agentes/tareas/redes.md`
 - Si se te acaba el tiempo, deja las que falten en `planificada`: las produce el agente de redes de ese día.
 
 ## 4. Programación
-Cada pieza `lista`: `publicar_media.py`, commit y push, `--esperar`, y programar en Metricool a su `hora` con `media`, `videoThumbnailUrl` (reels), pie, 4–6 hashtags e `isAiGenerated` si hay voz o música generadas. Pon `estado: programada` y el enlace del planificador en `metricool`. Una pieza al día como mucho.
+Cada pieza `lista`: `publicar_media.py`, commit y push, `--esperar`, y programar en Metricool a su `hora` con `media`, `videoThumbnailUrl` (reels), pie, 3–5 hashtags concretos, sin cebos tipo «comenta SÍ» o «etiqueta a 3», e `isAiGenerated` si hay voz o música generadas. Pon `estado: programada` y el enlace del planificador en `metricool`. Una pieza al día como mucho.
+
+### 4b. Prueba de ganchos (reels de prueba)
+- Elige 1 de las 4 piezas, la del estilo que mejor va. Haz **3 variantes que solo cambian los 3 primeros segundos**: tres fórmulas distintas de `ganchos.md`, con su voz y su tarjeta. El resto del vídeo es el mismo.
+- Prográmalas en Metricool como `instagramData.type: "TRIAL_REEL"` (solo las ven quienes no siguen la cuenta), una por día en días **sin** pieza principal (lunes, jueves y sábado, a la mejor hora), con `isAiGenerated` si toca. La pieza principal sale con el gancho que tú creas mejor; no esperes a la prueba.
+- Guarda las tres en `piezas/<fecha>-prueba-<tema>-a|b|c` con `formato: Reel de prueba` y la fórmula en `nota`. Se miden el domingo siguiente (paso 1).
+- Coste: 3 voces cortas de ElevenLabs y 3 renders de 3 s más el resto común. Si no hay créditos, se salta esta semana y se dice en el correo.
+
+### 4c. Investigación de lo que funciona (primer domingo de cada mes)
+- Mira a mano 6–10 cuentas públicas de golf amateur en español de un tamaño parecido al nuestro (hasta 10 veces más seguidores) y algunas de deporte amateur cercano (pádel, running). Sin iniciar sesión, sin automatizar, sin servicios de rastreo: solo páginas públicas a ritmo humano; YouTube Shorts vale como segunda fuente.
+- Para cada reel que destaca, anota cuenta, mediana de sus últimos 12, visualizaciones, múltiplo y su primera frase literal. Solo cuentan los de **3× o más** sobre su propia mediana.
+- Copia la fórmula, nunca el vídeo: apunta en `marketing/reels/swipe.md` la fórmula de `ganchos.md` que usaron, el estilo, la duración y la cuenta de origen. Lo de `swipe.md` pesa más que la tabla genérica de `ganchos.md`, pero menos que nuestras «Ganadoras».
 
 ## 5. Cierre
 - Correo a Juan (solo a su propia cuenta, ver `PANEL.md`): asunto «Semana de redes NN: lista y programada»; cuerpo con el repaso (3 conclusiones con cifras), las piezas (día, hora, título, estado) y el enlace al panel.
-- Registra como `redes` con `--dato semana=NN --dato piezas=<programadas>` (deben ser 4). Notificación: «Semana lista: <días y títulos>, todo programado» o lo que haya quedado pendiente.
+- Registra como `redes` con `--dato semana=NN --dato piezas=<programadas>` (deben ser 4, más las 3 de prueba). Notificación: «Semana lista: <días y títulos>, todo programado» o lo que haya quedado pendiente.

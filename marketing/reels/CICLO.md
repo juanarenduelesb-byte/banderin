@@ -11,14 +11,16 @@ Una línea por apartado. Si falta uno, dilo en la ficha en vez de rellenarlo a o
 - **Datos:** cada cifra con su fuente y fecha.
 
 ## Puerta 1 · guion
-- Gancho en 0–2 s que entiende alguien que no conoce Banderín.
+- Tres ganchos de fórmulas distintas de `ganchos.md`; gana el que se dice en menos de 2,5 s y tiene algo concreto. Se entiende sin conocer Banderín.
+- Pregunta de control: ¿alguien se lo mandaría a su compañero de partida? Si no, cambia el ángulo.
 - Una sola idea útil; cierre «Guárdalo para…» con banderin.es.
 - Cada dato comprobado (R&A/RFEG para reglas, `site/data.js` del día para torneos).
 
 ## Puerta 2 · hoja de 16 fotogramas
 Renderiza 16 fotogramas repartidos y mira:
 - fotograma 0 con texto (nada de pantalla vacía);
-- textos dentro del 8–82 % de alto y fuera del 15 % derecho;
+- textos dentro de la zona segura: entre el 12 % y el 75 % de alto y fuera del 21 % derecho (`ganchos.md`); tarjetas de 6 palabras como mucho;
+- el plano cambia cada 4 s como mucho;
 - nada cortado, solapado, `NaN` ni `undefined`;
 - algo que cambia entre cada par de fotogramas;
 - la autocomprobación del estilo.
