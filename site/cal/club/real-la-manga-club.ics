@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:5863561f65b5f98be5fb@banderin.es
+DTSTAMP:20261223T081839Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Perra Galga Navidad 23-12-26
+LOCATION:Real la Manga Club\, Los Belones\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ade75c200aeda97b93e47/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ade75c200aeda97b93e47/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e2a37fc3fec78e2b3fd8@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Día Internacional de la Mujer Golfista 2027

@@ -10,17 +10,17 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ede473bfab24e76d737c@banderin.es
-DTSTAMP:20261222T195626Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Jueves Cartujano - Jª15 - 3T 26
+UID:b370b5e472fa6957696a@banderin.es
+DTSTAMP:20261223T081839Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:VI Liga Femenina Golf Cartuja Jª3 - 24/12/26
 LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76341\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76390\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76341
+URL:https://www.nextcaddy.com/tour/76390
 END:VEVENT
 END:VCALENDAR

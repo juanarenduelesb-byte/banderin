@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:c492fb3ba8b3747467d7@banderin.es
-DTSTAMP:20261222T195626Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:25 Aniversario Baviera Golf
-LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76038\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76038
-END:VEVENT
-BEGIN:VEVENT
 UID:ade71d8fc89b9219dbc0@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Liga Prinzipiante Diciembre

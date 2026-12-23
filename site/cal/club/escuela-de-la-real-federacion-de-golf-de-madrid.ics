@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:085da4c34f9afbc3c45f@banderin.es
-DTSTAMP:20261222T195626Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Torneo de Navidad Senior Stableford - Turno de Mañana 10:30 - Turn
- o de Tarde 13:30
-LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Senior - Stableford - Individual\nInscripción: abre el 8 de di
- ciembre\, cierra el 21 de diciembre.\nPrecio: 20 €.\nFicha oficial: http
- s://www.nextcaddy.com/tour/75581\nConfirma fechas y condiciones en la web 
- del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75581
-END:VEVENT
-BEGIN:VEVENT
 UID:9d2e5a8a2ede763e9029@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo de Navidad dobles GREENSOME - Turno de Mañana 10:30 - Turno
@@ -43,7 +27,7 @@ URL:https://www.nextcaddy.com/tour/76045
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ace4eb7e83a6b74e63@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo de Navidad Escuela Juvenil ·11:00

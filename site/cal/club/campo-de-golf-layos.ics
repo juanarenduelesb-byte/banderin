@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:10c76104af7cb1187400@banderin.es
-DTSTAMP:20261222T195626Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Torneo de Navidad
-LOCATION:Campo de Golf Layos\, Layos\, Toledo
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b28de76a8c8b0cd9d23b239/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b28de76a8c8b0cd9d23b239/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:a5c986895e5ab12f3660@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Torneo no valido
@@ -39,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6a994dec9430f16c660869b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8617c930e1ef4b2a9117@banderin.es
-DTSTAMP:20261222T195626Z
+DTSTAMP:20261223T081839Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Lcsc Fin de Semana Match Play Jornada 4
