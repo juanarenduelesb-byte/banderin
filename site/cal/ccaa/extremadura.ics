@@ -10,8 +10,50 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:41c056d6aa31f0c53a12@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Familiar 18 Hoyos
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2b8729442237cc582e2718/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2b8729442237cc582e2718/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:237eb7ba933762dcadd8@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Familiar 9 Hoyos
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2b8da8001131f4f43eb669/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2b8da8001131f4f43eb669/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3532b0a26ba6170800@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torneo Juvenil 9 Hoyos de Reyes Golf Guadiana 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ba80b001131f4f406d92d/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ba80b001131f4f406d92d/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:faba58f8c8dc3b28fb13@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo Juvenil de Reyes Golf Guadiana 2027
@@ -26,7 +68,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2abfa4c200aeda977009f9/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a6d8a1740fb23be8a19c@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Prueba Valedera Cadete
@@ -40,7 +82,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2ac3c7c200aeda979bd1f4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b02b35e776c0e7b0db2c@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Prueba Valedera Cadete
@@ -53,11 +95,25 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2ac472c200aeda97b093b2/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:37fc50b5153726d6f6a0@banderin.es
-DTSTAMP:20261223T081839Z
+UID:e25378d57ba8ca270b97@banderin.es
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Prueba Rankin Juvenil Fexgolf Judex 2027
+SUMMARY:Prueba Ranking Benjamin Fexgolf Judex 2027
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ba8f0001131f4f4279ca2/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ba8f0001131f4f4279ca2/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:37fc50b5153726d6f6a0@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Prueba Ranking Juvenil Fexgolf Judex 2027
 LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2acb82988f91512c96a4f7/summary\nConfirma fecha
@@ -68,7 +124,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2acb82988f91512c96a4f7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:855668252eda59e72a21@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:I Prueba Circuito de Mayores
@@ -81,8 +137,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15c0c12b24c44b0174a200/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:541c9fd329c240478fe0@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Prueba Ranking Benjamin Fexgolf Judex 2027
+LOCATION:Golf Guadiana\, Badajoz\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2ba97d442237cc58a40da0/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ba97d442237cc58a40da0/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:fecad3ba97c4496cb245@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Prueba Ranking Juvenil Fexgolf Judex 2027
@@ -96,7 +166,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2acbca988f91512c97c8f4/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a74dbcd85ec7ebfa00a3@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:I Prueba Circuito Senior
@@ -110,7 +180,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c7e30ae1bf78ddfc4f9f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5bc062080550ff981491@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:II Prueba Circuito Senior
@@ -124,7 +194,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c84e0ae1bf78dd06e261/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:62e081137e299f74b005@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:I Prueba Circuito P&P
@@ -138,10 +208,10 @@ URL:https://www.golfdirecto.com/micro/game/6b15c9ae2b24c44b01745801/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd2e0741dc20c489a42@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:I Zonal Extremadura Castilla y Leon (Zarapicos)
+SUMMARY:I Zonal Extremadura Castilla y Leon (La Valmuza)
 LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
 DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
  //www.golfdirecto.com/micro/game/6b2acfa4988f91512cb3b420/summary\nConfirm
@@ -152,10 +222,10 @@ URL:https://www.golfdirecto.com/micro/game/6b2acfa4988f91512cb3b420/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9765a942769a46792d6f@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:I Zonal Extremadura Castilla y Leon (Zarapicos)
+SUMMARY:I Zonal Extremadura Castilla y Leon (La Valmuza)
 LOCATION:Campo de Golf de Talayuela\, Talayuela\, Cáceres
 DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
  //www.golfdirecto.com/micro/game/6b2acfcbc200aeda9713115a/summary\nConfirm
@@ -166,7 +236,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2acfcbc200aeda9713115a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:296cd219abf03b8a61f8@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:II Prueba Circuito de P&P
@@ -179,8 +249,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15ca110ae1bf78dd41d1ab/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:9fe2e72a20c674c370d6@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Torneo Benjamin Electricas Pitarch
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2bab22001131f4f4744d9c/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2bab22001131f4f4744d9c/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:b02d61ffcab40e093882@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Torneo Electricas Pitarch
@@ -194,7 +278,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad023c200aeda9717b03a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:018739f9fb8f639e62a4@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:II Prueba Circuito Senior
@@ -208,7 +292,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c88f0ae1bf78dd0b7f3b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3dd48ee136ec903c538a@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:II Prueba Circuito Mayores
@@ -221,8 +305,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15c12d0ae1bf78dd367209/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:b7ed3a736dd6881329ed@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Prueba Ranking Benjamin Fexgolf/Judex
+LOCATION:Quinto Coto Golf
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2babc2442237cc58f62927/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2babc2442237cc58f62927/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:c773790dd09c39b4ed74@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Prueba Ranking Juvenil Fexgolf/Judex
@@ -236,10 +334,10 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad058988f91512cbc02e0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4646c8044412f434ee00@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:Prueba Valedera Alevin y Benjamin
+SUMMARY:Prueba Valedera Alevin
 LOCATION:Quinto Coto Golf
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2ad08ec200aeda971b9a72/summary\nConfirma fecha
@@ -249,8 +347,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2ad08ec200aeda971b9a72/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:5d7c99a33080ca355ec6@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Prueba Valedera Benjamin
+LOCATION:Quinto Coto Golf
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2bad92001131f4f4f287d7/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2bad92001131f4f4f287d7/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:0275ba72e3b6722dfda8@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:IV Prueba Circuito Senior
@@ -264,7 +376,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c8d12b24c44b015e26db/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5fb066e5fd78ebcc258d@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:III Prueba Circuito de P&P
@@ -277,8 +389,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b15ca632b24c44b018b0f6a/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:8f85747a38fc182e5ee8@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Prueba Ranking Benjamin Fexgolf/Judex
+LOCATION:Don Tello Club de Golf\, Merida\, Badajoz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2bac24442237cc5815bdfe/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2bac24442237cc5815bdfe/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:7a48de11d61b05e37a55@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Prueba Ranking Juvenil Fexgolf/Judex
@@ -291,8 +417,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2ad0e6c200aeda971f5a89/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:a0d1ff56c32a5b45fd78@banderin.es
+DTSTAMP:20261223T125939Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Circuito Benjamin Miguel Angel Jimenez
+LOCATION:Norba Club de Golf\, Caceres\, Cáceres
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2baca6001131f4f4c978d8/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2baca6001131f4f4c978d8/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:d4c1c133c48afd550c11@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Circuito Miguel Angel Jimenez 2027
@@ -306,7 +446,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad119c200aeda9720efe6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:45b7232b89b2f4f1fbb9@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:III Prueba Circuito de Mayores
@@ -320,7 +460,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c17f0ae1bf78dd43ad68/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:729c51f1f0ef6bbd0860@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:V Prueba Circuito Senior
@@ -334,7 +474,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c9082b24c44b016476d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3c49de44ff042a8f6029@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:II Zonal Extremadura Castilla y Leon
@@ -348,7 +488,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad1f0988f91512cc9e4ef/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:15398320a33be2a666f4@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:II Zonal Extremadura Castilla y Leon (Copia)
@@ -362,7 +502,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad202988f91512ccc7ff3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b1a7e3997d8d0910a617@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Campeonato Absoluto Extremadura de P&P
@@ -376,7 +516,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15cab40ae1bf78dd54ac7e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:852d051e197ce2b28e15@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:IV Torneo Dia Internacional de la Mujer Golfista
@@ -390,7 +530,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c5bd0ae1bf78ddbcb917/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2c1bd0afe9b442f2da@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:VI Prueba Circuito Senior
@@ -404,7 +544,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c94c2b24c44b0169e871/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9f5fbc14e5ed2742ebb6@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:IV Prueba Circuito de Mayores
@@ -418,7 +558,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15c1c30ae1bf78dd4be1db/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3921305d2d4aa4538dea@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Campeonato de Profesionales y Pro Am
@@ -432,7 +572,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15cb5e2b24c44b01aac237/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ae50895b4fdc130d5f2e@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Copa Extremadura Mid Amateur 2027
@@ -446,7 +586,7 @@ URL:https://www.golfdirecto.com/micro/game/6b15cc732b24c44b01c28108/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb404acaa34f4753eb8@banderin.es
-DTSTAMP:20261223T081839Z
+DTSTAMP:20261223T125939Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Copa Extremadura Mid Amateur 2027
