@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:c9e8c306a970e17b5f35@banderin.es
-DTSTAMP:20261223T125939Z
+DTSTAMP:20261223T193850Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:VII Copa Vacances
@@ -25,8 +25,36 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76375
 END:VEVENT
 BEGIN:VEVENT
+UID:66fb2d6c6feaf3a66e83@banderin.es
+DTSTAMP:20261223T193850Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Partida Nacimiento de Jesus
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76398\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76398
+END:VEVENT
+BEGIN:VEVENT
+UID:9336367d8e64b004d318@banderin.es
+DTSTAMP:20261223T193850Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Pull
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76407\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76407
+END:VEVENT
+BEGIN:VEVENT
 UID:911cf58509f09bc8708f@banderin.es
-DTSTAMP:20261223T125939Z
+DTSTAMP:20261223T193850Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:15ª Jornada Camaleón Golf 26/27 (Bola Color)
@@ -41,7 +69,7 @@ URL:https://www.golfdirecto.com/micro/game/6b28504b600b6611ceafcb6e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a74a4fc3375991d502a0@banderin.es
-DTSTAMP:20261223T125939Z
+DTSTAMP:20261223T193850Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
@@ -55,7 +83,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:76fc8a89452c7a349ad4@banderin.es
-DTSTAMP:20261223T125939Z
+DTSTAMP:20261223T193850Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Portil-Old Course)
@@ -69,7 +97,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2171a09e2c13564fd46f43/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:99d43c378a769fc35df9@banderin.es
-DTSTAMP:20261223T125939Z
+DTSTAMP:20261223T193850Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Links -Dunas)
