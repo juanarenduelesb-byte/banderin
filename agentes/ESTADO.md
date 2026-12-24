@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-24 08:14 UTC
+Actualizado: 2026-12-24 09:30 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Actualizado: 2026-12-24 08:14 UTC
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A4 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-24 08:14 | 🟡 aviso | Sin correos nuevos en 5 días. 0 borradores. Baja del 23/11: aplicada (comprobado en D1 que ya no figura; la hizo Juan el 21/12); quitada de  |
-| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-22 09:28 | 🟡 aviso | Parejas (hoy 18:00) corregido antes de salir: el vídeo decía 95 torneos por parejas y 44 scramble con datos del 18/12; hoy quedan 62 (25 scr |
+| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-24 09:30 | 🟢 ok | Hoy no tocaba pieza (24/12 descartada por Nochebuena). He rehecho el mito del sáb 26/12 10:00: con data.js de hoy son 126 torneos a Reyes, n |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-22 10:48 | 🟢 ok | 3 borradores nuevos en Gmail para clubes con calendario propio y 0 torneos en Banderín: Golf del Sur (Tenerife), Izki Golf y Larrabea (Álava |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-17 09:54 | 🟢 ok | Construido el recordatorio de alta (D-021): un único correo entre las 24 y 44 h a quien pidió avisos y no confirmó, con el mismo enlace; nun |
