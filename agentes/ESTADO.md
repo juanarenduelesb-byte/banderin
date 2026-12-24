@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-24 09:30 UTC
+Actualizado: 2026-12-24 09:58 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Actualizado: 2026-12-24 09:30 UTC
 | [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-24 09:30 | 🟢 ok | Hoy no tocaba pieza (24/12 descartada por Nochebuena). He rehecho el mito del sáb 26/12 10:00: con data.js de hoy son 126 torneos a Reyes, n |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-22 10:48 | 🟢 ok | 3 borradores nuevos en Gmail para clubes con calendario propio y 0 torneos en Banderín: Golf del Sur (Tenerife), Izki Golf y Larrabea (Álava |
-| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-17 09:54 | 🟢 ok | Construido el recordatorio de alta (D-021): un único correo entre las 24 y 44 h a quien pidió avisos y no confirmó, con el mismo enlace; nun |
+| [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-24 09:58 | 🟢 ok | Construida y publicada P-001 «Encajan conmigo» (issue #9 cerrado): el atajo sale siempre; sin sexo ni año abre dos preguntas, guarda el perf |
 | [Desarrollo web](equipo/dev.md) | Cuando hay una propuesta que construir o un arreglo | A3 | — | sin ejecutar |  |
 | [Calidad y revisión](equipo/calj.md) | En cada entrega de la oficina | A1 | — | sin ejecutar |  |
 | [Legal y privacidad](equipo/leg.md) | Cuando algo toca datos o terceros | A1 | — | sin ejecutar |  |
