@@ -11,15 +11,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:600cee94b382b52edc50@banderin.es
-DTSTAMP:20261224T083418Z
+DTSTAMP:20261224T130633Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:IV Torneo Pet Friendly
 LOCATION:Alborán Golf\, Retamar\, Almería
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  20 de diciembre\, cierra el 24 de diciembre.\nPrecio: 25 €.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76148\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
+  20 de diciembre\, cierra el 24 de diciembre.\nFicha oficial: https://www.
+ nextcaddy.com/tour/76148\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76148

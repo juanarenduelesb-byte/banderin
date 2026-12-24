@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:a1ff91504a94147d8283@banderin.es
+DTSTAMP:20261224T130633Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Familia Bustamante
+LOCATION:Golf Santander S.a.\, Boadilla del Monte\, Madrid
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ce8c9442237cc58a0d473/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ce8c9442237cc58a0d473/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:f76e23a14c681abc1503@banderin.es
-DTSTAMP:20261224T083418Z
+DTSTAMP:20261224T130633Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Circuito Grow Sports (Final 2026)

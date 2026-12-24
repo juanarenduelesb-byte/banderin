@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:8d1b0ba51a8b2177d781@banderin.es
+DTSTAMP:20261224T130633Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:4 Man Texas Scramble - La Galiana - 112982
+LOCATION:Campo de Golf la Galiana\, Barraca D Aigues Vives\, Valencia
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b2ceb99442237cc58d7ded6/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ceb99442237cc58d7ded6/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:f30682a84d0962a49cd5@banderin.es
-DTSTAMP:20261224T083418Z
+DTSTAMP:20261224T130633Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:CLG 12 Series 2027 Round 7 - La Galiana - 112983
