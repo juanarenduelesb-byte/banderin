@@ -11,6 +11,17 @@ window.LANG=l;document.documentElement.lang=l;
 })();
 
 window.EN={
+  "Dime dos cosas y te quito los torneos que no son para ti": "Tell me two things and I will hide the tournaments that are not for you",
+  "Hombre": "Man",
+  "Mujer": "Woman",
+  "Elegir": "Choose",
+  "Elige al menos una de las dos.": "Choose at least one of the two.",
+  "Ver mis torneos": "See my tournaments",
+  "Afinar más (hándicap, federación, clubes)": "Fine-tune (handicap, federation, clubs)",
+  "Solo sirve para filtrar la lista. No lo ve nadie.": "It is only used to filter the list. Nobody else sees it.",
+  "Te quedan {a} de {b}.": "{a} of {b} left.",
+  "Quitados": "Hidden",
+  "Ninguno de esta lista tiene condiciones que te dejen fuera.": "None of these tournaments has conditions that leave you out.",
   "Descargar mis datos": "Download my data",
   "Compartir torneo": "Share tournament",
   "Enlace copiado. Pégalo donde quieras.": "Link copied. Paste it wherever you like.",
