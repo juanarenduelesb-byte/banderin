@@ -11,3 +11,4 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-07 · Códigos de verificación de plataformas (TikTok Creative Center, etc.) llegan a avisos@: no son de usuarios, sin acción; solo se mencionan si no caducaron · ejecución del 7/12
 - 2026-12-17 · La baja de avisos (functions/api/avisos/baja.js) BORRA la fila; D1 no tiene estado «inactivo». Una «baja sin borrar» no existe: no la apliques, va a esperan/ para Juan · ejecución del 17/12
 - 2026-12-17 · Expo devuelve «no keys» para App Store y Google Play aunque esperan/asc-expo esté «hecha»: compruébalo siempre y reabre si falla · ejecución del 17/12
+- 2026-12-24 · Si Juan marca «hecha» algo de esperan/, compruébalo con un dato (p. ej. COUNT en D1 sin seleccionar email) antes de cerrarlo · baja del 23/11 y asc-expo
