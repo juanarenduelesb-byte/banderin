@@ -122,6 +122,22 @@ label.f select,label.f input{height:36px;padding:6px 12px}
 
 .quick{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:12px 0 0;padding:2px}
 .quick::-webkit-scrollbar{display:none}
+.fitbox{position:relative;color:var(--ink);margin:10px 0 0;padding:14px 44px 12px 16px;border:1px solid var(--hair);border-radius:18px;background:var(--glass2)}
+.fitbox[hidden]{display:none}
+.fith{margin:0 0 10px;font-weight:600;font-size:15px;line-height:1.35}
+.fitrow{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.fitsx{display:inline-flex;gap:6px}
+.fitopt input{position:absolute;opacity:0;width:1px;height:1px}
+.fitopt span{color:var(--ink);display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--hair);font-size:14px;font-weight:600;cursor:pointer}
+.fitopt input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.fitopt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
+.fityr{display:inline-flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap}
+.fityr select{height:36px}
+.fitacts{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px}
+.fitmore{font-size:14px;color:var(--accent)}
+.fitnote{margin:8px 0 0;font-size:13px;color:var(--muted);line-height:1.4}
+.fiterr{margin:8px 0 0;font-size:13px;color:#c0392b}
+.fitx{position:absolute;top:8px;right:8px;width:32px;height:32px;border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;border-radius:50%}
 .qchip{flex:none;font-size:13px;font-weight:600;border-radius:999px;padding:7px 13px;border:1px solid var(--hair);background:var(--glass2);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background-color .2s,border-color .2s,color .2s}
 .qchip .n{color:var(--muted);font-weight:500}
 .qchip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -1327,11 +1343,11 @@ body:not([data-view=lista]):not([data-view=calendario]):not([data-view=resultado
     <div class="cfoot"><button class="btn cb" data-c="reject">Rechazar todo</button><button class="btn ghost" data-c="save">Guardar selección</button><button class="btn cb" data-c="accept">Aceptar todo</button></div>
   </div>
 </div>
-<script src="/i18n.js?v=17476b133b"></script>
+<script src="/i18n.js?v=0e6ef86b4d"></script>
 <script src="/legal.js?v=b982b8c83e"></script>
 <script src="/data.js?v=0771d5bf3f"></script>
 <script src="/mapa.js?v=5fb8ffc342"></script>
-<script src="/app.js?v=91bd60a365" data-pasados="e466b3d9e8"></script>
+<script src="/app.js?v=3c66e15567" data-pasados="e466b3d9e8"></script>
 <script src="/cuenta-config.js?v=0599a58d4d"></script>
 <script src="/antibot.js?v=e0916acf27"></script>
 <script src="/cuenta.js?v=d458534aa9"></script>

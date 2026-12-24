@@ -95,6 +95,45 @@ const nofit=t=>{const f=fit(t);return !!(f&&!f.ok)};
 function saveSigo(){SIGO.ts=Date.now();raw.set('sigo',SIGO);markMe();if(typeof syncAvisos==='function')syncAvisos()}
 function toggleFollow(kind,name){const a=SIGO[kind],i=a.indexOf(name);if(i<0)a.push(name);else a.splice(i,1);saveSigo()}
 function markMe(){const m=$('me');if(m)m.classList.toggle('has',hasPerf()||SIGO.clubs.length+SIGO.prov.length>0)}
+/* P-001 · «Encajan conmigo» al primer toque: sin sexo ni año, dos preguntas y la lista se limpia.
+   Se guarda en PERF como «Mi perfil» (este navegador, o la cuenta si la hay) y se sincroniza con los avisos. */
+const fitReady=()=>!!(PERF&&(PERF.sexo||PERF.nac));
+function fitBox(){let b=$('fitbox');if(!b){b=document.createElement('div');b.id='fitbox';b.className='fitbox';b.hidden=true;$('quick').after(b);
+  b.addEventListener('click',e=>{if(e.target.closest('[data-fx=close]'))b.hidden=true;else if(e.target.closest('.fitmore'))b.hidden=true});
+  b.addEventListener('submit',e=>{e.preventDefault();fitSave()})}return b}
+function fitAsk(){
+  const b=fitBox(),y=new Date().getFullYear(),P=PERF||{};
+  b.innerHTML='<button type="button" class="fitx" data-fx="close" aria-label="'+esc(L('Cerrar'))+'">×</button>'+
+   '<form class="fitform" novalidate><p class="fith" id="fith">'+L('Dime dos cosas y te quito los torneos que no son para ti')+'</p>'+
+   '<div class="fitrow"><span class="fitsx" role="radiogroup" aria-label="'+esc(L('Sexo de competición'))+'">'+
+   [['M','Hombre'],['F','Mujer']].map(([v,t])=>'<label class="fitopt"><input type="radio" name="fitsx" value="'+v+'"'+(P.sexo===v?' checked':'')+'><span>'+L(t)+'</span></label>').join('')+'</span>'+
+   '<label class="fityr"><span>'+L('Año de nacimiento')+'</span><select id="fitnac"><option value="">'+L('Elegir')+'</option>'+Array.from({length:y-1925-4},(_,i)=>y-5-i).map(v=>'<option'+(P.nac===v?' selected':'')+'>'+v+'</option>').join('')+'</select></label></div>'+
+   '<p class="fiterr" id="fiterr" role="alert" hidden>'+L('Elige al menos una de las dos.')+'</p>'+
+   '<div class="fitacts"><button class="btn primary" type="submit">'+L('Ver mis torneos')+'</button><a href="#perfil" class="fitmore">'+L('Afinar más (hándicap, federación, clubes)')+' →</a></div>'+
+   '<p class="fitnote">'+L('Solo sirve para filtrar la lista. No lo ve nadie.')+'</p></form>';
+  b.setAttribute('role','group');b.setAttribute('aria-labelledby','fith');b.hidden=false;
+  const r=b.querySelector('input[name=fitsx]');if(r)r.focus({preventScroll:true});
+}
+function fitSave(){
+  const b=fitBox(),sx=(b.querySelector('input[name=fitsx]:checked')||{}).value||null,nac=+(b.querySelector('#fitnac')||{}).value||null;
+  if(!sx&&!nac){b.querySelector('#fiterr').hidden=false;return}
+  const P=PERF||{};
+  PERF={v:1,hcp:P.hcp!=null?P.hcp:null,nac:nac||P.nac||null,sexo:sx||P.sexo||null,fed:P.fed||null,clubs:(P.clubs||[]).slice(),ts:Date.now()};
+  raw.set('perfil',PERF);if(typeof syncAvisos==='function')syncAvisos();markMe();
+  qOn.add('fit');render();fitDone();
+}
+const fitN=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,LANG==='en'?',':'.');
+function fitDone(){
+  const b=fitBox(),base=filtered(true),out=base.filter(nofit),g={};
+  out.forEach(t=>{const w=fit(t).why[0];g[w]=(g[w]||0)+1});
+  const top=Object.entries(g).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([w,n])=>esc(w)+' ('+fitN(n)+')');
+  b.removeAttribute('aria-labelledby');b.setAttribute('role','status');
+  b.innerHTML='<button type="button" class="fitx" data-fx="close" aria-label="'+esc(L('Cerrar'))+'">×</button>'+
+   '<p class="fith">'+L('Te quedan {a} de {b}.',{a:fitN(base.length-out.length),b:fitN(base.length)})+'</p>'+
+   (out.length?'<p class="fitnote">'+L('Quitados')+': '+top.join(' · ')+(Object.keys(g).length>3?' · …':'')+'</p>':'<p class="fitnote">'+L('Ninguno de esta lista tiene condiciones que te dejen fuera.')+'</p>')+
+   '<div class="fitacts"><a href="#perfil" class="fitmore">'+L('Afinar más (hándicap, federación, clubes)')+' →</a></div>';
+  b.hidden=false;
+}
 const QUICK=[
  ['we','Este finde',t=>inRange(t,WE[0]<TODAY?TODAY:WE[0],WE[1])],
  ['nwe','Próximo finde',t=>inRange(t,NWE[0],NWE[1])],
@@ -243,7 +282,7 @@ function closeSheet(){$('detail').classList.remove('open');$('scrim').classList.
 function select(i,open){sel=i;document.querySelectorAll('.row').forEach(r=>r.setAttribute('aria-selected',String(+r.dataset.i===i)));renderDetail();$('detail').scrollTop=0;if(open)openSheet()}
 function renderQuick(){
   const base=filtered(true);
-  $('quick').innerHTML=(navigator.geolocation?'<button class="qchip locchip" data-locate aria-pressed="'+($('city').value==='gps'&&!!GEO)+'">'+LOCI+L('Cerca de mí')+'</button>':'')+QUICK.map(q=>{if(!qOn.has(q[0])&&((q[0]==='saved'&&!saved.size)||(q[0]==='fit'&&!hasPerf())||(q[0]==='sigo'&&!SIGO.clubs.length&&!SIGO.prov.length)))return'';const n=base.filter(q[2]).length;return '<button class="qchip" data-q="'+q[0]+'" aria-pressed="'+qOn.has(q[0])+'">'+(q[0]==='saved'?I.star:q[0]==='closing'?I.clock:'')+L(q[1])+' <span class="n num">'+n+'</span></button>'}).join('');
+  $('quick').innerHTML=(navigator.geolocation?'<button class="qchip locchip" data-locate aria-pressed="'+($('city').value==='gps'&&!!GEO)+'">'+LOCI+L('Cerca de mí')+'</button>':'')+QUICK.map(q=>{if(!qOn.has(q[0])&&((q[0]==='saved'&&!saved.size)||(q[0]==='sigo'&&!SIGO.clubs.length&&!SIGO.prov.length)))return'';const n=base.filter(q[2]).length,sn=q[0]!=='fit'||fitReady();return '<button class="qchip" data-q="'+q[0]+'" aria-pressed="'+qOn.has(q[0])+'"'+(sn?'':' aria-haspopup="dialog"')+'>'+(q[0]==='saved'?I.star:q[0]==='closing'?I.clock:'')+L(q[1])+(sn?' <span class="n num">'+n+'</span>':'')+'</button>'}).join('');
 }
 function chips(){
   const out=[];
@@ -322,7 +361,9 @@ let qT=0;inputs().forEach(el=>el.addEventListener('input',()=>{if(el.type==='sea
 $('sort').addEventListener('input',render);
 $('moreBtn').onclick=()=>{const m=$('more');m.hidden=!m.hidden;$('moreBtn').setAttribute('aria-expanded',String(!m.hidden));chips()};
 $('reset').onclick=()=>{inputs().forEach(i=>{if(i.id!=='city'&&i.type!=='checkbox')i.value=''});$('fpast').checked=true;qOn.clear();dayFilter=null;store.set('radius','');$('sort').value='date';provs();render()};
-$('quick').onclick=e=>{const b=e.target.closest('.qchip');if(!b)return;const q=b.dataset.q;if(qOn.has(q))qOn.delete(q);else{qOn.add(q);if(q==='we')qOn.delete('nwe');if(q==='nwe')qOn.delete('we');dayFilter=null}render()};
+$('quick').onclick=e=>{const b=e.target.closest('.qchip');if(!b)return;const q=b.dataset.q;
+  if(q==='fit'){if(!qOn.has('fit')&&!fitReady()){fitAsk();return}fitBox().hidden=true}
+  if(qOn.has(q))qOn.delete(q);else{qOn.add(q);if(q==='we')qOn.delete('nwe');if(q==='nwe')qOn.delete('we');dayFilter=null}render()};
 $('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const f=b.dataset.f;if(f==='day')dayFilter=null;else if(f==='fpast')$('fpast').checked=true;else $(f).value='';if(f==='fccaa')provs();render()};
 $('list').onclick=e=>{const r=e.target.closest('.row');if(r)select(+r.dataset.i,true)};
 $('list').onkeydown=e=>{if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;const rows=[...document.querySelectorAll('.row')];const k=rows.findIndex(r=>+r.dataset.i===sel);const n=rows[Math.max(0,Math.min(rows.length-1,k+(e.key==='ArrowDown'?1:-1)))];if(n){e.preventDefault();n.focus();select(+n.dataset.i,false)}};

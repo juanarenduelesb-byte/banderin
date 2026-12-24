@@ -2,7 +2,9 @@
 
 **En una línea:** si alguien pulsa «Encajan conmigo» sin perfil, hoy no pasa nada; propongo que aparezca una tarjeta con dos preguntas (sexo y año de nacimiento) y que la lista quite al momento los torneos que no le encajan, diciéndole cuántos.
 
-Estado: propuesta · 03/12/2026 · Estratega
+Estado: publicada · 24/12/2026 (propuesta el 03/12/2026, aprobada el 16/12 por D-021) · Estratega
+
+Nota de construcción (HECHO, 24/12/2026): el atajo no «devolvía todos» sino que estaba oculto sin perfil; ahora sale siempre. Se pregunta si faltan sexo y año (aunque haya hándicap o clubes). Medir el 21/01/2027.
 
 ## Problema (HECHO)
 - El filtro rápido «Encajan conmigo» (`site/app.js`, `QUICK`, `['fit',…,t=>!nofit(t)]`) devuelve **todos** los torneos cuando no hay perfil, porque `fit()` devuelve `null` sin perfil. El usuario lo pulsa y no ve ningún cambio ni explicación. (Lectura del código, 03/12/2026.)
