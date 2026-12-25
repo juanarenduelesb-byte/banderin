@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Granada Club de Golf
+X-WR-CALDESC:Torneos de golf: Granada Club de Golf. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:34de523e79c41f1fe53f@banderin.es
+DTSTAMP:20261225T123923Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:La Cigaleta Diciembre 2026
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2d0906442237cc582da6e6/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2d0906442237cc582da6e6/summary
+END:VEVENT
+END:VCALENDAR

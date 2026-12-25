@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf el Salobre
+X-WR-CALDESC:Torneos de golf: Club de Golf el Salobre. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d4b85b6cfb694895bb19@banderin.es
+DTSTAMP:20261225T123923Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:18h Copa Navidad Salobre Juvenil
+LOCATION:Club de Golf el Salobre\, Maspalomas\, Las Palmas
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2d7d80001131f4f4236502/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2d7d80001131f4f4236502/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:53c4891e3b9ead09efd9@banderin.es
+DTSTAMP:20261225T123923Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:9h Copa Navidad Salobre Juvenil
+LOCATION:Club de Golf el Salobre\, Maspalomas\, Las Palmas
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b2d814e001131f4f4311f5c/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2d814e001131f4f4311f5c/summary
+END:VEVENT
+END:VCALENDAR

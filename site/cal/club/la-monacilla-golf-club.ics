@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:66fb2d6c6feaf3a66e83@banderin.es
-DTSTAMP:20261224T193208Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Partida Nacimiento de Jesus
-LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76398\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76398
-END:VEVENT
-BEGIN:VEVENT
 UID:9336367d8e64b004d318@banderin.es
-DTSTAMP:20261224T193208Z
+DTSTAMP:20261225T123923Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Pull

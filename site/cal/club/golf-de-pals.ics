@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1eed5bf2b3d97a68bc47@banderin.es
-DTSTAMP:20261224T193208Z
+DTSTAMP:20261225T123923Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Torneig la Caixa Desembre
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2653b81393e9b879d31ad1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:264827dccbf0fee3c82f@banderin.es
-DTSTAMP:20261224T193208Z
+DTSTAMP:20261225T123923Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Circuit Nacional 5a Categoria 2027 (Pals)
@@ -37,5 +37,20 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.catgolf.com/es/campeonatos/circuit-nacional-5a-categoria-20
  27-pals-2027-01-16
+END:VEVENT
+BEGIN:VEVENT
+UID:257f2ed32457cf12b0d5@banderin.es
+DTSTAMP:20261225T123923Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:Campionat de Catalunya Interclubs Sènior 2027
+LOCATION:Golf de Pals\, Pals\, Girona
+DESCRIPTION:Senior - Equipos\nFicha oficial: https://www.catgolf.com/es/cam
+ peonatos/campionat-de-catalunya-interclubs-senior-2027-2027-11-20\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.catgolf.com/es/campeonatos/campionat-de-catalunya-interclub
+ s-senior-2027-2027-11-20
 END:VEVENT
 END:VCALENDAR
