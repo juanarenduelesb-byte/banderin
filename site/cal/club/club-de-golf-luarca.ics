@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:713b029910d75b06ac48@banderin.es
-DTSTAMP:20261226T121341Z
+DTSTAMP:20261226T180710Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:VI Liguilla P&P la Necora Jornada 5
@@ -23,5 +23,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2a4a65988f91512cd9d977/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:18e6352a8c03b86435ca@banderin.es
+DTSTAMP:20261226T180710Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Ultimo del año 2026
+LOCATION:Club de Golf Luarca\, Luarca\, Asturias
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  26 de diciembre\, cierra el 30 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b2fff73d79f2868db5d2f03/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2fff73d79f2868db5d2f03/summary
 END:VEVENT
 END:VCALENDAR
