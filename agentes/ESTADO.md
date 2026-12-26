@@ -2,7 +2,7 @@
 
 # Estado del equipo
 
-Actualizado: 2026-12-24 09:58 UTC
+Actualizado: 2026-12-26 09:25 UTC
 
 | Agente | Cadencia | Autonomía | Última ejecución | Resultado | Resumen |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Actualizado: 2026-12-24 09:58 UTC
 | [Bibliotecario](equipo/bib.md) | Cuando cambia algo | A1 | — | sin ejecutar |  |
 | [Operaciones (vigilante)](equipo/operaciones.md) | Lunes y jueves, 07:47 (la salud diaria la hace código) | A4 | 2026-12-10 06:48 | 🟢 ok | Todo en verde, sin incidencias abiertas. 1.345 torneos, Golf Directo 1.009 sin congelar, 13 avisos enviados, web 200. |
 | [Atención a usuarios](equipo/atencion.md) | Lunes y jueves, 09:13 | A1 | 2026-12-24 08:14 | 🟡 aviso | Sin correos nuevos en 5 días. 0 borradores. Baja del 23/11: aplicada (comprobado en D1 que ya no figura; la hizo Juan el 21/12); quitada de  |
-| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-24 09:30 | 🟢 ok | Hoy no tocaba pieza (24/12 descartada por Nochebuena). He rehecho el mito del sáb 26/12 10:00: con data.js de hoy son 126 torneos a Reyes, n |
+| [Redes sociales](equipo/redes.md) | Martes, jueves y sábado, 10:23 | A3 | 2026-12-26 09:25 | 🟢 ok | Hoy no se produce: el mito (126 torneos a Reyes) salió a las 10:00 por Metricool, una sola vez (DhZ-_VDhOSo). Controles de Propósitos (dom 2 |
 | [Posicionamiento en Google](equipo/posicionamiento.md) | Días 1 y 15 de cada mes, 11:07 | A4 | 2026-12-15 23:54 | 🟢 ok | Encargo de Juan en seo.py. Marca: JSON-LD Organization+WebSite con alternateName banderin.es, logo 512 px, Instagram y descripción; título y |
 | [Comercial y alianzas](equipo/comercial.md) | Días 8 y 22 de cada mes, 11:43 | A1 | 2026-12-22 10:48 | 🟢 ok | 3 borradores nuevos en Gmail para clubes con calendario propio y 0 torneos en Banderín: Golf del Sur (Tenerife), Izki Golf y Larrabea (Álava |
 | [Estratega de producto](equipo/estratega.md) | Jueves, 10:51 | A3 | 2026-12-24 09:58 | 🟢 ok | Construida y publicada P-001 «Encajan conmigo» (issue #9 cerrado): el atajo sale siempre; sin sexo ni año abre dos preguntas, guarda el perf |
