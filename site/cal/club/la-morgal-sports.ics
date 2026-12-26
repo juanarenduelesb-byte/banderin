@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:da9ee7f74db68ffbfddc@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Torneo del Pony
@@ -25,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2a659b988f91512cfc6f1a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:e2be9a56db5fcc7dde86@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Tres palos Navidad 2026
@@ -36,5 +36,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2cd960442237cc5880c6f7/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:751e19996b1cf63db277@banderin.es
+DTSTAMP:20261226T121341Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:prueba 2
+LOCATION:La Morgal Sports
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b2ecd5a001131f4f4d76f5a/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2ecd5a001131f4f4d76f5a/summary
 END:VEVENT
 END:VCALENDAR

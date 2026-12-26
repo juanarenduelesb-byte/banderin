@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:549bcbd5f3d52acb0e7a@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Pol Invitation
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2e5f84001131f4f4a09bae/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cc6dddd6583e03aef67a@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:The New Corporate Balearhouse 2026-2027
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf75f7b0e08ac015a0f245/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:8f3482ae8a1ca9ec9969@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Kütts Men's Golf Auswärtsspiel T-Golf
@@ -55,7 +55,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0d8a6fdf5eec4afccc6376/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:485927fe1c9d18d06ebb@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The New Corporate Balearhouse 2026-2027
@@ -66,5 +66,20 @@ DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6adf78f6b0e08ac01544359b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:ad1278d2d0f0f6d681fd@banderin.es
+DTSTAMP:20261226T121341Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:3º Golfos 2027
+LOCATION:T Golf Palma Puntiro\, Illes Balears
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  26 de diciembre\, cierra el 26 de febrero.\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b2f91b2442237cc58b81f5e/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2f91b2442237cc58b81f5e/summary
 END:VEVENT
 END:VCALENDAR

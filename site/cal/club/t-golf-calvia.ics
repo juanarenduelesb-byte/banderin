@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - T Golf Calvia
+X-WR-CALDESC:Torneos de golf: T Golf Calvia. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:06ce1de82815cdf8c652@banderin.es
+DTSTAMP:20261226T121341Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:2º Golfos 2027
+LOCATION:T Golf Calvia\, Sol de Mallorca\, Illes Balears
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  26 de diciembre\, cierra el 5 de febrero.\nFicha oficial: https://www.gol
+ fdirecto.com/micro/game/6b2f9183442237cc58b1e68f/summary\nConfirma fechas 
+ y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2f9183442237cc58b1e68f/summary
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:1b096d8fb49e853f429f@banderin.es
+DTSTAMP:20261226T121341Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Empleados vs Abonados
+LOCATION:Club Deportivo Añoreta Golf\, Rincon de la Victoria\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  26 de diciembre\, cierra el 25 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76437\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76437
+END:VEVENT
+BEGIN:VEVENT
 UID:dbb41838c4b93e1671db@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Empleados vs Abonados. EQUIPO ABONADOS

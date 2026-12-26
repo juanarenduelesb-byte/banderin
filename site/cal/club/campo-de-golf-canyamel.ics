@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:45e3c78e4cc01eb9c7fe@banderin.es
+DTSTAMP:20261226T121341Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:1º Golfos 2027
+LOCATION:Campo de Golf Canyamel\, Canyamel\, Baleares
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  26 de diciembre\, cierra el 20 de enero.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b2f8afc001131f4f40664e5/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2f8afc001131f4f40664e5/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:e04abb9c84ef038f0c40@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:II Prueba Circuito Hexagonal - Qromia
@@ -25,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1929dfc47b01ff6f7ddcf8/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:3731c488b51430b0e1a6@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:V Prueba Circuito de Profesionales

@@ -10,23 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:911270a10f547f9ad048@banderin.es
-DTSTAMP:20261225T192004Z
+UID:3418dd6ebee0f9fe4c81@banderin.es
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:"Premio familia Morenés" (Grupo Privado)
+SUMMARY:Premio Familia Morenés Doble Mejor Bola
 LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  3 de diciembre\, cierra el 25 de diciembre.\nPrecio: 68 €.\nFicha ofici
- al: https://www.nextcaddy.com/tour/75837\nConfirma fechas y condiciones en
-  la web del organizador. Vía Banderín.
+  26 de diciembre\, cierra el 26 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76439\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/75837
+URL:https://www.nextcaddy.com/tour/76439
 END:VEVENT
 BEGIN:VEVENT
 UID:89fd59e7c0d03ac07921@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Grupo Aguilera - Domingo 27 diciembre 2026 (Grupo privado)
@@ -41,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/76370
 END:VEVENT
 BEGIN:VEVENT
 UID:5373510a2c86bfa651d6@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Medina Vs The Rest of the World (Grupo Privado)
@@ -56,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/76007
 END:VEVENT
 BEGIN:VEVENT
 UID:be1a9f5d9636a5d16781@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Torneo Grupo Privado Herraiz (Grupo Privado)
@@ -71,7 +71,7 @@ URL:https://www.nextcaddy.com/tour/76345
 END:VEVENT
 BEGIN:VEVENT
 UID:fd8e599a5aeb89732bbe@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Torneo de Navidad (Grupo Privado)
@@ -86,7 +86,7 @@ URL:https://www.nextcaddy.com/tour/76424
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261225T192004Z
+DTSTAMP:20261226T121341Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)
