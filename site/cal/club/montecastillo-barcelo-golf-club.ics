@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fc220120c33715c9bc0c@banderin.es
-DTSTAMP:20261227T122410Z
+DTSTAMP:20261227T183126Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Grupo Antonio Hormigo
@@ -23,5 +23,33 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76438
+END:VEVENT
+BEGIN:VEVENT
+UID:57a9870351ec5c69dca6@banderin.es
+DTSTAMP:20261227T183126Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Escapada AEJGOLF Montecastillo - Jornada 1
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b3147f7061ea226159b726c/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b3147f7061ea226159b726c/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:0c398bc180d61e33e5b4@banderin.es
+DTSTAMP:20261227T183126Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Escapada AEJGOLF - Montecastillo - Jornada 2
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b3148fdd9d6651930d87272/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b3148fdd9d6651930d87272/summary
 END:VEVENT
 END:VCALENDAR

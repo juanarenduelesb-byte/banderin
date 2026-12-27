@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:987d5ce692b3a7847f24@banderin.es
-DTSTAMP:20261227T122410Z
+DTSTAMP:20261227T183126Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ladies Day - 3 Little Pigs
@@ -26,22 +26,22 @@ URL:https://www.golfdirecto.com/micro/game/6b1e745f62fb5ae575754c5f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ee33a38cc882054d6045@banderin.es
-DTSTAMP:20261227T122410Z
+DTSTAMP:20261227T183126Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:3 Clubs And a Putter - 9 Hole Competition
 LOCATION:Miraflores Golf\, Mijas Costa\, Málaga
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 17 d
- e diciembre\, cierra el 31 de diciembre.\nFicha oficial: https://www.golfd
- irecto.com/micro/game/6b240e8482b49fdcaf71a4d3/summary\nConfirma fechas y 
- condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  17 de diciembre\, cierra el 31 de diciembre.\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b240e8482b49fdcaf71a4d3/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b240e8482b49fdcaf71a4d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd2ce76def9b36b7175@banderin.es
-DTSTAMP:20261227T122410Z
+DTSTAMP:20261227T183126Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
