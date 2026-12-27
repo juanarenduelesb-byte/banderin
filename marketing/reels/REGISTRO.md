@@ -17,7 +17,7 @@ Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de 
 | 27/12 | Propósitos de golf para 2027 | 2 · tipográfico | «Propósitos de golf para 2027» | ElevenLabs Jaime / ElevenLabs | | |  |  |  |
 | 21/12 | Profesores y caddies | 1 diagrama/app + fotos IA | «¿Clase de golf sin llamar a nadie?» | Jaime + música EL | 284 | 33,7 % | 24 | 2,27× | 14,1 |
 | 28/12 | Organizar tu golf: antes y ahora | 2 tipografía + app (humor) | «Organizar tu golf, antes.» | Jaime + música de espera → pop EL | — | — | 13 antes/después + 21 humor |  |  |
-| 29/12 | Nochevieja en el grupo de golf (13 torneos el 31) | 3 · chat del grupo con voces | «Nochevieja en el grupo de golf» | Jaime + Rafa, Gerard, Carola, Iván / ElevenLabs + pops | | | 21 |  |  |
+| 29/12 | Lo que dice de ti tu bola de golf | 7 · meme (crema, texto negro) | «Lo que dice de ti tu bola de golf» | Gerard / ElevenLabs + pops | | | 27 |  |  | Pruebas: B 31/12, C 1/1, A 4/1 |
 | 30/12 | Carrusel Torneos de Reyes (36 del 2 al 6/1) | carrusel | «Torneos de Reyes» | — | | | 9 |  |  |
-| 02/01 | Primer golf del año. Nivel: turrón | 2 · tipográfico | «Primer golf del año. Nivel: turrón» | Jaime / ElevenLabs | | | 21 |  | | Segunda parte de «Nivel: familia». Pruebas (solo no seguidores, 10:00): a (21) 31/12, b (23) 1/1, c (3) 4/1 |
-| 03/01 | ¿Cuántos torneos de enero son para ti? (257 → 5) | embudo (kin) | «Quedan 257 torneos de golf» | Jaime / ElevenLabs | | | 23 |  |  |
+| 02/01 | ¿Cuál de estos torneos existe? | 8 · concurso (oro, tarjetas) | «Solo 1 de estos torneos existe» | Carola / ElevenLabs + tics | | | 28 |  |  |
+| 03/01 | POV: Reyes es el miércoles (grabación de la web) | 9 · grabación real, sin voz | «POV: Reyes es el miércoles y aún no tienes torneo» | — / ElevenLabs | | | POV |  |  |

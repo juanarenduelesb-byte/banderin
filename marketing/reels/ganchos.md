@@ -37,6 +37,8 @@ Adaptado de `ig-reel/hooks.json` de instagram-agent-skill (© 2026 Jake Schincar
 | 23 | La estadística | «{N} % de {grupo} {dato sorprendente}.» | «Del 27 de diciembre a Reyes hay {N} torneos.» | Envíos: un dato que se cuenta en la cena | Dato sin fuente |
 | 24 | La presentación | «Esto es lo nuevo de {cosa}.» | «Esto es lo nuevo de Banderín: profesores y caddies.» | Funciones nuevas | Usarlo para algo que no es nuevo |
 | 25 | El resultado de otro | «Un {persona} consiguió {resultado} en {tiempo}.» | Solo con un caso real y con permiso | Prueba sin cifras propias | Persona inventada: **prohibido** |
+| 27 | Lo que dice de ti | «Lo que dice de ti tu {objeto}.» | «Lo que dice de ti tu bola de golf.» | Humor, envíos («este eres tú») | Tipos que no reconoce nadie |
+| 28 | ¿Cuál existe? | «Solo uno de estos {cosas} existe. ¿Cuál?» | «Solo uno de estos torneos existe.» (existen los tres) | Comentarios y retención hasta la trampa | Trampa sin dato real |
 | 26 | El superlativo | «El {más rápido / único} {cosa} es {respuesta}.» | «El torneo más barato de tu provincia este finde.» | Una sola afirmación | Superlativo sin comprobar |
 
 ## Reglas que vienen con las fórmulas

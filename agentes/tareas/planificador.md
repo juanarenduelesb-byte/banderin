@@ -8,6 +8,13 @@ Eres el agente de redes de Banderín. El domingo dejas **toda la semana que empi
 - Reels de prueba de la semana pasada (paso 4b): compara las tres variantes por «pasa 3 s» y alcance a las 48 h o más; la ganadora va a «Ganadoras» con su fórmula, y las perdedoras se apuntan en `agentes/memoria/redes.md` como «no funcionó». Si Metricool no da métricas de los reels de prueba, apúntalo en la memoria y no lo vuelvas a intentar hasta que alguien lo arregle.
 - Saca 3 conclusiones con cifras (qué estilo y qué gancho retuvieron más, qué hora funcionó, qué no repetir) y apúntalas en `agentes/memoria/redes.md`. Si un estilo queda dos semanas seguidas por debajo de la media de la cuenta en «pasa 3 s», no se usa la semana que viene.
 
+## 1b. Mirar los vídeos (obligatorio, antes del plan)
+Las cifras no bastan: el 27/12 Juan vio que todo «suena igual» y tenía razón (11 reels seguidos con el mismo fondo verde, la misma tipografía, la misma voz y la misma estructura gancho → número dorado → banderin.es).
+- Saca una hoja de 8 fotogramas de cada uno de los **últimos 8 reels** (`ffmpeg -vf "fps=8/<dur>,scale=160:284,tile=8x1"` sobre `site/publicar/*/01.mp4`) y míralas juntas.
+- Apunta en `REGISTRO.md`, columna «Aspecto», el fondo, la tipografía, la voz y la estructura de cada uno.
+- Antes de cerrar el plan, compara las piezas nuevas con esa hoja. **Prohibido:** repetir aspecto (fondo + tipografía) o voz en dos piezas seguidas; reutilizar personajes, nombres o el chiste de una pieza de las últimas 4 semanas; hacer la «segunda parte» con el mismo guion y otras palabras (segunda parte = misma fórmula de gancho, **otro formato o aspecto**).
+- Cada semana, **al menos 1 de las 4 piezas es un formato que Banderín no ha usado nunca** (ver `estilos/README.md`, estilos 7 en adelante, y `swipe.md`).
+
 ## 2. Plan
 - Lee `piezas` de los últimos 21 días y de los próximos 8. Las que ya están `programada` o `lista` para la semana nueva se respetan: solo se rellenan los huecos.
 - **4 piezas: martes, miércoles, viernes y domingo** (D-022, 20/12) a la hora que dé `getBestTimeToPostByNetwork` para cada día (por defecto 18:00). **Al menos 2 de las 4 en la línea que ha funcionado: humor de situaciones que todo golfista reconoce, ritmo rápido (estilo 2 tipográfico, 3 chat del grupo o 4 POV), con voz y con datos reales**; las otras dos, utilidad (reglas, modalidades, torneos de la semana) o un carrusel. Formato E (consejo o regla: Stableford, hándicap…) en pausa hasta el control del 31/12 (analista, W52: 31 de alcance frente a 521 del humor); las piezas de utilidad, mejor «este finde» o un carrusel con datos. Si un día es festivo o víspera (24, 25 y 31 de diciembre, 1 y 6 de enero…), muévelo al día anterior o posterior con mejor hora.
@@ -31,8 +38,8 @@ Cada pieza `lista`: `publicar_media.py`, commit y push, `--esperar`, y programar
 - Guarda las tres en `piezas/<fecha>-prueba-<tema>-a|b|c` con `formato: Reel de prueba` y la fórmula en `nota`. Se miden el domingo siguiente (paso 1).
 - Coste: 3 voces cortas de ElevenLabs y 3 renders de 3 s más el resto común. Si no hay créditos, se salta esta semana y se dice en el correo.
 
-### 4c. Investigación de lo que funciona (primer domingo de cada mes)
-- Mira a mano 6–10 cuentas públicas de golf amateur en español de un tamaño parecido al nuestro (hasta 10 veces más seguidores) y algunas de deporte amateur cercano (pádel, running). Sin iniciar sesión, sin automatizar, sin servicios de rastreo: solo páginas públicas a ritmo humano; YouTube Shorts vale como segunda fuente.
+### 4c. Investigación de lo que funciona (cada domingo, 15 min; a fondo el primer domingo del mes)
+- Cada domingo: busca (WebSearch y lectura de páginas) 2–3 formatos de vídeo corto de golf o deporte amateur que estén funcionando y apunta su mecánica en `swipe.md`. El primer domingo del mes, además: mira a mano 6–10 cuentas públicas de golf amateur en español de un tamaño parecido al nuestro (hasta 10 veces más seguidores) y algunas de deporte amateur cercano (pádel, running). Sin iniciar sesión, sin automatizar, sin servicios de rastreo: solo páginas públicas a ritmo humano; YouTube Shorts vale como segunda fuente.
 - Para cada reel que destaca, anota cuenta, mediana de sus últimos 12, visualizaciones, múltiplo y su primera frase literal. Solo cuentan los de **3× o más** sobre su propia mediana.
 - Copia la fórmula, nunca el vídeo: apunta en `marketing/reels/swipe.md` la fórmula de `ganchos.md` que usaron, el estilo, la duración y la cuenta de origen. Lo de `swipe.md` pesa más que la tabla genérica de `ganchos.md`, pero menos que nuestras «Ganadoras».
 

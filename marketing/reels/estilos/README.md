@@ -62,6 +62,25 @@ Marcador de televisión deportiva con dos lados y una cifra que estalla en el ce
 - **Lleva:** barra de marcador que entra desde la izquierda, dos nombres y dos cifras, el ganador que se marca al final, fuente y fecha.
 - **Comprobar:** ¿las dos cifras se miden igual y en el mismo periodo? ¿no aparece ningún resultado ni nombre de jugador?
 
+## 7. «Lo que dice de ti» (meme) · `kin/bola.js`
+Fondo crema, texto negro grande arriba, un objeto dibujado a toda pantalla y el remate en una tira amarilla. Contador «1 / 6».
+- **Encaja con:** tipos de golfista por un objeto (la bola, el guante, la bolsa, el tee, el marcador, la gorra), humor reconocible.
+- **No encaja con:** cifras, explicaciones.
+- **Lleva:** 5–6 objetos de ~3 s, voz con gracia distinta de Jaime, «pop» en cada cambio, cierre con un dato real.
+- **Comprobar:** ¿cada remate cabe en una tira? ¿ningún objeto lleva marca?
+
+## 8. Concurso · `kin/quiz.js`
+Fondo oro, tres tarjetas A/B/C, cuenta atrás 3-2-1 y la trampa al final.
+- **Encaja con:** «¿cuál existe?», «¿cuál es el más barato?», «¿en qué comunidad hay más?», reglas con trampa.
+- **Lleva:** pregunta en 1–2 s, tarjetas que entran con la voz, tic en la cuenta atrás, ✓ verdes en la respuesta, pregunta abierta al final.
+- **Comprobar:** ¿la respuesta sale de data.js o de la R&A, con fecha?
+
+## 9. Grabación real de la web · `web/grabar_web.py` + `web/montar.py`
+La web de verdad en un iPhone (Playwright, reloj del navegador en la fecha de publicación), móvil a la izquierda, fondo desenfocado y 2–3 pegatinas. Sin voz.
+- **Encaja con:** «POV: …», buscar algo concreto (Reyes, este finde, cerca de mí) en 10–15 s.
+- **No encaja con:** semanas en las que ya va otra pieza de la app.
+- **Comprobar:** que el sello «Comprobado el…» no quede viejo: grábala el día antes con data.js del día.
+
 ---
 
 ## Motores existentes (ver `../README.md`)
