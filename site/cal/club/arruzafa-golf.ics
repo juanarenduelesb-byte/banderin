@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Arruzafa Golf
+X-WR-CALDESC:Torneos de golf: Arruzafa Golf. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:274c7d2cef0a5c98cac8@banderin.es
+DTSTAMP:20261227T122410Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Torneo de Navidad Amigos de la Arruzafa
+LOCATION:Arruzafa Golf\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b30e593042ba7fe7d0d10fb/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b30e593042ba7fe7d0d10fb/summary
+END:VEVENT
+END:VCALENDAR
