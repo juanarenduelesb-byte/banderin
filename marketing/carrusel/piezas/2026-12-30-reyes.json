@@ -1,0 +1,50 @@
+{
+  "formato": "carrusel",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antetitulo": "Del 2 al 6 de enero · para guardar",
+      "titulo": "Torneos",
+      "cursiva": "de Reyes",
+      "texto": "36 torneos de golf en España. Estos son los que llevan los Reyes en el nombre."
+    },
+    {
+      "tipo": "cifra",
+      "cifra": "36",
+      "titulo": "torneos del 2 al 6 de enero",
+      "texto": "18 el fin de semana del 2 y 3, y 13 entre el martes 5 y el día de Reyes. Datos a 27/12/2026, sin cancelados."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Sábado 2 y domingo 3",
+      "items": [
+        "Pool Roscón de Reyes · Real Aero Club de Santiago · 2 y 3/1",
+        "Torneo de Reyes · E. G. Montepríncipe, Madrid · 2/1",
+        "Open de Reyes · Altea, Alicante · 3/1",
+        "Torneo de Reyes «El Décimo» · Fontanals, Girona · 3/1",
+        "Torneo Reyes Magos · La Loma, Córdoba · 3/1"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Del lunes 4 a Reyes",
+      "items": [
+        "Torneo de Reyes · Cierro Grande, Asturias · 4/1",
+        "Especial Reyes «3 Palos», 9 hoyos · Aranjuez, Madrid · 6/1",
+        "Torneo Reyes Magos · Son Servera, Mallorca · 6/1",
+        "Día de Reyes Stableford · Desert Springs, Almería · 6/1"
+      ]
+    },
+    {
+      "tipo": "normal",
+      "antetitulo": "Ojo con el plazo",
+      "titulo": "La inscripción cierra antes",
+      "texto": "Muchos cierran uno o dos días antes del torneo. El Pool del Roscón de 9 hoyos, el 31 de diciembre. El «3 Palos» de Aranjuez, el 5 de enero."
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Tu torneo de Reyes",
+      "texto": "Todos, por fecha y provincia, gratis en banderin.es. Datos a 27/12/2026 · fuentes: golfdirecto.com, NextCaddy y federaciones."
+    }
+  ]
+}

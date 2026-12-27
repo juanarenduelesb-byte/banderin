@@ -58,4 +58,5 @@ La rellena el planificador cada domingo con datos de Metricool (fórmula, pieza,
 
 | Fórmula | Pieza | Múltiplo | Pasa 3 s | Envíos / 1.000 de alcance |
 |---|---|---|---|---|
-| 21 · A mitad de frase (humor) | Nivel: familia (19/12) | ~4,3× | 51,7 % | |
+| 21 · A mitad de frase (humor) | Golf en Navidad. Nivel: familia (19/12) | 6,3× (792 sobre mediana 125, a 27/12) | 50,7 % | 2,5 |
+| 24 · La presentación (utilidad nueva) | Profesores y caddies (21/12) | 2,3× | 33,7 % | 14,1 (el único con envíos) |
