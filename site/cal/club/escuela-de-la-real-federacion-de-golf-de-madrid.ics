@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9d2e5a8a2ede763e9029@banderin.es
-DTSTAMP:20261226T180710Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Torneo de Navidad dobles GREENSOME - Turno de Mañana 10:30 - Turno
-  de Tarde 13:30
-LOCATION:Escuela de la Real Federación de Golf de Madrid\, Madrid\, Madrid
-DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 12
-  de diciembre\, cierra el 24 de diciembre.\nPrecio: 20 €.\nFicha oficial
- : https://www.nextcaddy.com/tour/76045\nConfirma fechas y condiciones en l
- a web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76045
-END:VEVENT
-BEGIN:VEVENT
 UID:e1ace4eb7e83a6b74e63@banderin.es
-DTSTAMP:20261226T180710Z
+DTSTAMP:20261227T092708Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo de Navidad Escuela Juvenil ·11:00

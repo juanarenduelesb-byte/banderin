@@ -10,22 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1b59381ab9e52c455bf7@banderin.es
-DTSTAMP:20261226T180710Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:XXIX Torneo de Navidad Solo Jugadores Sabado
-LOCATION:Club de Golf Lugo S.a.\, Ribas de Miño (san Mamede) (lugo)\, Lugo
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b2665b63fb1582cb05d0476/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2665b63fb1582cb05d0476/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:1bca8b19e4a516fde84e@banderin.es
-DTSTAMP:20261226T180710Z
+DTSTAMP:20261227T092708Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Torneo Navidad Tienda del Club

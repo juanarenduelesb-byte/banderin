@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:04e82d37f1b4aa7bdf91@banderin.es
-DTSTAMP:20261226T180710Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Torneo de Navidad
-LOCATION:Buenavista Golf\, Buenavista del Norte\, Santa Cruz de Tenerife
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  7 de noviembre\, cierra el 25 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6aef3cf1e0349cc290cb21e5/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6aef3cf1e0349cc290cb21e5/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:eb99beae0ca3c3ee63d8@banderin.es
-DTSTAMP:20261226T180710Z
+DTSTAMP:20261227T092708Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Escapada Peñon (Prueba para la App)
