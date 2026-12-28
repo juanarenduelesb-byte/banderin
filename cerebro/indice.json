@@ -47,7 +47,7 @@
    "ruta": "cerebro/07-metricas.md",
    "titulo": "07 · Métricas",
    "resumen": "Métrica norte: cuentas de la app (Supabase auth.users, solo recuento; conector de Supabase). Decidida por el analista el 21/12/2026 (D-020, D-021; ver D-016). Meta: 130 el 15/3/2027 (techo 150); contr",
-   "palabras": 440
+   "palabras": 454
   },
   {
    "ruta": "cerebro/08-negocio.md",
@@ -89,7 +89,7 @@
    "ruta": "cerebro/decisiones.md",
    "titulo": "Registro de decisiones",
    "resumen": "Formato: D-número · fecha · decisión · motivo · estado. Solo Juan aprueba una decisión; un agente puede proponerla.",
-   "palabras": 1526
+   "palabras": 1554
   },
   {
    "ruta": "cerebro/procesos.md",

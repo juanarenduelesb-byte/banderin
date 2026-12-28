@@ -17,3 +17,5 @@ Lecciones que este agente ha aprendido. Formato: `- AAAA-MM-DD · lección · or
 - 2026-12-21 · No ejecutes `metricas.py` en la sesión: sin claves de D1 deja una fila vacía (ya no la guarda desde W52); calcula con el conector y rellena tú · W52
 - 2026-12-21 · Un flujo en verde no es un dato: Search Console salía «success» sin credenciales; comprueba la fecha de `gsc.json` · W52
 - 2026-12-21 · Metricool carga el día anterior tarde: el lunes a las 08:00 el domingo suele faltar; da los seguidores con su fecha · W52
+- 2026-12-28 · Si falta `AAAA-Wnn-datos.md`, lanza el flujo de Métricas con `workflow_dispatch`: tarda menos de un minuto y deja la fila completa (el cron de GitHub falló 5 lunes seguidos) · W53
+- 2026-12-28 · Compara el alcance con la semana anterior ya completa: el lunes Metricool aún no tenía el domingo y el «636» de W52 era en realidad 1.245 · W53

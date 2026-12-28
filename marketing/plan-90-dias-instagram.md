@@ -58,7 +58,7 @@ Una sola llamada a la acción por pieza. Portada, pie y llamada a la acción lis
 
 ## Calendario por semanas
 
-Desde D-022 (20/12) son **4 piezas: martes, miércoles, viernes y domingo**, al menos 2 de humor de situaciones con voz y datos; la tabla de abajo es la rotación de formatos de partida (3 por semana) y el planificador la adapta. El formato E (consejo) queda en pausa hasta el control del 31/12 (analista, 21/12: «¿Stableford o medal?» 31 de alcance, el peor de la semana).
+Desde D-022 (20/12) son **4 piezas: martes, miércoles, viernes y domingo**, al menos 2 de humor de situaciones con voz y datos; la tabla de abajo es la rotación de formatos de partida (3 por semana) y el planificador la adapta. El formato E (consejo o regla con dato) vuelve desde el 28/12 (analista, W53): el humor sin dato propio cayó a 116 y 43 y «parejas» llegó a 197. Estado al 28/12: seguidores 75 (control 1 de 90: se recorta, proyección ~81); cuentas 69 (control 1 de 68: cumplido); clics sin dato desde el 15/12.
 
 Tabla original (3 piezas: martes, jueves y sábado a las 18:00, la mejor hora de la tarde según Metricool; a las 20:30 hay la mitad de gente)
 
