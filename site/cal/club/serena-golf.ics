@@ -10,36 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b8175161a24f05b861c2@banderin.es
-DTSTAMP:20261227T183126Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Final Liga Emboscaos
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b2b8adf442237cc58791a1e/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2b8adf442237cc58791a1e/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:938744ac938887ff7c88@banderin.es
-DTSTAMP:20261227T183126Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:The Celts' Crystal 27/12
-LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.golfdirecto.com/micro/game/6b2cf07b442237cc5845c650/summary\nConfirm
- a fechas y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2cf07b442237cc5845c650/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:667cffc059d5506d14da@banderin.es
-DTSTAMP:20261227T183126Z
+DTSTAMP:20261228T084152Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sjgs Monday Counting
@@ -53,7 +25,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2d0373442237cc585d2bfe/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:721b645163c0431a84cd@banderin.es
-DTSTAMP:20261227T183126Z
+DTSTAMP:20261228T084152Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Torneo Escuela 01/27
@@ -68,14 +40,15 @@ URL:https://www.golfdirecto.com/micro/game/6b2bd28a001131f4f4135652/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:41634147b1fd664d52f0@banderin.es
-DTSTAMP:20261227T183126Z
+DTSTAMP:20261228T084152Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Mensual Juvenil - Serena Golf
 LOCATION:Serena Golf\, Los Alcazares\, Murcia
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b12a7f6819ddf6e50b9fbd1/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 28 de 
+ diciembre\, cierra el 14 de enero.\nFicha oficial: https://www.golfdirecto
+ .com/micro/game/6b12a7f6819ddf6e50b9fbd1/summary\nConfirma fechas y condic
+ iones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b12a7f6819ddf6e50b9fbd1/summary
