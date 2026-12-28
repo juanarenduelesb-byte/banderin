@@ -39,6 +39,13 @@ Cada pieza `lista`: `publicar_media.py`, commit y push, `--esperar`, y programar
 - Antes de programar, mira las 8 últimas piezas publicadas o programadas en Metricool: si una idea, título o gancho se parece, cámbiala.
 - Los reels de prueba (`TRIAL_REEL`) solo para **ideas nuevas distintas**, nunca para variantes del mismo vídeo; y cuentan para el máximo de unas 30 publicaciones al mes (plan gratis de Metricool).
 
+### 4c bis. Palancas para crecer con contenido propio (D-025)
+Sin clubes ni la cara de Juan. Lo que sí:
+- **Series fijas.** Los formatos que pasan el listón se convierten en serie con número («Traductor del golfista 2», «Mito o dato 3»): una por semana como mucho, cada una con tema nuevo. Las series hacen que la gente siga la cuenta para ver la siguiente.
+- **Hechas para enviar.** Cada semana, al menos una pieza que se manda a un amigo («etiqueta al que…», «mándaselo a tu compañero de partida»), y una de utilidad que se guarda (carrusel con datos de torneos o una regla).
+- **Palabras que se buscan.** Las palabras que la gente busca en Instagram («torneos de golf», «reglas de golf», «hándicap», la provincia) van en la primera línea del pie y en el texto de pantalla.
+- **Reels de prueba solo con ideas nuevas** (D-024), para llegar a gente que no nos sigue, dentro del límite de unas 30 publicaciones al mes.
+
 ### 4c. Investigación de lo que funciona (cada domingo, 15 min; a fondo el primer domingo del mes)
 - Cada domingo: busca (WebSearch y lectura de páginas) 2–3 formatos de vídeo corto de golf o deporte amateur que estén funcionando y apunta su mecánica en `swipe.md`. El primer domingo del mes, además: mira a mano 6–10 cuentas públicas de golf amateur en español de un tamaño parecido al nuestro (hasta 10 veces más seguidores) y algunas de deporte amateur cercano (pádel, running). Sin iniciar sesión, sin automatizar, sin servicios de rastreo: solo páginas públicas a ritmo humano; YouTube Shorts vale como segunda fuente.
 - Para cada reel que destaca, anota cuenta, mediana de sus últimos 12, visualizaciones, múltiplo y su primera frase literal. Solo cuentan los de **3× o más** sobre su propia mediana.
