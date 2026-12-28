@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5373510a2c86bfa651d6@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Medina Vs The Rest of the World (Grupo Privado)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  9 de diciembre\, cierra el 27 de diciembre.\nPrecio: Gratis.\nFicha ofici
- al: https://www.nextcaddy.com/tour/76007\nConfirma fechas y condiciones en
-  la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76007
-END:VEVENT
-BEGIN:VEVENT
-UID:be1a9f5d9636a5d16781@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Torneo Grupo Privado Herraiz (Grupo Privado)
-LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  21 de diciembre\, cierra el 26 de diciembre.\nPrecio: 5 €.\nFicha ofici
- al: https://www.nextcaddy.com/tour/76345\nConfirma fechas y condiciones en
-  la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76345
-END:VEVENT
-BEGIN:VEVENT
 UID:1adbe3872e1dbffcc928@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Sherry International Golf Group (SIGG) - Martes 29 diciembre 2026 (
@@ -57,7 +27,7 @@ URL:https://www.nextcaddy.com/tour/76461
 END:VEVENT
 BEGIN:VEVENT
 UID:977960babbca0a0b65fb@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Torneo Similar Memorial Aper (Grupo Privado)

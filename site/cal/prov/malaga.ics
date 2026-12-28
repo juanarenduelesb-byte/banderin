@@ -10,97 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ebbe3d63de85410493ff@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Fina Liga Inf. 9h Benjamines
-LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
-DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 27 de 
- noviembre\, cierra el 26 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b097ac6156256dec5b274d0/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b097ac6156256dec5b274d0/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:4158a7a3bb28b7720194@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Final Infantil Social 18h 2026 IX Prueba
-LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
-DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 27 de 
- noviembre\, cierra el 26 de diciembre.\nFicha oficial: https://www.golfdir
- ecto.com/micro/game/6b097a9e2e2e559e33305265/summary\nConfirma fechas y co
- ndiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b097a9e2e2e559e33305265/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:56565810c1af400743f7@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Hombres Ind Stb Sur 28.12.2026
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  26 de diciembre\, cierra el 26 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76443\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76443
-END:VEVENT
-BEGIN:VEVENT
-UID:5c7689acda58ce39c7fa@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:VIII Torneo de Navidad
-LOCATION:Benalmadena Golf\, Benalmádena\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76518\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76518
-END:VEVENT
-BEGIN:VEVENT
-UID:7ea2d4714ba299771f54@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:monday club
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  27 de diciembre\, cierra el 27 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76495\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76495
-END:VEVENT
-BEGIN:VEVENT
-UID:c2d1350b8fa14fad6105@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:monday club
-LOCATION:Santa María Golf & Country Club\, Marbella\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  27 de diciembre\, cierra el 27 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76496\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76496
-END:VEVENT
-BEGIN:VEVENT
 UID:3c28c5378040f09627d6@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Damas Ind Stb 18h Sur
@@ -115,7 +26,7 @@ URL:https://www.nextcaddy.com/tour/76477
 END:VEVENT
 BEGIN:VEVENT
 UID:1b096d8fb49e853f429f@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Empleados vs Abonados
@@ -130,7 +41,7 @@ URL:https://www.nextcaddy.com/tour/76437
 END:VEVENT
 BEGIN:VEVENT
 UID:dbb41838c4b93e1671db@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Empleados vs Abonados. EQUIPO ABONADOS
@@ -145,7 +56,7 @@ URL:https://www.nextcaddy.com/tour/76248
 END:VEVENT
 BEGIN:VEVENT
 UID:a672ea68481c166bf846@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Mensday2912
@@ -159,7 +70,7 @@ URL:https://www.nextcaddy.com/tour/76498
 END:VEVENT
 BEGIN:VEVENT
 UID:987d5ce692b3a7847f24@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ladies Day - 3 Little Pigs
@@ -173,23 +84,8 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b1e745f62fb5ae575754c5f/summary
 END:VEVENT
 BEGIN:VEVENT
-UID:50edfbbbdd3d8b5a5538@banderin.es
-DTSTAMP:20261228T150753Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Ryder Cup Navideña Padres Vs Hijos 2026
-LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
-DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 19 d
- e noviembre\, cierra el 27 de diciembre.\nFicha oficial: https://www.golfd
- irecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary\nConfirma fechas y 
- condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:efa4b6e18842dde2cf38@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos Par 3
@@ -204,7 +100,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefad5e64dbfd6f4e0563b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:7881a3b05362e62e643f@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:La Cala Resort - End of Year Tournament
@@ -219,7 +115,7 @@ URL:https://www.golfdirecto.com/micro/game/6a8817db96dc2a94e1eec253/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026
@@ -234,7 +130,7 @@ URL:https://www.nextcaddy.com/tour/68574
 END:VEVENT
 BEGIN:VEVENT
 UID:ee33a38cc882054d6045@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:3 Clubs And a Putter - 9 Hole Competition
@@ -249,7 +145,7 @@ URL:https://www.golfdirecto.com/micro/game/6b240e8482b49fdcaf71a4d3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:af9685cb2b749aa0a50f@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:PRO-AM Navideño Juvenil
@@ -264,7 +160,7 @@ URL:https://www.golfdirecto.com/micro/game/6b20063a12b3030d34ad387f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:068815f57922564af247@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Ladies Individual Stableford Qualifier
@@ -279,7 +175,7 @@ URL:https://www.golfdirecto.com/micro/game/6b3267f1d9d6651930d11b2b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:57ecf94b789631fa5a4b@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Away - Santa Maria - Ladies Western League
@@ -294,7 +190,7 @@ URL:https://www.golfdirecto.com/micro/game/6ab6f97a8cfbb19c03fca11e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:cdef426c5210979b581f@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:T3 La Cala Junior Golf League 26-27
@@ -309,7 +205,7 @@ URL:https://www.golfdirecto.com/micro/game/6adf7657b0e08ac015af1696/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd2ce76def9b36b7175@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Captain V Vice Captain - Miraflores Members & Guests of Members
@@ -324,7 +220,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1962a99af606a7ba883f4e/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:9723c9a6bfd72223dfed@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Finca Cortesín - San Miguel XVII Circuito Andalucia Golf Challenge
@@ -340,7 +236,7 @@ URL:https://www.golfdirecto.com/micro/game/6b23ed69f900d12a039207a0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:065ded78153bf9906208@banderin.es
-DTSTAMP:20261228T150753Z
+DTSTAMP:20261228T231744Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:T4 La Cala Junior Golf League 26-27

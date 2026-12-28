@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Isla Canela Old Course
+X-WR-CALDESC:Torneos de golf: Isla Canela Old Course. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:33ae7c35bfc71783ab5b@banderin.es
+DTSTAMP:20261228T231744Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:16ª Jornada Camaleón Golf 26/27
+LOCATION:Isla Canela Old Course\, Ayamonte\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  3 de enero\, cierra el 8 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b329bc55a17a8b99a6f6f6b/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b329bc55a17a8b99a6f6f6b/summary
+END:VEVENT
+END:VCALENDAR
