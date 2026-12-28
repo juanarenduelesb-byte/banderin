@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Rio Cabe
+X-WR-CALDESC:Torneos de golf: Rio Cabe. Se actualiza cada mañana. https://
+ banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:34c0d7d5c73dddc51e70@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:2ª Prueba Ranking Gallego Pitch & Putt
+LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b250cb53fb1582cb0327f44/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b250cb53fb1582cb0327f44/summary
+END:VEVENT
+END:VCALENDAR

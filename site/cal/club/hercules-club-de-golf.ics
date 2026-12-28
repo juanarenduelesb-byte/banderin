@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Hercules Club de Golf
+X-WR-CALDESC:Torneos de golf: Hercules Club de Golf. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:56beaf450d2cd80b21ba@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:3ª Prueba Circuito Invierno
+LOCATION:Hercules Club de Golf\, Larin (san Esteban)\, A Coruña
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b250faf783904ad9708f83c/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b250faf783904ad9708f83c/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:8c6904decca33aa89143@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:4ª Prueba Galicia Junior Cup
+LOCATION:Hercules Club de Golf\, Larin (san Esteban)\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b252e2dca12896f8603064c/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b252e2dca12896f8603064c/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:9dba4489d1a6b5c4e47e@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Campeonato de Galicia Sénior Masculino
+LOCATION:Hercules Club de Golf\, Larin (san Esteban)\, A Coruña
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b28f09b600b6611ce8ccd2b/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28f09b600b6611ce8ccd2b/summary
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:05b439942043ef010dc1@banderin.es
-DTSTAMP:20261228T084152Z
+DTSTAMP:20261228T150753Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Torneo Fin de Año 2026
@@ -23,5 +23,47 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2aba17988f91512cf0ad10/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:87305e02c0fd08fb69f8@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Campeonato de Galicia Interclubes de Pitch & Putt
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.golfdirecto.com/micro/game/6b23ad26f900d12a032d268e/summary\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b23ad26f900d12a032d268e/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f69e4dffc4af499962@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:3ª Prueba Ranking Gallego Pitch & Putt
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b251a213fb1582cb0c19a8a/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b251a213fb1582cb0c19a8a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e1d530e13f50d6a659@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:5ª Prueba Liga Gallega Juvenil Sub-18
+LOCATION:Club Compostela Pitch & Putt\, A Sionlla\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b290a5f600b6611ce777d00/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b290a5f600b6611ce777d00/summary
 END:VEVENT
 END:VCALENDAR

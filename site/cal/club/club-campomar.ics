@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Campomar
+X-WR-CALDESC:Torneos de golf: Club Campomar. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:da5d19d063b29d7d7f4a@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Final Circuito Invierno
+LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.golfdirecto.com/micro/game/6b2524de783904ad97f75fdb/summary\nCon
+ firma fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2524de783904ad97f75fdb/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:bbe0058365fb1a636385@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Campeonato de Galicia de Padres e Hijos
+LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
+DESCRIPTION:Juvenil - Greensome - Parejas\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b28ef25a8c8b0cd9dcff168/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28ef25a8c8b0cd9dcff168/summary
+END:VEVENT
+END:VCALENDAR

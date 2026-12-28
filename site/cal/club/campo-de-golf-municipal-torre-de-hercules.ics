@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Campo de Golf Municipal "Torre de Hercules"
+X-WR-CALDESC:Torneos de golf: Campo de Golf Municipal "Torre de Hercules". 
+ Se actualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f410907fbdc9bba3bd16@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:5ª Prueba Ranking Gallego Pitch & Putt
+LOCATION:Campo de Golf Municipal "Torre de Hercules"
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b28e754600b6611ceb66145/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28e754600b6611ceb66145/summary
+END:VEVENT
+END:VCALENDAR

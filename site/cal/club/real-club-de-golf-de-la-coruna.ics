@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf de la Coruña
+X-WR-CALDESC:Torneos de golf: Real Club de Golf de la Coruña. Se actualiza
+  cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:07e864baf4f31618f995@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:3ª Prueba Ranking Gallego Absoluto 2027
+LOCATION:Real Club de Golf de la Coruña\, A Coruña\, A Coruña
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b23a5e6f900d12a031b23b5/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b23a5e6f900d12a031b23b5/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:aedd564e0af648383aa0@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:6ª Prueba Circuito Gallego Profesionales
+LOCATION:Real Club de Golf de la Coruña\, A Coruña\, A Coruña
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b28e3b1a8c8b0cd9db24086/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28e3b1a8c8b0cd9db24086/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:106fa8d3edefb46cde69@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:4ª Prueba Liga Gallega Juvenil Sub-18
+LOCATION:Real Club de Golf de la Coruña\, A Coruña\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b28e82d600b6611cec7c0d0/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28e82d600b6611cec7c0d0/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:3921bc015dc9ba286762@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Campeonato de España Sénior Femenino
+LOCATION:Real Club de Golf de la Coruña\, A Coruña\, A Coruña
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b28eb24600b6611ce196731/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28eb24600b6611ce196731/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:49ec9667edb463937e86@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Campeonato de Galicia Individual Masculino Absoluto y 2ª Cat.
+LOCATION:Real Club de Golf de la Coruña\, A Coruña\, A Coruña
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b28f45aa8c8b0cd9d5503d0/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28f45aa8c8b0cd9d5503d0/summary
+END:VEVENT
+END:VCALENDAR

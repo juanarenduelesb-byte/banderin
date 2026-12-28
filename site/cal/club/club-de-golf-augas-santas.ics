@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf Augas Santas
+X-WR-CALDESC:Torneos de golf: Club de Golf Augas Santas. Se actualiza cada 
+ mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1ff616abac1898aaffe6@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:4ª Prueba Ranking Gallego Absoluto 2027
+LOCATION:Club de Golf Augas Santas\, Panton (san Martiño)\, Lugo
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b251f6eca12896f866b0972/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b251f6eca12896f866b0972/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:a927171fa82c82852979@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Campeonato de Galicia Match Play Juvenil
+LOCATION:Club de Golf Augas Santas\, Panton (san Martiño)\, Lugo
+DESCRIPTION:Juvenil - Match Play - Equipos\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b290781a8c8b0cd9d62c7e9/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b290781a8c8b0cd9d62c7e9/summary
+END:VEVENT
+END:VCALENDAR

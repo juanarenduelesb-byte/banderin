@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:96ce7dce7c58ddd0488c@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:The Masters 2027 - Jornada 01 (Medal)
+LOCATION:Club de Golf la Dehesa\, Villanueva de la Cañada\, Madrid
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  10 de enero\, cierra el 14 de enero.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b322be2061ea226151de0e0/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b322be2061ea226151de0e0/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:41641e987594e8f374ae@banderin.es
-DTSTAMP:20261228T084152Z
+DTSTAMP:20261228T150753Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:No Plomex Tour 2026 (Copia)

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf la Toja
+X-WR-CALDESC:Torneos de golf: Real Club de Golf la Toja. Se actualiza cada 
+ mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:deb8bfd95ae13124933f@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:2ª Prueba Circuito Gallego Profesionales
+LOCATION:Real Club de Golf la Toja\, Toxa\, Illa Da\, Pontevedra
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b251664783904ad9751c499/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b251664783904ad9751c499/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:be50f8b68fcc82531b21@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Trofeo Xunta de Galicia masculino
+LOCATION:Real Club de Golf la Toja\, Toxa\, Illa Da\, Pontevedra
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b25275e783904ad972fdd4b/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b25275e783904ad972fdd4b/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:200878827a581207ebdc@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Campeonato de Galicia Súpersenior
+LOCATION:Real Club de Golf la Toja\, Toxa\, Illa Da\, Pontevedra
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.go
+ lfdirecto.com/micro/game/6b2533e4add006615ff22fa6/summary\nConfirma fechas
+  y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b2533e4add006615ff22fa6/summary
+END:VEVENT
+END:VCALENDAR

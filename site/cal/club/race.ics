@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Race
+X-WR-CALDESC:Torneos de golf: Race. Se actualiza cada mañana. https://band
+ erin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:732469485fc6067086cc@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Evento Mesa Redonda Golf Hermanos López-Chacarra
+LOCATION:Race\, San Sebastián de los Reyes
+DESCRIPTION:Absoluto - Stableford - Individual\nInscripción: abre el 23 de
+  diciembre\, cierra el 28 de diciembre.\nPrecio: Gratis.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76416\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76416
+END:VEVENT
+END:VCALENDAR

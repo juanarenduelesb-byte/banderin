@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Balneario de Guitiriz
+X-WR-CALDESC:Torneos de golf: Golf Balneario de Guitiriz. Se actualiza cada
+  mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d9736c21a76484778dae@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Trofeo Xunta de Galicia Femenino
+LOCATION:Golf Balneario de Guitiriz\, Guitiriz (casco Urbano)\, Lugo
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b252f75ca12896f8627aeae/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b252f75ca12896f8627aeae/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac24630c0f92a24180e@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Final Circuito Gallego Profesionales
+LOCATION:Golf Balneario de Guitiriz\, Guitiriz (casco Urbano)\, Lugo
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b28f31f600b6611cecd63d6/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28f31f600b6611cecd63d6/summary
+END:VEVENT
+END:VCALENDAR

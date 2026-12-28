@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:76a6f7c56f8df492d4f6@banderin.es
-DTSTAMP:20261228T084152Z
+DTSTAMP:20261228T150753Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Pool Roscón de Reyes 9 Hoyos
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2fae459216fd1f7a45eb57/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:81d9dbdf7119a799fc89@banderin.es
-DTSTAMP:20261228T084152Z
+DTSTAMP:20261228T150753Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Pool Roscón de Reyes 18 Hoyos
@@ -38,5 +38,75 @@ DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 27 d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2fac65d79f2868db84c227/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e6cc8c740937348de5@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:1ª Prueba Liga Gallega Juvenil Sub-18
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b250aa2a7fcb4c87be679e8/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b250aa2a7fcb4c87be679e8/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:5d9f8d6d1cf4aa8a63f4@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Puntuable Zonal Galicia-Asturias
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ golfdirecto.com/micro/game/6b251290783904ad978a7f6d/summary\nConfirma fech
+ as y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b251290783904ad978a7f6d/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:9f443935b8337efd1cbb@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Campeonato de Galicia Parejas Sénior
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Senior - Fourball - Parejas\nFicha oficial: https://www.golfdir
+ ecto.com/micro/game/6b252d613fb1582cb0897154/summary\nConfirma fechas y co
+ ndiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b252d613fb1582cb0897154/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f8cdb698ae10b46b9c29@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:5ª Prueba Galicia Junior Cup
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b28e8fe600b6611cede857a/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28e8fe600b6611cede857a/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f8bef6b98d08accd91dd@banderin.es
+DTSTAMP:20261228T150753Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Valedera Campeonatos España \, Infantil \, Alevín y Benjamín
+LOCATION:Real Aero Club de Santiago\, San Mamede (piñeiro)\, A Coruña
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b28ea2da8c8b0cd9d5cc35e/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b28ea2da8c8b0cd9d5cc35e/summary
 END:VEVENT
 END:VCALENDAR
