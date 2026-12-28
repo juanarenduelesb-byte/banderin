@@ -33,3 +33,17 @@ Dos rondas como máximo; si sigue fallando, cambia de estilo.
 
 ## Cerrar el ciclo
 Cuando Juan corrige lo mismo dos veces, se escribe en el estilo: en «Comprobar» si es una prueba, o como regla común si vale para todos. La siguiente pieza ya sale con la corrección.
+
+
+## Listón de publicación (D-025, 28/12)
+
+Ninguna pieza se programa si falla una de estas. Mejor publicar 3 buenas que 4 regulares.
+1. **Gancho legible en el fotograma 0**, de 6 palabras como mucho, y con algo concreto (un número, una situación, una regla). Nada de logo ni saludo al principio.
+2. **Una sola idea**, y distinta de las 8 últimas piezas (D-024).
+3. **Pregunta de control:** ¿alguien se lo mandaría a su compañero de partida? Si dudas, no sale.
+4. **Dato real con fuente y fecha** cuando hay un número; nada inventado.
+5. **Ritmo:** el plano cambia cada 4 s como mucho; entre 15 y 25 s; la última frase enlaza con la primera.
+6. **Zona segura** respetada y sonido a −14 LUFS con pico por debajo de −1.
+7. **Pie con pregunta de verdad** al final y 3–5 hashtags concretos.
+
+**Lo que se le pide a cada pieza a las 48 h:** 300 visualizaciones o más y al menos el 40 % pasando de los 3 s. Si un estilo queda por debajo dos veces seguidas, sale de la rotación hasta que el analista lo revise.

@@ -31,15 +31,19 @@ Metas vigentes desde el 16/12 (Juan, `agentes/tareas/analista.md`); sustituyen a
 | Hito | Fecha objetivo | Seguidores | Cuentas de la app (norte) | Clics de Google (28 días) |
 |---|---|---|---|---|
 | Partida | 15/12 | 58 | 58 | 234 |
-| Control 1 | 31/12 | 90 | 68 | — |
+| Control 1 | 31/12 | 90 (se queda en ~80: real 75 el 27/12) | 68 | — |
 | Control 2 | 31/1 | 160 | 90 | 330 |
-| Control 3 | 28/2 | 240 | 115 | — |
-| **Fase 1** | **15/3** | **300** (techo 500) | **130** (techo 150) | **450** |
-| Fase 2 | junio 2027 (revisable) | [la recalcula el analista con el ritmo de febrero] | | |
+| Control 3 | 28/2 | 260 | 115 | — |
+| Control 4 | 31/3 | 400 | 130 | 450 |
+| Control 5 | 30/4 | 580 | — | — |
+| Control 6 | 31/5 | 780 | — | — |
+| **Meta de Juan** | **30/6/2027** | **1.000** | — | — |
+
+Desde D-025 (28/12, Juan): **1.000 seguidores el 30 de junio de 2027**. Ritmo: unos 20 a la semana en enero, 25 en febrero, 32 en marzo y unos 50 en mayo y junio (hoy, unos 9). Los controles 2 a 6 sustituyen a los de la tabla anterior (240 el 28/2 y 300 el 15/3).
 
 Suscriptores activos a los avisos: secundaria, sin meta propia (17 el 21/12).
 
-- Ritmo necesario: unos 20 seguidores a la semana desde el 21/12 (66 → 300 en 12 semanas). Si dos controles seguidos quedan por debajo del 70 % del objetivo, el analista recorta lo que no funciona y lo dice en el informe del lunes.
+- Ritmo necesario: ver arriba (D-025). Si dos controles seguidos quedan por debajo del 70 % del objetivo, el analista recorta lo que no funciona y lo dice en el informe del lunes.
 - La fase 2 empieza solo si se cumple la fase 1. Su fecha la recalcula el analista con el ritmo real de febrero.
 
 ## Formatos (rotación, nunca el mismo en menos de 10 días)
