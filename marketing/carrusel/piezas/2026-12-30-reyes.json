@@ -6,13 +6,13 @@
       "antetitulo": "Del 2 al 6 de enero · para guardar",
       "titulo": "Torneos",
       "cursiva": "de Reyes",
-      "texto": "36 torneos de golf en España. Estos son los que llevan los Reyes en el nombre."
+      "texto": "45 torneos de golf en España. Estos son los que llevan los Reyes en el nombre."
     },
     {
       "tipo": "cifra",
-      "cifra": "36",
+      "cifra": "45",
       "titulo": "torneos del 2 al 6 de enero",
-      "texto": "18 el fin de semana del 2 y 3, y 13 entre el martes 5 y el día de Reyes. Datos a 27/12/2026, sin cancelados."
+      "texto": "23 el fin de semana del 2 y 3, 8 el lunes 4 y 14 entre el martes 5 y el día de Reyes. Datos a 29/12/2026, sin cancelados."
     },
     {
       "tipo": "lista",
@@ -44,7 +44,7 @@
     {
       "tipo": "cta",
       "titulo": "Tu torneo de Reyes",
-      "texto": "Todos, por fecha y provincia, gratis en banderin.es. Datos a 27/12/2026 · fuentes: golfdirecto.com, NextCaddy y federaciones."
+      "texto": "Todos, por fecha y provincia, gratis en banderin.es. Datos a 29/12/2026 · fuentes: golfdirecto.com, NextCaddy y federaciones."
     }
   ]
 }
