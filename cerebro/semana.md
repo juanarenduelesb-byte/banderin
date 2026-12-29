@@ -1,15 +1,15 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 2 ene y domingo 3 ene hay 21 torneos en juego; en los próximos 14 días, 196; en total en la web, 1413. Comunidad con más torneos este finde: Galicia (5).**
+**Resumen: el fin de semana del sábado 2 ene y domingo 3 ene hay 22 torneos en juego; en los próximos 14 días, 191; en total en la web, 1410. Comunidad con más torneos este finde: Galicia (5).**
 
-Generado el lunes 28 dic de 2026 con los datos de la web (actualizados el 2026-12-28). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el martes 29 dic de 2026 con los datos de la web (actualizados el 2026-12-29). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
 ## Fin de semana del sábado 2 ene y domingo 3 ene
 
-- 21 torneos en juego. En los próximos 14 días: 196. En total en la web: 1413.
-- Por comunidad: Galicia 5, Región de Murcia 4, Andalucía 3, Comunidad de Madrid 2, Cataluña 2, Comunitat Valenciana 2, Canarias 1, Principado de Asturias 1, Extremadura 1.
-- Provincias con más torneos: Murcia 4, A Coruña 4, Madrid 2, Girona 2, Alicante 2, Las Palmas 1, Cádiz 1, Badajoz 1.
-- Por tipo: Social de club 15, Circuito comercial 3, Juvenil 1, Absoluto 1, Clubes y equipos 1.
+- 22 torneos en juego. En los próximos 14 días: 191. En total en la web: 1410.
+- Por comunidad: Galicia 5, Región de Murcia 4, Cataluña 3, Comunitat Valenciana 3, Andalucía 3, Comunidad de Madrid 2, Canarias 1, Extremadura 1.
+- Provincias con más torneos: Murcia 4, A Coruña 4, Girona 3, Alicante 3, Madrid 2, Las Palmas 1, Cádiz 1, Badajoz 1.
+- Por tipo: Social de club 16, Circuito comercial 3, Juvenil 1, Absoluto 1, Clubes y equipos 1.
 
 ## Torneos del fin de semana por comunidad
 
@@ -26,6 +26,16 @@ Generado el lunes 28 dic de 2026 con los datos de la web (actualizados el 2026-1
 - domingo 3 ene: Alamo Golf Society (Prize Alhama Signature GF). (Santa Elena Golf Club, Murcia) · Social de club · Stableford
 - domingo 3 ene: Sunshine Golf Society (Camposol Club de Golf, Murcia) · Social de club · Stableford
 
+### Cataluña
+- sábado 2 ene: Porrex Cup 2026/27. Jornada 10 (Torremirona Golf Club, Girona) · Social de club · Stableford
+- sábado 2 ene: Torneig de Cap D'Any (Torremirona Golf Club, Girona) · Social de club · Stableford
+- domingo 3 ene: Torneo de Reyes "El Décimo" (Fontanals Golf Club, Girona) · Social de club · Sin indicar
+
+### Comunitat Valenciana
+- sábado 2 ene: Los Estacas - 2/01/27 - Levante (Meliá Villaitana Golf, Alicante) · Social de club · Stableford
+- domingo 3 ene: Open de Reyes (Altea Club de Golf, Alicante) · Social de club · Fourball
+- domingo 3 ene: Poniente Eclectic Series Round 1 - 111260 (Meliá Villaitana Golf, Alicante) · Circuito comercial · Stableford
+
 ### Andalucía
 - domingo 3 ene: New Year Stableford (Desert Springs Golf Club, Almería) · Social de club · Stableford
 - domingo 3 ene: Three Kings Tournament (The San Roque Club, Cádiz) · Circuito comercial · Stableford
@@ -35,25 +45,15 @@ Generado el lunes 28 dic de 2026 con los datos de la web (actualizados el 2026-1
 - sábado 2 ene: Torneo de Reyes (E. G. Montepríncipe, Madrid) · Social de club · Stableford
 - domingo 3 ene: 5ª Prueba Puntuable II Gt Tour (Club de Golf Aranjuez, Madrid) · Absoluto · Medal Play
 
-### Cataluña
-- sábado 2 ene: Torneig de Cap D'Any (Torremirona Golf Club, Girona) · Social de club · Stableford
-- domingo 3 ene: Torneo de Reyes "El Décimo" (Fontanals Golf Club, Girona) · Social de club · Sin indicar
-
-### Comunitat Valenciana
-- domingo 3 ene: Open de Reyes (Altea Club de Golf, Alicante) · Social de club · Fourball
-- domingo 3 ene: Poniente Eclectic Series Round 1 - 111260 (Meliá Villaitana Golf, Alicante) · Circuito comercial · Stableford
-
 ### Canarias
 - sábado 2 ene: X Torneo Benefico Aldeas Infantiles (Las Palmeras Golf Club, Las Palmas) · Juvenil · Stableford
-
-### Principado de Asturias
-- sábado 2 ene: prueba 2 (La Morgal Sports) · Social de club · Stableford
 
 ### Extremadura
 - domingo 3 ene: Torneo Amigos Navidad 2027 (Don Tello Club de Golf, Badajoz) · Social de club · Greensome
 
 ## Cambios recientes
 
+- Retirado: prueba 2 (La Morgal Sports)
 - Retirado: Torneo Navidad Gatxupas 2026 (Campo de Golf Layos)
 - Retirado: V Torneo de Golf Fin de Año Masculino 2026 (Real Club de Campo de Cordoba)
 - Retirado: Torneo Fin de Año (Club de Golf Paderne)
@@ -63,7 +63,6 @@ Generado el lunes 28 dic de 2026 con los datos de la web (actualizados el 2026-1
 - Retirado: Comienzo de Año 2027 (Club de Golf Candeleda)
 - Retirado: Tuesday Duel Eclectic 20267- Round 11 - 111490 (Meliá Villaitana Golf)
 - Retirado: Tuesday Duel Eclectic 20267- Round 12 - 111491 (Meliá Villaitana Golf)
-- Retirado: Torneo Privado Puerta del Sol (Escuela de la Real Federación de Golf de Madrid)
 
 ## Métricas de la última semana
 
