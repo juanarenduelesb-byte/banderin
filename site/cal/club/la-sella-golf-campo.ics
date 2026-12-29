@@ -11,10 +11,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:b3dae40fbc6fe0153d51@banderin.es
-DTSTAMP:20261229T025247Z
+DTSTAMP:20261229T141456Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:The 12 Final
+SUMMARY:The 12 Final - La Sella - 112933
 LOCATION:La Sella Golf (Campo)\, Jesus Pobre\, Alicante
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   1 de enero\, cierra el 28 de enero.\nFicha oficial: https://www.golfdirec
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b0be0167758789493dabeb6/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c9daf2a3dcf855861915@banderin.es
-DTSTAMP:20261229T025247Z
+DTSTAMP:20261229T141456Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:CLG 12 Series 2027 Round 5 - La Sella - 113248
