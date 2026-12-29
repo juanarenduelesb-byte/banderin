@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:50edfbbbdd3d8b5a5538@banderin.es
+DTSTAMP:20261229T204507Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Ryder Cup Navideña Padres Vs Hijos 2026
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Social de club - Scramble - Parejas\nInscripción: abre el 19 d
+ e noviembre\, cierra el 27 de diciembre.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6afefa9ce64dbfd6f4d88f17/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:efa4b6e18842dde2cf38@banderin.es
-DTSTAMP:20261229T141456Z
+DTSTAMP:20261229T204507Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Ryder Cup Navideña Padres Vs Hijos Par 3
@@ -26,7 +41,7 @@ URL:https://www.golfdirecto.com/micro/game/6afefad5e64dbfd6f4e0563b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:af9685cb2b749aa0a50f@banderin.es
-DTSTAMP:20261229T141456Z
+DTSTAMP:20261229T204507Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:PRO-AM Navideño Juvenil
