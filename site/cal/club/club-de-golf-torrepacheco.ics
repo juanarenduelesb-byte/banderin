@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e98f394e6b8e837b3ec7@banderin.es
+DTSTAMP:20261230T132742Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Torneo Nocturno Navidad
+LOCATION:Club de Golf Torrepacheco\, Torre Pacheco\, Murcia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b34c9e3307213c69bd41dc5/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b34c9e3307213c69bd41dc5/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:420eb4b3b2fe580fe5ed@banderin.es
-DTSTAMP:20261230T011303Z
+DTSTAMP:20261230T132742Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Circuito P&P - Club de Golf Torrepacheco
@@ -25,7 +39,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1a71125e9b15052d814b92/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ff88441e6d2302a357bf@banderin.es
-DTSTAMP:20261230T011303Z
+DTSTAMP:20261230T132742Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:VI Liga Femenina - Sexta Prueba
@@ -39,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/6b1a72d05e9b15052dc6fea3/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:355d282a6f888cefa700@banderin.es
-DTSTAMP:20261230T011303Z
+DTSTAMP:20261230T132742Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Circuito P&P - Club de Golf Torrepacheco

@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:017f930703cfcfda415a@banderin.es
-DTSTAMP:20261230T011303Z
+DTSTAMP:20261230T132742Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:Escapada AEJGOLF Montecastillo - Jornada 1
@@ -22,5 +22,20 @@ DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b32d48df9190e74123cbd29/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:c591d4ef3ad224177dc9@banderin.es
+DTSTAMP:20261230T132742Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Torneo Aejg Individual
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  29 de diciembre\, cierra el 29 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76582\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76582
 END:VEVENT
 END:VCALENDAR
