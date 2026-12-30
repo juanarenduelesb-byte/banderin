@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Valle del Este Hotel Golf Spa
+X-WR-CALDESC:Torneos de golf: Valle del Este Hotel Golf Spa. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5de9741109c07054e53a@banderin.es
+DTSTAMP:20261230T011303Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Valle del Este Pro Am 2027
+LOCATION:Valle del Este Hotel Golf Spa\, Vera\, Almería
+DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 26 d
+ e noviembre\, cierra el 1 de febrero.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b07e6dd6549a3fb78e3ea04/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b07e6dd6549a3fb78e3ea04/summary
+END:VEVENT
+END:VCALENDAR

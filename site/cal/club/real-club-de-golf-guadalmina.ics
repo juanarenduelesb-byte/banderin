@@ -10,23 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3c28c5378040f09627d6@banderin.es
-DTSTAMP:20261229T204507Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Damas Ind Stb 18h Sur
-LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  27 de diciembre\, cierra el 27 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76477\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76477
-END:VEVENT
-BEGIN:VEVENT
 UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261229T204507Z
+DTSTAMP:20261230T011303Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ranking Escuela 2026

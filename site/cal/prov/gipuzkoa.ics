@@ -10,38 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6212134fa21376b56309@banderin.es
-DTSTAMP:20261229T204507Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Premio Infantil Escuela 18 Hoyos
-LOCATION:Real Nuevo Club S.sebastian Basozabal\, Donostia-san Sebastian\, G
- ipuzkoa
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b07f6f1a705699f01da1ae1/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b07f6f1a705699f01da1ae1/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:5995aec4b1d695ef504e@banderin.es
-DTSTAMP:20261229T204507Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Premio Infantil Escuela 9 Hoyos
-LOCATION:Real Nuevo Club S.sebastian Basozabal\, Donostia-san Sebastian\, G
- ipuzkoa
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b07f7216549a3fb781e9749/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b07f7216549a3fb781e9749/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:234627a2222cc3b2bd0e@banderin.es
-DTSTAMP:20261229T204507Z
+DTSTAMP:20261230T011303Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Premio Infantil Escuela Reyes Magos
@@ -56,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2a51e7c200aeda9706cf0c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:884423863deb830a193d@banderin.es
-DTSTAMP:20261229T204507Z
+DTSTAMP:20261230T011303Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Premio Infantil Escuela Reyes Magos
