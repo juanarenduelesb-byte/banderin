@@ -5,8 +5,8 @@ import { json, readJson } from '../../../lib/avisos.js';
 import { enviarPush } from '../../../lib/apns.js';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const TIPOS = new Set(['mensaje', 'solicitud', 'aceptada', 'seguidor', 'me_gusta', 'comentario', 'cerca', 'seguidos', 'busco', 'pool']);
-const ABRIR = new Set(['partida', 'perfil', 'directo', 'pool']);
+const TIPOS = new Set(['mensaje', 'solicitud', 'aceptada', 'seguidor', 'me_gusta', 'comentario', 'cerca', 'seguidos', 'busco', 'pool', 'caddie']);
+const ABRIR = new Set(['partida', 'perfil', 'directo', 'pool', 'caddie']);
 const limpio = (v, n) => String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
 
 async function igual(a, b) {

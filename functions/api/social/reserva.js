@@ -17,6 +17,7 @@ export function redactar(tipo, q) {
   switch (tipo) {
     case 'solicitud': return [q + ' quiere reservar contigo', 'Tienes una reserva por contestar.', 'Acéptala o recházala en la app. Si no contestas en 24 horas, caduca y la hora vuelve a quedar libre.'];
     case 'aceptada': return ['Reserva confirmada con ' + q, 'Reserva confirmada.', q + ' ha aceptado tu reserva. Se paga en el campo.'];
+    case 'elegido': return [q + ' te ha elegido de caddie', 'Tienes una vuelta confirmada.', q + ' ha aceptado tu oferta. Se paga en el campo.'];
     case 'rechazada': return [q + ' no puede a esa hora', 'Esa hora no puede ser.', q + ' no puede en ese hueco. Elige otra hora en la app.'];
     case 'cancelada': return ['Reserva cancelada', 'Reserva cancelada.', q + ' ha cancelado esta reserva.'];
     case 'caducada': return ['Tu reserva ha caducado', 'No ha contestado a tiempo.', q + ' no ha contestado en 24 horas y la solicitud ha caducado. No has pagado nada. Prueba otra hora.'];
