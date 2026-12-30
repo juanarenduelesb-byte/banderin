@@ -1,6 +1,6 @@
 -- «Busco caddie»: el golfista pone su partida y los caddies de Banderín se ofrecen con su precio. Elige uno y queda
 -- como una reserva normal (social_reservas) ya aceptada: cancelar, recordatorio y reseña funcionan sin tocar nada.
--- Las dos tablas solo se usan por funciones: nadie las lee directamente. Necesita push.js con 'caddie' desplegado.
+-- Las dos tablas solo se usan por funciones: nadie las lee directamente. Necesita push.js con 'caddie' desplegado. Aplicada el 2026-12-30.
 begin;
 
 create table if not exists public.social_caddie_anuncios (
