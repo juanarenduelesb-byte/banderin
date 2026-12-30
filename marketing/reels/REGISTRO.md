@@ -23,3 +23,4 @@ Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de 
 | 03/01 | POV: Reyes es el miércoles (grabación de la web) | 9 · grabación real, sin voz | «POV: Reyes es el miércoles y aún no tienes torneo» | — / ElevenLabs | | | POV |  |  |
 | 31/12 | Las 12 campanadas del golfista | tipográfico (verde, uvas) | «Las 12 campanadas del golfista» | Jaime / ElevenLabs | | |  |  |  | 29/12: etiqueta final 39 → 45 (solo fotogramas) |
 | 28/12 | Organizar tu golf: antes y ahora (métricas) | | | | 76 | 36,7 % | | | 0 | |
+| 30/12 | Pruebas (trial reels, las sube Juan desde la app): tipos de golfista, excusas hoyo a hoyo, ranking enero por comunidad, primer torneo imaginas/pasa, lista primer torneo, sábado hora a hora | 6 estilos distintos en kin (`kin/x_*.js`) | — | sin voz / música ElevenLabs reutilizada | | | | | | Solo para no seguidores; la que pase el listón D-025 se publica |
