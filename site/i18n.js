@@ -289,6 +289,7 @@ window.LEGALDOCS_EN={
 <p>These terms are governed by Spanish law. If you are a consumer, you may go to the courts of your place of residence.</p>`}
 };
 window.EN["Datos registrales"]="Registry details";
+window.EN["¿Te falta pareja?"]="Need a partner?";window.EN["Búscala en Banderín Social: publícalo y te escribe quien quiera jugarlo contigo. Gratis, con tu cuenta de Banderín."]="Find one on Banderín Social (in Spanish): post it and whoever wants to play it with you gets in touch. Free, with your Banderín account.";window.EN["Buscar pareja"]="Find a partner";
 
 /* Traducción de los textos fijos de la página */
 (function(){
