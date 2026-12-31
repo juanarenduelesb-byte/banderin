@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Rota Club de Golf
+X-WR-CALDESC:Torneos de golf: Rota Club de Golf. Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b17c9b99750bfea3a195@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:prueba
+LOCATION:Rota Club de Golf\, Rota Naval\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 31 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76641\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76641
+END:VEVENT
+END:VCALENDAR

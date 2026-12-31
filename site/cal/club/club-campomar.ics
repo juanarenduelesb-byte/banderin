@@ -10,8 +10,36 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:873ef791c291fee32cb2@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:1/4 Final Liga de Parejas Campomar 26/27
+LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
+DESCRIPTION:Social de club - Greensome - Parejas\nFicha oficial: https://ww
+ w.golfdirecto.com/micro/game/6b361ab395248aea6306fe0c/summary\nConfirma fe
+ chas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b361ab395248aea6306fe0c/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:e95a27567167dad86b7f@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:1ª Prueba Liga de Equipos 2027
+LOCATION:Club Campomar\, Santa Margarita (naron)\, A Coruña
+DESCRIPTION:Clubes y equipos - Stableford - Equipos\nFicha oficial: https:/
+ /www.golfdirecto.com/micro/game/6b361f0795248aea637465e6/summary\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b361f0795248aea637465e6/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:da5d19d063b29d7d7f4a@banderin.es
-DTSTAMP:20261231T005611Z
+DTSTAMP:20261231T134503Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Final Circuito Invierno
@@ -25,7 +53,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2524de783904ad97f75fdb/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:bbe0058365fb1a636385@banderin.es
-DTSTAMP:20261231T005611Z
+DTSTAMP:20261231T134503Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Campeonato de Galicia de Padres e Hijos

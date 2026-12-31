@@ -10,33 +10,18 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:234627a2222cc3b2bd0e@banderin.es
-DTSTAMP:20261231T005611Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Premio Infantil Escuela Reyes Magos
+UID:036a9264bd083c2fe02c@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Torneo Social Basozabal
 LOCATION:Real Nuevo Club S.sebastian Basozabal\, Donostia-san Sebastian\, G
  ipuzkoa
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b2a51e7c200aeda9706cf0c/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
+ .golfdirecto.com/micro/game/6b363ed071731712edaa5b68/summary\nConfirma fec
+ has y condiciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2a51e7c200aeda9706cf0c/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:884423863deb830a193d@banderin.es
-DTSTAMP:20261231T005611Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Premio Infantil Escuela Reyes Magos
-LOCATION:Real Nuevo Club S.sebastian Basozabal\, Donostia-san Sebastian\, G
- ipuzkoa
-DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6b2a5189c200aeda97fbbdee/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2a5189c200aeda97fbbdee/summary
+URL:https://www.golfdirecto.com/micro/game/6b363ed071731712edaa5b68/summary
 END:VEVENT
 END:VCALENDAR

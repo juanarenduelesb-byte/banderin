@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Almerimar
+X-WR-CALDESC:Torneos de golf: Golf Almerimar. Se actualiza cada mañana. ht
+ tps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:eb3fca2cb285998f269f@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Torneo de Invierno
+LOCATION:Golf Almerimar\, Almerimar\, Almería
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 8 de enero.\nFicha oficial: https://www.golfd
+ irecto.com/micro/game/6b36184971731712ed94ae15/summary\nConfirma fechas y 
+ condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b36184971731712ed94ae15/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:55dd04aec9e0c00bb151@banderin.es
+DTSTAMP:20261231T134503Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Torneo de Regularidad
+LOCATION:Golf Almerimar\, Almerimar\, Almería
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 22 de enero.\nFicha oficial: https://www.golf
+ directo.com/micro/game/6b36198b95248aea63e45abd/summary\nConfirma fechas y
+  condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b36198b95248aea63e45abd/summary
+END:VEVENT
+END:VCALENDAR
