@@ -10,22 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:97beff72c4a3d9dbf783@banderin.es
-DTSTAMP:20261231T134503Z
+UID:1cfbd14250c2306b1cf5@banderin.es
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:2ªliga de Equipos 2ª Prueba
+SUMMARY:Liga de Equipos 2ª Prueba
 LOCATION:Real Montealegre Club de Golf\, Ourense\, Ourense
-DESCRIPTION:Clubes y equipos - Scramble - Parejas\nFicha oficial: https://w
- ww.golfdirecto.com/micro/game/6b2bdb65001131f4f4fd5148/summary\nConfirma f
- echas y condiciones en la web del organizador. Vía Banderín.
+DESCRIPTION:Clubes y equipos - Scramble - Parejas\nInscripción: abre el 31
+  de diciembre\, cierra el 2 de enero.\nFicha oficial: https://www.golfdire
+ cto.com/micro/game/6b36413971731712ed279700/summary\nConfirma fechas y con
+ diciones en la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6b2bdb65001131f4f4fd5148/summary
+URL:https://www.golfdirecto.com/micro/game/6b36413971731712ed279700/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:fa751c3bece0d1d6b9f2@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:5ª Prueba Liga Femenina 26-27
@@ -39,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac219ca58408d9c205d4fdd/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:af2813b59d762f0d9c01@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:2ª Prueba Liga Gallega Juvenil Sub-18
@@ -53,7 +54,7 @@ URL:https://www.golfdirecto.com/micro/game/6b25180b3fb1582cb04cd3f1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:222ffd14642f46c51d39@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:6ª Prueba Liga Femenina 26-27
@@ -67,7 +68,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac21a0158408d9c2079e072/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd81c1039fdbd4aa1ac@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:5ª Prueba Ranking Gallego Absoluto 2027
@@ -81,7 +82,7 @@ URL:https://www.golfdirecto.com/micro/game/6b252ed0ca12896f8616479b/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:a631009b06298706af41@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:5ª Prueba Circuito Gallego Profesionales
@@ -95,7 +96,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2532dd3fb1582cb00d064f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:66d4737dc25396fd9e8c@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:7ª Prueba Liga Femenina 26-27
@@ -109,7 +110,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac21a6658408d9c20ae014d/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:027e31ec8da65d2d66a8@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Campeonato de España Individual Masculino de 4ª Categoría
@@ -123,7 +124,7 @@ URL:https://www.golfdirecto.com/micro/game/6b253555add006615f12673f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:47b40ca2faa45e28c60d@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:8ª Prueba Liga Femenina 26-27
@@ -137,7 +138,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac21ac1bcb6bc125c79c33a/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:2dcb61982136fc465581@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:10ª Prueba Liga Femenina 26-27
@@ -151,7 +152,7 @@ URL:https://www.golfdirecto.com/micro/game/6ac21b5258408d9c200bffba/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:08e0bd19f7adf230ead1@banderin.es
-DTSTAMP:20261231T134503Z
+DTSTAMP:20261231T203100Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:9ª Prueba Liga Femenina 26-27
