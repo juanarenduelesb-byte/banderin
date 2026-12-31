@@ -17,9 +17,9 @@ Léelo antes de cada pieza: no repitas el estilo de la anterior ni un gancho de 
 | 27/12 | Propósitos de golf para 2027 | 2 · tipográfico | «Propósitos de golf para 2027» | ElevenLabs Jaime / ElevenLabs | | |  |  |  |
 | 21/12 | Profesores y caddies | 1 diagrama/app + fotos IA | «¿Clase de golf sin llamar a nadie?» | Jaime + música EL | 284 | 33,7 % | 24 | 2,27× | 14,1 |
 | 28/12 | Organizar tu golf: antes y ahora | 2 tipografía + app (humor) | «Organizar tu golf, antes.» | Jaime + música de espera → pop EL | — | — | 13 antes/después + 21 humor |  |  |
-| 29/12 | Lo que dice de ti tu bola de golf | 7 · meme (crema, texto negro) | «Lo que dice de ti tu bola de golf» | Gerard / ElevenLabs + pops | | | 27 |  |  | Pruebas: B 31/12, C 1/1, A 4/1 |
+| 29/12 | Lo que dice de ti tu bola de golf | 7 · meme (crema, texto negro) | «Lo que dice de ti tu bola de golf» | Gerard / ElevenLabs + pops | 383 | | 27 | ~3× |  | 6 interacciones, 447 vistas a 31/12 · Pruebas: B 31/12, C 1/1, A 4/1 |
 | 30/12 | Carrusel Torneos de Reyes (45 del 2 al 6/1) | carrusel | «Torneos de Reyes» | — | | | 9 |  |  | Recontado el 29/12: antes 36 |
-| 02/01 | ¿Cuál de estos torneos existe? | 8 · concurso (oro, tarjetas) | «Solo 1 de estos torneos existe» | Carola / ElevenLabs + tics | | | 28 |  |  |
+| 02/01 | ¿Cuál de estos torneos existe? | 8 · concurso (oro, tarjetas) | «Solo 1 de estos torneos existe» | Carola / ElevenLabs + tics | | | 28 |  |  | 31/12: quitada la escena «hay 36» (24,3 s, 0 créditos); la cifra va en el pie: «más de 45» (48 a 31/12) · `kin/quiz31.js` |
 | 03/01 | POV: Reyes es el miércoles (grabación de la web) | 9 · grabación real, sin voz | «POV: Reyes es el miércoles y aún no tienes torneo» | — / ElevenLabs | | | POV |  |  |
 | 31/12 | Las 12 campanadas del golfista | tipográfico (verde, uvas) | «Las 12 campanadas del golfista» | Jaime / ElevenLabs | | |  |  |  | 29/12: etiqueta final 39 → 45 (solo fotogramas) |
 | 28/12 | Organizar tu golf: antes y ahora (métricas) | | | | 76 | 36,7 % | | | 0 | |
