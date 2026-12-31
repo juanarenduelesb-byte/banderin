@@ -1,20 +1,21 @@
 # Semana en Banderín
 
-**Resumen: el fin de semana del sábado 2 ene y domingo 3 ene hay 25 torneos en juego; en los próximos 14 días, 181; en total en la web, 1404. Comunidad con más torneos este finde: Región de Murcia (7).**
+**Resumen: el fin de semana del sábado 2 ene y domingo 3 ene hay 26 torneos en juego; en los próximos 14 días, 168; en total en la web, 1420. Comunidad con más torneos este finde: Región de Murcia (8).**
 
-Generado el miércoles 30 dic de 2026 con los datos de la web (actualizados el 2026-12-30). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
+Generado el jueves 31 dic de 2026 con los datos de la web (actualizados el 2026-12-31). Se regenera cada semana; úsalo para el contenido de redes y los avisos. Solo lista y fechas: nunca precios, jugadores ni resultados (acuerdo con Golf Directo).
 
 ## Fin de semana del sábado 2 ene y domingo 3 ene
 
-- 25 torneos en juego. En los próximos 14 días: 181. En total en la web: 1404.
-- Por comunidad: Región de Murcia 7, Galicia 4, Comunitat Valenciana 4, Cataluña 3, Andalucía 3, Comunidad de Madrid 2, Canarias 1, Extremadura 1.
-- Provincias con más torneos: Murcia 7, A Coruña 3, Girona 3, Alicante 3, Madrid 2, Las Palmas 1, Valencia 1, Cádiz 1.
-- Por tipo: Social de club 18, Absoluto 2, Circuito comercial 2, Juvenil 1, Profesional 1, Clubes y equipos 1.
+- 26 torneos en juego. En los próximos 14 días: 168. En total en la web: 1420.
+- Por comunidad: Región de Murcia 8, Galicia 4, Comunitat Valenciana 4, Cataluña 3, Andalucía 3, Comunidad de Madrid 2, Canarias 1, Extremadura 1.
+- Provincias con más torneos: Murcia 8, A Coruña 3, Girona 3, Alicante 3, Madrid 2, Las Palmas 1, Valencia 1, Cádiz 1.
+- Por tipo: Social de club 19, Absoluto 2, Circuito comercial 2, Juvenil 1, Adaptado 1, Clubes y equipos 1.
 
 ## Torneos del fin de semana por comunidad
 
 ### Región de Murcia
 - sábado 2 ene: Santa Elena Members' Individual Stableford. Sponsored By Homespace Sales. (Santa Elena Golf Club, Murcia) · Social de club · Stableford
+- sábado 2 ene: Saturday fourball (Serena Golf, Murcia) · Social de club · Stableford
 - sábado 2 ene: Society Federation (Roda Golf, Murcia) · Absoluto · Stableford
 - sábado 2 ene: Stableford (El Valle Golf, Murcia) · Social de club · Stableford
 - domingo 3 ene: 18 Hoyos Partida “Primer Birdie del Año” (Club de Golf Altorreal, Murcia) · Social de club · Stableford
@@ -30,7 +31,7 @@ Generado el miércoles 30 dic de 2026 con los datos de la web (actualizados el 2
 
 ### Comunitat Valenciana
 - sábado 2 ene: Los Estacas - 2/01/27 - Levante (Meliá Villaitana Golf, Alicante) · Social de club · Stableford
-- sábado 2 ene: PRO-AM Reyes Magos (Real Club de Golf de Manises, Valencia) · Profesional · Scramble
+- sábado 2 ene: PRO-AM Reyes Magos Escuela Infantil-Golf Adaptado (Real Club de Golf de Manises, Valencia) · Adaptado · Scramble
 - domingo 3 ene: Open de Reyes (Altea Club de Golf, Alicante) · Social de club · Fourball
 - domingo 3 ene: Poniente Eclectic Series Round 1 - 111260 (Meliá Villaitana Golf, Alicante) · Circuito comercial · Stableford
 
@@ -56,16 +57,16 @@ Generado el miércoles 30 dic de 2026 con los datos de la web (actualizados el 2
 
 ## Cambios recientes
 
-- Retirado: Penya Dimecres (18h) (Gaudí Golf Club)
+- Retirado: Premio Infantil Escuela Reyes Magos (Real Nuevo Club S.sebastian Basozabal)
+- Retirado: Premio Infantil Escuela Reyes Magos (Real Nuevo Club S.sebastian Basozabal)
+- Retirado: Penya Dimecres (Gaudí Golf Club)
+- Retirado: 5ª Prueba Puntuable II Gt Tour (Club de Golf Aranjuez)
 - Retirado: Open de Reyes (Altea Club de Golf)
 - Retirado: Society Federation (Roda Golf)
 - Retirado: Torneo Navidad Gatxupas 2026 (Campo de Golf Layos)
 - Retirado: V Torneo de Golf Fin de Año Masculino 2026 (Real Club de Campo de Cordoba)
 - Retirado: Torneo Fin de Año (Club de Golf Paderne)
 - Retirado: Torneo Navidad (Real Club el Candado)
-- Retirado: Torneo Navidad 2 Salida (Real Club el Candado)
-- Retirado: Torneo Navidad Tienda del Club (Rio Cabe)
-- Retirado: Comienzo de Año 2027 (Club de Golf Candeleda)
 
 ## Métricas de la última semana
 
