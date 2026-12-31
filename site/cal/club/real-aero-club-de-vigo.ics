@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7038c28382049dd048f5@banderin.es
-DTSTAMP:20261230T201133Z
+DTSTAMP:20261231T005611Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:1ª Prueba Circuito Invierno
@@ -22,5 +22,19 @@ DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b23a1cef900d12a03a2cd69/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:bde0eed4f69ae1699a4f@banderin.es
+DTSTAMP:20261231T005611Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:7ª Prueba Galicia Junior Cup
+LOCATION:Real Aero Club de Vigo\, Vigo\, Pontevedra
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
+ olfdirecto.com/micro/game/6b290cb1a8c8b0cd9dfd8ce6/summary\nConfirma fecha
+ s y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b290cb1a8c8b0cd9dfd8ce6/summary
 END:VEVENT
 END:VCALENDAR

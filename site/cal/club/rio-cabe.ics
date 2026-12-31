@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:34c0d7d5c73dddc51e70@banderin.es
-DTSTAMP:20261230T201133Z
+DTSTAMP:20261231T005611Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:2ª Prueba Ranking Gallego Pitch & Putt
@@ -22,5 +22,19 @@ DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b250cb53fb1582cb0327f44/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:f91dc5f7faa4be708bae@banderin.es
+DTSTAMP:20261231T005611Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Campeonato de Galicia por Equipos de Pitch & Putt
+LOCATION:Rio Cabe\, Monforte (casco Urbano)\, Lugo
+DESCRIPTION:Clubes y equipos - Fourball - Parejas\nFicha oficial: https://w
+ ww.golfdirecto.com/micro/game/6b292077600b6611ce5966ae/summary\nConfirma f
+ echas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b292077600b6611ce5966ae/summary
 END:VEVENT
 END:VCALENDAR
