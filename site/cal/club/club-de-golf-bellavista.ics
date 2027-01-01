@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:16295afd23a00db7545b@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Pool Pickpockets
+LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 31 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76634\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76634
+END:VEVENT
+BEGIN:VEVENT
 UID:a74a4fc3375991d502a0@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:6ª Jornada Lpgh XXVI Edición (Bellavista-Monacilla)
@@ -22,5 +37,19 @@ DESCRIPTION:Social de club - Fourball - Parejas\nFicha oficial: https://www
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b2171039e2c13564fc62845/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:08cf6cb9e705bcc45590@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Campeonato Huelva
+LOCATION:Club de Golf Bellavista\, Aljaraque\, Huelva
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69998\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69998
 END:VEVENT
 END:VCALENDAR

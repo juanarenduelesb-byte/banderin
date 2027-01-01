@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:c14f1235931d210a90c4@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo Reyes 2027
@@ -26,7 +26,7 @@ URL:https://www.golfdirecto.com/micro/game/6b2945faa8c8b0cd9d163de0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b31958d2a158f8c3ff3a@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Alamo Golf Society
@@ -38,5 +38,19 @@ DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6ad6075d6a3a1de0ecaa19d7/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:10c4afe8797594b8c489@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Pequecircuito Zona E
+LOCATION:Aguilon Golf\, Pilar de Jaravia\, Almería
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70009\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70009
 END:VEVENT
 END:VCALENDAR

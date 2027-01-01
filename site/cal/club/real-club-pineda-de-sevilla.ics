@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club Pineda de Sevilla
+X-WR-CALDESC:Torneos de golf: Real Club Pineda de Sevilla. Se actualiza cad
+ a mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:49f1a32a5fda70baf425@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Campeonato de Sevilla
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69887\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69887
+END:VEVENT
+BEGIN:VEVENT
+UID:46d2d1d963b056fcbe0e@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Hexagonal Senior de Andalucía
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/75440\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75440
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1bdd65505d953e5746@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Benjamin Zona W
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70021\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70021
+END:VEVENT
+BEGIN:VEVENT
+UID:177879edd85c9eda207a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70022\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70022
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:30155f2ab967fa1c66f3@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Prueba Clasificatoria Gran Premio (Navaluenga)
+LOCATION:Club de Golf Navaluenga\, Navaluenga\, Ávila
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75819\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75819
+END:VEVENT
+BEGIN:VEVENT
 UID:5fb720a826bdb25e98ad@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Ryder Grow Vs Navaluenga

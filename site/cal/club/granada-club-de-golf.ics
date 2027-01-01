@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Granada Club de Golf
+X-WR-CALDESC:Torneos de golf: Granada Club de Golf. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:323310f94d2866d1cf87@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Match Play Invierno Sub 16
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Match Play - Equipos\nFicha oficial: https://www.next
+ caddy.com/tour/69866\nConfirma fechas y condiciones en la web del organiza
+ dor. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69866
+END:VEVENT
+BEGIN:VEVENT
+UID:1592a74fd66e7d813940@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Circuito Femenino Sábado
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69924\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69924
+END:VEVENT
+BEGIN:VEVENT
+UID:1ec6f3b116bf90386eb6@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Circuito Benjamín Zona E
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69906\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69906
+END:VEVENT
+BEGIN:VEVENT
+UID:56ad0bc7fb46bb5da38d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Circuito Juvenil Zona E
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69903\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69903
+END:VEVENT
+BEGIN:VEVENT
+UID:fad156230cd9634db779@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Torneo Senior Granada
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/70014\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70014
+END:VEVENT
+BEGIN:VEVENT
+UID:5848f463661164cd1f2a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Pequecircuito Zona E
+LOCATION:Granada Club de Golf\, Las Gabias\, Granada
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70020\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70020
+END:VEVENT
+END:VCALENDAR

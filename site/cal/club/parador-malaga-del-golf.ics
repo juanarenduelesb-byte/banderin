@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Parador Málaga del Golf
+X-WR-CALDESC:Torneos de golf: Parador Málaga del Golf. Se actualiza cada m
+ añana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8b6f91205c7cb526754a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Campeonato Andalucía Sub 18 Femenino
+LOCATION:Parador Málaga del Golf\, Malaga\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69967\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69967
+END:VEVENT
+BEGIN:VEVENT
+UID:9306084339886d083ac4@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Campeonato Andalucía Sub 18 Masculino
+LOCATION:Parador Málaga del Golf\, Malaga\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69968\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69968
+END:VEVENT
+END:VCALENDAR

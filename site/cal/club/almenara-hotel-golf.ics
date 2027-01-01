@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Almenara Hotel - Golf
+X-WR-CALDESC:Torneos de golf: Almenara Hotel - Golf. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6285fea2c63b57149907@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:V Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Almenara Hotel - Golf\, Sotogrande\, Cádiz
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69940\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69940
+END:VEVENT
+BEGIN:VEVENT
+UID:2973964ff6fafd20a9a5@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Campeonato Andalucía Benjamín
+LOCATION:Almenara Hotel - Golf\, Sotogrande\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69961\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69961
+END:VEVENT
+END:VCALENDAR

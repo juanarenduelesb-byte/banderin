@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Federacion de Golf de Castilla y León
+X-WR-CALDESC:Torneos de golf: Federacion de Golf de Castilla y León. Se ac
+ tualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b4f6a3b53d9546fd75ee@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:II PUNTUABLE ZONAL EXTREMADURA- CyL (Talayuela Golf\, Cáceres (Val
+ edera SACE))
+LOCATION:Federacion de Golf de Castilla y León\, Valladolid
+DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76592\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76592
+END:VEVENT
+END:VCALENDAR

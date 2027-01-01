@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Campo de Cordoba
+X-WR-CALDESC:Torneos de golf: Real Club de Campo de Cordoba. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f3948cbaca28e6490f12@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo de Reyes Padre e Hijos 18 Hoyos (1-18)
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76161\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76161
+END:VEVENT
+BEGIN:VEVENT
+UID:49209e441412b5381e14@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo de Reyes Padre e Hijos 9 Hoyos (1-9)
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/76162\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76162
+END:VEVENT
+BEGIN:VEVENT
+UID:310432b677b6efff0903@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Torneo Senior Córdoba
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69884\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69884
+END:VEVENT
+BEGIN:VEVENT
+UID:80a9adcd860ec3399873@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Pequecircuito Zona W
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70003\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70003
+END:VEVENT
+BEGIN:VEVENT
+UID:f64ade827009e9353f25@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Circuito Femenino Jueves
+LOCATION:Real Club de Campo de Cordoba\, Cordoba\, Córdoba
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69918\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69918
+END:VEVENT
+END:VCALENDAR

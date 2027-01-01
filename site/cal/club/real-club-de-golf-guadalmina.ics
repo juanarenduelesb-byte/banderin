@@ -10,18 +10,87 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ba864d429521bd6c79b7@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ranking Escuela 2026
+UID:4a9405626ab821f78078@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pequecircuito Zona C
 LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 31 de 
- diciembre\, cierra el 30 de diciembre.\nPrecio: Gratis.\nFicha oficial: ht
- tps://www.nextcaddy.com/tour/68574\nConfirma fechas y condiciones en la we
- b del organizador. Vía Banderín.
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69910\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/68574
+URL:https://www.nextcaddy.com/tour/69910
+END:VEVENT
+BEGIN:VEVENT
+UID:2628652e3fdfdcfcf97d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Memorial Norberto Goizueta
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69965\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69965
+END:VEVENT
+BEGIN:VEVENT
+UID:d6b50b9c92ac132706cf@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Benjamín Zona C
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70024\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70024
+END:VEVENT
+BEGIN:VEVENT
+UID:8e847e618a6641ba1754@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Juvenil Zona C
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70023\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70023
+END:VEVENT
+BEGIN:VEVENT
+UID:b264513755cfd99a004d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Final Pequecircuito
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/71891\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/71891
+END:VEVENT
+BEGIN:VEVENT
+UID:b6e7f4f4b2a019923080@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Final Circuito Senior
+LOCATION:Real Club de Golf Guadalmina\, Guadalmina\, Málaga
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/71575\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/71575
 END:VEVENT
 END:VCALENDAR

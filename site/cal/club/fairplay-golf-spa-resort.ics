@@ -10,31 +10,73 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4c5d23ba377f717ee43c@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Familia Vergara 2 de enero
+UID:57cf6042a3383dbaafa3@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo la Morita
 LOCATION:Fairplay Golf & Spa Resort\, Benalup-casas Viejas\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76633\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/76431\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76633
+URL:https://www.nextcaddy.com/tour/76431
 END:VEVENT
 BEGIN:VEVENT
-UID:d60a502a3f0db1bfc301@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Juan sabaté garrachón
+UID:05d8f2d790a2a1aa0a2c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Circuito Femenino Jueves
 LOCATION:Fairplay Golf & Spa Resort\, Benalup-casas Viejas\, Cádiz
-DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76619\nConfirma fechas y condiciones en la web de
- l organizador. Vía Banderín.
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69876\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76619
+URL:https://www.nextcaddy.com/tour/69876
+END:VEVENT
+BEGIN:VEVENT
+UID:17b9c9a2ac7814644c42@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Campeonato Andalucía Sub 16 Match Play
+LOCATION:Fairplay Golf & Spa Resort\, Benalup-casas Viejas\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Equipos\nFicha oficial: https://www.next
+ caddy.com/tour/69966\nConfirma fechas y condiciones en la web del organiza
+ dor. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69966
+END:VEVENT
+BEGIN:VEVENT
+UID:84b450e355572e520bc5@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Match Juvenil Femenino
+LOCATION:Fairplay Golf & Spa Resort\, Benalup-casas Viejas\, Cádiz
+DESCRIPTION:Juvenil - Stableford - Equipos\nFicha oficial: https://www.next
+ caddy.com/tour/70015\nConfirma fechas y condiciones en la web del organiza
+ dor. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70015
+END:VEVENT
+BEGIN:VEVENT
+UID:63cb0887ab83cd7870ed@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Match Juvenil Masculino
+LOCATION:Fairplay Golf & Spa Resort\, Benalup-casas Viejas\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Equipos\nFicha oficial: https://www.next
+ caddy.com/tour/75775\nConfirma fechas y condiciones en la web del organiza
+ dor. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75775
 END:VEVENT
 END:VCALENDAR

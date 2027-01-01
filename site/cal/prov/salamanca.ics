@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Salamanca
+X-WR-CALDESC:Torneos de golf: Salamanca. Se actualiza cada mañana. https:/
+ /banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4da126b9b48f26adf765@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Prueba Clasificatoria Gran Premio (La Valmuza Golf)
+LOCATION:Club la Valmuza Golf Salamanca\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75818\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75818
+END:VEVENT
+BEGIN:VEVENT
+UID:52fd7221b917ce0b4b0a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:I Puntuable Zonal Castilla Leon Extremadura (Valedera SACE)
+LOCATION:Club la Valmuza Golf Salamanca\, Doñinos de Salamanca\, Salamanca
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  2 de marzo\, cierra el 30 de marzo.\nPrecio: 30 €.\nFicha oficial: http
+ s://www.nextcaddy.com/tour/76590\nConfirma fechas y condiciones en la web 
+ del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76590
+END:VEVENT
+END:VCALENDAR

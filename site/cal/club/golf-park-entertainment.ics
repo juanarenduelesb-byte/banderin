@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Park Entertainment
+X-WR-CALDESC:Torneos de golf: Golf Park Entertainment. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5d4289b85fdbb8bb2254@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:II Prueba Circuito Alevín de P&P
+LOCATION:Golf Park Entertainment\, Alcobendas\, Madrid
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 28 de 
+ diciembre\, cierra el 4 de enero.\nPrecio: 16 €.\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/75748\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75748
+END:VEVENT
+BEGIN:VEVENT
+UID:e46815814f49d7431a6f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:II Prueba Circuito Benjamín de P&P
+LOCATION:Golf Park Entertainment\, Alcobendas\, Madrid
+DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 28 de 
+ diciembre\, cierra el 4 de enero.\nPrecio: 11 €.\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/75749\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75749
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e70b3ab9437c750bb9@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Final Circuito Alevín y Benjamín de P&P
+LOCATION:Golf Park Entertainment\, Alcobendas\, Madrid
+DESCRIPTION:Juvenil - Match Play - Individual\nInscripción: abre el 6 de m
+ arzo\, cierra el 6 de marzo.\nPrecio: Gratis.\nFicha oficial: https://www.
+ nextcaddy.com/tour/75763\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75763
+END:VEVENT
+END:VCALENDAR

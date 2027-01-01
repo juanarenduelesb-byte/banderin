@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Banus Executive Golf
+X-WR-CALDESC:Torneos de golf: Banus Executive Golf. Se actualiza cada maña
+ na. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:79363d963f5803f44cde@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:VIII Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Banus Executive Golf\, Nueva Andalucia\, Málaga
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69956\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69956
+END:VEVENT
+BEGIN:VEVENT
+UID:395a49bccf9451877170@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Campeonato de Andalucía Dobles P&P
+LOCATION:Banus Executive Golf\, Nueva Andalucia\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Parejas\nFicha oficial: https://www.nex
+ tcaddy.com/tour/69999\nConfirma fechas y condiciones en la web del organiz
+ ador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69999
+END:VEVENT
+END:VCALENDAR

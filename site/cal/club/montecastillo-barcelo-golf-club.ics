@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Montecastillo Barceló Golf Club
+X-WR-CALDESC:Torneos de golf: Montecastillo Barceló Golf Club. Se actualiz
+ a cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:feaff408a38245de5d33@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Ryder Cup - Grupo Privado
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Equipos\nInscripción: abre el 30
+  de diciembre\, cierra el 30 de diciembre.\nPrecio: Gratis.\nFicha oficial
+ : https://www.nextcaddy.com/tour/76618\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76618
+END:VEVENT
+BEGIN:VEVENT
+UID:0ccc0d390f59bac3b4e8@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Copa Andalucía Femenina
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 4 de 
+ noviembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.nextcad
+ dy.com/tour/69843\nConfirma fechas y condiciones en la web del organizador
+ . Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69843
+END:VEVENT
+BEGIN:VEVENT
+UID:dedb035da54a76004709@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Torneo Senior Jerez
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69859\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69859
+END:VEVENT
+BEGIN:VEVENT
+UID:27a5346d815d0f4156ec@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Campeonato Andalucía Interclubs Femenino
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/69898\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69898
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ab79ca2b809b3e65f5@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Circuito Mid Amateur
+LOCATION:Montecastillo Barceló Golf Club\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/69872\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69872
+END:VEVENT
+END:VCALENDAR

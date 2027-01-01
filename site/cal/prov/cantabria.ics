@@ -10,24 +10,8 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:65fcb1cedc857959ad90@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Torneo de Navidad-Abaceria de la Sal (Social)
-LOCATION:Club de Golf Santa Marina\, Revilla\, la (san Vicente de la Barque
- ra)\, Cantabria
-DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  24 de agosto\, cierra el 29 de diciembre.\nFicha oficial: https://www.gol
- fdirecto.com/micro/game/6a8c28c06aceba7d06d56fac/summary\nConfirma fechas 
- y condiciones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6a8c28c06aceba7d06d56fac/summary
-END:VEVENT
-BEGIN:VEVENT
 UID:98e6f3872b48d1c71a17@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torneo de Reyes-Confiteria Blanco

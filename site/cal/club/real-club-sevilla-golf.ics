@@ -10,17 +10,90 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:273a6d8769ca1581603d@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Reservas Salidas 31 de Diciembre
+UID:9cac0e8848931fb07a29@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Open Gastronomia y Golf
 LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76450\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/76534\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76450
+URL:https://www.nextcaddy.com/tour/76534
+END:VEVENT
+BEGIN:VEVENT
+UID:f9021e5fb31acce8087a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - 1ª y 2ª Categoría
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 25 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76150\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76150
+END:VEVENT
+BEGIN:VEVENT
+UID:fea2025ec602ec800f29@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - 3ª Categoría
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 25 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76151\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76151
+END:VEVENT
+BEGIN:VEVENT
+UID:db50761808b304eae065@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - Categoría Especial
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 20 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76152\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76152
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac40f071257d6c24544@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Copa Andalucía Mid Amateur Masculino
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/69950\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69950
+END:VEVENT
+BEGIN:VEVENT
+UID:73aa97164cf02f3b266d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Copa Maestranza
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69990\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69990
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - C Municipal de Golf Isla Dos Aguas
+X-WR-CALDESC:Torneos de golf: C Municipal de Golf Isla Dos Aguas. Se actual
+ iza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:772831ca12589697ca26@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Prueba Clasificatoria Gran Premio (Isla Dos Aguas)
+LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75815\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75815
+END:VEVENT
+BEGIN:VEVENT
+UID:4e762751baa3c74fb8ce@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ultima Prueba Clasificatoria Gran Premio (CMG Isla Dos Aguas)
+LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  8 de marzo\, cierra el 16 de marzo.\nPrecio: 18 €.\nFicha oficial: http
+ s://www.nextcaddy.com/tour/75825\nConfirma fechas y condiciones en la web 
+ del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75825
+END:VEVENT
+END:VCALENDAR

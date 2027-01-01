@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf la Siesta
+X-WR-CALDESC:Torneos de golf: Club de Golf la Siesta. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:39382c204c8c105ab3ca@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:I Prueba Puntuable P&P
+LOCATION:Club de Golf la Siesta\, Calahonda\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69849\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69849
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf la Cañada
+X-WR-CALDESC:Torneos de golf: Club de Golf la Cañada. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:030be726aa18281a1b39@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:TORNEO REYES MAGOS Cat. Especial 2027
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  3 de diciembre\, cierra el 31 de diciembre.\nPrecio: 15 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75954\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75954
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a49a390eb48565df90@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo Reyes Magos 18h 2027
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  3 de diciembre\, cierra el 31 de diciembre.\nPrecio: 15 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75951\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75951
+END:VEVENT
+BEGIN:VEVENT
+UID:2bfa198b1ddaf6fc9f86@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo Reyes Magos Benjamín 2027
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 3 de d
+ iciembre\, cierra el 31 de diciembre.\nPrecio: 15 €.\nFicha oficial: htt
+ ps://www.nextcaddy.com/tour/75953\nConfirma fechas y condiciones en la web
+  del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75953
+END:VEVENT
+BEGIN:VEVENT
+UID:627e1fd8edba1681f816@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo Reyes Magos P3 2027
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  3 de diciembre\, cierra el 31 de diciembre.\nPrecio: 15 €.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/75952\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75952
+END:VEVENT
+BEGIN:VEVENT
+UID:69d6c080afa5cc3172b0@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Trofeo Barbésula
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 29 de
+  diciembre\, cierra el 18 de enero.\nPrecio: 60 €.\nFicha oficial: https
+ ://www.nextcaddy.com/tour/69848\nConfirma fechas y condiciones en la web d
+ el organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69848
+END:VEVENT
+BEGIN:VEVENT
+UID:4fdb6bb5ce923a3ef16c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Circuito Benjamín Zona C
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69895\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69895
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe87cb1fbfc5be041ce@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Circuito Juvenil Zona C
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69896\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69896
+END:VEVENT
+BEGIN:VEVENT
+UID:09c2f0c07de535ecb0cc@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Torneo Senior Campo de Gibraltar
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69954\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69954
+END:VEVENT
+BEGIN:VEVENT
+UID:1fca62f9b637427758fe@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Campeonato Andalucia Alevin
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69958\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69958
+END:VEVENT
+BEGIN:VEVENT
+UID:538e5a2b31f5ed6306ff@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Campeonato Andalucía Infantil
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69960\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69960
+END:VEVENT
+BEGIN:VEVENT
+UID:0b1c49f0832ad652b126@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Gran Premio Alevín La Cañada
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69997\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69997
+END:VEVENT
+BEGIN:VEVENT
+UID:268e7ff080d564682d2b@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Gran Premio Benjamín La Cañada
+LOCATION:Club de Golf la Cañada\, Guadiaro\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69996\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69996
+END:VEVENT
+END:VCALENDAR

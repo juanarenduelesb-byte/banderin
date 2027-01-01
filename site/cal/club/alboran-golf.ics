@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Alborán Golf
+X-WR-CALDESC:Torneos de golf: Alborán Golf. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fda86e77af33d04e11b8@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Torneo de Reyes
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  27 de diciembre\, cierra el 31 de diciembre.\nFicha oficial: https://www.
+ nextcaddy.com/tour/76436\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76436
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff304761bb4a5346fbb@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Circuito Benjamín Zona E
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69890\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69890
+END:VEVENT
+BEGIN:VEVENT
+UID:44078eac95bada949189@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Circuito Juvenil Zona E
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69891\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69891
+END:VEVENT
+BEGIN:VEVENT
+UID:184c6d78ab2ef6887642@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Match Andalucía Masculino
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/75441\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75441
+END:VEVENT
+BEGIN:VEVENT
+UID:c502fe4ee2331a18edf4@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Pequecircuito Zona E
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69911\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69911
+END:VEVENT
+BEGIN:VEVENT
+UID:4b7be63843a94277bd18@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Campeonato Ciudad de Almería
+LOCATION:Alborán Golf\, Retamar\, Almería
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69937\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69937
+END:VEVENT
+END:VCALENDAR

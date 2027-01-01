@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Leon Golf-prosacyr
+X-WR-CALDESC:Torneos de golf: Leon Golf-prosacyr. Se actualiza cada mañana
+ . https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2b531af041bba7596d47@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Prueba Clasificatoria Gran Premio (León Club de Golf)
+LOCATION:Leon Golf-prosacyr\, San Miguel del Camino\, León
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75816\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75816
+END:VEVENT
+END:VCALENDAR

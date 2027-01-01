@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - la Hacienda Links Golf Resort
+X-WR-CALDESC:Torneos de golf: la Hacienda Links Golf Resort. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0013dd550ee74d327e2b@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Final Winter Tour La Hacienda
+LOCATION:la Hacienda Links Golf Resort\, San Roque\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/75343\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75343
+END:VEVENT
+BEGIN:VEVENT
+UID:b0510b6f7415c9fad671@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Circuito Mid Amateur
+LOCATION:la Hacienda Links Golf Resort\, San Roque\, Cádiz
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/69982\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69982
+END:VEVENT
+END:VCALENDAR

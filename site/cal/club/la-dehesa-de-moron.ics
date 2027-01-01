@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - la Dehesa de Moron
+X-WR-CALDESC:Torneos de golf: la Dehesa de Moron. Se actualiza cada mañana
+ . https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6a43f282eb9eaf8a76b7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Prueba Clasificatoria Gran Premio (Dehesa de Morón)
+LOCATION:la Dehesa de Moron\, Moron de Almazan\, Soria
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.nextcaddy.com/tour/75821\nConfirma fechas y condiciones en la web de
+ l organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75821
+END:VEVENT
+END:VCALENDAR

@@ -10,18 +10,18 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b17c9b99750bfea3a195@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:prueba
+UID:2cf620df9fd5067e5669@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:V Partida de liguilla Temporada 2026-27
 LOCATION:Rota Club de Golf\, Rota Naval\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  31 de diciembre\, cierra el 31 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76641\nConfirma fechas y condiciones e
- n la web del organizador. Vía Banderín.
+  30 de diciembre\, cierra el 6 de enero.\nPrecio: Gratis.\nFicha oficial: 
+ https://www.nextcaddy.com/tour/76412\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76641
+URL:https://www.nextcaddy.com/tour/76412
 END:VEVENT
 END:VCALENDAR

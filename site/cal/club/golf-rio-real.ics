@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Río Real
+X-WR-CALDESC:Torneos de golf: Golf Río Real. Se actualiza cada mañana. ht
+ tps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a0fe8a00d34b24718112@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Winter Tour - Río Real
+LOCATION:Golf Río Real\, Marbella\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/75342\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75342
+END:VEVENT
+BEGIN:VEVENT
+UID:30b84e8898900dac06f7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Campeonato Andalucía Dobles
+LOCATION:Golf Río Real\, Marbella\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Parejas\nFicha oficial: https://www.nex
+ tcaddy.com/tour/69952\nConfirma fechas y condiciones en la web del organiz
+ ador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69952
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Por confirmar
+X-WR-CALDESC:Torneos de golf: Por confirmar. Se actualiza cada mañana. htt
+ ps://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5babfffe51a6edb215f4@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Puntuable Nacional P&P
+LOCATION:Club confirmado
+DESCRIPTION:Social de club - Individual\nFicha oficial: https://www.nextcad
+ dy.com/tour/75755\nConfirma fechas y condiciones en la web del organizador
+ . Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75755
+END:VEVENT
+END:VCALENDAR

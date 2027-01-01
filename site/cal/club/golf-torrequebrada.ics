@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Golf Torrequebrada
+X-WR-CALDESC:Torneos de golf: Golf Torrequebrada. Se actualiza cada mañana
+ . https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d8b95e5c962aa192ea1d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:IX Torneo de Golf de AECC Benalmádena
+LOCATION:Golf Torrequebrada\, Benalmadena Costa\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  10 de agosto\, cierra el 10 de agosto.\nPrecio: Gratis.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/72929\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/72929
+END:VEVENT
+END:VCALENDAR

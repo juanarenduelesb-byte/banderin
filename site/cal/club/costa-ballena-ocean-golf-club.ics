@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Costa Ballena Ocean Golf Club
+X-WR-CALDESC:Torneos de golf: Costa Ballena Ocean Golf Club. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:464e1d2e91592ad8aed3@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Campeonato Andalucía Interclubs Masculino
+LOCATION:Costa Ballena Ocean Golf Club\, Rota
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/75416\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75416
+END:VEVENT
+END:VCALENDAR

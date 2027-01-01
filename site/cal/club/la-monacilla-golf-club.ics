@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - la Monacilla Golf Club
+X-WR-CALDESC:Torneos de golf: la Monacilla Golf Club. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:caeec06681e556147e5a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Torneo Senior Aljaraque
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69867\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69867
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe8a899eb9193f3a6aa@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Circuito Benjamín Zona W
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69904\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69904
+END:VEVENT
+BEGIN:VEVENT
+UID:913b037f1b5d7a638aff@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:la Monacilla Golf Club\, Corrales\, Huelva
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69905\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69905
+END:VEVENT
+END:VCALENDAR

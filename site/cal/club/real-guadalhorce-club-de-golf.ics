@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:af9685cb2b749aa0a50f@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:PRO-AM Navideño Juvenil
@@ -23,5 +23,89 @@ DESCRIPTION:Profesional - Scramble - Parejas\nInscripción: abre el 14 de d
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6b20063a12b3030d34ad387f/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9ac33f2b9b62544c5f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Circuito Benjamín Zona C
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69900\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69900
+END:VEVENT
+BEGIN:VEVENT
+UID:c68c35dee8e2da65608f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Circuito Juvenil Zona C
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69901\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69901
+END:VEVENT
+BEGIN:VEVENT
+UID:581cf5720f2a68f77a92@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Pequecircuito Zona C
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69932\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69932
+END:VEVENT
+BEGIN:VEVENT
+UID:839a094dc7c8c9cc557a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Campeonato Málaga Match Play
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/69970\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69970
+END:VEVENT
+BEGIN:VEVENT
+UID:cb232891580e33d88dc1@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Final Circuito Benjamín
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70029\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70029
+END:VEVENT
+BEGIN:VEVENT
+UID:2b651fdf503cbe6581c9@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Final Circuito Juvenil
+LOCATION:Real Guadalhorce Club de Golf\, Campanillas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69851\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69851
 END:VEVENT
 END:VCALENDAR

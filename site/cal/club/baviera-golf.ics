@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Baviera Golf
+X-WR-CALDESC:Torneos de golf: Baviera Golf. Se actualiza cada mañana. http
+ s://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:62dc3762b1277e7327f5@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Circuito Benjamin Zona C
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69939\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69939
+END:VEVENT
+BEGIN:VEVENT
+UID:6bc4f88ae19f2ea63f20@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Circuito Juvenil Zona C
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69938\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69938
+END:VEVENT
+BEGIN:VEVENT
+UID:d036db90116c558e94de@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Pequecircuito Zona E
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69946\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69946
+END:VEVENT
+BEGIN:VEVENT
+UID:de162393988c63cfdbb7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Torneo Senior Costa Oriental
+LOCATION:Baviera Golf\, Caleta de Velez\, Málaga
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69927\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69927
+END:VEVENT
+END:VCALENDAR

@@ -3,70 +3,52 @@ VERSION:2.0
 PRODID:-//Banderin//Torneos de golf//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Banderín - La Cala Resort
-X-WR-CALDESC:Torneos de golf: La Cala Resort. Se actualiza cada mañana. ht
+X-WR-CALNAME:Banderín - la Cala Resort
+X-WR-CALDESC:Torneos de golf: la Cala Resort. Se actualiza cada mañana. ht
  tps://banderin.es
 X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7881a3b05362e62e643f@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:La Cala Resort - End of Year Tournament
-LOCATION:La Cala Resort\, Mijas\, Málaga
-DESCRIPTION:Circuito comercial - Fourball - Parejas\nInscripción: abre el 
- 1 de septiembre\, cierra el 28 de diciembre.\nFicha oficial: https://www.g
- olfdirecto.com/micro/game/6a8817db96dc2a94e1eec253/summary\nConfirma fecha
- s y condiciones en la web del organizador. Vía Banderín.
+UID:3b10c09c9ed7708ba485@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Pequecircuito Zona C
+LOCATION:la Cala Resort\, Mijas\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69854\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6a8817db96dc2a94e1eec253/summary
+URL:https://www.nextcaddy.com/tour/69854
 END:VEVENT
 BEGIN:VEVENT
-UID:57ecf94b789631fa5a4b@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:Away - Santa Maria - Ladies Western League
-LOCATION:La Cala Resort\, Mijas\, Málaga
-DESCRIPTION:Social de club - Fourball - Parejas\nInscripción: abre el 15 d
- e noviembre\, cierra el 27 de enero.\nFicha oficial: https://www.golfdirec
- to.com/micro/game/6ab6f97a8cfbb19c03fca11e/summary\nConfirma fechas y cond
- iciones en la web del organizador. Vía Banderín.
+UID:9701d8258a40a4fb096a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:VI Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:la Cala Resort\, Mijas\, Málaga
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69934\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6ab6f97a8cfbb19c03fca11e/summary
+URL:https://www.nextcaddy.com/tour/69934
 END:VEVENT
 BEGIN:VEVENT
-UID:cdef426c5210979b581f@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:T3 La Cala Junior Golf League 26-27
-LOCATION:La Cala Resort\, Mijas\, Málaga
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 26 de 
- octubre\, cierra el 30 de enero.\nFicha oficial: https://www.golfdirecto.c
- om/micro/game/6adf7657b0e08ac015af1696/summary\nConfirma fechas y condicio
- nes en la web del organizador. Vía Banderín.
+UID:4ac0c13a4c86d6a8158a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Torneo Interescolar de Andalucía Oriental
+LOCATION:la Cala Resort\, Mijas\, Málaga
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69981\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adf7657b0e08ac015af1696/summary
-END:VEVENT
-BEGIN:VEVENT
-UID:065ded78153bf9906208@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:T4 La Cala Junior Golf League 26-27
-LOCATION:La Cala Resort\, Mijas\, Málaga
-DESCRIPTION:Juvenil - Stableford - Individual\nInscripción: abre el 26 de 
- octubre\, cierra el 20 de febrero.\nFicha oficial: https://www.golfdirecto
- .com/micro/game/6adf76e3b0e08ac015d6817e/summary\nConfirma fechas y condic
- iones en la web del organizador. Vía Banderín.
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-URL:https://www.golfdirecto.com/micro/game/6adf76e3b0e08ac015d6817e/summary
+URL:https://www.nextcaddy.com/tour/69981
 END:VEVENT
 END:VCALENDAR

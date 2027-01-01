@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Sherry Golf Jerez
+X-WR-CALDESC:Torneos de golf: Sherry Golf Jerez. Se actualiza cada mañana.
+  https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dfea351460243f1ccb7a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Sherry International Golf Group (SIGG) - MEDAL PLAY - Lunes 4 enero
+  2027 (Grupo privado)
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 3 de enero.\nPrecio: Gratis.\nFicha oficial: 
+ https://www.nextcaddy.com/tour/76636\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76636
+END:VEVENT
+BEGIN:VEVENT
+UID:29bc53010ef2a7f621e1@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Sherry International Golf Group (SIGG) - Jueves 7 enero 2027 (Grupo
+  privado)
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  31 de diciembre\, cierra el 6 de enero.\nPrecio: Gratis.\nFicha oficial: 
+ https://www.nextcaddy.com/tour/76638\nConfirma fechas y condiciones en la 
+ web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76638
+END:VEVENT
+BEGIN:VEVENT
+UID:41b1372a3f83208477b3@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Copa Andalucía Masculina
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 4 de 
+ noviembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.nextcad
+ dy.com/tour/69842\nConfirma fechas y condiciones en la web del organizador
+ . Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69842
+END:VEVENT
+BEGIN:VEVENT
+UID:a84e4ee0f716b6acb460@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Final Club Mulligan
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  24 de diciembre\, cierra el 21 de enero.\nPrecio: 62 €.\nFicha oficial:
+  https://www.nextcaddy.com/tour/75682\nConfirma fechas y condiciones en la
+  web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75682
+END:VEVENT
+BEGIN:VEVENT
+UID:b4f084c7027866735c1c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Torneo Senior Jerez
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69858\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69858
+END:VEVENT
+BEGIN:VEVENT
+UID:445886681b7ff050392a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Circuito Benjamin Zona W
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69875\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69875
+END:VEVENT
+BEGIN:VEVENT
+UID:ca95326afaa2a1aabb4c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69874\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69874
+END:VEVENT
+BEGIN:VEVENT
+UID:e7647e7445a7669ff1f0@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Ingenieros & amigos “Locos por el golf” (Grupo Privado)
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  1 de marzo\, cierra el 12 de marzo.\nFicha oficial: https://www.nextcaddy
+ .com/tour/74347\nConfirma fechas y condiciones en la web del organizador. 
+ Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/74347
+END:VEVENT
+BEGIN:VEVENT
+UID:de0250db1b25a565b792@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Ingenieros&amigos “Locos por el golf”
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  6 de octubre\, cierra el 6 de octubre.\nPrecio: Gratis.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/74346\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/74346
+END:VEVENT
+BEGIN:VEVENT
+UID:4d775156792220da1763@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Pequecircuito Zona W
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69889\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69889
+END:VEVENT
+BEGIN:VEVENT
+UID:80fc38c7ebc22407dc3b@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:IV Prueba Puntuable P&P
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69916\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69916
+END:VEVENT
+BEGIN:VEVENT
+UID:2862ccf4800d29e24631@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Torneo de Golf Pre Boda (Grupo Privado)
+LOCATION:Sherry Golf Jerez\, Jerez de la Frontera\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de junio\, cierra el 10 de septiembre.\nPrecio: 56 €.\nFicha oficial
+ : https://www.nextcaddy.com/tour/75590\nConfirma fechas y condiciones en l
+ a web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75590
+END:VEVENT
+END:VCALENDAR

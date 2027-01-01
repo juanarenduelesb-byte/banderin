@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Jaén
+X-WR-CALDESC:Torneos de golf: Jaén. Se actualiza cada mañana. https://ban
+ derin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f3e9607e5889fcff9ac7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pequecircuito Zona E
+LOCATION:Parque Deportivo la Garza\, Linares\, Jaén
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69883\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69883
+END:VEVENT
+BEGIN:VEVENT
+UID:debbb301b295d08a4129@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Torneo Senior Jaén (Sábado)
+LOCATION:Parque Deportivo la Garza\, Linares\, Jaén
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/70002\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70002
+END:VEVENT
+BEGIN:VEVENT
+UID:4199bb6ca85fac619892@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:XI Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Parque Deportivo la Garza\, Linares\, Jaén
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69974\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69974
+END:VEVENT
+END:VCALENDAR

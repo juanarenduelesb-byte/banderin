@@ -10,22 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:273a6d8769ca1581603d@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Reservas Salidas 31 de Diciembre
+UID:9cac0e8848931fb07a29@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Open Gastronomia y Golf
 LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
- //www.nextcaddy.com/tour/76450\nConfirma fechas y condiciones en la web de
+ //www.nextcaddy.com/tour/76534\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76450
+URL:https://www.nextcaddy.com/tour/76534
 END:VEVENT
 BEGIN:VEVENT
 UID:996df3eaf2b94320cd97@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:3ª Prueba Circuito Academia
@@ -40,7 +40,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc7809669bd90e3951f9b2/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:48af65c245f6ce7fd3ff@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:3ª Prueba Metas Amigos de Hato Verde
@@ -54,8 +54,81 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a980fa19678d915e8f50806/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:ec3235912b3d8c12f293@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Liga Interna Golf Invierno 2026-2027
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76409\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76409
+END:VEVENT
+BEGIN:VEVENT
+UID:2adf88c8f322394f5c2a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Golfistas de Sevilla\, Jornada 1 (Mañana 9:30)
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de diciembre\, cierra el 12 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76624\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76624
+END:VEVENT
+BEGIN:VEVENT
+UID:099ea87ca61a66ac1d1f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Golfistas de Sevilla\, Jornada 1 (Tarde 13:00)
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  30 de diciembre\, cierra el 12 de enero.\nPrecio: Gratis.\nFicha oficial:
+  https://www.nextcaddy.com/tour/76625\nConfirma fechas y condiciones en la
+  web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76625
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc2844ade55b7e8dda8@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Circuito Helvetia
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 29 de diciembre\, cierra el 19 de enero.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76588\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76588
+END:VEVENT
+BEGIN:VEVENT
+UID:49f1a32a5fda70baf425@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Campeonato de Sevilla
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69887\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69887
+END:VEVENT
+BEGIN:VEVENT
 UID:f2d5fc1dcc2e5085cf76@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:4ª Prueba Circuito Academia
@@ -70,7 +143,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc7849669bd90e395da7f7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:f887680d09179cc2eec5@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:4ª Prueba Metas Amigos de Hato Verde
@@ -84,8 +157,38 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a9810d09678d915e85dee85/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:e529597ca7373d2714a3@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Circuito Benjamín Zona W
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 23 de 
+ diciembre\, cierra el 22 de febrero.\nFicha oficial: https://www.nextcaddy
+ .com/tour/69865\nConfirma fechas y condiciones en la web del organizador. 
+ Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69865
+END:VEVENT
+BEGIN:VEVENT
+UID:07062e5dd919845cf052@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nInscripción: abre el 23 de 
+ diciembre\, cierra el 22 de febrero.\nFicha oficial: https://www.nextcaddy
+ .com/tour/69863\nConfirma fechas y condiciones en la web del organizador. 
+ Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69863
+END:VEVENT
+BEGIN:VEVENT
 UID:40861fec96ab130577a1@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:5ª Prueba Circuito Academia
@@ -100,7 +203,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc78a7669bd90e396b0353/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:469d0f2386f238b7655b@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:5ª Prueba Metas Amigos de Hato Verde
@@ -114,8 +217,81 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a98114b9678d915e882194e/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:f9021e5fb31acce8087a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - 1ª y 2ª Categoría
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 25 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76150\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76150
+END:VEVENT
+BEGIN:VEVENT
+UID:fea2025ec602ec800f29@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - 3ª Categoría
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 25 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76151\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76151
+END:VEVENT
+BEGIN:VEVENT
+UID:db50761808b304eae065@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real Club Sevilla Golf - Categoría Especial
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  19 de enero\, cierra el 23 de febrero.\nPrecio: 20 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76152\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76152
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac40f071257d6c24544@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Copa Andalucía Mid Amateur Masculino
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/69950\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69950
+END:VEVENT
+BEGIN:VEVENT
+UID:87720c0070a04db946e7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:III Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69915\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69915
+END:VEVENT
+BEGIN:VEVENT
 UID:901ae791b9a66022aad0@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:6ª Prueba Circuito Academia
@@ -130,7 +306,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc78db669bd90e397667b1/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:d77afd7242e49da24bf4@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:6ª Prueba Metas Amigos de Hato Verde
@@ -144,8 +320,22 @@ STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a98117b9678d915e8925d5b/summary
 END:VEVENT
 BEGIN:VEVENT
+UID:a31b43378e1ef586e8c7@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Pequecircuito Zona W
+LOCATION:Club Hato Verde\, Las Pajanosas\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69923\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69923
+END:VEVENT
+BEGIN:VEVENT
 UID:c5e07ff28456b1d0ad07@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:7ª Prueba Circuito Academia
@@ -160,7 +350,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc79a5669bd90e399d8f4c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:029d9c7bab7fb4b7b5d1@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:7ª Prueba Metas Amigos de Hato Verde
@@ -175,7 +365,7 @@ URL:https://www.golfdirecto.com/micro/game/6af0cce918fc8072fbc1942c/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc693afdf707ba8557e@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Gran Final Prueba Circuito Academia
@@ -190,7 +380,7 @@ URL:https://www.golfdirecto.com/micro/game/6afc79d8669bd90e39a42c86/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:ad365ba3a23fa53c27d1@banderin.es
-DTSTAMP:20261231T203100Z
+DTSTAMP:20270101T011056Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Prueba Final Metas Amigos de Hato Verde
@@ -202,5 +392,131 @@ DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.golfdirecto.com/micro/game/6a9811be9678d915e8a88c62/summary
+END:VEVENT
+BEGIN:VEVENT
+UID:433148a6da05568569de@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:IX Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69959\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69959
+END:VEVENT
+BEGIN:VEVENT
+UID:b3c6a3ac0a9c6b919396@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Torneo Senior Sevilla
+LOCATION:Club Zaudín Golf\, Tomares\, Sevilla
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69975\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69975
+END:VEVENT
+BEGIN:VEVENT
+UID:73aa97164cf02f3b266d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Copa Maestranza
+LOCATION:Real Club Sevilla Golf\, Alcala de Guadaira\, Sevilla
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69990\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69990
+END:VEVENT
+BEGIN:VEVENT
+UID:083e5b93da3c5318186d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Final Zona Andalucía Occidental Circuito 5ª Categoría
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69973\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69973
+END:VEVENT
+BEGIN:VEVENT
+UID:6970e219df172a0333db@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Pequecircuito Zona W
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69978\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69978
+END:VEVENT
+BEGIN:VEVENT
+UID:9be02e9033726e0e002d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Torneo Interescolar de Andalucía Occidental
+LOCATION:Escuela Pública la Cartuja\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Stableford - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69980\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69980
+END:VEVENT
+BEGIN:VEVENT
+UID:46d2d1d963b056fcbe0e@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Hexagonal Senior de Andalucía
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/75440\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75440
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1bdd65505d953e5746@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Benjamin Zona W
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70021\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70021
+END:VEVENT
+BEGIN:VEVENT
+UID:177879edd85c9eda207a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:Real Club Pineda de Sevilla\, Sevilla\, Sevilla
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70022\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70022
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Escuela de Golf Miguel ángel Jiménez
+X-WR-CALDESC:Torneos de golf: Escuela de Golf Miguel ángel Jiménez. Se ac
+ tualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5c74f287529f81c848c4@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LIGAS MAJ - 18 Hoyos - Enero
+LOCATION:Escuela de Golf Miguel ángel Jiménez\, Torremolinos\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 7 de enero.\nPrecio: 10 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76112\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76112
+END:VEVENT
+BEGIN:VEVENT
+UID:f04f4814db711e69deee@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LIGAS MAJ - 9 Hoyos - Enero
+LOCATION:Escuela de Golf Miguel ángel Jiménez\, Torremolinos\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  9 de diciembre\, cierra el 7 de enero.\nPrecio: 5 €.\nFicha oficial: ht
+ tps://www.nextcaddy.com/tour/76113\nConfirma fechas y condiciones en la we
+ b del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76113
+END:VEVENT
+BEGIN:VEVENT
+UID:4e5069afde0b10c7e388@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:IV Prueba Circuito 4ª\, 5ª y 6ª categoría campo corto
+LOCATION:Escuela de Golf Miguel ángel Jiménez\, Torremolinos\, Málaga
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69925\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69925
+END:VEVENT
+BEGIN:VEVENT
+UID:ec96537e0193cf662778@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Campeonato de Andalucía Sub 16 y Benjamín P&P
+LOCATION:Escuela de Golf Miguel ángel Jiménez\, Torremolinos\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69962\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69962
+END:VEVENT
+BEGIN:VEVENT
+UID:5bc5755458032526be12@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Pequecircuito Zona C
+LOCATION:Escuela de Golf Miguel ángel Jiménez\, Torremolinos\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/70016\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70016
+END:VEVENT
+END:VCALENDAR

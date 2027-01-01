@@ -10,18 +10,148 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0a990277c9bd81b95d27@banderin.es
-DTSTAMP:20261231T203100Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Vobs Competiton
+UID:53d4f8591f41297d280c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Torneo de Año Nuevo
 LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
-  31 de diciembre\, cierra el 31 de diciembre.\nPrecio: Gratis.\nFicha ofic
- ial: https://www.nextcaddy.com/tour/76630\nConfirma fechas y condiciones e
+  25 de noviembre\, cierra el 30 de diciembre.\nPrecio: 40 €.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/75618\nConfirma fechas y condiciones e
  n la web del organizador. Vía Banderín.
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-URL:https://www.nextcaddy.com/tour/76630
+URL:https://www.nextcaddy.com/tour/75618
+END:VEVENT
+BEGIN:VEVENT
+UID:de4275798ab657d7af3a@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 J. Circuito Vng 2026. Categoria Bronce (26\,1 - 36)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 27 de noviembre\, cierra el 1 de enero.\nPrecio: Gratis.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76146\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76146
+END:VEVENT
+BEGIN:VEVENT
+UID:a42be53866178b24f810@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 J. Circuito Vng 2026. Categoria Oro (0 - 14)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
+ e el 27 de noviembre\, cierra el 1 de enero.\nPrecio: Gratis.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76144\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76144
+END:VEVENT
+BEGIN:VEVENT
+UID:b01da8d42f77e178197f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:6 J. Circuito Vng 2026. Categoria Plata (14\,1 - 26)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Circuito comercial - Stableford - Individual\nInscripción: abr
+ e el 27 de noviembre\, cierra el 1 de enero.\nPrecio: Gratis.\nFicha ofici
+ al: https://www.nextcaddy.com/tour/76145\nConfirma fechas y condiciones en
+  la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76145
+END:VEVENT
+BEGIN:VEVENT
+UID:7245309abf298a38dc2e@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Torneo de Santa Apolonia
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  23 de diciembre\, cierra el 23 de diciembre.\nPrecio: Gratis.\nFicha ofic
+ ial: https://www.nextcaddy.com/tour/76394\nConfirma fechas y condiciones e
+ n la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76394
+END:VEVENT
+BEGIN:VEVENT
+UID:9d301ed4861f7a79862e@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Puntuable Zonal Nacional (Masculino y Femenino)
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69879\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69879
+END:VEVENT
+BEGIN:VEVENT
+UID:61e6e5c1dfed6ce9dcc4@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Circuito Femenino Sábado
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Absoluto - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69909\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69909
+END:VEVENT
+BEGIN:VEVENT
+UID:a3245938c693e9d8949b@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Torneo Senior de Cádiz
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69951\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69951
+END:VEVENT
+BEGIN:VEVENT
+UID:88d545f1a04b8e4d7702@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Circuito Benjamín Zona W
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69995\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69995
+END:VEVENT
+BEGIN:VEVENT
+UID:83df5d7a73d6d9c5c2f0@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Circuito Juvenil Zona W
+LOCATION:Villa Nueva Golf Resort\, Puerto Real\, Cádiz
+DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.n
+ extcaddy.com/tour/69994\nConfirma fechas y condiciones en la web del organ
+ izador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69994
 END:VEVENT
 END:VCALENDAR

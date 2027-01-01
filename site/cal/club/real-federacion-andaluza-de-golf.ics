@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Federacion Andaluza de Golf
+X-WR-CALDESC:Torneos de golf: Real Federacion Andaluza de Golf. Se actualiz
+ a cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d76c795dc0f659e5280c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Copa Andalucia Masculina 2027 (Expedición)
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Individual\nInscripción: abre el 9 de 
+ diciembre\, cierra el 17 de diciembre.\nPrecio: 500 €.\nFicha oficial: h
+ ttps://www.nextcaddy.com/tour/76011\nConfirma fechas y condiciones en la w
+ eb del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76011
+END:VEVENT
+BEGIN:VEVENT
+UID:ac69e3c742c572c1f8b2@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Circuito Miguel Ángel Jiménez
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69897\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69897
+END:VEVENT
+BEGIN:VEVENT
+UID:45cf56b27446cd90149d@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Campeonato Interclubs de Andalucía P&P
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Clubes y equipos - Medal Play - Equipos\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/75751\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75751
+END:VEVENT
+BEGIN:VEVENT
+UID:72255f59fd5caa98635c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Campeonato Andalucía Senior
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Senior - Medal Play - Individual\nFicha oficial: https://www.ne
+ xtcaddy.com/tour/69947\nConfirma fechas y condiciones en la web del organi
+ zador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69947
+END:VEVENT
+BEGIN:VEVENT
+UID:43284fe4de2768477b9c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Campeonato Andalucía Interclubs Infantil y Cadete
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Juvenil - Medal Play - Equipos\nFicha oficial: https://www.next
+ caddy.com/tour/69989\nConfirma fechas y condiciones en la web del organiza
+ dor. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69989
+END:VEVENT
+BEGIN:VEVENT
+UID:8b81c6ac988a2ca6505f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Cuadrangular Mid Amateur Masculino
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Mid-Amateur - Medal Play - Equipos\nFicha oficial: https://www.
+ nextcaddy.com/tour/70005\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70005
+END:VEVENT
+BEGIN:VEVENT
+UID:d32faef5e8588287cf94@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Cuadrangular Andalucía- Canarias- Galicia- Madrid P&P
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Absoluto - Medal Play - Equipos\nFicha oficial: https://www.nex
+ tcaddy.com/tour/70011\nConfirma fechas y condiciones en la web del organiz
+ ador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70011
+END:VEVENT
+BEGIN:VEVENT
+UID:18e89ff4cde4f0975e65@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Campeonato Andalucía de Profesionales
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Profesional - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/75750\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/75750
+END:VEVENT
+BEGIN:VEVENT
+UID:16e228a20ce2f577a630@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Campeonato Andalucía FEM Categoría Mid Amateur
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Mid-Amateur - Medal Play - Individual\nFicha oficial: https://w
+ ww.nextcaddy.com/tour/70028\nConfirma fechas y condiciones en la web del o
+ rganizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/70028
+END:VEVENT
+BEGIN:VEVENT
+UID:50121e77ad958d57269f@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Campeonato Andalucía Golf Adaptado
+LOCATION:Real Federacion Andaluza de Golf\, Málaga
+DESCRIPTION:Adaptado - Stableford - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69993\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69993
+END:VEVENT
+END:VCALENDAR

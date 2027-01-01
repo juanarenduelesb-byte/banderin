@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Federacion de Golf de Madrid
+X-WR-CALDESC:Torneos de golf: Real Federacion de Golf de Madrid. Se actuali
+ za cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d04a7081104783c2816c@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Torneo de Ganadores Profesionales 2026
+LOCATION:Real Federacion de Golf de Madrid\, Madrid
+DESCRIPTION:Profesional - Medal Play - Individual\nInscripción: abre el 16
+  de diciembre\, cierra el 16 de diciembre.\nFicha oficial: https://www.nex
+ tcaddy.com/tour/76214\nConfirma fechas y condiciones en la web del organiz
+ ador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76214
+END:VEVENT
+END:VCALENDAR

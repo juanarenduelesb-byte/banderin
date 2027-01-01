@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - el Campanario Ocio y Turismo
+X-WR-CALDESC:Torneos de golf: el Campanario Ocio y Turismo. Se actualiza ca
+ da mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0ccfda052b9b555c8b72@banderin.es
+DTSTAMP:20270101T011056Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Trofeo de Match-Play de Andalucia P&P
+LOCATION:el Campanario Ocio y Turismo\, Estepona\, Málaga
+DESCRIPTION:Absoluto - Match Play - Individual\nFicha oficial: https://www.
+ nextcaddy.com/tour/69976\nConfirma fechas y condiciones en la web del orga
+ nizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/69976
+END:VEVENT
+END:VCALENDAR
