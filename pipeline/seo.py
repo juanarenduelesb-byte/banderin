@@ -84,6 +84,22 @@ TEMPORADAS = [
      'kw': r'navid|nadal|nochebuena|nochevieja|a[nñ]o nuevo|reyes|christmas|xmas|turr[oó]n|bel[eé]n|pap[aá] noel|santa claus|san silvestre|inocentes',
      'dias': [((12, 24), 'Nochebuena'), ((12, 25), 'Navidad'), ((12, 31), 'Nochevieja'), ((1, 1), 'Año Nuevo'), ((1, 6), 'Reyes')]},
 ]
+# Categorías con página propia («torneos de golf senior en Andalucía»). Se reconocen por los campos que ya trae cada torneo
+# (cat o sex), nunca por adivinar el nombre. Con menos de MIN_TEMP torneos: España en noindex, comunidad sin página.
+CATEGORIAS = [
+    {'slug': 'senior', 'h': 'senior', 'corto': 'Senior', 'campo': 'cat', 'valor': 'Senior', 'golf': 'golf senior',
+     'quien': ('¿Quién puede jugar un torneo senior?',
+               'Jugadores a partir de la edad que fije cada convocatoria, con licencia en vigor. La edad mínima, el hándicap '
+               'y si es solo para socios cambian de un torneo a otro: la ficha oficial lo indica.')},
+    {'slug': 'juvenil', 'h': 'juveniles', 'corto': 'Juveniles', 'campo': 'cat', 'valor': 'Juvenil', 'golf': 'golf juvenil',
+     'quien': ('¿Quién puede jugar un torneo juvenil?',
+               'Jugadores de las categorías de formación (benjamín, alevín, infantil, cadete, júnior...) con licencia en vigor. '
+               'Cada convocatoria fija sus edades y límites de hándicap: la ficha oficial lo indica.')},
+    {'slug': 'femenino', 'h': 'femeninos', 'corto': 'Femeninos', 'campo': 'sex', 'valor': 'Femenino', 'golf': 'golf femenino',
+     'quien': ('¿Quién puede jugar un torneo femenino?',
+               'Jugadoras con licencia en vigor. Algunos son abiertos y otros solo para socias del club, con sus propios límites '
+               'de hándicap o edad: la ficha oficial de cada torneo lo indica.')},
+]
 MIN_TEMP = 3  # con menos torneos la página de temporada no se indexa (España) o no se genera (comunidad)
 e = html.escape
 
@@ -664,6 +680,60 @@ def temp_visible(tp):
     return ini - dt.timedelta(days=45) <= TODAY <= fin
 
 
+def cat_ts(cg, ts):
+    return [t for t in ts if t.get(cg['campo']) == cg['valor']]
+
+
+def cat_link(cg, path, n):
+    return '<a class="btn ghost" href="%s%s/">%s: %d</a>' % (path, cg['slug'], e(cg['corto']), n)
+
+
+def cat_page(cg, path, place, ts_all, crumb_items, extra_nav, counts, current_ccaa, min_n=MIN_TEMP):
+    """Página «Torneos de golf <categoría> en <lugar>». Devuelve el número de torneos (indexable si >= min_n)."""
+    ts = cat_ts(cg, ts_all)
+    n = len(ts)
+    h = cg['h']
+    yr = d(ts[0]['s']).year if ts else TODAY.year
+    title = fit('Torneos de golf %s en %s %d | Banderín' % (h, place, yr), 'Torneos de golf %s en %s | Banderín' % (h, place),
+                'Torneos de golf %s en %s' % (h, place))
+    if n:
+        clubs = len({t.get('club') for t in ts if t.get('club')})
+        opn = sum(1 for t in ts if is_open(t))
+        hasta = max(t['s'] for t in ts)
+        nxt = ts[0]
+        desc = ('%s de %s en %s hasta %s: fechas, clubes e inscripción. Revisado cada mañana.'
+                % (plural(n, 'torneo', 'torneos').capitalize(), cg['golf'], place, '%s de %d' % (MES[d(hasta).month - 1], d(hasta).year)))
+        intro = 'En %s hay %s de %s publicados, en %s, hasta el %s de %d. ' % (
+            place, plural(n, 'torneo', 'torneos'), cg['golf'], plural(clubs, 'club', 'clubes'), flong(hasta), d(hasta).year)
+        intro += 'El próximo: %s, el %s%s. ' % (nxt['n'], flong(max(nxt['s'], ISO)), ' en %s' % nxt['club'] if nxt.get('club') else '')
+        if opn:
+            intro += ('%d tienen la inscripción abierta ahora mismo. ' % opn) if opn > 1 else 'Uno tiene la inscripción abierta ahora mismo. '
+        intro += 'Cada torneo enlaza a su ficha oficial para inscribirte.'
+    else:
+        desc = 'Torneos de %s en %s: calendario de federaciones y clubes, revisado cada mañana.' % (cg['golf'], place)
+        intro = ('Ahora mismo no hay torneos de %s publicados en %s. Abajo tienes los próximos torneos; '
+                 'esta página se revisa cada mañana.' % (cg['golf'], place))
+    fq = [('¿Qué torneos de %s hay en %s?' % (cg['golf'], place),
+           ('Ahora mismo hay %s en %s. La lista de arriba los ordena por fecha.' % (plural(n, 'torneo', 'torneos'), place))
+           if n else 'Todavía no hay ninguno publicado. Vuelve en unos días: la lista se revisa cada mañana.'),
+          cg['quien'],
+          ('¿Cómo me inscribo?',
+           'Cada torneo enlaza a su ficha oficial en la federación, el club o la plataforma de inscripción. La inscripción y el pago '
+           'se hacen allí; Banderín solo te lleva a la página correcta.')]
+    faq_html = '<section class="faq"><h2>Preguntas frecuentes</h2>%s</section>' % ''.join(
+        '<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in fq)
+    if n:
+        listing = month_groups(ts)
+    else:
+        nxt8 = ts_all[:8]
+        listing = ('<section class="month"><h2>Próximos torneos en %s</h2><ol class="evs">%s</ol></section>' % (
+            e(place), ''.join(event_li(t) for t in nxt8))) if nxt8 else ''
+    robots = None if n >= min_n else 'noindex,follow'
+    page(path, title, desc, 'Torneos de golf %s en %s' % (h, place), cg['corto'], place, ts, crumb_items,
+         extra_nav, counts, current_ccaa, intro=intro, faq_html=faq_html, listing=listing, robots=robots)
+    return n
+
+
 def cal_link(cal):
     kind, name = cal
     web = 'webcal://%s/cal/%s/%s.ics' % (BASE.split('://', 1)[1], kind, slug(name))
@@ -769,6 +839,7 @@ def main():
 
     we_ccaa = {}  # comunidad -> torneos este finde
     temp_ccaa = {}  # temporada -> {comunidad: torneos}
+    cat_ccaa = {}  # categoría -> {comunidad: torneos}
     for c, (short, provs) in CCAA.items():
         ts = by_c.get(c, [])
         cs = ccaa_slug(c)
@@ -794,6 +865,19 @@ def main():
                 temp_ccaa.setdefault(tp['slug'], {})[c] = k
                 if temp_visible(tp):
                     tlinks.append(temp_link(tp, path, k))
+        for cg in CATEGORIAS:
+            k = len(cat_ts(cg, ts))
+            if k >= MIN_TEMP:
+                gpath = path + cg['slug'] + '/'
+                otras = [cat_link(o, path, len(cat_ts(o, ts))) for o in CATEGORIAS if o is not cg and len(cat_ts(o, ts)) >= MIN_TEMP]
+                cat_page(cg, gpath, short, ts, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path), (cg['corto'], gpath)],
+                         '<p class="cta"><a class="btn ghost" href="%s">Todos los torneos en %s</a>'
+                         '<a class="btn ghost" href="/%s/%s/">%s en toda España</a>%s</p>' % (
+                             path, e(short), HUB, cg['slug'], e(cg['corto']), ''.join(otras)),
+                         counts, c)
+                pages.append((gpath, True))
+                cat_ccaa.setdefault(cg['slug'], {})[c] = k
+                tlinks.append(cat_link(cg, path, k))
         page(path, title, desc, 'Torneos de golf en %s' % short, c, short, ts,
              [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c, path)],
              (('<p class="cta">%s%s</p>' % (we_link(path, nwe) if nwe else '', ''.join(tlinks))) if nwe or tlinks else '') + subnav('Por provincia', plinks), counts, c, ALIAS.get(c), ('ccaa', c),
@@ -971,6 +1055,21 @@ def main():
             hp.write_text(hp.read_text(encoding='utf-8').replace(
                 '<a class="btn primary" href="/#lista">Abrir el buscador</a>',
                 '<a class="btn primary" href="/#lista">Abrir el buscador</a>' + temp_link(tp, '/%s/' % HUB, k), 1), encoding='utf-8')
+
+    # Categorías en toda España (senior, juvenil, femenino), con enlace a cada comunidad que tiene la suya
+    for cg in CATEGORIAS:
+        gpath = '/%s/%s/' % (HUB, cg['slug'])
+        gl = ['<a href="/%s/%s/%s/">%s <span>%d</span></a>' % (HUB, ccaa_slug(c), cg['slug'], e(CCAA[c][0].replace('la Comunidad', 'Comunidad').replace('el País', 'País')), k)
+              for c, k in sorted(cat_ccaa.get(cg['slug'], {}).items(), key=lambda x: -x[1])]
+        otras = ''.join(cat_link(o, '/%s/' % HUB, len(cat_ts(o, T))) for o in CATEGORIAS if o is not cg and len(cat_ts(o, T)) >= MIN_TEMP)
+        k = cat_page(cg, gpath, 'España', T, [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (cg['corto'], gpath)],
+                     ('<p class="cta">%s</p>' % otras if otras else '') + subnav('%s por comunidad' % cg['corto'], gl), counts, None)
+        pages.append((gpath, k >= MIN_TEMP))
+        if k >= MIN_TEMP:
+            hp = hub_dir / 'index.html'
+            hp.write_text(hp.read_text(encoding='utf-8').replace(
+                '<a class="btn primary" href="/#lista">Abrir el buscador</a>',
+                '<a class="btn primary" href="/#lista">Abrir el buscador</a>' + cat_link(cg, '/%s/' % HUB, k), 1), encoding='utf-8')
 
     # Índice de clubes
     if CLUBS:
