@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club de Golf de Bejar
+X-WR-CALDESC:Torneos de golf: Club de Golf de Bejar. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1dd78ca828e901d4085c@banderin.es
+DTSTAMP:20270101T141147Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:III Prueba del Circuito de P&P de CyL 2027 (Valedera Sace P&P)
+LOCATION:Club de Golf de Bejar\, Bejar\, Salamanca
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
+ e el 22 de febrero\, cierra el 16 de marzo.\nPrecio: 12 €.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/76656\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76656
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Aldeamayor Club de Golf
+X-WR-CALDESC:Torneos de golf: Aldeamayor Club de Golf. Se actualiza cada ma
+ ñana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:dad263da5e7145b3973e@banderin.es
+DTSTAMP:20270101T141147Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:VIII Campeonato de Dobles de P&P de Cyl 2027
+LOCATION:Aldeamayor Club de Golf\, Aldeamayor de San Martin\, Valladolid
+DESCRIPTION:Social de club - Medal Play - Parejas\nInscripción: abre el 1 
+ de junio\, cierra el 23 de junio.\nPrecio: 15 €.\nFicha oficial: https:/
+ /www.nextcaddy.com/tour/76660\nConfirma fechas y condiciones en la web del
+  organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76660
+END:VEVENT
+END:VCALENDAR

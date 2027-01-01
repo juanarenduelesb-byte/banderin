@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Club Deportivo Golf Sotoverde
+X-WR-CALDESC:Torneos de golf: Club Deportivo Golf Sotoverde. Se actualiza c
+ ada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0a015d6c4465a8c82e0f@banderin.es
+DTSTAMP:20270101T141147Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:II Copa Castilla y Leon de P&P 2026 (Valedera SACE P&P)
+LOCATION:Club Deportivo Golf Sotoverde\, Arroyo de la Encomienda\, Valladol
+ id
+DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
+  19 de mayo\, cierra el 16 de junio.\nPrecio: Gratis.\nFicha oficial: http
+ s://www.nextcaddy.com/tour/76657\nConfirma fechas y condiciones en la web 
+ del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76657
+END:VEVENT
+END:VCALENDAR

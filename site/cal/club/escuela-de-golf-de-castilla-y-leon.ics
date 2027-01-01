@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Escuela de Golf de Castilla y Leon
+X-WR-CALDESC:Torneos de golf: Escuela de Golf de Castilla y Leon. Se actual
+ iza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0b5da32fbd739fc78180@banderin.es
+DTSTAMP:20270101T141147Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:I Prueba del Circuito de P&P de CyL 2027 (Valedera Sace P&P)
+LOCATION:Escuela de Golf de Castilla y Leon\, Valladolid\, Valladolid
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
+ e el 27 de enero\, cierra el 23 de febrero.\nPrecio: 12 €.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/76654\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76654
+END:VEVENT
+END:VCALENDAR

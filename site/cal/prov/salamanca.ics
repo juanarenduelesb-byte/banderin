@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4da126b9b48f26adf765@banderin.es
-DTSTAMP:20270101T011056Z
+DTSTAMP:20270101T141147Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Prueba Clasificatoria Gran Premio (La Valmuza Golf)
@@ -25,7 +25,7 @@ URL:https://www.nextcaddy.com/tour/75818
 END:VEVENT
 BEGIN:VEVENT
 UID:52fd7221b917ce0b4b0a@banderin.es
-DTSTAMP:20270101T011056Z
+DTSTAMP:20270101T141147Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:I Puntuable Zonal Castilla Leon Extremadura (Valedera SACE)
@@ -37,5 +37,20 @@ DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/76590
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd78ca828e901d4085c@banderin.es
+DTSTAMP:20270101T141147Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:III Prueba del Circuito de P&P de CyL 2027 (Valedera Sace P&P)
+LOCATION:Club de Golf de Bejar\, Bejar\, Salamanca
+DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
+ e el 22 de febrero\, cierra el 16 de marzo.\nPrecio: 12 €.\nFicha oficia
+ l: https://www.nextcaddy.com/tour/76656\nConfirma fechas y condiciones en 
+ la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.nextcaddy.com/tour/76656
 END:VEVENT
 END:VCALENDAR
