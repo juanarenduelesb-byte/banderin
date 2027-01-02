@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2e6aa46f34008e35f212@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Circuito P&P - E.g. Monteprincipe
-LOCATION:Club de Golf Isla del Fraile
+LOCATION:Club de Golf Isla del Fraile\, Águilas\, Murcia
 DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
  tps://www.golfdirecto.com/micro/game/6b12b7816efeb88424ad33fc/summary\nCon
  firma fechas y condiciones en la web del organizador. Vía Banderín.

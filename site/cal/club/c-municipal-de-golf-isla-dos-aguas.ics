@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:772831ca12589697ca26@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Prueba Clasificatoria Gran Premio (Isla Dos Aguas)
-LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia
+LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia\, Palencia
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
  //www.nextcaddy.com/tour/75815\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
@@ -25,11 +25,11 @@ URL:https://www.nextcaddy.com/tour/75815
 END:VEVENT
 BEGIN:VEVENT
 UID:4e762751baa3c74fb8ce@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Ultima Prueba Clasificatoria Gran Premio (CMG Isla Dos Aguas)
-LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia
+LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia\, Palencia
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   8 de marzo\, cierra el 16 de marzo.\nPrecio: 18 €.\nFicha oficial: http
  s://www.nextcaddy.com/tour/75825\nConfirma fechas y condiciones en la web 
@@ -40,11 +40,11 @@ URL:https://www.nextcaddy.com/tour/75825
 END:VEVENT
 BEGIN:VEVENT
 UID:970c45f2d6f8d55f3a3b@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:XXI Campeonato de P&P de Cyl 2026 (Valedero SACE P&P)
-LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia
+LOCATION:C Municipal de Golf Isla Dos Aguas\, Palencia\, Palencia
 DESCRIPTION:Social de club - Medal Play - Individual\nInscripción: abre el
   3 de junio\, cierra el 29 de junio.\nPrecio: 15 €.\nFicha oficial: http
  s://www.nextcaddy.com/tour/76658\nConfirma fechas y condiciones en la web 

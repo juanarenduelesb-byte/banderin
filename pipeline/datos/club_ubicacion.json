@@ -268,6 +268,14 @@ null,
 -4.061
 ]
 ],
+"C Municipal de Golf Isla Dos Aguas": [
+"Palencia",
+"Palencia",
+[
+42.01,
+-4.524
+]
+],
 "C. Municipal de Golf Isla Dos Aguas": [
 "Palencia",
 "Palencia",
@@ -1128,6 +1136,14 @@ null
 [
 38.716,
 0.053
+]
+],
+"Club de Golf Isla del Fraile": [
+"Águilas",
+"Murcia",
+[
+37.406,
+-1.583
 ]
 ],
 "Club de Golf Jaca": [
@@ -2341,12 +2357,28 @@ null,
 -16.251
 ]
 ],
+"Golf el Maderal": [
+"El Maderal",
+"Zamora",
+[
+41.282,
+-5.623
+]
+],
 "Golf el Rompido": [
 "Cartaya",
 "Huelva",
 [
 37.281,
 -7.151
+]
+],
+"Golf la Roca": [
+"La Roca del Vallès",
+"Barcelona",
+[
+41.583,
+2.333
 ]
 ],
 "Golf los Lagos": [
@@ -2379,6 +2411,14 @@ null,
 [
 40.577,
 -3.927
+]
+],
+"Grijota Golf S L": [
+"Grijota",
+"Palencia",
+[
+42.053,
+-4.583
 ]
 ],
 "Grijota Golf S.l.": [
@@ -2542,6 +2582,14 @@ null,
 ]
 ],
 "La Finca -algorfa Golf": [
+"Algorfa",
+"Alicante",
+[
+38.086,
+-0.796
+]
+],
+"La Finca Golf": [
 "Algorfa",
 "Alicante",
 [
@@ -2853,6 +2901,14 @@ null,
 -6.136
 ]
 ],
+"Naturavila Golf": [
+"Ávila",
+"Ávila",
+[
+40.657,
+-4.7
+]
+],
 "New Sierra Golf": [
 "Balsicas",
 "Murcia",
@@ -2963,6 +3019,22 @@ null,
 [
 37.987,
 -1.13
+]
+],
+"Puig Campana Golf": [
+"Finestrat",
+"Alicante",
+[
+38.567,
+-0.212
+]
+],
+"Quinto Coto Golf": [
+"Villanueva de la Serena",
+"Badajoz",
+[
+38.977,
+-5.797
 ]
 ],
 "RCG La Peñaza": [
@@ -3535,6 +3607,14 @@ null,
 [
 28.211,
 -16.78
+]
+],
+"The Alto Club": [
+"San Roque",
+"Cádiz",
+[
+36.21,
+-5.385
 ]
 ],
 "The San Roque Club": [

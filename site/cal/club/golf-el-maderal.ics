@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4fec0de763619e797f30@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Prueba Clasificatoria Gran Premio (Maderal)
-LOCATION:Golf el Maderal\, Maderal\, El
+LOCATION:Golf el Maderal\, El Maderal\, Zamora
 DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
  //www.nextcaddy.com/tour/76196\nConfirma fechas y condiciones en la web de
  l organizador. Vía Banderín.
@@ -25,11 +25,11 @@ URL:https://www.nextcaddy.com/tour/76196
 END:VEVENT
 BEGIN:VEVENT
 UID:b3bdb190e0b88f33b26d@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:II Prueba del Circuito de P&P de CyL 2027 (Valedera Sace P&P)
-LOCATION:Golf el Maderal\, Maderal\, El
+LOCATION:Golf el Maderal\, El Maderal\, Zamora
 DESCRIPTION:Circuito comercial - Medal Play - Individual\nInscripción: abr
  e el 22 de febrero\, cierra el 16 de marzo.\nPrecio: 12 €.\nFicha oficia
  l: https://www.nextcaddy.com/tour/76655\nConfirma fechas y condiciones en 
@@ -40,11 +40,11 @@ URL:https://www.nextcaddy.com/tour/76655
 END:VEVENT
 BEGIN:VEVENT
 UID:682e2b9485fb83fcd659@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Final de Ranking Match Play P&P 2027
-LOCATION:Golf el Maderal\, Maderal\, El
+LOCATION:Golf el Maderal\, El Maderal\, Zamora
 DESCRIPTION:Clubes y equipos - Match Play - Equipos\nInscripción: abre el 
  1 de julio\, cierra el 27 de julio.\nPrecio: Gratis.\nFicha oficial: https
  ://www.nextcaddy.com/tour/76659\nConfirma fechas y condiciones en la web d

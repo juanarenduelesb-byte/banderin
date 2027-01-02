@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7e47feafbd54c760311f@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Jornada Regular
-LOCATION:Golf la Roca
+LOCATION:Golf la Roca\, La Roca del Vallès\, Barcelona
 DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
   18 de febrero\, cierra el 10 de marzo.\nFicha oficial: https://www.golfdi
  recto.com/micro/game/6b12d0d30becdadb321e6a06/summary\nConfirma fechas y c

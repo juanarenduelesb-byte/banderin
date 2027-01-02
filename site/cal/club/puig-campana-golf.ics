@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:f7cd682cb9abe4992ea3@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:4 Man Texas Scramble - Puig Campana - 112966
-LOCATION:Puig Campana Golf
+LOCATION:Puig Campana Golf\, Finestrat\, Alicante
 DESCRIPTION:Social de club - Scramble - Parejas\nFicha oficial: https://www
  .golfdirecto.com/micro/game/6b2cecba001131f4f48ff5b8/summary\nConfirma fec
  has y condiciones en la web del organizador. Vía Banderín.

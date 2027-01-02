@@ -10,8 +10,22 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:bdc2c4c76eecb98789ec@banderin.es
+DTSTAMP:20270102T125254Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:XV Torneo de Reyes
+LOCATION:Club de Golf Candeleda\, Candeleda\, Ávila
+DESCRIPTION:Social de club - Stableford - Individual\nFicha oficial: https:
+ //www.golfdirecto.com/micro/game/6b38ccca3a3ed11c359a8093/summary\nConfirm
+ a fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b38ccca3a3ed11c359a8093/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:30155f2ab967fa1c66f3@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Prueba Clasificatoria Gran Premio (Navaluenga)
@@ -24,8 +38,22 @@ STATUS:CONFIRMED
 URL:https://www.nextcaddy.com/tour/75819
 END:VEVENT
 BEGIN:VEVENT
+UID:7d496860ac473123eb22@banderin.es
+DTSTAMP:20270102T125254Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Lcsc Fin de Semana Match Play Jornada 1
+LOCATION:Naturavila Golf\, Ávila\, Ávila
+DESCRIPTION:Clubes y equipos - Match Play - Equipos\nFicha oficial: https:/
+ /www.golfdirecto.com/micro/game/6b07dd2d6549a3fb781bc0ab/summary\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b07dd2d6549a3fb781bc0ab/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:5fb720a826bdb25e98ad@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Ryder Grow Vs Navaluenga

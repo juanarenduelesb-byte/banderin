@@ -11,12 +11,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:847b7d7018779e456149@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Rencontre AGFCB 04 – La Finca Golf – Mardi 2 février – 79 
  € / 85 € + PAF 5 € ! COPA CANADA ! 32 PLACES DISPONIBLES
-LOCATION:La Finca Golf
+LOCATION:La Finca Golf\, Algorfa\, Alicante
 DESCRIPTION:Social de club - Stableford - Parejas\nInscripción: abre el 29
   de noviembre\, cierra el 31 de enero.\nFicha oficial: https://www.golfdir
  ecto.com/micro/game/6b0c5780e06ca66a3205e847/summary\nConfirma fechas y co
@@ -27,11 +27,11 @@ URL:https://www.golfdirecto.com/micro/game/6b0c5780e06ca66a3205e847/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:092a046bf14dea3105f8@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:CLG 12 Series 2027 Round 8 - La Finca - 113019
-LOCATION:La Finca Golf
+LOCATION:La Finca Golf\, Algorfa\, Alicante
 DESCRIPTION:Circuito comercial - Stableford - Individual\nFicha oficial: ht
  tps://www.golfdirecto.com/micro/game/6b2a9a51988f91512cf18c81/summary\nCon
  firma fechas y condiciones en la web del organizador. Vía Banderín.

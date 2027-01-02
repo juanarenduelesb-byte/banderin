@@ -154,7 +154,7 @@
 "ccaa": "Castilla y León",
 "city": "Palencia",
 "name": "C Municipal de Golf Isla Dos Aguas",
-"prov": ""
+"prov": "Palencia"
 },
 "cabanillas-casa-de-campo-golf": {
 "ccaa": "Castilla-La Mancha",
@@ -848,9 +848,9 @@
 },
 "golf-el-maderal": {
 "ccaa": "Castilla y León",
-"city": "Maderal, El",
+"city": "El Maderal",
 "name": "Golf el Maderal",
-"prov": ""
+"prov": "Zamora"
 },
 "golf-el-rompido": {
 "ccaa": "Andalucía",
@@ -1022,9 +1022,9 @@
 },
 "la-finca-golf": {
 "ccaa": "Comunitat Valenciana",
-"city": "",
+"city": "Algorfa",
 "name": "La Finca Golf",
-"prov": ""
+"prov": "Alicante"
 },
 "la-hacienda-links-golf-resort": {
 "ccaa": "Andalucía",
@@ -1226,9 +1226,9 @@
 },
 "quinto-coto-golf": {
 "ccaa": "Extremadura",
-"city": "",
+"city": "Villanueva de la Serena",
 "name": "Quinto Coto Golf",
-"prov": ""
+"prov": "Badajoz"
 },
 "rcg-la-penaza": {
 "ccaa": "Aragón",
@@ -1496,9 +1496,9 @@
 },
 "the-alto-club": {
 "ccaa": "Andalucía",
-"city": "",
+"city": "San Roque",
 "name": "The Alto Club",
-"prov": ""
+"prov": "Cádiz"
 },
 "the-san-roque-club": {
 "ccaa": "Andalucía",

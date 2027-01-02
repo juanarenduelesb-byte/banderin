@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - Real Club de Golf las Rozas de Madrid
+X-WR-CALDESC:Torneos de golf: Real Club de Golf las Rozas de Madrid. Se act
+ ualiza cada mañana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:627f2731257006f9fadb@banderin.es
+DTSTAMP:20270102T125254Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Match Cuartos Final Celada Vs Jar
+LOCATION:Real Club de Golf las Rozas de Madrid\, Monte Rozas\, Madrid
+DESCRIPTION:Clubes y equipos - Match Play - Equipos\nFicha oficial: https:/
+ /www.golfdirecto.com/micro/game/6b38c7b33a3ed11c3527cbff/summary\nConfirma
+  fechas y condiciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b38c7b33a3ed11c3527cbff/summary
+END:VEVENT
+END:VCALENDAR

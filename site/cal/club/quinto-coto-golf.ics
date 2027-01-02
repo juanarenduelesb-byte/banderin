@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a74dbcd85ec7ebfa00a3@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:I Prueba Circuito Senior
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Senior - Stableford - Individual\nFicha oficial: https://www.go
  lfdirecto.com/micro/game/6b15c7e30ae1bf78ddfc4f9f/summary\nConfirma fechas
   y condiciones en la web del organizador. Vía Banderín.
@@ -25,11 +25,11 @@ URL:https://www.golfdirecto.com/micro/game/6b15c7e30ae1bf78ddfc4f9f/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:296cd219abf03b8a61f8@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:II Prueba Circuito de P&P
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Circuito comercial - Medal Play - Individual\nFicha oficial: ht
  tps://www.golfdirecto.com/micro/game/6b15ca110ae1bf78dd41d1ab/summary\nCon
  firma fechas y condiciones en la web del organizador. Vía Banderín.
@@ -39,11 +39,11 @@ URL:https://www.golfdirecto.com/micro/game/6b15ca110ae1bf78dd41d1ab/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ed3a736dd6881329ed@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Prueba Ranking Benjamin Fexgolf/Judex
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2babc2442237cc58f62927/summary\nConfirma fecha
  s y condiciones en la web del organizador. Vía Banderín.
@@ -53,11 +53,11 @@ URL:https://www.golfdirecto.com/micro/game/6b2babc2442237cc58f62927/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:c773790dd09c39b4ed74@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Prueba Ranking Juvenil Fexgolf/Judex
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2ad058988f91512cbc02e0/summary\nConfirma fecha
  s y condiciones en la web del organizador. Vía Banderín.
@@ -67,11 +67,11 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad058988f91512cbc02e0/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:4646c8044412f434ee00@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Prueba Valedera Alevin
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2ad08ec200aeda971b9a72/summary\nConfirma fecha
  s y condiciones en la web del organizador. Vía Banderín.
@@ -81,11 +81,11 @@ URL:https://www.golfdirecto.com/micro/game/6b2ad08ec200aeda971b9a72/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7c99a33080ca355ec6@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Prueba Valedera Benjamin
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Juvenil - Medal Play - Individual\nFicha oficial: https://www.g
  olfdirecto.com/micro/game/6b2bad92001131f4f4f287d7/summary\nConfirma fecha
  s y condiciones en la web del organizador. Vía Banderín.
@@ -95,11 +95,11 @@ URL:https://www.golfdirecto.com/micro/game/6b2bad92001131f4f4f287d7/summary
 END:VEVENT
 BEGIN:VEVENT
 UID:b1a7e3997d8d0910a617@banderin.es
-DTSTAMP:20270102T010930Z
+DTSTAMP:20270102T125254Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Campeonato Absoluto Extremadura de P&P
-LOCATION:Quinto Coto Golf
+LOCATION:Quinto Coto Golf\, Villanueva de la Serena\, Badajoz
 DESCRIPTION:Social de club - Medal Play - Individual\nFicha oficial: https:
  //www.golfdirecto.com/micro/game/6b15cab40ae1bf78dd54ac7e/summary\nConfirm
  a fechas y condiciones en la web del organizador. Vía Banderín.
