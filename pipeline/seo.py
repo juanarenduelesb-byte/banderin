@@ -317,6 +317,7 @@ def tid(u):
 
 
 PLACES = {}  # ruta de comunidad o provincia -> nombre corto; se rellena en main() (enlaces de la portada)
+HIST_FILE = Path(__file__).resolve().parent / 'datos' / 'seo_historico.json'  # clubes y páginas que existieron
 CLUBS = {}  # slug del club -> {'name','path',...}; se rellena en main() antes de generar páginas
 MIN_CLUB = 2  # un club tiene página propia con 2 o más torneos próximos (con menos sería contenido fino)
 
@@ -799,6 +800,13 @@ def main():
         CLUBS[sg] = {'name': nm, 'path': '/%s/club/%s/' % (HUB, sg), 'ts': ts, 'city': top('city'), 'prov': top('prov'),
                      'ccaa': top('ccaa'), 'll': ll}
 
+    # Clubes que tuvieron página y ahora tienen menos de MIN_CLUB torneos: conservan su página (antes daban 404)
+    HIST = json.loads(HIST_FILE.read_text(encoding='utf-8')) if HIST_FILE.exists() else {'clubs': {}, 'rutas': {}}
+    for sg, c in CLUBS.items():
+        HIST['clubs'][sg] = {'name': c['name'], 'city': c['city'], 'prov': c['prov'], 'ccaa': c['ccaa']}
+    DORM = {sg: dict(m, path='/%s/club/%s/' % (HUB, sg), ts=grp.get(sg, []))
+            for sg, m in HIST['clubs'].items() if sg not in CLUBS and m.get('ccaa') in CCAA}
+
     # Dirección de la página de cada torneo (dos torneos con el mismo enlace comparten identificador: solo el primero tiene página)
     TPATH.clear()
     usados = set()
@@ -967,6 +975,41 @@ def main():
              intro=intro, faq_html=faq_html, here=path, extra_ld=[gc])
         pages.append((path, True))
 
+    # Clubes sin torneos suficientes ahora: página con lo suyo y los próximos de su provincia
+    for sg, c in sorted(DORM.items()):
+        nm, path, own, pv = c['name'], c['path'], c['ts'], c['prov']
+        where = ', '.join(x for x in [c['city'], pv] if x and x != 'Por confirmar')
+        uni = not CCAA[c['ccaa']][1]
+        pp = '/%s/%s/' % (HUB, ccaa_slug(c['ccaa'])) if uni else ('/%s/%s/%s/' % (HUB, ccaa_slug(c['ccaa']), slug(pv)) if pv in CCAA[c['ccaa']][1] else None)
+        pv_name = CCAA[c['ccaa']][0] if uni else pv
+        cerca = [t for t in T if (t.get('prov') == pv if not uni else t.get('ccaa') == c['ccaa']) and slug(t.get('club') or '') != sg][:40]
+        title = 'Torneos de golf en %s%s | Banderín' % (nm, ' (%s)' % c['city'] if c['city'] and c['city'].lower() not in nm.lower() else '')
+        if own:
+            intro = '%s tiene %s próximo%s en Banderín. ' % (nm, plural(len(own), 'torneo', 'torneos'), '' if len(own) == 1 else 's')
+        else:
+            intro = '%s no tiene torneos publicados ahora mismo. ' % nm
+        intro += 'Revisamos su calendario cada mañana%s. ' % ('' if own else ': cuando publique uno, aparecerá aquí')
+        if cerca:
+            intro += 'Abajo tienes %s los %s próximos en %s.' % ('también' if own else '', plural(len(cerca), 'torneo', 'torneos'), pv_name)
+        intro = intro.replace('  ', ' ').strip()
+        desc = 'Torneos de golf en %s%s: su calendario y los próximos torneos cerca, con fechas e inscripción. Revisado cada mañana.' % (
+            nm, ' (%s)' % where if where else '')
+        crumb = [('Inicio', '/'), ('Por comunidad', '/%s/' % HUB), (c['ccaa'], '/%s/%s/' % (HUB, ccaa_slug(c['ccaa'])))]
+        if pp and not uni:
+            crumb.append((pv, pp))
+        crumb.append((nm, path))
+        near = sorted([o for o in CLUBS.values() if o['prov'] == pv and pv], key=lambda o: -len(o['ts']))[:12]
+        sub = subnav('Clubes con torneos en %s' % pv_name, ['<a href="%s">%s <span>%d</span></a>' % (o['path'], e(o['name']), len(o['ts'])) for o in near]) if near else ''
+        if pp:
+            sub = '<p class="cta"><a class="btn ghost" href="%s">Torneos de golf en %s</a></p>' % (pp, e(pv_name)) + sub
+        listing = (month_groups(own, path) if own else '') + (
+            '<section class="near"><h2>Próximos torneos en %s</h2>%s</section>' % (e(pv_name), month_groups(cerca, path)) if cerca else '')
+        gc = {'@context': 'https://schema.org', '@type': 'GolfCourse', 'name': nm, 'url': BASE + path,
+              'address': {'@type': 'PostalAddress', 'addressLocality': c['city'], 'addressRegion': pv, 'addressCountry': 'ES'}}
+        page(path, title, desc, 'Torneos de golf en %s' % nm, where or 'Club de golf', nm, own, crumb, sub, counts, c['ccaa'],
+             intro=intro, here=path, extra_ld=[gc], listing=listing, robots='index,follow,max-image-preview:large')
+        pages.append((path, True))
+
     # Una página por torneo (todos los próximos): ficha con datos propios y datos estructurados de evento
     seen_t = set()
     for t in T:
@@ -1127,6 +1170,22 @@ def main():
                     '<meta property="og:locale" content="en_GB">\n<meta property="og:locale:alternate" content="es_ES">', 1)
     (SITE / 'en').mkdir(exist_ok=True)
     (SITE / 'en' / 'index.html').write_text(en, encoding='utf-8')
+
+    # Páginas que ya no existen: redirección 301 a la más cercana que sí (la aplica functions/_middleware.js)
+    vivas = {'/' + str(f.parent.relative_to(SITE)).replace('\\', '/') + '/' for f in hub_dir.rglob('index.html')}
+    for pth in vivas:
+        if '/club/' not in pth and pth != '/%s/' % HUB:
+            HIST['rutas'][pth] = pth.rstrip('/').rsplit('/', 1)[0] + '/'
+    red = {}
+    for pth, hint in HIST['rutas'].items():
+        if pth in vivas:
+            continue
+        t = hint
+        while t not in vivas and t.count('/') > 2:
+            t = t.rstrip('/').rsplit('/', 1)[0] + '/'
+        red[pth] = t if t in vivas else '/%s/' % HUB
+    (SITE / 'redirecciones.json').write_text(json.dumps(red, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n', encoding='utf-8')
+    HIST_FILE.write_text(json.dumps(HIST, ensure_ascii=False, indent=0, sort_keys=True) + '\n', encoding='utf-8')
 
     # Mapa del sitio: solo páginas con torneos
     urls = [('/', '1.0'), ('/en/', '0.6')] + [(p, '0.8' if p.count('/') <= 3 else '0.7') for p, ok in pages if ok]
