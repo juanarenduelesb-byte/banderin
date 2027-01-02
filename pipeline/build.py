@@ -156,6 +156,13 @@ OVR = {'golf de pals':('Pals','Girona'),'golf club peralada':('Peralada','Girona
 _DIRP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos', 'club_ubicacion.json')
 CLUBDIR = json.load(open(_DIRP)) if os.path.exists(_DIRP) else {}
 _CD = {}
+# Clubes sin provincia en las fuentes (comprobados a mano el 2/1/2027)
+OVR.update({'the alto club':('San Roque','Cádiz'),'quinto coto golf':('Villanueva de la Serena','Badajoz'),
+    'golf el maderal':('El Maderal','Zamora'),'c municipal de golf isla dos aguas':('Palencia','Palencia'),
+    'grijota golf s l':('Grijota','Palencia'),'la finca golf':('Algorfa','Alicante'),
+    'club de golf isla del fraile':('Águilas','Murcia'),'golf la roca':('La Roca del Vallès','Barcelona'),
+    'puig campana golf':('Finestrat','Alicante'),'naturavila golf':('Ávila','Ávila')})
+
 def dir_match(name):
     if not _CD:
         for k, v in CLUBDIR.items(): _CD[strip(k).strip()] = v

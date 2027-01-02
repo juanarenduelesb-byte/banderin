@@ -105,7 +105,7 @@ e = html.escape
 
 # Marca: «banderin» a secas lo acaparan las tiendas de banderines; Google tiene que saber que Banderín = banderin.es.
 MARCA = 'Banderín (banderin.es)'
-TITULO_PORTADA = 'Torneos de golf en España: calendario | %s' % MARCA
+TITULO_PORTADA = 'Torneos de golf abiertos y amateur en España %d | Banderín' % TODAY.year
 TITULO_PORTADA_EN = 'Golf tournaments in Spain: calendar | %s' % MARCA
 MARCA_DESC = ('Todos los torneos de golf amateur de España en un solo sitio: calendario, inscripción y precios de federaciones '
               'y clubes, revisados cada mañana.')
@@ -531,8 +531,9 @@ def bare(name):
 def place_title(name):
     # La búsqueda real es «torneos de golf Madrid» (sin «en»): va en el título; el H1 dice «Torneos de golf en Madrid».
     b = bare(name)
-    return fit('Torneos de golf %s: calendario e inscripción | Banderín' % b, 'Torneos de golf %s: calendario | Banderín' % b,
-               'Torneos de golf %s | Banderín' % b)
+    y = TODAY.year
+    return fit('Torneos de golf %s %d: calendario e inscripción | Banderín' % (b, y), 'Torneos de golf %s %d: calendario | Banderín' % (b, y),
+               'Torneos de golf %s %d | Banderín' % (b, y), 'Torneos de golf %s | Banderín' % b)
 
 
 def top_clubs(ts, k=12):
@@ -953,7 +954,7 @@ def main():
         ccn = CCAA[c['ccaa']][0] if c['ccaa'] in CCAA else c['ccaa']
         opn = sum(1 for t in ts if is_open(t))
         prices = [t['price'] for t in ts if t.get('price') is not None]
-        title = '%s: torneos de golf %d | Banderín' % (nm, TODAY.year)
+        title = fit('%s: torneos de golf %d | Banderín' % (nm, TODAY.year), '%s: torneos %d | Banderín' % (nm, TODAY.year))
         desc = ('%s de golf en %s%s: fechas, categorías, precios e inscripción. Revisado cada mañana.'
                 % (plural(n, 'torneo', 'torneos').capitalize(), nm, ' (%s)' % where if where else ''))
         intro = '%s organiza o acoge %s próximos%s. ' % (nm, plural(n, 'torneo', 'torneos'), ' en %s' % where if where else '')
@@ -1003,7 +1004,7 @@ def main():
         pp = '/%s/%s/' % (HUB, ccaa_slug(c['ccaa'])) if uni else ('/%s/%s/%s/' % (HUB, ccaa_slug(c['ccaa']), slug(pv)) if pv in CCAA[c['ccaa']][1] else None)
         pv_name = CCAA[c['ccaa']][0] if uni else pv
         cerca = [t for t in T if (t.get('prov') == pv if not uni else t.get('ccaa') == c['ccaa']) and slug(t.get('club') or '') != sg][:40]
-        title = '%s: torneos de golf %d | Banderín' % (nm, TODAY.year)
+        title = fit('%s: torneos de golf %d | Banderín' % (nm, TODAY.year), '%s: torneos %d | Banderín' % (nm, TODAY.year))
         if own:
             intro = '%s tiene %s próximo%s en Banderín. ' % (nm, plural(len(own), 'torneo', 'torneos'), '' if len(own) == 1 else 's')
         else:
@@ -1165,8 +1166,8 @@ def main():
              '<a href="/%s/">Todas las comunidades</a>%s</nav></div>%s<!--/seo:links-->' % (HUB, links, buscadas(counts, by_p)))
     s = re.sub(r'<!--seo:links-->.*?<!--/seo:links-->', lambda m: block, s, flags=re.S)
     hund = max(100, len(T) // 100 * 100)
-    desc = ('%s: los torneos de golf de España en un calendario, más de %s de federaciones y clubes, con fechas '
-            'e inscripción. Actualizado cada mañana.' % (MARCA, miles(hund)))
+    desc = ('Torneos de golf abiertos y amateur en España: más de %s de federaciones y clubes en un calendario para '
+            'aficionados, con fechas e inscripción. Actualizado cada mañana.' % miles(hund))
     s = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*(")',
                lambda m: m.group(1) + desc + m.group(2), s)
     s = re.sub(r'<title>[^<]*</title>', lambda m: '<title>%s</title>' % e(TITULO_PORTADA), s, count=1)
