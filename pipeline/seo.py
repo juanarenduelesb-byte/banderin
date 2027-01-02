@@ -781,6 +781,18 @@ def main():
     for t in T:
         if t.get('club'):
             grp.setdefault(slug(t['club']), []).append(t)
+    # El mismo club escrito de dos formas («Real Club de Golf de Manises» y «Real Club de Golf Manises»): una sola página
+    def club_key(sg):
+        return '-'.join(w for w in sg.split('-') if w not in ('de', 'del', 'la', 'el', 'los', 'las', 'y', 's', 'a', 'sa'))
+    DUP = {}
+    por_k = {}
+    for sg in sorted(grp, key=lambda x: -len(grp[x])):
+        k = club_key(sg)
+        if k in por_k:
+            grp[por_k[k]] += grp.pop(sg)
+            DUP['/%s/club/%s/' % (HUB, sg)] = '/%s/club/%s/' % (HUB, por_k[k])
+        else:
+            por_k[k] = sg
     CLUBS.clear()
     PLACES.clear()
     for sg, ts in grp.items():
@@ -804,8 +816,16 @@ def main():
     HIST = json.loads(HIST_FILE.read_text(encoding='utf-8')) if HIST_FILE.exists() else {'clubs': {}, 'rutas': {}}
     for sg, c in CLUBS.items():
         HIST['clubs'][sg] = {'name': c['name'], 'city': c['city'], 'prov': c['prov'], 'ccaa': c['ccaa']}
-    DORM = {sg: dict(m, path='/%s/club/%s/' % (HUB, sg), ts=grp.get(sg, []))
-            for sg, m in HIST['clubs'].items() if sg not in CLUBS and m.get('ccaa') in CCAA}
+    vivos_k = {club_key(sg): c['path'] for sg, c in CLUBS.items()}
+    DORM = {}
+    for sg, m in HIST['clubs'].items():
+        if sg in CLUBS or m.get('ccaa') not in CCAA:
+            continue
+        path = '/%s/club/%s/' % (HUB, sg)
+        if club_key(sg) in vivos_k:
+            DUP[path] = vivos_k[club_key(sg)]
+        else:
+            DORM[sg] = dict(m, path=path, ts=grp.get(sg, []))
 
     # Dirección de la página de cada torneo (dos torneos con el mismo enlace comparten identificador: solo el primero tiene página)
     TPATH.clear()
@@ -933,7 +953,7 @@ def main():
         ccn = CCAA[c['ccaa']][0] if c['ccaa'] in CCAA else c['ccaa']
         opn = sum(1 for t in ts if is_open(t))
         prices = [t['price'] for t in ts if t.get('price') is not None]
-        title = 'Torneos de golf en %s%s | Banderín' % (nm, ' (%s)' % c['city'] if c['city'] and c['city'].lower() not in nm.lower() else '')
+        title = '%s: torneos de golf %d | Banderín' % (nm, TODAY.year)
         desc = ('%s de golf en %s%s: fechas, categorías, precios e inscripción. Revisado cada mañana.'
                 % (plural(n, 'torneo', 'torneos').capitalize(), nm, ' (%s)' % where if where else ''))
         intro = '%s organiza o acoge %s próximos%s. ' % (nm, plural(n, 'torneo', 'torneos'), ' en %s' % where if where else '')
@@ -983,7 +1003,7 @@ def main():
         pp = '/%s/%s/' % (HUB, ccaa_slug(c['ccaa'])) if uni else ('/%s/%s/%s/' % (HUB, ccaa_slug(c['ccaa']), slug(pv)) if pv in CCAA[c['ccaa']][1] else None)
         pv_name = CCAA[c['ccaa']][0] if uni else pv
         cerca = [t for t in T if (t.get('prov') == pv if not uni else t.get('ccaa') == c['ccaa']) and slug(t.get('club') or '') != sg][:40]
-        title = 'Torneos de golf en %s%s | Banderín' % (nm, ' (%s)' % c['city'] if c['city'] and c['city'].lower() not in nm.lower() else '')
+        title = '%s: torneos de golf %d | Banderín' % (nm, TODAY.year)
         if own:
             intro = '%s tiene %s próximo%s en Banderín. ' % (nm, plural(len(own), 'torneo', 'torneos'), '' if len(own) == 1 else 's')
         else:
@@ -1184,6 +1204,7 @@ def main():
         while t not in vivas and t.count('/') > 2:
             t = t.rstrip('/').rsplit('/', 1)[0] + '/'
         red[pth] = t if t in vivas else '/%s/' % HUB
+    red.update(DUP)
     (SITE / 'redirecciones.json').write_text(json.dumps(red, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n', encoding='utf-8')
     HIST_FILE.write_text(json.dumps(HIST, ensure_ascii=False, indent=0, sort_keys=True) + '\n', encoding='utf-8')
 
