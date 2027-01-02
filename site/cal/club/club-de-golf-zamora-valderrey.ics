@@ -10,8 +10,23 @@ X-WR-TIMEZONE:Europe/Madrid
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:68ad2d45d885ae7e656a@banderin.es
+DTSTAMP:20270102T185913Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Ranking 9 Hoyos
+LOCATION:Club de Golf Zamora Valderrey\, Zamora\, Zamora
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de enero\, cierra el 2 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b3919e19bae9a4b4d49084e/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b3919e19bae9a4b4d49084e/summary
+END:VEVENT
+BEGIN:VEVENT
 UID:786a18516ac4fe87f894@banderin.es
-DTSTAMP:20270102T125254Z
+DTSTAMP:20270102T185913Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Prueba Clasificatoria Gran Premio (Valderrey)

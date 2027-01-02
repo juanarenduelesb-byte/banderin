@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Banderin//Torneos de golf//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banderín - El Paraíso Golf Club
+X-WR-CALDESC:Torneos de golf: El Paraíso Golf Club. Se actualiza cada mañ
+ ana. https://banderin.es
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2fb35c0d516d5f6fff51@banderin.es
+DTSTAMP:20270102T185913Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:II torneo de Ranking 2027
+LOCATION:El Paraíso Golf Club\, Estepona\, Málaga
+DESCRIPTION:Social de club - Stableford - Individual\nInscripción: abre el
+  2 de enero\, cierra el 9 de enero.\nFicha oficial: https://www.golfdirect
+ o.com/micro/game/6b38f5ce9bae9a4b4dc60be5/summary\nConfirma fechas y condi
+ ciones en la web del organizador. Vía Banderín.
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+URL:https://www.golfdirecto.com/micro/game/6b38f5ce9bae9a4b4dc60be5/summary
+END:VEVENT
+END:VCALENDAR
